@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E4 Ch 3 Medical Imaging Using Ionizing Radiation · HKDSE Book E4 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body data-chapter="e4ch3">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="e4_ch1_vision_endoscopy.html">E4 Ch 1</a>
+        <a class="nav-link" href="e4_ch2_hearing_ultrasound.html">E4 Ch 2</a>
+        <a class="nav-link active" href="e4_ch3_ionizing_imaging.html">E4 Ch 3</a>
+        <a class="nav-link" href="index.html#booke3" style="opacity:0.85;">🔋 E3</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 选修 E4 医学物理学课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book E4 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 3 课 · 致电离辐射医学影像学" data-i18n-mode="inline">Chapter 3 · Medical Imaging Using Ionizing Radiation</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s3-1" data-zh="3.1 X 射线放射摄影成像" data-i18n-mode="inline">3.1 X-ray radiographic imaging</a>
+        <a href="#s3-2" data-zh="3.2 计算机断层扫描 (CT)" data-i18n-mode="inline">3.2 CT scanning</a>
+        <a href="#s3-3" data-zh="3.3 放射性核素成像" data-i18n-mode="inline">3.3 Radionuclide imaging</a>
+        <a href="#s3-4" data-zh="3.4 致电离辐射的健康风险与防护" data-i18n-mode="inline">3.4 Health risks &amp; protection</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.1 X-RAY RADIOGRAPHIC IMAGING                       -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-1">
+        <div class="sec-banner"><span class="sec-num">3.1</span><h2 class="sec-name" data-zh="X 射线放射摄影成像" data-i18n-mode="inline">X-ray radiographic imaging</h2></div>
+
+        <!-- PART A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="X 射线放射摄影成像的运作原理" data-i18n-mode="inline">Working principle of X-ray radiographic imaging</h3></div>
+          <ol class="ws-list">
+            <li data-zh="拍摄 X 射线放射摄影图像时，病人身处 X 射线管和 X 射线探测器之间。X 射线管向病人发出 X 射线短脉冲，探测器会探测 {{e4c3_31a1}} 病人身体组织后的 X 射线。探测器的信号经处理后便会构建成图像。">
+              To take an X-ray radiographic image, the patient is put between an X-ray tube and an X-ray detector. The X-ray tube emits a short burst of X-rays towards the patient. The X-rays are detected by the detector after <span class="blank-wrap"><input class="blank" data-id="e4c3_31a1" data-ans="passing through|穿过|穿過" style="width:145px;" /><span class="teacher-ans">passing through</span></span> the patient’s tissues. The signals from the detector are processed to form the image.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:12px 0;">
+            <svg viewBox="0 0 560 150" style="max-width:540px;">
+              <!-- X-ray tube -->
+              <rect x="18" y="42" width="96" height="58" rx="10" fill="#eaf1fb" stroke="#0f3d7a" stroke-width="2.2" />
+              <line x1="36" y1="71" x2="58" y2="71" stroke="#dc2626" stroke-width="2.5" />
+              <line x1="72" y1="58" x2="90" y2="84" stroke="#334155" stroke-width="4" />
+              <text x="66" y="32" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f3d7a">X-ray tube</text>
+              <text x="66" y="116" text-anchor="middle" font-size="10.5" fill="#475569">Short burst of X-rays</text>
+
+              <!-- X-ray fan rays (unattenuated) -->
+              <line x1="114" y1="71" x2="225" y2="34" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 3" />
+              <line x1="114" y1="71" x2="225" y2="71" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 3" />
+              <line x1="114" y1="71" x2="225" y2="108" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 3" />
+              <text x="168" y="25" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563eb">Incident I₀</text>
+
+              <!-- Patient body (soft tissue + bone) -->
+              <ellipse cx="268" cy="71" rx="44" ry="52" fill="#fed7aa" stroke="#c2410c" stroke-width="2" />
+              <ellipse cx="268" cy="71" rx="15" ry="20" fill="#f8fafc" stroke="#334155" stroke-width="2" />
+              <text x="268" y="75" text-anchor="middle" font-size="10" font-weight="800" fill="#334155">Bone</text>
+              <text x="268" y="38" text-anchor="middle" font-size="9.5" font-weight="700" fill="#9a3412">Soft tissue</text>
+              <text x="268" y="138" text-anchor="middle" font-size="11.5" font-weight="800" fill="#172033">Patient</text>
+
+              <!-- Transmitted rays (different intensities) -->
+              <line x1="312" y1="36" x2="395" y2="36" stroke="#2563eb" stroke-width="2.6" />
+              <polygon points="398,36 390,32 390,40" fill="#2563eb" />
+              <text x="355" y="29" text-anchor="middle" font-size="9.5" fill="#1e40af">High I</text>
+
+              <line x1="312" y1="71" x2="395" y2="71" stroke="#93c5fd" stroke-width="1.3" stroke-dasharray="3 3" />
+              <polygon points="398,71 390,67 390,75" fill="#60a5fa" />
+              <text x="355" y="64" text-anchor="middle" font-size="9.5" fill="#64748b">Low I</text>
+
+              <line x1="312" y1="106" x2="395" y2="106" stroke="#2563eb" stroke-width="2.2" />
+              <polygon points="398,106 390,102 390,110" fill="#2563eb" />
+
+              <!-- Detector -->
+              <rect x="400" y="22" width="22" height="100" rx="4" fill="#1e293b" stroke="#0f172a" stroke-width="2" />
+              <rect x="404" y="53" width="14" height="36" rx="2" fill="#f1f5f9" />
+              <text x="411" y="138" text-anchor="middle" font-size="11" font-weight="800" fill="#0f3d7a">Detector</text>
+
+              <!-- Arrow to computer/image -->
+              <line x1="426" y1="71" x2="458" y2="71" stroke="#0f3d7a" stroke-width="2.2" />
+              <polygon points="461,71 453,67 453,75" fill="#0f3d7a" />
+              <rect x="464" y="34" width="76" height="74" rx="7" fill="#0f172a" stroke="#334155" stroke-width="2" />
+              <ellipse cx="502" cy="71" rx="24" ry="28" fill="#475569" />
+              <ellipse cx="502" cy="71" rx="9" ry="13" fill="#f8fafc" />
+              <text x="502" y="124" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f3d7a">X-ray image</text>
+            </svg>
+            <div class="diagram-caption" data-zh="X 射线管发出短脉冲穿过病人不同组织后被探测器接收，经处理形成 2-D 放射摄影图像。" data-i18n-mode="inline">X-rays emitted by the tube pass through the patient’s tissues to the detector and are processed into a 2-D radiographic image.</div>
+          </div>
+        </div>
+
+        <!-- PART B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="X 射线的衰减" data-i18n-mode="inline">Attenuation of X-rays</h3></div>
+          <ol class="ws-list">
+            <li data-zh="X 射线穿过介质时会损失 {{e4c3_31b1}}。随着传播的距离增加，X 射线的强度会减小。换句话说，X 射线会发生 {{e4c3_31b2}}。">
+              X-rays lose <span class="blank-wrap"><input class="blank" data-id="e4c3_31b1" data-ans="energy|能量" style="width:95px;" /><span class="teacher-ans">energy</span></span> when travelling through a medium. Its intensity is reduced along the distance travelled. In other words, <span class="blank-wrap"><input class="blank" data-id="e4c3_31b2" data-ans="attenuation|衰减|衰減" style="width:115px;" /><span class="teacher-ans">attenuation</span></span> occurs.
+            </li>
+            <li data-zh="X 射线衰减的程度取决于两项因素：X 射线穿过的 {{e4c3_31b3}} 类型，以及 X 射线在介质中的传播 {{e4c3_31b4}}。">
+              The degree of attenuation depends on two factors: the <span class="blank-wrap"><input class="blank" data-id="e4c3_31b3" data-ans="medium|material|介质|介質" style="width:95px;" /><span class="teacher-ans">medium</span></span> through which the X-ray travels and the <span class="blank-wrap"><input class="blank" data-id="e4c3_31b4" data-ans="distance|距离|距離" style="width:95px;" /><span class="teacher-ans">distance</span></span> travelled by the X-ray in the medium.
+            </li>
+            <li data-zh="物质使 X 射线强度减至原来 {{e4c3_31b5}} 所需的厚度称为<strong>半值厚度</strong>，以 <em>x</em><sub>½</sub> 或 HVT 来表示，通常用 {{e4c3_31b6}} 作量度单位。">
+              The thickness of a material that is needed to reduce the intensity of X-ray to <span class="blank-wrap"><input class="blank" data-id="e4c3_31b5" data-ans="half|1/2|0.5|一半" style="width:75px;" /><span class="teacher-ans">half</span></span> of its original value is called the <strong>half-value thickness</strong>, represented by <em>x</em><sub>½</sub> or HVT. It is usually measured in <span class="blank-wrap"><input class="blank" data-id="e4c3_31b6" data-ans="cm|centimetres|centimetre" style="width:65px;" /><span class="teacher-ans">cm</span></span>.
+            </li>
+            <li data-zh="物质的半值厚度越大，X 射线传播相同距离时强度下降得越 {{e4c3_31b7}}。">
+              In a material with larger half-value thickness, the intensity of an X-ray beam will decrease <span class="blank-wrap"><input class="blank" data-id="e4c3_31b7" data-ans="less|少" style="width:75px;" /><span class="teacher-ans">less</span></span> for the same distance travelled.
+            </li>
+            <li data-zh="初强度为 <em>I</em><sub>0</sub> 的 X 射线束在某介质中传播一段距离 <em>x</em> 后，强度 <em>I</em> 会变为：<br/><em>I</em> = {{e4c3_31b8}}<br/>其中 <em>μ</em> 是介质的 {{e4c3_31b9}}。如果 <em>x</em> 的单位是 cm，<em>μ</em> 的单位便是 cm<sup>−1</sup>。">
+              If a beam of X-ray with initial intensity <em>I</em><sub>0</sub> travels a distance <em>x</em> in a medium, its intensity <em>I</em> is given by<br/>
+              <span class="math-box"><span class="math-var">I</span> = <span class="blank-wrap"><input class="blank" data-id="e4c3_31b8" data-ans="I_0 e^(-μx)|I0e^-μx|I0e^(-μx)|I0 e^-μx|I₀e⁻μx|I₀e^(-μx)|I0e^-ux|I0e^(-ux)" style="width:115px;" /><span class="teacher-ans">I₀e⁻μx</span></span></span><br/>
+              where <em>μ</em> is the <span class="blank-wrap"><input class="blank" data-id="e4c3_31b9" data-ans="linear attenuation coefficient|线性衰减系数|线衰减系数|線衰減係數" style="width:215px;" /><span class="teacher-ans">linear attenuation coefficient</span></span> of the medium. If the unit of <em>x</em> is cm, the unit of <em>μ</em> is cm<sup>−1</sup>.
+            </li>
+            <li data-zh="当 X 射线束传播了一个半值厚度 <em>x</em><sub>½</sub> 的距离，强度会从 <em>I</em><sub>0</sub> 下降 {{e4c3_31b10}} 至 ½ <em>I</em><sub>0</sub>。因此，得出线性衰减系数 <em>μ</em> 和半值厚度 <em>x</em><sub>½</sub> 的关系如下：<br/><em>x</em><sub>½</sub> = {{e4c3_31b11}}<br/><small><em>* 可参考放射性核素半衰期的推导方法。</em></small>">
+              When an X-ray beam has travelled one half-value thickness <em>x</em><sub>½</sub>, its intensity drops by <span class="blank-wrap"><input class="blank" data-id="e4c3_31b10" data-ans="half|一半|1/2" style="width:75px;" /><span class="teacher-ans">half</span></span> from <em>I</em><sub>0</sub> to <span class="frac"><span class="num">1</span><span class="den">2</span></span><em>I</em><sub>0</sub>. Therefore, the relationship between <em>μ</em> and <em>x</em><sub>½</sub> can be obtained:<br/>
+              <span class="math-box"><span class="math-var">x</span><sub>½</sub> = <span class="blank-wrap"><input class="blank" data-id="e4c3_31b11" data-ans="ln 2 / μ|ln2/μ|ln(2)/μ|ln 2 / u|ln2/u|0.693/μ" style="width:105px;" /><span class="teacher-ans">ln 2 / μ</span></span></span><br/>
+              <small style="color:var(--muted);"><em>* May refer to the derivation of the half-life of radionuclides.</em></small>
+            </li>
+            <li data-zh="材料的线性衰减系数 <em>μ</em> 越小，半值厚度 <em>x</em><sub>½</sub> 越 {{e4c3_31b12}}，表示 X 射线束的强度在材料中下降得越 {{e4c3_31b13}}。">
+              A material with smaller linear attenuation coefficient <em>μ</em> has a <span class="blank-wrap"><input class="blank" data-id="e4c3_31b12" data-ans="larger|greater|bigger|大|较大" style="width:85px;" /><span class="teacher-ans">larger</span></span> half-value thickness <em>x</em><sub>½</sub>, which means the intensity of an X-ray beam will decrease more <span class="blank-wrap"><input class="blank" data-id="e4c3_31b13" data-ans="slowly|慢|较慢" style="width:85px;" /><span class="teacher-ans">slowly</span></span> in the material.
+            </li>
+          </ol>
+
+          <!-- Official Exponential Attenuation Curve Diagram -->
+          <div class="diagram-card" style="margin:12px 0;">
+            <svg viewBox="0 0 500 225" style="max-width:485px;">
+              <!-- Axes -->
+              <line x1="60" y1="190" x2="465" y2="190" stroke="#1e293b" stroke-width="2" />
+              <polygon points="468,190 460,186 460,194" fill="#1e293b" />
+              <line x1="60" y1="190" x2="60" y2="20" stroke="#1e293b" stroke-width="2" />
+              <polygon points="60,17 56,25 64,25" fill="#1e293b" />
+
+              <text x="54" y="16" text-anchor="end" font-size="11.5" font-weight="800" fill="#0f3d7a">intensity I</text>
+              <text x="462" y="208" text-anchor="end" font-size="11.5" font-weight="800" fill="#0f3d7a">distance travelled x</text>
+              <text x="52" y="195" text-anchor="end" font-size="11" fill="#475569">0</text>
+              <text x="52" y="42" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a">I₀</text>
+              <text x="52" y="118" text-anchor="end" font-size="11.5" font-weight="700" fill="#dc2626">0.5 I₀</text>
+
+              <!-- 0.5 I0 dashed horizontal line (y = 114, I0 at y = 38, 0 at y = 190 -> delta = 152, half = 76 -> y = 114) -->
+              <line x1="60" y1="114" x2="450" y2="114" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="5 4" />
+
+              <!-- Scale: x in cm, 0 to 5 cm mapped to x=60..435 (75 px per cm) -->
+              <!-- Curve 1: mu = 4 cm^-1, x_half = 0.173 cm -> px = 60 + 13 = 73 -->
+              <path d="M 60 38 C 66 80, 74 126, 92 166 C 106 184, 130 189, 175 190" fill="none" stroke="#dc2626" stroke-width="2.6" />
+              <!-- Curve 2: mu = 0.8 cm^-1, x_half = 0.866 cm -> px = 60 + 65 = 125 -->
+              <path d="M 60 38 C 86 78, 118 110, 165 144 C 218 172, 290 185, 435 189" fill="none" stroke="#d97706" stroke-width="2.6" />
+              <!-- Curve 3: mu = 0.2 cm^-1, x_half = 3.466 cm -> px = 60 + 260 = 320 -->
+              <path d="M 60 38 C 145 72, 240 97, 320 114 C 375 126, 412 133, 445 138" fill="none" stroke="#2563eb" stroke-width="2.6" />
+
+              <!-- Half-value thickness drops -->
+              <line x1="73" y1="114" x2="73" y2="190" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="3 3" />
+              <circle cx="73" cy="114" r="3.5" fill="#dc2626" />
+              <line x1="125" y1="114" x2="125" y2="190" stroke="#d97706" stroke-width="1.3" stroke-dasharray="3 3" />
+              <circle cx="125" cy="114" r="3.5" fill="#d97706" />
+              <line x1="320" y1="114" x2="320" y2="190" stroke="#2563eb" stroke-width="1.3" stroke-dasharray="3 3" />
+              <circle cx="320" cy="114" r="3.5" fill="#2563eb" />
+
+              <!-- Curve labels -->
+              <text x="100" y="160" font-size="11" font-weight="800" fill="#dc2626">μ = 4 cm⁻¹</text>
+              <text x="200" y="152" font-size="11" font-weight="800" fill="#b45309">μ = 0.8 cm⁻¹</text>
+              <text x="352" y="102" font-size="11" font-weight="800" fill="#2563eb">μ = 0.2 cm⁻¹</text>
+
+              <!-- HVT markers on x-axis -->
+              <text x="73" y="204" text-anchor="middle" font-size="9.5" font-weight="700" fill="#dc2626">x½</text>
+              <text x="125" y="204" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b45309">x½</text>
+              <text x="320" y="204" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2563eb">x½</text>
+              <text x="220" y="219" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">half-value thickness of each medium (x½ = ln 2 / μ)</text>
+            </svg>
+            <div class="diagram-caption" data-zh="三种不同线性衰减系数 μ 的介质中 X 射线强度随距离 x 的指数衰减曲线（I = I₀ e⁻μx）及各自的半值厚度 x½。" data-i18n-mode="inline">Exponential attenuation curves (<em>I</em> = <em>I</em><sub>0</sub><em>e</em><sup>−<em>μx</em></sup>) for three media with different linear attenuation coefficients <em>μ</em> and their half-value thicknesses <em>x</em><sub>½</sub>.</div>
+          </div>
+
+          <ol class="ws-list" start="8">
+            <li data-zh="空气的 <em>μ</em> 非常 {{e4c3_31b14}}，几乎能让所有 X 射线穿过。">
+              Air has a very <span class="blank-wrap"><input class="blank" data-id="e4c3_31b14" data-ans="small|low|小" style="width:75px;" /><span class="teacher-ans">small</span></span> <em>μ</em>. It allows almost all X-rays to pass through it.
+            </li>
+            <li data-zh="与软组织相比，骨的 <em>μ</em> 较 {{e4c3_31b15}}，所以 X 射线在骨中传播时，强度下跌得较 {{e4c3_31b16}}。">
+              Bone has a <span class="blank-wrap"><input class="blank" data-id="e4c3_31b15" data-ans="larger|higher|greater|大|较大" style="width:85px;" /><span class="teacher-ans">larger</span></span> <em>μ</em> than soft tissues. The intensity of X-rays is reduced more <span class="blank-wrap"><input class="blank" data-id="e4c3_31b16" data-ans="quickly|rapidly|fast|快|较快" style="width:85px;" /><span class="teacher-ans">quickly</span></span> in bone than in soft tissues.
+            </li>
+            <li data-zh="介质的线性衰减系数 <em>μ</em> 亦取决于所用的 X 射线 {{e4c3_31b17}} 或能量。<br/>X 射线束的频率 / 能量 ↑ ⇒ <em>μ</em> ↓ ⇒ X 射线的穿透能力 {{e4c3_31b18}}">
+              The value of <em>μ</em> of a medium depends on the <span class="blank-wrap"><input class="blank" data-id="e4c3_31b17" data-ans="frequency|频率|頻率" style="width:105px;" /><span class="teacher-ans">frequency</span></span> or energy of the X-rays used.<br/>
+              Frequency/energy of X-ray ↑ &rArr; <em>μ</em> ↓ &rArr; penetrating power of X-ray <span class="blank-wrap"><select class="blank-select" data-id="e4c3_31b18" data-ans="increases|↑|higher|增大|增强"><option value="">--</option><option value="increases">↑ (increases)</option><option value="decreases">↓ (decreases)</option></select><span class="teacher-ans">↑ (increases)</span></span>
+            </li>
+          </ol>
+
+          <!-- QUICK CHECK 1 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 1</span>
+              <button class="btn btn-sm no-print" data-toggle="e4c3-qc1-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="(a) X 射线束在介质 <em>P</em> 中传播，强度由 120 W cm<sup>−2</sup> 下降至 15 W cm<sup>−2</sup>。介质 <em>P</em> 的半值厚度是 0.5 cm。求 X 射线束行进的距离。<br/>(b) X 射线束在介质 <em>Q</em> 内行进了 10 cm，强度由 120 W m<sup>−2</sup> 下降至 5 W m<sup>−2</sup>。求介质的线性衰减系数 <em>μ</em>。">
+              (a) An X-ray beam travels through medium <em>P</em> with a half-value thickness of 0.5 cm. What is the distance travelled if the intensity of the beam is reduced from 120 W cm<sup>−2</sup> to 15 W cm<sup>−2</sup>?<br/>
+              (b) An X-ray beam travels 10 cm in medium <em>Q</em>. Its intensity is reduced from 120 W m<sup>−2</sup> to 5 W m<sup>−2</sup>. What is the linear attenuation coefficient <em>μ</em> of the medium?
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 15 = 120 × (½)<sup><em>n</em></sup> ⇒ (½)<sup><em>n</em></sup> = ⅛ = (½)<sup>3</sup><br/>因此，X 射线束行进了 {{e4c3_qc1a1}} 个半值厚度。<br/>行进的距离 = 3 × 0.5 = {{e4c3_qc1a2}}">
+                (a) 15 = 120 × (<span class="frac"><span class="num">1</span><span class="den">2</span></span>)<sup><em>n</em></sup> &rArr; (<span class="frac"><span class="num">1</span><span class="den">2</span></span>)<sup><em>n</em></sup> = <span class="frac"><span class="num">1</span><span class="den">8</span></span> = (<span class="frac"><span class="num">1</span><span class="den">2</span></span>)<sup>3</sup><br/>
+                Therefore, the X-ray beam has travelled <span class="blank-wrap"><input class="blank" data-id="e4c3_qc1a1" data-ans="3|three" style="width:55px;" /><span class="teacher-ans">3</span></span> half-value thicknesses.<br/>
+                Distance travelled = 3 × 0.5 = <span class="blank-wrap"><input class="blank" data-id="e4c3_qc1a2" data-ans="1.5 cm|1.5cm|1.5" style="width:85px;" /><span class="teacher-ans">1.5 cm</span></span>
+              </div>
+              <div style="margin-top:8px;" data-zh="(b) 根据 <em>I</em> = <em>I</em><sub>0</sub><em>e</em><sup>−<em>μx</em></sup>，5 = 120 <em>e</em><sup>−10<em>μ</em></sup> ⇒ ln(120 / 5) = 10<em>μ</em> ⇒ <em>μ</em> = {{e4c3_qc1b1}}">
+                (b) By <em>I</em> = <em>I</em><sub>0</sub><em>e</em><sup>−<em>μx</em></sup>, 5 = 120 <em>e</em><sup>−10<em>μ</em></sup> &rArr; ln(<span class="frac"><span class="num">120</span><span class="den">5</span></span>) = 10<em>μ</em> &rArr; <em>μ</em> = <span class="blank-wrap"><input class="blank" data-id="e4c3_qc1b1" data-ans="0.318 cm^-1|0.318 cm⁻¹|0.318cm^-1|0.318" style="width:105px;" /><span class="teacher-ans">0.318 cm⁻¹</span></span>
+              </div>
+              <div id="e4c3-qc1-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 15 = 120 × (1/2)³ ⇒ 经过 3 个半值厚度，行进距离 = 3 × 0.5 = 1.5 cm；(b) 5 = 120 e^(−10μ) ⇒ ln(120/5) = 10μ ⇒ μ = ln(24)/10 = 0.318 cm⁻¹。">
+                (a) 15 = 120 × (1/2)³ ⇒ 3 half-value thicknesses ⇒ Distance = 3 × 0.5 = 1.5 cm.<br/>
+                (b) 5 = 120 e^(−10μ) ⇒ ln(120/5) = 10μ ⇒ μ = ln(24) / 10 = 0.318 cm⁻¹.
+              </div>
+            </div>
+          </div>
+
+          <!-- QUICK CHECK 2 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 2</span>
+              <button class="btn btn-sm no-print" data-toggle="e4c3-qc2-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="初始强度为 <em>I</em><sub>0</sub> 的 X 射线束在线性衰减系数为 <em>μ</em> 的介质内传播，行进了距离 <em>x</em> 后，强度变为 <em>I</em>。下图显示 ln(<em>I</em><sub>0</sub> / <em>I</em>) 怎样随 <em>x</em> 变化。<br/>(a) 求介质的线性衰减系数 <em>μ</em>。<br/>(b) 求介质的半值厚度。">
+              An X-ray beam of initial intensity <em>I</em><sub>0</sub> travels in a medium of linear attenuation coefficient <em>μ</em>. After travelling a distance <em>x</em>, its intensity becomes <em>I</em>. The figure shows how ln(<em>I</em><sub>0</sub> / <em>I</em>) varies with <em>x</em>.<br/>
+              (a) Find the linear attenuation coefficient <em>μ</em> of the medium.<br/>
+              (b) Find the half-value thickness of the medium.
+            </div>
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 320 175" style="max-width:300px;">
+                <!-- Axes -->
+                <line x1="65" y1="145" x2="285" y2="145" stroke="#1e293b" stroke-width="2" />
+                <polygon points="288,145 280,141 280,149" fill="#1e293b" />
+                <line x1="65" y1="145" x2="65" y2="20" stroke="#1e293b" stroke-width="2" />
+                <polygon points="65,17 61,25 69,25" fill="#1e293b" />
+
+                <text x="58" y="22" text-anchor="end" font-size="11.5" font-weight="800" fill="#0f3d7a">ln(I₀ / I)</text>
+                <text x="285" y="164" text-anchor="end" font-size="11.5" font-weight="800" fill="#0f3d7a">x / cm</text>
+                <text x="56" y="150" text-anchor="end" font-size="11" fill="#475569">0</text>
+
+                <!-- Straight line through (0,0) and (2.5, 1.25) -> (65,145) to (225, 55) -->
+                <line x1="65" y1="145" x2="257" y2="37" stroke="#2563eb" stroke-width="2.6" />
+                <circle cx="225" cy="55" r="4" fill="#dc2626" />
+                <line x1="65" y1="55" x2="225" y2="55" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3" />
+                <line x1="225" y1="55" x2="225" y2="145" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3" />
+
+                <text x="57" y="59" text-anchor="end" font-size="11.5" font-weight="700" fill="#dc2626">1.25</text>
+                <text x="225" y="160" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">2.5</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 根据 <em>I</em> = <em>I</em><sub>0</sub><em>e</em><sup>−<em>μx</em></sup> ⇒ <em>I</em><sub>0</sub> / <em>I</em> = <em>e</em><sup><em>μx</em></sup> ⇒ ln(<em>I</em><sub>0</sub> / <em>I</em>) = <em>μx</em><br/>图线的斜率 = <em>μ</em> = 1.25 / 2.5 = {{e4c3_qc2a}}">
+                (a) By <em>I</em> = <em>I</em><sub>0</sub><em>e</em><sup>−<em>μx</em></sup> &rArr; <span class="frac"><span class="num"><em>I</em><sub>0</sub></span><span class="den"><em>I</em></span></span> = <em>e</em><sup><em>μx</em></sup> &rArr; ln(<span class="frac"><span class="num"><em>I</em><sub>0</sub></span><span class="den"><em>I</em></span></span>) = <em>μx</em><br/>
+                Slope of the graph = <em>μ</em> = <span class="frac"><span class="num">1.25</span><span class="den">2.5</span></span> = <span class="blank-wrap"><input class="blank" data-id="e4c3_qc2a" data-ans="0.5 cm^-1|0.5 cm⁻¹|0.5cm^-1|0.5" style="width:95px;" /><span class="teacher-ans">0.5 cm⁻¹</span></span>
+              </div>
+              <div style="margin-top:7px;" data-zh="(b) 半值厚度 <em>x</em><sub>½</sub> = ln 2 / <em>μ</em> = ln 2 / 0.5 = {{e4c3_qc2b}}">
+                (b) Half-value thickness = <span class="frac"><span class="num">ln 2</span><span class="den"><em>μ</em></span></span> = <span class="frac"><span class="num">ln 2</span><span class="den">0.5</span></span> = <span class="blank-wrap"><input class="blank" data-id="e4c3_qc2b" data-ans="1.39 cm|1.39cm|1.39" style="width:90px;" /><span class="teacher-ans">1.39 cm</span></span>
+              </div>
+              <div id="e4c3-qc2-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) ln(I₀/I) = μx，故斜率 = μ = 1.25 / 2.5 = 0.5 cm⁻¹；(b) x½ = ln 2 / μ = ln 2 / 0.5 = 1.39 cm。">
+                (a) ln(I₀/I) = μx ⇒ Slope = μ = 1.25 / 2.5 = 0.5 cm⁻¹.<br/>
+                (b) x½ = ln 2 / μ = ln 2 / 0.5 = 1.39 cm.
+              </div>
+            </div>
+          </div>
+
+          <!-- Sketch pad for attenuation curve practice -->
+          <div style="margin:10px 0 4px; font-size:13px; font-weight:700; color:var(--oxford);" data-zh="✏️ 练习画板：画出骨（高 μ）与软组织（低 μ）的 X 射线衰减曲线（I 对 x），并标出各自的半值厚度 x½。" data-i18n-mode="inline">✏️ Sketch Practice: Sketch and compare the attenuation curves (<em>I</em> vs <em>x</em>) for bone (high <em>μ</em>) and soft tissue (low <em>μ</em>), marking each <em>x</em><sub>½</sub>.</div>
+          <div class="canvas-shell">
+            <div class="canvas-bar no-print">
+              <div class="pen-group">
+                <span>Pen:</span>
+                <button class="pen-dot active" data-color="#0f172a" style="background:#0f172a;"></button>
+                <button class="pen-dot" data-color="#dc2626" style="background:#dc2626;"></button>
+                <button class="pen-dot" data-color="#2563eb" style="background:#2563eb;"></button>
+              </div>
+              <button class="btn btn-sm btn-canvas-clear">Clear</button>
+            </div>
+            <canvas class="draw-pad" width="760" height="150"></canvas>
+          </div>
+
+          <ol class="ws-list" start="11">
+            <li data-zh="一般来说，当 X 射线束穿过多种介质时：<br/><em>I</em> = <em>I</em><sub>0</sub> <em>e</em><sup>−<em>μ</em><sub>1</sub><em>x</em><sub>1</sub></sup> <em>e</em><sup>−<em>μ</em><sub>2</sub><em>x</em><sub>2</sub></sup> ⋯ = <em>I</em><sub>0</sub> <em>e</em><sup>−(<em>μ</em><sub>1</sub><em>x</em><sub>1</sub> + <em>μ</em><sub>2</sub><em>x</em><sub>2</sub> + ⋯)</sup>">
+              In general, for an X-ray beam passing through multiple media,<br/>
+              <span class="math-box"><span class="math-var">I</span> = <span class="math-var">I</span><sub>0</sub> <span class="math-var">e</span><sup>−<em>μ</em><sub>1</sub><em>x</em><sub>1</sub></sup> <span class="math-var">e</span><sup>−<em>μ</em><sub>2</sub><em>x</em><sub>2</sub></sup> &ctdot; = <span class="math-var">I</span><sub>0</sub> <span class="math-var">e</span><sup>−(<em>μ</em><sub>1</sub><em>x</em><sub>1</sub> + <em>μ</em><sub>2</sub><em>x</em><sub>2</sub> + &ctdot;)</sup></span>
+            </li>
+          </ol>
+        </div>
+
+        <!-- PART C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="阐释 X 射线图像" data-i18n-mode="inline">Interpretation of X-ray images</h3></div>
+          <ol class="ws-list">
+            <li data-zh="X 射线束穿过病人，到达探测器，便会形成 X 射线图像。">
+              In producing an X-ray image, X-ray beams pass through the patient and reach a detector.
+            </li>
+            <li data-zh="X 射线图像可视为 X 射线束的衰减图形。射线束穿过总衰减程度低的身体部位后会产生 {{e4c3_31c1}} 区域，穿过总衰减程度高的身体部位后则会产生 {{e4c3_31c2}} 区域。">
+              An X-ray image can be viewed as a map of attenuation of X-ray beams. Beams passing through body parts with low total attenuation produce <span class="blank-wrap"><input class="blank" data-id="e4c3_31c1" data-ans="black|dark|黑|黑色" style="width:85px;" /><span class="teacher-ans">black</span></span> regions, while beams passing through body parts with high total attenuation produce <span class="blank-wrap"><input class="blank" data-id="e4c3_31c2" data-ans="white|bright|白|白色" style="width:85px;" /><span class="teacher-ans">white</span></span> regions.
+            </li>
+            <li data-zh="有些器官与周围的对比度非常低，要识别这些器官，可以注入人工 {{e4c3_31c3}}（如钡餐）。人工显影剂（人工造影剂）的线性衰减系数很 {{e4c3_31c4}}，如果把器官注满人工造影剂，则较少 X 射线能穿过该器官，它在 X 射线图像中看起来便会比正常情况更 {{e4c3_31c5}}。">
+              Some organs have very low contrast with their surroundings, but we can identify them by putting some artificial <span class="blank-wrap"><input class="blank" data-id="e4c3_31c3" data-ans="contrast|显影剂|造影剂|顯影劑" style="width:95px;" /><span class="teacher-ans">contrast</span></span> medium inside them. An artificial contrast medium has a <span class="blank-wrap"><input class="blank" data-id="e4c3_31c4" data-ans="high|large|高" style="width:75px;" /><span class="teacher-ans">high</span></span> linear attenuation coefficient. If an organ is filled with it, less X-rays can pass through and the organ will appear <span class="blank-wrap"><input class="blank" data-id="e4c3_31c5" data-ans="lighter|whiter|brighter|浅|浅色|淺" style="width:85px;" /><span class="teacher-ans">lighter</span></span> than normal in an X-ray image.
+            </li>
+          </ol>
+
+          <!-- Radiograph Contrast & Artificial Contrast Medium Diagrams -->
+          <div class="diagram-row">
+            <div class="diagram-card">
+              <svg viewBox="0 0 280 155" style="max-width:270px;">
+                <rect x="14" y="14" width="252" height="106" rx="8" fill="#0f172a" stroke="#334155" stroke-width="2" />
+                <!-- Air region -->
+                <rect x="24" y="24" width="66" height="86" rx="5" fill="#020617" stroke="#475569" stroke-width="1" />
+                <text x="57" y="60" text-anchor="middle" font-size="11" font-weight="800" fill="#e2e8f0">Air</text>
+                <text x="57" y="75" text-anchor="middle" font-size="9.5" fill="#94a3b8">Very low μ</text>
+                <text x="57" y="92" text-anchor="middle" font-size="9.5" font-weight="700" fill="#cbd5e1">→ Black</text>
+                <!-- Soft tissue -->
+                <rect x="102" y="24" width="76" height="86" rx="5" fill="#64748b" stroke="#94a3b8" stroke-width="1" />
+                <text x="140" y="60" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">Soft tissue</text>
+                <text x="140" y="75" text-anchor="middle" font-size="9.5" fill="#e2e8f0">Medium μ</text>
+                <text x="140" y="92" text-anchor="middle" font-size="9.5" font-weight="700" fill="#f8fafc">→ Grey</text>
+                <!-- Bone -->
+                <rect x="190" y="24" width="66" height="86" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+                <text x="223" y="60" text-anchor="middle" font-size="11" font-weight="800" fill="#0f172a">Bone</text>
+                <text x="223" y="75" text-anchor="middle" font-size="9.5" fill="#334155">High μ</text>
+                <text x="223" y="92" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f3d7a">→ White</text>
+                <text x="140" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#0f3d7a">X-ray Radiograph Contrast</text>
+              </svg>
+              <div class="diagram-caption" data-zh="空气（极低 μ → 黑色）、软组织（中等 μ → 灰色）、骨骼（高 μ → 白色）的对比度。" data-i18n-mode="inline">Radiograph shading: air (black), soft tissue (grey), and bone (white).</div>
+            </div>
+
+            <div class="diagram-card">
+              <svg viewBox="0 0 280 155" style="max-width:270px;">
+                <!-- Normal X-ray -->
+                <rect x="12" y="14" width="118" height="106" rx="7" fill="#334155" stroke="#1e293b" stroke-width="1.8" />
+                <path d="M 55 32 C 85 30, 96 54, 88 78 C 82 96, 56 100, 44 84 C 34 70, 40 42, 55 32 Z" fill="#475569" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3 2" />
+                <text x="71" y="112" text-anchor="middle" font-size="9.5" fill="#cbd5e1">Normal (low contrast)</text>
+                <!-- With contrast medium + mass -->
+                <rect x="150" y="14" width="118" height="106" rx="7" fill="#334155" stroke="#1e293b" stroke-width="1.8" />
+                <path d="M 193 32 C 223 30, 234 54, 226 78 C 220 96, 194 100, 182 84 C 172 70, 178 42, 193 32 Z" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2" />
+                <!-- Mass (absence of contrast medium) -->
+                <circle cx="216" cy="64" r="10" fill="#475569" stroke="#dc2626" stroke-width="1.5" />
+                <line x1="252" y1="48" x2="229" y2="60" stroke="#facc15" stroke-width="2" />
+                <polygon points="226,61 234,55 235,62" fill="#facc15" />
+                <text x="247" y="43" text-anchor="middle" font-size="9.5" font-weight="800" fill="#facc15">Mass</text>
+                <text x="195" y="75" text-anchor="middle" font-size="9" font-weight="800" fill="#0f3d7a">Stomach</text>
+                <text x="209" y="112" text-anchor="middle" font-size="9.5" fill="#f8fafc">With contrast medium</text>
+                <text x="140" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#0f3d7a">Normal vs Artificial Contrast Medium</text>
+              </svg>
+              <div class="diagram-caption" data-zh="注入高 μ 人工造影剂（如钡餐）后胃部呈亮白色；箭头处缺乏造影剂显示胃内肿块。" data-i18n-mode="inline">Stomach filled with high-<em>μ</em> artificial contrast medium appears bright white; absence of contrast medium (arrow) indicates a mass.</div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="4">
+            <li data-zh="如果器官内有肿块（例如癌肿瘤），肿块区域 {{e4c3_31c6}}（会／不会）吸收人工造影剂。如果在图像上出现这情况，就要用其他途径确定该肿块是什么。">
+              A mass (such as a cancer) inside an organ <span class="blank-wrap"><select class="blank-select" data-id="e4c3_31c6" data-ans="will not|不会|不會"><option value="">--</option><option>will</option><option>will not</option></select><span class="teacher-ans">will not</span></span> (will / will not) be occupied by the artificial contrast medium. When this is observed, other ways are used to confirm what the mass is.
+            </li>
+            <li data-zh="(a) X 射线放射摄影成像的优点：<br/>(i) {{e4c3_31c7}} 的医学造影方法<br/>(ii) 成本低，而且非常普及<br/>(b) X 射线放射摄影成像的缺点：<br/>(i) {{e4c3_31c8}} 辐射的风险虽低，但仍然存在<br/>(ii) 影像是二维的，不同器官的影像会 {{e4c3_31c9}}<br/>(iii) 产生的影像是 {{e4c3_31c10}} 的，无法看到器官的活动情况<br/>(iv) 软组织之间的 {{e4c3_31c11}} 有限<br/>(v) {{e4c3_31c12}} 有致敏的风险">
+              (a) Advantages of X-ray radiographic imaging:<br/>
+              (i) <span class="blank-wrap"><input class="blank" data-id="e4c3_31c7" data-ans="Fast|Quick|Rapid|快速" style="width:80px;" /><span class="teacher-ans">Fast</span></span> method of medical imaging<br/>
+              (ii) Cheap and widely available<br/>
+              (b) Disadvantages of X-ray radiographic imaging:<br/>
+              (i) Low but existent risks of <span class="blank-wrap"><input class="blank" data-id="e4c3_31c8" data-ans="ionizing|ionising|致电离|致電離" style="width:95px;" /><span class="teacher-ans">ionizing</span></span> radiation<br/>
+              (ii) <span class="blank-wrap"><input class="blank" data-id="e4c3_31c9" data-ans="Overlapping|Overlap|重叠|重疊" style="width:110px;" /><span class="teacher-ans">Overlapping</span></span> of structures on the 2-D image produced<br/>
+              (iii) Produces <span class="blank-wrap"><input class="blank" data-id="e4c3_31c10" data-ans="static|still|静态|靜態" style="width:85px;" /><span class="teacher-ans">static</span></span> images only. The movement of organs cannot be displayed.<br/>
+              (iv) Limited <span class="blank-wrap"><input class="blank" data-id="e4c3_31c11" data-ans="contrast|对比度|對比度" style="width:95px;" /><span class="teacher-ans">contrast</span></span> between soft tissues<br/>
+              (v) Potential risk of an allergic reaction to the <span class="blank-wrap"><input class="blank" data-id="e4c3_31c12" data-ans="artificial contrast medium|contrast medium|人工造影剂|人工显影剂|人工顯影劑" style="width:190px;" /><span class="teacher-ans">artificial contrast medium</span></span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.2 CT SCANNING                                      -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-2">
+        <div class="sec-banner"><span class="sec-num">3.2</span><h2 class="sec-name" data-zh="计算机断层扫描 (CT 扫描)" data-i18n-mode="inline">CT scanning</h2></div>
+
+        <!-- PART A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="CT 扫描的运作原理" data-i18n-mode="inline">Working principle of CT scanning</h3></div>
+          <ol class="ws-list">
+            <li data-zh="CT 即<strong>计算机断层扫描</strong>（电脑断层造影），利用 {{e4c3_32a1}} 得出人体的断层造影图，亦即人体 {{e4c3_32a2}} 图。">
+              CT stands for <strong>computed tomography</strong>. CT scans make use of <span class="blank-wrap"><input class="blank" data-id="e4c3_32a1" data-ans="X-rays|X-ray|X 射线|X射线|X射線" style="width:90px;" /><span class="teacher-ans">X-rays</span></span> to produce a tomograph, i.e. an image of a <span class="blank-wrap"><input class="blank" data-id="e4c3_32a2" data-ans="cross-section|cross-sections|cross section|cross sections|横切面|橫切面" style="width:125px;" /><span class="teacher-ans">cross-section</span></span> of the body.
+            </li>
+            <li data-zh="要产生 CT 图像，病人身体会穿过 CT 扫描仪，扫描仪里面有一个 X 射线管和一列 X 射线探测器。在扫描过程中，射线管和探测器会同时围绕病人 {{e4c3_32a3}}。">
+              To produce a CT image, the patient is moved through a CT scanner. The scanner contains an X-ray tube and a row of X-ray detectors. During a CT scan, both the tube and the detector <span class="blank-wrap"><input class="blank" data-id="e4c3_32a3" data-ans="rotate|revolve|turn|转动|轉動|旋转" style="width:85px;" /><span class="teacher-ans">rotate</span></span> together around the patient.
+            </li>
+          </ol>
+
+          <!-- CT Scanner & 2-D Voxel Reconstruction Grid -->
+          <div class="diagram-row">
+            <div class="diagram-card">
+              <svg viewBox="0 0 280 210" style="max-width:270px;">
+                <!-- Gantry ring -->
+                <circle cx="140" cy="105" r="82" fill="none" stroke="#cbd5e1" stroke-width="10" />
+                <circle cx="140" cy="105" r="82" fill="none" stroke="#0f3d7a" stroke-width="1.5" stroke-dasharray="6 4" />
+                <!-- Rotation arrows -->
+                <path d="M 205 55 A 82 82 0 0 1 220 92" fill="none" stroke="#dc2626" stroke-width="2.2" />
+                <polygon points="221,95 215,87 224,87" fill="#dc2626" />
+                <path d="M 75 155 A 82 82 0 0 1 60 118" fill="none" stroke="#dc2626" stroke-width="2.2" />
+                <polygon points="59,115 65,123 56,123" fill="#dc2626" />
+
+                <!-- X-ray tube at top -->
+                <rect x="116" y="12" width="48" height="22" rx="5" fill="#0f3d7a" />
+                <text x="140" y="27" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">X-ray tube</text>
+
+                <!-- Fan beam -->
+                <polygon points="140,34 86,166 194,166" fill="rgba(37, 99, 235, 0.14)" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="4 3" />
+                <line x1="140" y1="34" x2="112" y2="173" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="3 3" />
+                <line x1="140" y1="34" x2="140" y2="176" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="3 3" />
+                <line x1="140" y1="34" x2="168" y2="173" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="3 3" />
+
+                <!-- Patient cross-section -->
+                <ellipse cx="140" cy="105" rx="34" ry="26" fill="#fed7aa" stroke="#c2410c" stroke-width="2" />
+                <circle cx="140" cy="112" r="8" fill="#f8fafc" stroke="#334155" stroke-width="1.6" />
+                <text x="140" y="98" text-anchor="middle" font-size="9.5" font-weight="800" fill="#9a3412">Patient</text>
+
+                <!-- Curved row of X-ray detectors at bottom -->
+                <path d="M 84 166 Q 140 192 196 166" fill="none" stroke="#15803d" stroke-width="9" stroke-linecap="round" />
+                <path d="M 84 166 Q 140 192 196 166" fill="none" stroke="#dcfce7" stroke-width="2" stroke-dasharray="5 5" />
+                <text x="140" y="201" text-anchor="middle" font-size="10.5" font-weight="800" fill="#15803d">Row of X-ray detectors (rotate together)</text>
+              </svg>
+              <div class="diagram-caption" data-zh="CT 扫描仪：X 射线管发射扇形束，与对面一列探测器绕病人同步旋转获取多角度衰减轮廓。" data-i18n-mode="inline">CT scanner gantry: the X-ray tube emits a fan beam and rotates together with the curved detector array around the patient.</div>
+            </div>
+
+            <div class="diagram-card">
+              <svg viewBox="0 0 280 210" style="max-width:270px;">
+                <text x="140" y="18" text-anchor="middle" font-size="11" font-weight="800" fill="#0f3d7a">2-D Voxel Reconstruction Grid</text>
+                <!-- 4x4 reconstructed matrix of mu values -->
+                <g transform="translate(52,32)">
+                  <!-- Row 0 -->
+                  <rect x="0" y="0" width="38" height="32" fill="#1e293b" stroke="#94a3b8" />
+                  <text x="19" y="20" text-anchor="middle" font-size="10" fill="#e2e8f0">0.0</text>
+                  <rect x="38" y="0" width="38" height="32" fill="#64748b" stroke="#94a3b8" />
+                  <text x="57" y="20" text-anchor="middle" font-size="10" fill="#ffffff">0.2</text>
+                  <rect x="76" y="0" width="38" height="32" fill="#64748b" stroke="#94a3b8" />
+                  <text x="95" y="20" text-anchor="middle" font-size="10" fill="#ffffff">0.2</text>
+                  <rect x="114" y="0" width="38" height="32" fill="#1e293b" stroke="#94a3b8" />
+                  <text x="133" y="20" text-anchor="middle" font-size="10" fill="#e2e8f0">0.0</text>
+                  <!-- Row 1 -->
+                  <rect x="0" y="32" width="38" height="32" fill="#64748b" stroke="#94a3b8" />
+                  <text x="19" y="52" text-anchor="middle" font-size="10" fill="#ffffff">0.2</text>
+                  <rect x="38" y="32" width="38" height="32" fill="#cbd5e1" stroke="#94a3b8" />
+                  <text x="57" y="52" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">0.5</text>
+                  <rect x="76" y="32" width="38" height="32" fill="#f8fafc" stroke="#94a3b8" />
+                  <text x="95" y="52" text-anchor="middle" font-size="10" font-weight="800" fill="#0f3d7a">0.9</text>
+                  <rect x="114" y="32" width="38" height="32" fill="#64748b" stroke="#94a3b8" />
+                  <text x="133" y="52" text-anchor="middle" font-size="10" fill="#ffffff">0.2</text>
+                  <!-- Row 2 -->
+                  <rect x="0" y="64" width="38" height="32" fill="#64748b" stroke="#94a3b8" />
+                  <text x="19" y="84" text-anchor="middle" font-size="10" fill="#ffffff">0.2</text>
+                  <rect x="38" y="64" width="38" height="32" fill="#f8fafc" stroke="#94a3b8" />
+                  <text x="57" y="84" text-anchor="middle" font-size="10" font-weight="800" fill="#0f3d7a">0.9</text>
+                  <rect x="76" y="64" width="38" height="32" fill="#cbd5e1" stroke="#94a3b8" />
+                  <text x="95" y="84" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">0.5</text>
+                  <rect x="114" y="64" width="38" height="32" fill="#64748b" stroke="#94a3b8" />
+                  <text x="133" y="84" text-anchor="middle" font-size="10" fill="#ffffff">0.2</text>
+                  <!-- Row 3 -->
+                  <rect x="0" y="96" width="38" height="32" fill="#1e293b" stroke="#94a3b8" />
+                  <text x="19" y="116" text-anchor="middle" font-size="10" fill="#e2e8f0">0.0</text>
+                  <rect x="38" y="96" width="38" height="32" fill="#64748b" stroke="#94a3b8" />
+                  <text x="57" y="116" text-anchor="middle" font-size="10" fill="#ffffff">0.2</text>
+                  <rect x="76" y="96" width="38" height="32" fill="#64748b" stroke="#94a3b8" />
+                  <text x="95" y="116" text-anchor="middle" font-size="10" fill="#ffffff">0.2</text>
+                  <rect x="114" y="96" width="38" height="32" fill="#1e293b" stroke="#94a3b8" />
+                  <text x="133" y="116" text-anchor="middle" font-size="10" fill="#e2e8f0">0.0</text>
+                </g>
+                <!-- Projection arrows -->
+                <line x1="22" y1="64" x2="46" y2="64" stroke="#2563eb" stroke-width="2" />
+                <polygon points="48,64 41,60 41,68" fill="#2563eb" />
+                <line x1="22" y1="112" x2="46" y2="112" stroke="#2563eb" stroke-width="2" />
+                <polygon points="48,112 41,108 41,116" fill="#2563eb" />
+                <text x="140" y="178" text-anchor="middle" font-size="10" font-weight="700" fill="#334155">Smaller μ → Darker | Larger μ → Lighter</text>
+                <text x="140" y="196" text-anchor="middle" font-size="9.5" fill="#475569">Algorithm reconstructs μ for every pixel / voxel</text>
+              </svg>
+              <div class="diagram-caption" data-zh="计算机根据多个衰减轮廓利用反投影算法重建横切面各像素的衰减系数 μ，并按灰阶填色。" data-i18n-mode="inline">Computer algorithm reconstructs the attenuation coefficient <em>μ</em> of each voxel/pixel and maps smaller <em>μ</em> to darker grey shades.</div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="3">
+            <li data-zh="产生身体切面图像的过程：<br/>• 扇形的 X 射线束射向病人，并穿过病人身体的一个切面。不同 X 射线束在身体中传播时会有 {{e4c3_32a4}} 程度的衰减，这些 X 射线被成列的探测器接收，录得的强度经处理后会得出<strong>衰减轮廓</strong>。<br/>• X 射线管和探测器围绕病人转动，得出多个衰减轮廓。<br/>• 衰减轮廓的数据会传送至计算机，计算机再进行<strong>反投影算法</strong>，重组成一幅身体横切面的 {{e4c3_32a5}} 图形。<br/>• 在衰减系数图形上填上不同深浅的灰色，便形成 CT 图像。衰减系数越 {{e4c3_32a6}}，相应区域越深色。">
+              Production of a tomograph:<br/>
+              &bull; A fan beam of X-rays is directed to pass through a slice of the patient’s body. Different X-ray beams are attenuated by <span class="blank-wrap"><input class="blank" data-id="e4c3_32a4" data-ans="different|不同" style="width:95px;" /><span class="teacher-ans">different</span></span> amounts when travelling inside the body. The X-rays are then picked up by the row of detectors and their recorded intensities are processed to obtain an <strong>attenuation profile</strong>.<br/>
+              &bull; As the X-ray tube and the detector rotate around the patient, a number of attenuation profiles are obtained.<br/>
+              &bull; Data from the attenuation profiles are fed to the computer, which uses a method called <strong>algorithm</strong> to reconstruct a map of <span class="blank-wrap"><input class="blank" data-id="e4c3_32a5" data-ans="attenuation coefficients|linear attenuation coefficients|衰减系数|衰減係數" style="width:185px;" /><span class="teacher-ans">attenuation coefficients</span></span> of the cross-section of the body.<br/>
+              &bull; The map is then filled with different shades of grey to form a CT image. A region is filled darker if the attenuation coefficient there is <span class="blank-wrap"><input class="blank" data-id="e4c3_32a6" data-ans="smaller|lower|小|较小" style="width:85px;" /><span class="teacher-ans">smaller</span></span>.
+            </li>
+            <li data-zh="CT 图像矩阵的列和栏越多（矩阵越大），分辨率（解像度）就越 {{e4c3_32a7}}。">
+              A CT image with a larger matrix size has a <span class="blank-wrap"><input class="blank" data-id="e4c3_32a7" data-ans="higher|greater|better|高|较高" style="width:85px;" /><span class="teacher-ans">higher</span></span> resolution.
+            </li>
+          </ol>
+
+          <!-- Matrix size comparison diagram -->
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 420 115" style="max-width:400px;">
+              <!-- Coarse 6x6 -->
+              <g transform="translate(46,12)">
+                <rect x="0" y="0" width="72" height="72" fill="#1e293b" stroke="#0f172a" stroke-width="1.5" />
+                <rect x="12" y="12" width="48" height="48" fill="#64748b" />
+                <rect x="24" y="24" width="24" height="24" fill="#f8fafc" />
+                <line x1="12" y1="0" x2="12" y2="72" stroke="#0f172a" stroke-width="0.8" />
+                <line x1="24" y1="0" x2="24" y2="72" stroke="#0f172a" stroke-width="0.8" />
+                <line x1="36" y1="0" x2="36" y2="72" stroke="#0f172a" stroke-width="0.8" />
+                <line x1="48" y1="0" x2="48" y2="72" stroke="#0f172a" stroke-width="0.8" />
+                <line x1="60" y1="0" x2="60" y2="72" stroke="#0f172a" stroke-width="0.8" />
+                <line x1="0" y1="12" x2="72" y2="12" stroke="#0f172a" stroke-width="0.8" />
+                <line x1="0" y1="24" x2="72" y2="24" stroke="#0f172a" stroke-width="0.8" />
+                <line x1="0" y1="36" x2="72" y2="36" stroke="#0f172a" stroke-width="0.8" />
+                <line x1="0" y1="48" x2="72" y2="48" stroke="#0f172a" stroke-width="0.8" />
+                <line x1="0" y1="60" x2="72" y2="60" stroke="#0f172a" stroke-width="0.8" />
+                <text x="36" y="92" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">Smaller matrix size</text>
+              </g>
+              <text x="208" y="54" text-anchor="middle" font-size="18" font-weight="800" fill="#0f3d7a">→</text>
+              <!-- Fine smooth -->
+              <g transform="translate(292,12)">
+                <rect x="0" y="0" width="72" height="72" fill="#1e293b" stroke="#0f172a" stroke-width="1.5" />
+                <circle cx="36" cy="36" r="28" fill="#64748b" />
+                <circle cx="36" cy="36" r="14" fill="#f8fafc" />
+                <circle cx="36" cy="36" r="5" fill="#94a3b8" />
+                <text x="36" y="92" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f3d7a">Larger matrix size</text>
+              </g>
+            </svg>
+          </div>
+
+          <!-- QUICK CHECK 3 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 3</span>
+              <button class="btn btn-sm no-print" data-toggle="e4c3-qc3-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="CT 图像的尺寸为 24 cm × 24 cm，图像上每个像素的大小为 0.16 mm<sup>2</sup>。求图像矩阵的大小。">
+              The dimension of a CT image is 24 cm by 24 cm. The size of each pixel on the image is 0.16 mm<sup>2</sup>. What is its matrix size?
+            </div>
+            <div class="qc-solution">
+              <div data-zh="单一像素的长度 = √0.16 = {{e4c3_qc3_1}}<br/>单一维度上的像素数目 = 240 mm / 0.4 mm = {{e4c3_qc3_2}}<br/>矩阵大小是 {{e4c3_qc3_3}}。">
+                Length of a pixel = &radic;0.16 = <span class="blank-wrap"><input class="blank" data-id="e4c3_qc3_1" data-ans="0.4 mm|0.4mm|0.4" style="width:80px;" /><span class="teacher-ans">0.4 mm</span></span><br/>
+                Number of pixels along one dimension = <span class="frac"><span class="num">24 × 10 mm</span><span class="den">0.4 mm</span></span> = <span class="blank-wrap"><input class="blank" data-id="e4c3_qc3_2" data-ans="600" style="width:70px;" /><span class="teacher-ans">600</span></span><br/>
+                Matrix size is <span class="blank-wrap"><input class="blank" data-id="e4c3_qc3_3" data-ans="600 × 600|600 x 600|600*600|600x600" style="width:105px;" /><span class="teacher-ans">600 × 600</span></span>.
+              </div>
+              <div id="e4c3-qc3-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：像素边长 = √0.16 = 0.4 mm；每边像素数 = (24 × 10 mm) / 0.4 mm = 600；矩阵大小为 600 × 600。">
+                Length of a pixel = √0.16 = 0.4 mm; Number of pixels along one dimension = (24 × 10) / 0.4 = 600; Matrix size = 600 × 600.
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="5">
+            <li data-zh="在扫描期间，病人会躺在床上慢慢穿过扫描仪，这样便能产生身体多个不同切面的 CT 图像，让我们能观察位于身体不同高度的各个切面。">
+              During a scan, the patient is slowly moved through the scanner on a bed. By doing so, CT images of multiple slices of the body would be produced, allowing us to view cross-sections at different levels through the body.
+            </li>
+            <li data-zh="利用计算机把 CT 切面图像叠起，便可把图像数据进行<strong>多平面重组</strong>或<strong>三维重建</strong>。<br/>(a) <strong>多平面重组</strong>：把水平切片逐一叠起，然后从不同方向切割并检视任意平面的横切面。<br/>(b) <strong>三维重建</strong>：从叠起的水平切片制作身体构造的三维模型。">
+              CT image slices can be stacked up using a computer and the image data can be reconstructed through <strong>multi-planar reformation</strong> or <strong>three-dimensional reconstruction</strong>.<br/>
+              (a) <strong>Multi-planar reformation</strong>: Horizontal slices are stacked together. By cutting through the stack, image slices in any plane can be produced.<br/>
+              (b) <strong>Three-dimensional reconstruction</strong>: 3-D models of body structures can be constructed from the stack of slices.
+            </li>
+          </ol>
+
+          <!-- Multi-slice stack -> Multi-planar & 3D reconstruction diagram -->
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 520 120" style="max-width:500px;">
+              <!-- Stack of horizontal slices -->
+              <g transform="translate(22,18)">
+                <polygon points="10,65 85,65 105,50 30,50" fill="#cbd5e1" stroke="#334155" stroke-width="1.5" />
+                <polygon points="10,50 85,50 105,35 30,35" fill="#e2e8f0" stroke="#334155" stroke-width="1.5" />
+                <polygon points="10,35 85,35 105,20 30,20" fill="#cbd5e1" stroke="#334155" stroke-width="1.5" />
+                <polygon points="10,20 85,20 105,5 30,5" fill="#f1f5f9" stroke="#0f3d7a" stroke-width="1.8" />
+                <text x="58" y="88" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f3d7a">Stack of horizontal slices</text>
+              </g>
+              <text x="155" y="56" text-anchor="middle" font-size="16" font-weight="800" fill="#0f3d7a">→</text>
+              <!-- Multi-planar reformation -->
+              <g transform="translate(182,16)">
+                <rect x="8" y="6" width="110" height="68" rx="6" fill="#0f172a" stroke="#2563eb" stroke-width="2" />
+                <ellipse cx="63" cy="40" rx="26" ry="24" fill="#64748b" />
+                <ellipse cx="63" cy="36" rx="18" ry="15" fill="#e2e8f0" />
+                <line x1="63" y1="6" x2="63" y2="74" stroke="#facc15" stroke-width="1.5" stroke-dasharray="4 3" />
+                <text x="63" y="90" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563eb">(a) Multi-planar reformation</text>
+              </g>
+              <text x="332" y="56" text-anchor="middle" font-size="16" font-weight="800" fill="#0f3d7a">+</text>
+              <!-- 3-D model -->
+              <g transform="translate(362,16)">
+                <rect x="8" y="6" width="120" height="68" rx="6" fill="#f8fafc" stroke="#15803d" stroke-width="2" />
+                <ellipse cx="68" cy="36" rx="22" ry="20" fill="#fde68a" stroke="#b45309" stroke-width="1.8" />
+                <ellipse cx="68" cy="57" rx="12" ry="8" fill="#fed7aa" stroke="#b45309" stroke-width="1.5" />
+                <text x="68" y="40" text-anchor="middle" font-size="10.5" font-weight="800" fill="#92400e">3-D</text>
+                <text x="68" y="90" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d">(b) 3-D reconstruction</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <!-- PART B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="比较 CT 扫描和 X 射线放射摄影成像" data-i18n-mode="inline">Comparing CT scan and X-ray radiographic imaging</h3></div>
+          <ol class="ws-list">
+            <li data-zh="与 X 射线放射摄影成像相比，CT 扫描能提供的身体相关资讯 {{e4c3_32b1}} 得多，但它也有其缺点。">
+              CT scanning provides much <span class="blank-wrap"><input class="blank" data-id="e4c3_32b1" data-ans="more|详细|詳細|丰富" style="width:80px;" /><span class="teacher-ans">more</span></span> information about the body than X-ray radiographic imaging, but it also has its disadvantages.
+            </li>
+          </ol>
+
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th data-zh="范畴" data-i18n-mode="inline">Aspect</th>
+                <th data-zh="CT 扫描" data-i18n-mode="inline">CT scanning</th>
+                <th data-zh="X 射线成像" data-i18n-mode="inline">X-ray imaging</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th data-zh="成本" data-i18n-mode="inline">Cost</th>
+                <td data-zh="较高" data-i18n-mode="inline">higher</td>
+                <td data-zh="较低" data-i18n-mode="inline">lower</td>
+              </tr>
+              <tr>
+                <th data-zh="普及程度" data-i18n-mode="inline">Availability</th>
+                <td data-zh="不太普及" data-i18n-mode="inline">not as widely available</td>
+                <td data-zh="非常普及" data-i18n-mode="inline">widely available</td>
+              </tr>
+              <tr>
+                <th data-zh="造影所需的时间" data-i18n-mode="inline">Time taken for imaging</th>
+                <td data-zh="较长" data-i18n-mode="inline">longer</td>
+                <td data-zh="较短" data-i18n-mode="inline">shorter</td>
+              </tr>
+              <tr>
+                <th data-zh="所接收的致电离辐射量" data-i18n-mode="inline">Exposure to ionizing radiation</th>
+                <td data-zh="较多" data-i18n-mode="inline">more</td>
+                <td data-zh="较少" data-i18n-mode="inline">less</td>
+              </tr>
+              <tr>
+                <th data-zh="身体构造重叠" data-i18n-mode="inline">Overlapping of body structures</th>
+                <td data-zh="不会重叠" data-i18n-mode="inline">No overlapping</td>
+                <td data-zh="可能重叠" data-i18n-mode="inline">May overlap</td>
+              </tr>
+              <tr>
+                <th data-zh="产生三维影像" data-i18n-mode="inline">Generation of 3-D image</th>
+                <td data-zh="可以（可显示器官的准确位置和形状）" data-i18n-mode="inline">capable (can show accurate location and shape of structures)</td>
+                <td data-zh="不可以（无法显示器官在身体里的深度和厚度）" data-i18n-mode="inline">incapable (cannot show depth and thickness of structures)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.3 RADIONUCLIDE IMAGING                             -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-3">
+        <div class="sec-banner"><span class="sec-num">3.3</span><h2 class="sec-name" data-zh="放射性核素成像（放射性核素造影术）" data-i18n-mode="inline">Radionuclide imaging</h2></div>
+
+        <!-- PART A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="放射性核素成像的原理" data-i18n-mode="inline">Working principle of radionuclide imaging</h3></div>
+          <ol class="ws-list">
+            <li data-zh="放射性核素成像的步骤：<br/>• 把小量会射出 {{e4c3_33a1}} 辐射的放射性核素示踪剂注入病人体内。<br/>• 所选取的示踪剂要能 {{e4c3_33a2}} 在造影的目标器官或构造中。<br/>• <strong>伽马照相机</strong>（伽玛摄影仪）探测到辐射，并把数据传送到计算机以产生图像。">
+              Procedures of radionuclide imaging:<br/>
+              &bull; A small amount of radionuclide tracers which emit <span class="blank-wrap"><input class="blank" data-id="e4c3_33a1" data-ans="γ|gamma|伽马|伽玛" style="width:65px;" /><span class="teacher-ans">γ</span></span> radiation is injected into the patient’s body.<br/>
+              &bull; The type of tracer is chosen such that they will <span class="blank-wrap"><input class="blank" data-id="e4c3_33a2" data-ans="accumulate|concentrate|积聚|積聚|聚集" style="width:115px;" /><span class="teacher-ans">accumulate</span></span> in the target organ or structure to be imaged.<br/>
+              &bull; A <strong>gamma camera</strong> detects the radiation and then transmits data to a computer to produce an image.
+            </li>
+          </ol>
+
+          <!-- Gamma Camera Schematic SVG -->
+          <div class="diagram-card" style="margin:12px 0;">
+            <svg viewBox="0 0 540 190" style="max-width:520px;">
+              <!-- Patient & Target Organ -->
+              <rect x="20" y="138" width="230" height="36" rx="16" fill="#fed7aa" stroke="#c2410c" stroke-width="2" />
+              <ellipse cx="135" cy="156" rx="34" ry="12" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.8" />
+              <text x="135" y="160" text-anchor="middle" font-size="9.5" font-weight="800" fill="#7f1d1d">Tc-99m tracer</text>
+              <text x="48" y="160" text-anchor="middle" font-size="10" font-weight="700" fill="#9a3412">Patient</text>
+
+              <!-- Emitted gamma rays (vertical accepted + oblique blocked) -->
+              <line x1="115" y1="144" x2="115" y2="92" stroke="#16a34a" stroke-width="2" />
+              <line x1="135" y1="144" x2="135" y2="92" stroke="#16a34a" stroke-width="2" />
+              <line x1="155" y1="144" x2="155" y2="92" stroke="#16a34a" stroke-width="2" />
+              <!-- Oblique blocked gamma ray -->
+              <line x1="135" y1="144" x2="178" y2="114" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4 3" />
+              <text x="190" y="130" font-size="9" font-weight="700" fill="#dc2626">Blocked</text>
+              <text x="86" y="128" font-size="10" font-weight="800" fill="#15803d">γ rays</text>
+
+              <!-- Lead Collimator -->
+              <rect x="75" y="96" width="120" height="18" fill="#475569" stroke="#1e293b" stroke-width="1.5" />
+              <rect x="92" y="96" width="6" height="18" fill="#ffffff" />
+              <rect x="112" y="96" width="6" height="18" fill="#ffffff" />
+              <rect x="132" y="96" width="6" height="18" fill="#ffffff" />
+              <rect x="152" y="96" width="6" height="18" fill="#ffffff" />
+              <rect x="172" y="96" width="6" height="18" fill="#ffffff" />
+              <text x="206" y="109" font-size="10.5" font-weight="700" fill="#334155">Lead collimator</text>
+
+              <!-- Scintillator Crystal -->
+              <rect x="75" y="70" width="120" height="22" rx="3" fill="#fef08a" stroke="#ca8a04" stroke-width="1.8" />
+              <text x="135" y="85" text-anchor="middle" font-size="10" font-weight="800" fill="#854d0e">Scintillator crystal</text>
+              <text x="206" y="85" font-size="10" fill="#854d0e">γ → light flashes</text>
+
+              <!-- Photomultiplier Tubes (PMTs) -->
+              <rect x="82" y="34" width="24" height="34" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" />
+              <rect x="123" y="34" width="24" height="34" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" />
+              <rect x="164" y="34" width="24" height="34" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" />
+              <text x="94" y="54" text-anchor="middle" font-size="8.5" font-weight="800" fill="#1d4ed8">PMT</text>
+              <text x="135" y="54" text-anchor="middle" font-size="8.5" font-weight="800" fill="#1d4ed8">PMT</text>
+              <text x="176" y="54" text-anchor="middle" font-size="8.5" font-weight="800" fill="#1d4ed8">PMT</text>
+              <text x="206" y="55" font-size="10" font-weight="700" fill="#1d4ed8">Photomultiplier tubes</text>
+
+              <!-- Outer Gamma Camera Housing -->
+              <rect x="66" y="24" width="138" height="96" rx="8" fill="none" stroke="#0f3d7a" stroke-width="2" stroke-dasharray="5 3" />
+              <text x="135" y="16" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f3d7a">Gamma Camera</text>
+
+              <!-- Signal arrow to Computer Display -->
+              <path d="M 188 45 L 330 45 L 330 75 L 364 75" fill="none" stroke="#0f3d7a" stroke-width="2.2" />
+              <polygon points="367,75 359,71 359,79" fill="#0f3d7a" />
+
+              <!-- Radionuclide Image Display (Cold & Hot spots) -->
+              <rect x="370" y="30" width="148" height="122" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2" />
+              <text x="444" y="48" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0f3d7a">Radionuclide Image</text>
+              <ellipse cx="444" cy="96" rx="46" ry="32" fill="#94a3b8" stroke="#475569" stroke-width="1.5" />
+              <!-- Cold spot (brighter) -->
+              <circle cx="422" cy="94" r="11" fill="#f8fafc" stroke="#2563eb" stroke-width="1.4" />
+              <text x="422" y="138" text-anchor="middle" font-size="9.5" font-weight="800" fill="#2563eb">Cold spot (brighter)</text>
+              <!-- Hot spot (darker) -->
+              <circle cx="466" cy="94" r="11" fill="#0f172a" stroke="#dc2626" stroke-width="1.4" />
+              <text x="444" y="170" text-anchor="middle" font-size="9.5" font-weight="800" fill="#dc2626">Hot spot (darker = excess tracer)</text>
+            </svg>
+            <div class="diagram-caption" data-zh="伽马照相机结构：铅准直器阻挡斜射 γ 射线 → 闪烁晶体将 γ 光子转为可见光脉冲 → 光电倍增管 (PMT) 放大信号送往计算机生成冷点 / 热点图像。" data-i18n-mode="inline">Gamma camera schematic: lead collimator selects parallel γ-rays &rarr; scintillator converts γ-rays to light flashes &rarr; PMTs amplify signals to form the distribution image (cold &amp; hot spots).</div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="放射性核素图像是一幅病人体内放射性核素的 {{e4c3_33a3}} 图形。图像中的颜色越深，表示示踪剂的浓度越 {{e4c3_33a4}}。">
+              A radionuclide image is a map of the <span class="blank-wrap"><input class="blank" data-id="e4c3_33a3" data-ans="distribution|分布|分佈" style="width:110px;" /><span class="teacher-ans">distribution</span></span> of the radionuclides in the patient’s body. A darker colour indicates a <span class="blank-wrap"><input class="blank" data-id="e4c3_33a4" data-ans="higher|greater|larger|高|较高" style="width:85px;" /><span class="teacher-ans">higher</span></span> concentration of tracers.
+            </li>
+            <li data-zh="示踪剂需要一段 {{e4c3_33a5}} 才能到达目标器官。">
+              It takes some <span class="blank-wrap"><input class="blank" data-id="e4c3_33a5" data-ans="time|时间|時間" style="width:80px;" /><span class="teacher-ans">time</span></span> for the tracers to travel to the target organ.
+            </li>
+            <li data-zh="图像中器官的 {{e4c3_33a6}} 点和 {{e4c3_33a7}} 点显示器官可能无法正常运作的部分。<br/>(a) <strong>冷点</strong>：该区域较正常情况摄入的示踪剂少，在图像中显得比正常情况更 {{e4c3_33a8}}。<br/>(b) <strong>热点</strong>：该区域较正常情况摄入的示踪剂多，在图像中显得比正常情况更 {{e4c3_33a9}}。">
+              <span class="blank-wrap"><input class="blank" data-id="e4c3_33a6" data-ans="Cold|冷" style="width:70px;" /><span class="teacher-ans">Cold</span></span> spots and <span class="blank-wrap"><input class="blank" data-id="e4c3_33a7" data-ans="hot|热|熱" style="width:70px;" /><span class="teacher-ans">hot</span></span> spots of an organ in the images indicate the parts which are possibly not functioning normally.<br/>
+              (a) <strong>Cold spot</strong>: a region where the tracer is partially taken up in the organ and is shown <span class="blank-wrap"><input class="blank" data-id="e4c3_33a8" data-ans="brighter|lighter|浅|浅色|淺|亮" style="width:90px;" /><span class="teacher-ans">brighter</span></span> than normal in the image.<br/>
+              (b) <strong>Hot spot</strong>: a region where the tracer is taken up in excess and is shown <span class="blank-wrap"><input class="blank" data-id="e4c3_33a9" data-ans="darker|深|深色|暗" style="width:85px;" /><span class="teacher-ans">darker</span></span> than normal in the image.
+            </li>
+          </ol>
+        </div>
+
+        <!-- PART B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="用放射性核素作示踪剂" data-i18n-mode="inline">Use of radionuclides as tracers</h3></div>
+          <ol class="ws-list">
+            <li data-zh="某些放射性同位素会被目标器官自然吸收，另一些放射性同位素会与其他平常被目标器官吸收的物质结合成示踪剂。">
+              Some radioisotope tracers are naturally absorbed by the target organs. Some radioisotopes are combined with other substances which are normally taken up by the target organs to form tracers.
+            </li>
+            <li data-zh="放射性核素进入病人体内后，放射强度会下降，原因包括核素 {{e4c3_33b1}}，以及核素经 {{e4c3_33b2}} 过程（代谢和排泄作用）排出体外。<br/>(a) 放射性核素的<strong>物理半衰期</strong> <em>t</em><sub>p</sub> 是样本中有 {{e4c3_33b3}} 原子核衰变所需的时间。<br/>(b) <strong>生物半衰期</strong> <em>t</em><sub>b</sub> 是半数物质经生物过程从身体 {{e4c3_33b4}} 所需的时间。<br/>(c) {{e4c3_33b5}} 半衰期 <em>t</em><sub>e</sub> 是放射性核素在 {{e4c3_33b6}} 的放射强度下降至原来一半所需的时间：<br/>1 / <em>t</em><sub>e</sub> = 1 / <em>t</em><sub>p</sub> + 1 / <em>t</em><sub>b</sub>">
+              After the radionuclides are introduced into the patient’s body, the activity decreases due to the <span class="blank-wrap"><input class="blank" data-id="e4c3_33b1" data-ans="decay|radioactive decay|衰变|衰變" style="width:90px;" /><span class="teacher-ans">decay</span></span> of the radionuclides, as well as the removal from the body by <span class="blank-wrap"><input class="blank" data-id="e4c3_33b2" data-ans="biological|生物" style="width:95px;" /><span class="teacher-ans">biological</span></span> processes (metabolism and excretion).<br/>
+              (a) The <strong>physical half-life</strong> <em>t</em><sub>p</sub> of a radionuclide is the time taken for <span class="blank-wrap"><input class="blank" data-id="e4c3_33b3" data-ans="half|一半|1/2" style="width:75px;" /><span class="teacher-ans">half</span></span> of the nuclei in a sample to decay.<br/>
+              (b) The <strong>biological half-life</strong> <em>t</em><sub>b</sub> is the time taken for half of a substance to be <span class="blank-wrap"><input class="blank" data-id="e4c3_33b4" data-ans="removed|excreted|eliminated|排出" style="width:90px;" /><span class="teacher-ans">removed</span></span> from the body by biological processes.<br/>
+              (c) The <span class="blank-wrap"><input class="blank" data-id="e4c3_33b5" data-ans="effective|有效" style="width:90px;" /><span class="teacher-ans">effective</span></span> half-life <em>t</em><sub>e</sub> is the time taken for the activity of a radionuclide in a <span class="blank-wrap"><input class="blank" data-id="e4c3_33b6" data-ans="human body|body|patient's body|人体内|人體內|人体" style="width:115px;" /><span class="teacher-ans">human body</span></span> to fall to half of its original value.<br/>
+              <span class="math-box"><span class="frac"><span class="num">1</span><span class="den"><span class="math-var">t</span><sub>e</sub></span></span> = <span class="frac"><span class="num">1</span><span class="den"><span class="math-var">t</span><sub>p</sub></span></span> + <span class="frac"><span class="num">1</span><span class="den"><span class="math-var">t</span><sub>b</sub></span></span></span>
+            </li>
+          </ol>
+
+          <!-- QUICK CHECK 4 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button class="btn btn-sm no-print" data-toggle="e4c3-qc4-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="锝-99m (Tc-99m) 的物理半衰期是 6 小时，生物半衰期是 1 天。假设医生把 6 × 10<sup>−18</sup> kg 的 Tc-99m 注入病人体内进行造影。<br/>(a) 求 Tc-99m 的有效半衰期 <em>t</em><sub>e</sub>。<br/>(b) 一天后，病人体内还未衰变的 Tc-99m，质量是多少？">
+              The physical half-life and biological half-life of technetium-99m (Tc-99m) are 6 hours and 1 day respectively. Suppose 6 × 10<sup>−18</sup> kg of Tc-99m is injected into a patient’s body for imaging.<br/>
+              (a) What is the effective half-life <em>t</em><sub>e</sub> of Tc-99m?<br/>
+              (b) What is the mass of undecayed Tc-99m remaining inside the body after 1 day?
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 1 / <em>t</em><sub>e</sub> = 1 / <em>t</em><sub>p</sub> + 1 / <em>t</em><sub>b</sub> = 1/6 + 1/24 ⇒ <em>t</em><sub>e</sub> = {{e4c3_qc4a}}">
+                (a) <span class="frac"><span class="num">1</span><span class="den"><em>t</em><sub>e</sub></span></span> = <span class="frac"><span class="num">1</span><span class="den"><em>t</em><sub>p</sub></span></span> + <span class="frac"><span class="num">1</span><span class="den"><em>t</em><sub>b</sub></span></span> = <span class="frac"><span class="num">1</span><span class="den">6</span></span> + <span class="frac"><span class="num">1</span><span class="den">24</span></span> &rArr; <em>t</em><sub>e</sub> = <span class="blank-wrap"><input class="blank" data-id="e4c3_qc4a" data-ans="4.8 h|4.8h|4.8 hours|4.8|4.8 小时" style="width:85px;" /><span class="teacher-ans">4.8 h</span></span>
+              </div>
+              <div style="margin-top:8px;" data-zh="(b) 经过的有效半衰期数目 <em>n</em> = 24 / 4.8 = {{e4c3_qc4b1}}<br/>病人体内未衰变的 Tc-99m 质量 = <em>m</em><sub>0</sub> (½)<sup><em>n</em></sup> = (6 × 10<sup>−18</sup>)(½)<sup>5</sup> = {{e4c3_qc4b2}}">
+                (b) Number of effective half-lives <em>n</em> passed = <span class="frac"><span class="num">24</span><span class="den">4.8</span></span> = <span class="blank-wrap"><input class="blank" data-id="e4c3_qc4b1" data-ans="5" style="width:55px;" /><span class="teacher-ans">5</span></span><br/>
+                Mass of undecayed Tc-99m remaining = <em>m</em><sub>0</sub>(<span class="frac"><span class="num">1</span><span class="den">2</span></span>)<sup><em>n</em></sup> = (6 × 10<sup>−18</sup>)(<span class="frac"><span class="num">1</span><span class="den">2</span></span>)<sup>5</sup> = <span class="blank-wrap"><input class="blank" data-id="e4c3_qc4b2" data-ans="1.88 × 10^-19 kg|1.88×10^-19 kg|1.88*10^-19 kg|1.88e-19 kg|1.88×10⁻¹⁹ kg|1.88 × 10^-19|1.88e-19" style="width:140px;" /><span class="teacher-ans">1.88 × 10⁻¹⁹ kg</span></span>
+              </div>
+              <div style="margin-top:8px;" data-zh="<strong>另解：</strong>根据 <em>t</em><sub>e</sub> = ln 2 / <em>k</em>，得 <em>k</em> = ln 2 / 4.8 = {{e4c3_qc4b3}}<br/>病人体内未衰变的 Tc-99m 质量 = <em>m</em><sub>0</sub><em>e</em><sup>−<em>kt</em></sup> = (6 × 10<sup>−18</sup>) <em>e</em><sup>−0.1444 × 24</sup> = {{e4c3_qc4b4}}">
+                <strong>Alternative solution:</strong> By <em>t</em><sub>e</sub> = <span class="frac"><span class="num">ln 2</span><span class="den"><em>k</em></span></span>, <em>k</em> = <span class="frac"><span class="num">ln 2</span><span class="den">4.8</span></span> = <span class="blank-wrap"><input class="blank" data-id="e4c3_qc4b3" data-ans="0.1444 h^-1|0.1444 h⁻¹|0.144 h^-1|0.144 h⁻¹|0.1444|0.144" style="width:105px;" /><span class="teacher-ans">0.1444 h⁻¹</span></span><br/>
+                Mass of undecayed Tc-99m remaining = <em>m</em><sub>0</sub><em>e</em><sup>−<em>kt</em></sup> = (6 × 10<sup>−18</sup>) <em>e</em><sup>−0.1444 × 24</sup> = <span class="blank-wrap"><input class="blank" data-id="e4c3_qc4b4" data-ans="1.88 × 10^-19 kg|1.88×10^-19 kg|1.88*10^-19 kg|1.88e-19 kg|1.88×10⁻¹⁹ kg|1.88 × 10^-19|1.88e-19" style="width:140px;" /><span class="teacher-ans">1.88 × 10⁻¹⁹ kg</span></span>
+              </div>
+              <div id="e4c3-qc4-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 1/t_e = 1/6 + 1/24 = 5/24 ⇒ t_e = 4.8 h；(b) n = 24 / 4.8 = 5 ⇒ m = 6 × 10⁻¹⁸ × (1/2)⁵ = 1.88 × 10⁻¹⁹ kg（另解：k = ln 2 / 4.8 = 0.1444 h⁻¹，m = 6 × 10⁻¹⁸ × e^(−0.1444 × 24) = 1.88 × 10⁻¹⁹ kg）。">
+                (a) 1/t_e = 1/6 + 1/24 = 5/24 ⇒ t_e = 4.8 h.<br/>
+                (b) n = 24 / 4.8 = 5 ⇒ m = (6 × 10⁻¹⁸)(1/2)⁵ = 1.88 × 10⁻¹⁹ kg. Alternative: k = ln 2 / 4.8 = 0.1444 h⁻¹, m = (6 × 10⁻¹⁸) e^(−0.1444 × 24) = 1.88 × 10⁻¹⁹ kg.
+              </div>
+            </div>
+          </div>
+
+          <!-- Sketch pad for effective half-life decay curve -->
+          <div style="margin:10px 0 4px; font-size:13px; font-weight:700; color:var(--oxford);" data-zh="✏️ 练习画板：画出 Tc-99m 活度随时间变化的物理衰减曲线（t_p = 6 h）与有效衰减曲线（t_e = 4.8 h）对比图。" data-i18n-mode="inline">✏️ Sketch Practice: Sketch and compare the physical decay curve (<em>t</em><sub>p</sub> = 6 h) and the effective decay curve (<em>t</em><sub>e</sub> = 4.8 h) of Tc-99m in the body.</div>
+          <div class="canvas-shell">
+            <div class="canvas-bar no-print">
+              <div class="pen-group">
+                <span>Pen:</span>
+                <button class="pen-dot active" data-color="#0f172a" style="background:#0f172a;"></button>
+                <button class="pen-dot" data-color="#dc2626" style="background:#dc2626;"></button>
+                <button class="pen-dot" data-color="#2563eb" style="background:#2563eb;"></button>
+              </div>
+              <button class="btn btn-sm btn-canvas-clear">Clear</button>
+            </div>
+            <canvas class="draw-pad" width="760" height="145"></canvas>
+          </div>
+
+          <ol class="ws-list" start="3">
+            <li data-zh="适合用于医学造影的放射性核素应有以下特征：<br/>(a) 只放出 {{e4c3_33b7}} 辐射（对细胞的破坏最小，且穿透能力强）<br/>(b) 放出的辐射带有适量的 {{e4c3_33b8}}（符合安全水平而又探测得到）<br/>(c) 有合适的物理和生物半衰期（须够 {{e4c3_33b9}} 来制作影像，够 {{e4c3_33b10}} 来减少病人造影后吸收的辐射量，以及减少弃置时引起的问题）<br/>(d) 不含毒性，不会产生药理性影响<br/>(e) 能够与多种物质结合成放射性示踪剂<br/>(f) 衰变后成为 {{e4c3_33b11}} 的核素<br/>(g) 容易获取，且不昂贵">
+              A radionuclide suitable for medical imaging should have the following characteristics:<br/>
+              (a) emit <span class="blank-wrap"><input class="blank" data-id="e4c3_33b7" data-ans="γ|gamma|伽马|伽玛" style="width:65px;" /><span class="teacher-ans">γ</span></span> radiation only (least damage to cells and high penetration)<br/>
+              (b) emit radiation of suitable <span class="blank-wrap"><input class="blank" data-id="e4c3_33b8" data-ans="energy|能量" style="width:85px;" /><span class="teacher-ans">energy</span></span> (safe but detectable)<br/>
+              (c) have a suitable physical half-life and biological half-life (<span class="blank-wrap"><input class="blank" data-id="e4c3_33b9" data-ans="long|长|長" style="width:70px;" /><span class="teacher-ans">long</span></span> enough for imaging but <span class="blank-wrap"><input class="blank" data-id="e4c3_33b10" data-ans="short|短" style="width:70px;" /><span class="teacher-ans">short</span></span> enough to reduce radiation exposure after imaging and minimize problems for disposal)<br/>
+              (d) non-toxic and no pharmacological effect<br/>
+              (e) can be combined with a wide range of substances to form tracers<br/>
+              (f) decay to a <span class="blank-wrap"><input class="blank" data-id="e4c3_33b11" data-ans="stable|稳定|穩定" style="width:85px;" /><span class="teacher-ans">stable</span></span> nuclide<br/>
+              (g) readily available and inexpensive
+            </li>
+            <li data-zh="<strong>锝-99m (Tc-99m)</strong> 是最常用的放射性核素之一。">
+              <strong>Technetium-99m (Tc-99m)</strong> is one of the most commonly used radionuclides.
+            </li>
+          </ol>
+        </div>
+
+        <!-- PART C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="比较放射性核素成像和其他造影方法" data-i18n-mode="inline">Comparing radionuclide imaging and other imaging methods</h3></div>
+          <ol class="ws-list">
+            <li data-zh="放射性核素成像与其他造影方法有两个主要分别：<br/>(a) 放射源会放进病人 {{e4c3_33c1}}，是一种<strong>入侵性</strong>的造影方法。<br/>(b) 提供有关身体部位的 {{e4c3_33c2}} 资料，但结构资料则十分有限。">
+              Radionuclide imaging is different from many other forms of imaging in two ways:<br/>
+              (a) The source of radiation is placed <span class="blank-wrap"><input class="blank" data-id="e4c3_33c1" data-ans="inside|体内|體內" style="width:85px;" /><span class="teacher-ans">inside</span></span> the patient’s body. Radionuclide imaging is an <strong>invasive</strong> imaging method.<br/>
+              (b) It provides <span class="blank-wrap"><input class="blank" data-id="e4c3_33c2" data-ans="functional|功能" style="width:105px;" /><span class="teacher-ans">functional</span></span> information but very limited structural information about the body parts.
+            </li>
+          </ol>
+
+          <!-- Internal vs External Source Comparison Diagram -->
+          <div class="diagram-row">
+            <div class="diagram-card">
+              <svg viewBox="0 0 260 130" style="max-width:250px;">
+                <ellipse cx="95" cy="62" rx="46" ry="34" fill="#fed7aa" stroke="#c2410c" stroke-width="2" />
+                <circle cx="95" cy="62" r="14" fill="#ef4444" stroke="#991b1b" stroke-width="1.8" />
+                <text x="95" y="66" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">γ src</text>
+                <line x1="110" y1="62" x2="188" y2="62" stroke="#16a34a" stroke-width="2.2" />
+                <polygon points="191,62 183,58 183,66" fill="#16a34a" />
+                <rect x="195" y="34" width="24" height="56" rx="4" fill="#0f3d7a" />
+                <text x="207" y="104" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f3d7a">Detector</text>
+                <text x="95" y="114" text-anchor="middle" font-size="10" font-weight="800" fill="#b91c1c">Radionuclides (internal source)</text>
+                <text x="130" y="16" text-anchor="middle" font-size="11" font-weight="800" fill="#0f3d7a">Radionuclide imaging (Invasive)</text>
+              </svg>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 260 130" style="max-width:250px;">
+                <rect x="18" y="42" width="44" height="40" rx="5" fill="#2563eb" />
+                <text x="40" y="59" text-anchor="middle" font-size="8.5" font-weight="800" fill="#ffffff">External</text>
+                <text x="40" y="71" text-anchor="middle" font-size="8.5" font-weight="800" fill="#ffffff">source</text>
+                <line x1="62" y1="62" x2="192" y2="62" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="5 3" />
+                <polygon points="195,62 187,58 187,66" fill="#2563eb" />
+                <ellipse cx="130" cy="62" rx="36" ry="30" fill="#fed7aa" stroke="#c2410c" stroke-width="2" />
+                <text x="130" y="66" text-anchor="middle" font-size="9.5" font-weight="700" fill="#9a3412">Patient</text>
+                <rect x="198" y="34" width="24" height="56" rx="4" fill="#0f3d7a" />
+                <text x="210" y="104" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f3d7a">Detector</text>
+                <text x="130" y="116" text-anchor="middle" font-size="9.5" fill="#475569">X-ray tube / Ultrasound transducer</text>
+                <text x="130" y="16" text-anchor="middle" font-size="11" font-weight="800" fill="#0f3d7a">X-ray / CT / Ultrasound (Non-invasive)</text>
+              </svg>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="下表比较放射性核素成像和 X 射线放射摄影成像。">
+              The table below compares radionuclide imaging and X-ray radiographic imaging.
+            </li>
+          </ol>
+
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th data-zh="项目" data-i18n-mode="inline">Aspect</th>
+                <th data-zh="放射性核素成像" data-i18n-mode="inline">Radionuclide imaging</th>
+                <th data-zh="X 射线放射摄影成像" data-i18n-mode="inline">X-ray imaging</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th data-zh="辐射源" data-i18n-mode="inline">Radiation source</th>
+                <td data-zh="位于体内（入侵性）" data-i18n-mode="inline">internal (invasive)</td>
+                <td data-zh="位于体外（非入侵性）" data-i18n-mode="inline">external (non-invasive)</td>
+              </tr>
+              <tr>
+                <th data-zh="造影耗时" data-i18n-mode="inline">Time for imaging</th>
+                <td data-zh="较长" data-i18n-mode="inline">longer</td>
+                <td data-zh="较短" data-i18n-mode="inline">shorter</td>
+              </tr>
+              <tr>
+                <th data-zh="有效剂量" data-i18n-mode="inline">Effective dose</th>
+                <td data-zh="较高" data-i18n-mode="inline">higher</td>
+                <td data-zh="较低" data-i18n-mode="inline">lower</td>
+              </tr>
+              <tr>
+                <th data-zh="分辨率（解像度）" data-i18n-mode="inline">Resolution</th>
+                <td data-zh="较低" data-i18n-mode="inline">lower</td>
+                <td data-zh="较高" data-i18n-mode="inline">higher</td>
+              </tr>
+              <tr>
+                <th data-zh="提供的资料" data-i18n-mode="inline">Information provided</th>
+                <td data-zh="以功能资料为主；结构资料有限" data-i18n-mode="inline">mainly functional information; limited structural information</td>
+                <td data-zh="以结构资料为主；没有功能资料" data-i18n-mode="inline">mainly structural information; no functional information</td>
+              </tr>
+              <tr>
+                <th data-zh="主要用途" data-i18n-mode="inline">Major uses</th>
+                <td data-zh="在早期发现疾病并评估疾病的严重程度" data-i18n-mode="inline">assess the severity of disease and identify disease at an early stage</td>
+                <td data-zh="检查骨折和诊断胸部疾病" data-i18n-mode="inline">to examine bone fractures and diagnose chest diseases</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.4 HEALTH RISKS OF IONIZING RADIATION IMAGING       -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-4">
+        <div class="sec-banner"><span class="sec-num">3.4</span><h2 class="sec-name" data-zh="致电离辐射成像方法的健康风险" data-i18n-mode="inline">Health risks of imaging methods involving ionizing radiation</h2></div>
+
+        <!-- PART A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="生物学上的影响" data-i18n-mode="inline">Biological effects</h3></div>
+          <ol class="ws-list">
+            <li data-zh="致电离辐射可以破坏 {{e4c3_34a1}}，或会造成皮肤损伤、白内障及癌症等各种疾病。">
+              Ionizing radiation can damage <span class="blank-wrap"><input class="blank" data-id="e4c3_34a1" data-ans="living cells|cells|活细胞|活細胞" style="width:110px;" /><span class="teacher-ans">living cells</span></span>, and may lead to various effects such as skin damage, cataract and cancer.
+            </li>
+            <li data-zh="致电离辐射对孕妇体内的胎儿危害特别大。">
+              Unborn child in a pregnant woman is especially at high risk from the harmful effect of ionizing radiation.
+            </li>
+            <li data-zh="我们可计算全身的 {{e4c3_34a2}} 剂量（以希沃特 Sv 为单位），以估算造影方法对健康的风险。">
+              We can estimate the risks to health of these imaging methods by calculating the <span class="blank-wrap"><input class="blank" data-id="e4c3_34a2" data-ans="effective|有效" style="width:95px;" /><span class="teacher-ans">effective</span></span> dose, in the unit of sievert (Sv), for the whole body.
+            </li>
+            <li data-zh="CT 扫描的有效剂量一般 {{e4c3_34a3}} 于 X 射线放射摄影成像和放射性核素成像。">
+              The effective dose from CT scanning is generally <span class="blank-wrap"><input class="blank" data-id="e4c3_34a3" data-ans="higher|greater|larger|高|较高" style="width:85px;" /><span class="teacher-ans">higher</span></span> than that from X-ray radiographic imaging and radionuclide imaging.
+            </li>
+          </ol>
+        </div>
+
+        <!-- PART B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="辐射防护" data-i18n-mode="inline">Radiation protection</h3></div>
+          <ol class="ws-list">
+            <li data-zh="一些防辐射措施：<br/>(a) <strong>时间</strong>：避免不必要的辐射检查，造影程序的时间应尽量 {{e4c3_34b1}}。<br/>(b) <strong>距离</strong>：在造影检查以外的时间，与放射源保持 {{e4c3_34b2}}。<br/>(c) <strong>屏蔽</strong>：辐射须以屏障阻挡。造影过程中，工作人员应穿上防护衣物。<br/>(d) <strong>密闭</strong>：放置放射源的房间，气压要比外面环境 {{e4c3_34b3}}，以避免受放射性物质污染的空气向外泄漏。">
+              Some radiation protection measures:<br/>
+              (a) <strong>Time</strong>: Avoid unnecessary radiation examinations and <span class="blank-wrap"><input class="blank" data-id="e4c3_34b1" data-ans="minimize|minimise|shorten|reduce|缩短|縮短" style="width:95px;" /><span class="teacher-ans">minimize</span></span> the duration of imaging procedures.<br/>
+              (b) <strong>Distance</strong>: Keep a <span class="blank-wrap"><input class="blank" data-id="e4c3_34b2" data-ans="distance|距离|距離" style="width:95px;" /><span class="teacher-ans">distance</span></span> from the radioactive source unless undergoing an imaging procedure.<br/>
+              (c) <strong>Shielding</strong>: Barriers should be used to shield radiation. Operators should wear protective clothing during imaging procedures.<br/>
+              (d) <strong>Containment</strong>: Rooms storing radioactive sources should have an air pressure <span class="blank-wrap"><input class="blank" data-id="e4c3_34b3" data-ans="lower|smaller|低|较低" style="width:80px;" /><span class="teacher-ans">lower</span></span> than outside to avoid leakage of contaminated air.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:12px 0;">
+            <svg viewBox="0 0 540 104" style="max-width:520px;">
+              <!-- 1 Time -->
+              <rect x="10" y="10" width="120" height="84" rx="8" fill="#eaf1fb" stroke="#0f3d7a" stroke-width="1.6" />
+              <circle cx="70" cy="40" r="15" fill="#ffffff" stroke="#0f3d7a" stroke-width="1.8" />
+              <line x1="70" y1="40" x2="70" y2="30" stroke="#dc2626" stroke-width="2" />
+              <line x1="70" y1="40" x2="78" y2="40" stroke="#0f3d7a" stroke-width="2" />
+              <text x="70" y="72" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0f3d7a">Time</text>
+              <text x="70" y="85" text-anchor="middle" font-size="9" fill="#475569">Minimize exposure</text>
+
+              <!-- 2 Distance -->
+              <rect x="143" y="10" width="120" height="84" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.6" />
+              <circle cx="168" cy="40" r="8" fill="#dc2626" />
+              <line x1="180" y1="40" x2="236" y2="40" stroke="#15803d" stroke-width="2" stroke-dasharray="4 3" />
+              <polygon points="240,40 232,36 232,44" fill="#15803d" />
+              <polygon points="178,40 186,36 186,44" fill="#15803d" />
+              <text x="203" y="72" text-anchor="middle" font-size="10.5" font-weight="800" fill="#15803d">Distance</text>
+              <text x="203" y="85" text-anchor="middle" font-size="9" fill="#475569">Keep far from source</text>
+
+              <!-- 3 Shielding -->
+              <rect x="276" y="10" width="120" height="84" rx="8" fill="#fffbeb" stroke="#b45309" stroke-width="1.6" />
+              <line x1="292" y1="40" x2="328" y2="40" stroke="#dc2626" stroke-width="2" />
+              <rect x="330" y="22" width="14" height="36" rx="2" fill="#475569" stroke="#1e293b" stroke-width="1.5" />
+              <text x="366" y="44" text-anchor="middle" font-size="10" font-weight="800" fill="#15803d">Safe</text>
+              <text x="336" y="72" text-anchor="middle" font-size="10.5" font-weight="800" fill="#b45309">Shielding</text>
+              <text x="336" y="85" text-anchor="middle" font-size="9" fill="#475569">Lead barrier / apron</text>
+
+              <!-- 4 Containment -->
+              <rect x="409" y="10" width="120" height="84" rx="8" fill="#fef2f2" stroke="#c81e1e" stroke-width="1.6" />
+              <rect x="442" y="22" width="54" height="36" rx="4" fill="#ffffff" stroke="#c81e1e" stroke-width="1.8" />
+              <text x="469" y="44" text-anchor="middle" font-size="9.5" font-weight="800" fill="#c81e1e">P_in &lt; P_out</text>
+              <line x1="422" y1="40" x2="438" y2="40" stroke="#2563eb" stroke-width="2" />
+              <polygon points="441,40 434,36 434,44" fill="#2563eb" />
+              <line x1="516" y1="40" x2="500" y2="40" stroke="#2563eb" stroke-width="2" />
+              <polygon points="497,40 504,36 504,44" fill="#2563eb" />
+              <text x="469" y="72" text-anchor="middle" font-size="10.5" font-weight="800" fill="#c81e1e">Containment</text>
+              <text x="469" y="85" text-anchor="middle" font-size="9" fill="#475569">Negative air pressure</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="e4_ch2_hearing_ultrasound.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一课：E4 第 2 课" data-i18n-mode="inline">← Prev: E4 Chapter 2</a>
+        <span data-zh="牛津 HKDSE 物理 · 选修 E4 第 3 课" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book E4 Chapter 3</span>
+        <a href="index.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="返回总览 →" data-i18n-mode="inline">Back to Hub →</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

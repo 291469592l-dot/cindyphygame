@@ -1,0 +1,1396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B5 Ch 2 Atomic Structure and Radioactive Decay · HKDSE Book 5 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+  <style>
+    .nuc {
+      display: inline-flex;
+      align-items: center;
+      vertical-align: middle;
+      font-family: var(--font-serif);
+      line-height: 1;
+      margin: 0 2px;
+    }
+    .nuc-az {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-end;
+      font-size: 0.74em;
+      line-height: 1.08;
+      margin-right: 2px;
+      font-weight: 600;
+    }
+    .nuc-sym {
+      font-size: 1.06em;
+      font-weight: 700;
+    }
+    .nuc-in .nuc-az {
+      font-size: 0.85em;
+      gap: 2px;
+    }
+    .nuc-in .nuc-az input.blank {
+      font-size: 12.5px;
+      padding: 0 4px;
+      margin: 0;
+      height: 22px;
+    }
+    .nuc-in .nuc-az .teacher-ans {
+      font-size: 12px;
+      padding: 0 4px;
+      line-height: 1.3;
+    }
+    .flow-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin: 8px 0;
+      padding: 9px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 13.5px;
+    }
+    .flow-step {
+      padding: 4px 10px;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+    .flow-arrow {
+      font-weight: 800;
+      color: var(--oxford);
+    }
+    .sub-block {
+      margin: 10px 0 12px 14px;
+      padding-left: 12px;
+      border-left: 2.5px solid var(--border);
+    }
+    .sub-head {
+      font-weight: 700;
+      color: var(--oxford);
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+<body data-chapter="b5ch2">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="b5_ch1_radiation_radioactivity.html">B5 Ch 1</a>
+        <a class="nav-link active" href="b5_ch2_atomic_decay.html">B5 Ch 2</a>
+        <a class="nav-link" href="b5_ch3_nuclear_energy.html">B5 Ch 3</a>
+        <a class="nav-link" href="index.html#book4" style="opacity:0.85;">⚡ Book 4</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 第五册课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book 5 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 2 课 · 原子结构与放射衰变" data-i18n-mode="inline">Chapter 2 · Atomic Structure and Radioactive Decay</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s2-1" data-zh="2.1 原子模型" data-i18n-mode="inline">2.1 The atomic model</a>
+        <a href="#s2-2" data-zh="2.2 放射衰变" data-i18n-mode="inline">2.2 Radioactive decay</a>
+        <a href="#s2-3" data-zh="2.3 放射性同位素的应用" data-i18n-mode="inline">2.3 Uses of radioactive isotopes</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.1 THE ATOMIC MODEL                                 -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-1">
+        <div class="sec-banner">
+          <span class="sec-num">2.1</span>
+          <h2 class="sec-name" data-zh="原子模型" data-i18n-mode="inline">The atomic model</h2>
+        </div>
+
+        <!-- Part A -->
+        <div class="part-block">
+          <div class="part-head">
+            <span class="part-badge">A</span>
+            <h3 class="part-title" data-zh="原子的结构" data-i18n-mode="inline">Structure of an atom</h3>
+          </div>
+          <ol class="ws-list">
+            <li data-zh="原子模型：<br/>原子的所有 {{b5c2_1a1}} 电荷和大部分 {{b5c2_1a2}} 都集中在一个细小核心内，这个核心称为 {{b5c2_1a3}}。除原子核以外，原子的其余部分几乎都是什么也没有的 {{b5c2_1a4}}。<br/>{{b5c2_1a5}} 围绕原子核转动。">
+              Atomic model:<br/>
+              All the <span class="blank-wrap"><input class="blank" data-id="b5c2_1a1" data-ans="positive|正" style="width:85px;" /><span class="teacher-ans">positive</span></span> charge of the atom and most of the <span class="blank-wrap"><input class="blank" data-id="b5c2_1a2" data-ans="mass|质量" style="width:75px;" /><span class="teacher-ans">mass</span></span> are concentrated in a tiny core called the <span class="blank-wrap"><input class="blank" data-id="b5c2_1a3" data-ans="nucleus|原子核" style="width:90px;" /><span class="teacher-ans">nucleus</span></span>. The rest of the atom is largely <span class="blank-wrap"><input class="blank" data-id="b5c2_1a4" data-ans="empty space|space|空间" style="width:110px;" /><span class="teacher-ans">empty space</span></span>.<br/>
+              <span class="blank-wrap"><input class="blank" data-id="b5c2_1a5" data-ans="Electrons|electrons|电子" style="width:95px;" /><span class="teacher-ans">Electrons</span></span> orbit the nucleus.
+            </li>
+          </ol>
+
+          <div class="diagram-row">
+            <div class="diagram-card">
+              <svg viewBox="0 0 360 185" style="max-width:350px;">
+                <defs>
+                  <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+                    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#dc2626" />
+                  </marker>
+                </defs>
+                <!-- Gold foil & nuclei -->
+                <rect x="172" y="16" width="16" height="142" rx="3" fill="#fef3c7" stroke="#d97706" stroke-width="1.8" />
+                <circle cx="180" cy="48" r="5" fill="#b45309" />
+                <circle cx="180" cy="88" r="5" fill="#b45309" />
+                <circle cx="180" cy="128" r="5" fill="#b45309" />
+                <!-- Lead source -->
+                <rect x="16" y="70" width="38" height="36" rx="4" fill="#475569" stroke="#1e293b" stroke-width="1.8" />
+                <rect x="44" y="81" width="12" height="14" fill="#e2e8f0" />
+                <circle cx="38" cy="88" r="5" fill="#ef4444" />
+                <!-- Alpha rays -->
+                <line x1="56" y1="68" x2="310" y2="68" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr-r)" />
+                <line x1="56" y1="108" x2="310" y2="108" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr-r)" />
+                <!-- Slight deflection -->
+                <path d="M 56 80 L 166 80 Q 178 80 188 73 L 296 34" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr-r)" />
+                <!-- Large-angle rebound -->
+                <path d="M 56 88 L 163 88 Q 173 88 164 96 L 106 144" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arr-r)" />
+                <!-- Labels -->
+                <text x="35" y="122" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">α source</text>
+                <text x="180" y="173" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">Gold foil (tiny + nuclei)</text>
+                <text x="278" y="62" text-anchor="middle" font-size="10" font-weight="600" fill="#dc2626">Most pass straight</text>
+                <text x="268" y="25" text-anchor="middle" font-size="10" font-weight="600" fill="#dc2626">Small deflection</text>
+                <text x="88" y="156" text-anchor="middle" font-size="10" font-weight="700" fill="#dc2626">Very few rebound</text>
+              </svg>
+              <div class="diagram-caption" data-zh="卢瑟福金箔散射实验：证明原子大部分是空间，正电荷集中于极小的原子核" data-i18n-mode="inline">Rutherford gold-foil scattering: mostly empty space with a tiny positive nucleus</div>
+            </div>
+
+            <div class="diagram-card">
+              <svg viewBox="0 0 360 185" style="max-width:350px;">
+                <!-- Orbits -->
+                <ellipse cx="180" cy="92" rx="115" ry="42" fill="none" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="5 4" transform="rotate(-24 180 92)" />
+                <ellipse cx="180" cy="92" rx="115" ry="42" fill="none" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="5 4" transform="rotate(24 180 92)" />
+                <ellipse cx="180" cy="92" rx="115" ry="42" fill="none" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="5 4" transform="rotate(90 180 92)" />
+                <!-- Nucleus cluster -->
+                <circle cx="174" cy="87" r="7.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2" />
+                <circle cx="186" cy="87" r="7.5" fill="#64748b" stroke="#ffffff" stroke-width="1.2" />
+                <circle cx="180" cy="97" r="7.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2" />
+                <circle cx="172" cy="96" r="7" fill="#64748b" stroke="#ffffff" stroke-width="1.2" />
+                <circle cx="188" cy="96" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="1.2" />
+                <text x="174" y="90.5" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">+</text>
+                <text x="180" y="100.5" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">+</text>
+                <!-- Orbiting electrons -->
+                <circle cx="88" cy="52" r="5.5" fill="#2563eb" />
+                <text x="88" y="55" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">−</text>
+                <circle cx="272" cy="132" r="5.5" fill="#2563eb" />
+                <text x="272" y="135" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">−</text>
+                <circle cx="180" cy="24" r="5.5" fill="#2563eb" />
+                <text x="180" y="27" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">−</text>
+                <!-- Callouts -->
+                <line x1="194" y1="84" x2="255" y2="50" stroke="#334155" stroke-width="1.2" />
+                <text x="260" y="48" font-size="11" font-weight="700" fill="#dc2626">Nucleus</text>
+                <text x="260" y="61" font-size="9.5" fill="#475569">(protons + neutrons)</text>
+                <line x1="82" y1="54" x2="54" y2="66" stroke="#2563eb" stroke-width="1.2" />
+                <text x="14" y="76" font-size="11" font-weight="700" fill="#2563eb">Electron (e⁻)</text>
+                <text x="180" y="175" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">Mostly empty space</text>
+              </svg>
+              <div class="diagram-caption" data-zh="原子核模型：质子与中子构成原子核，电子在核外空间绕核运动" data-i18n-mode="inline">Nuclear atomic model: nucleons in core, electrons orbiting in empty space</div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="原子核由 {{b5c2_1a6}} 和 {{b5c2_1a7}} 组成，两者统称为 {{b5c2_1a8}}。">
+              The nucleus consists of <span class="blank-wrap"><input class="blank" data-id="b5c2_1a6" data-ans="protons|proton|质子" style="width:85px;" /><span class="teacher-ans">protons</span></span> and <span class="blank-wrap"><input class="blank" data-id="b5c2_1a7" data-ans="neutrons|neutron|中子" style="width:85px;" /><span class="teacher-ans">neutrons</span></span>, which are collectively called <span class="blank-wrap"><input class="blank" data-id="b5c2_1a8" data-ans="nucleons|nucleon|核子" style="width:90px;" /><span class="teacher-ans">nucleons</span></span>.
+            </li>
+            <li data-zh="质子、中子和电子的对照表：">Comparison of protons, neutrons, and electrons:</li>
+          </ol>
+
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th data-zh="粒子" data-i18n-mode="inline">Particle</th>
+                <th data-zh="原子内的位置" data-i18n-mode="inline">Position in atom</th>
+                <th data-zh="估算大小" data-i18n-mode="inline">Approximate size</th>
+                <th data-zh="相对电荷" data-i18n-mode="inline">Relative charge</th>
+                <th data-zh="相对质量" data-i18n-mode="inline">Relative mass</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-zh="质子" data-i18n-mode="inline">proton</td>
+                <td data-zh="原子核内" data-i18n-mode="inline">inside nucleus</td>
+                <td>10<sup>−15</sup> m</td>
+                <td data-zh="{{b5c2_1a9}}"><span class="blank-wrap"><input class="blank" data-id="b5c2_1a9" data-ans="+1|+ 1" style="width:65px;" /><span class="teacher-ans">+1</span></span></td>
+                <td data-zh="{{b5c2_1a10}}"><span class="blank-wrap"><input class="blank" data-id="b5c2_1a10" data-ans="1" style="width:65px;" /><span class="teacher-ans">1</span></span></td>
+              </tr>
+              <tr>
+                <td data-zh="中子" data-i18n-mode="inline">neutron</td>
+                <td data-zh="原子核内" data-i18n-mode="inline">inside nucleus</td>
+                <td>10<sup>−15</sup> m</td>
+                <td>0</td>
+                <td>1</td>
+              </tr>
+              <tr>
+                <td data-zh="电子" data-i18n-mode="inline">electron</td>
+                <td data-zh="围绕原子核旋转" data-i18n-mode="inline">orbiting round nucleus</td>
+                <td>&lt; 10<sup>−18</sup> m</td>
+                <td data-zh="{{b5c2_1a11}}"><span class="blank-wrap"><input class="blank" data-id="b5c2_1a11" data-ans="-1|−1" style="width:65px;" /><span class="teacher-ans">−1</span></span></td>
+                <td data-zh="{{b5c2_1a12}}"><span class="blank-wrap"><input class="blank" data-id="b5c2_1a12" data-ans="1/1800|1/1836|1/1840" style="width:80px;" /><span class="teacher-ans">1/1800</span></span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Part B -->
+        <div class="part-block">
+          <div class="part-head">
+            <span class="part-badge">B</span>
+            <h3 class="part-title" data-zh="原子序数和质量数" data-i18n-mode="inline">Atomic number and mass number</h3>
+          </div>
+          <ol class="ws-list">
+            <li data-zh="{{b5c2_1b1}} (<em>Z</em>) 是原子核所含的 {{b5c2_1b2}} 数目。">
+              The <span class="blank-wrap"><input class="blank" data-id="b5c2_1b1" data-ans="atomic number|原子序数" style="width:125px;" /><span class="teacher-ans">atomic number</span></span> (<em>Z</em>) is the number of <span class="blank-wrap"><input class="blank" data-id="b5c2_1b2" data-ans="protons|proton|质子" style="width:85px;" /><span class="teacher-ans">protons</span></span> in the nucleus of an atom.
+            </li>
+            <li data-zh="{{b5c2_1b3}} (<em>A</em>) 是原子核所含的 {{b5c2_1b4}} 和 {{b5c2_1b5}} 数目的总和。">
+              The <span class="blank-wrap"><input class="blank" data-id="b5c2_1b3" data-ans="mass number|质量数" style="width:120px;" /><span class="teacher-ans">mass number</span></span> (<em>A</em>) is the total number of <span class="blank-wrap"><input class="blank" data-id="b5c2_1b4" data-ans="protons|proton|质子" style="width:85px;" /><span class="teacher-ans">protons</span></span> and <span class="blank-wrap"><input class="blank" data-id="b5c2_1b5" data-ans="neutrons|neutron|中子" style="width:85px;" /><span class="teacher-ans">neutrons</span></span> in a nucleus of an atom.
+            </li>
+            <li data-zh="原子核内的中子数目 = {{b5c2_1b6}} − {{b5c2_1b7}}">
+              The number of neutrons in a nucleus of an atom is equal to <span class="blank-wrap"><input class="blank" data-id="b5c2_1b6" data-ans="A|a" style="width:45px;" /><span class="teacher-ans">A</span></span> − <span class="blank-wrap"><input class="blank" data-id="b5c2_1b7" data-ans="Z|z" style="width:45px;" /><span class="teacher-ans">Z</span></span>.
+            </li>
+            <li data-zh="原子可以用以下符号表示：">An atom can be represented as follows:</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 400 132" style="max-width:380px;">
+              <defs>
+                <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#0f3d7a" />
+                </marker>
+              </defs>
+              <!-- Nuclide box -->
+              <rect x="148" y="20" width="96" height="92" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6" />
+              <text x="174" y="54" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="28" font-weight="700" fill="#dc2626">A</text>
+              <text x="174" y="96" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="28" font-weight="700" fill="#2563eb">Z</text>
+              <text x="212" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="52" font-weight="700" fill="#0f172a">X</text>
+              <!-- Callout arrows -->
+              <line x1="112" y1="44" x2="156" y2="44" stroke="#0f3d7a" stroke-width="1.8" marker-end="url(#arr-b)" />
+              <text x="106" y="48" text-anchor="end" font-size="12.5" font-weight="700" fill="#dc2626">mass number</text>
+              <line x1="112" y1="88" x2="156" y2="88" stroke="#0f3d7a" stroke-width="1.8" marker-end="url(#arr-b)" />
+              <text x="106" y="92" text-anchor="end" font-size="12.5" font-weight="700" fill="#2563eb">atomic number</text>
+              <line x1="274" y1="68" x2="236" y2="68" stroke="#0f3d7a" stroke-width="1.8" marker-end="url(#arr-b)" />
+              <text x="280" y="64" font-size="12.5" font-weight="700" fill="#0f172a">symbol of</text>
+              <text x="280" y="79" font-size="12.5" font-weight="700" fill="#0f172a">the element</text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Part C -->
+        <div class="part-block">
+          <div class="part-head">
+            <span class="part-badge">C</span>
+            <h3 class="part-title" data-zh="核素与同位素" data-i18n-mode="inline">Nuclides and isotopes</h3>
+          </div>
+          <ol class="ws-list">
+            <li data-zh="{{b5c2_1c1}} 是指有特定质子和中子数目的原子。">
+              A <span class="blank-wrap"><input class="blank" data-id="b5c2_1c1" data-ans="nuclide|核素" style="width:90px;" /><span class="teacher-ans">nuclide</span></span> is a type of atoms with specific numbers of protons and neutrons.
+            </li>
+            <li data-zh="同一元素的原子（原子序数相同）可以有不同数目的中子，因此有不同的质量数。这些原子称为 {{b5c2_1c2}}。">
+              <span class="blank-wrap"><input class="blank" data-id="b5c2_1c2" data-ans="Isotopes|isotopes|同位素" style="width:95px;" /><span class="teacher-ans">Isotopes</span></span> are different forms of the same element that contain the same number of protons (⇒ same atomic number) but different numbers of neutrons (⇒ different mass numbers).
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 1</span>
+              <button class="btn btn-sm no-print" data-toggle="b5c2-qc1-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="下表显示三个不同的核素。">Three nuclides are shown in the following table.</div>
+            <table class="ws-table">
+              <thead>
+                <tr>
+                  <th data-zh="核素" data-i18n-mode="inline">Nuclide</th>
+                  <th data-zh="符号" data-i18n-mode="inline">Notation</th>
+                  <th data-zh="质子数目" data-i18n-mode="inline">Number of protons</th>
+                  <th data-zh="中子数目" data-i18n-mode="inline">Number of neutrons</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>P</strong></td>
+                  <td><span class="nuc"><span class="nuc-az"><span>12</span><span>4</span></span><span class="nuc-sym">P</span></span></td>
+                  <td data-zh="{{b5c2_qc1_p1}}"><span class="blank-wrap"><input class="blank" data-id="b5c2_qc1_p1" data-ans="4" style="width:60px;" /><span class="teacher-ans">4</span></span></td>
+                  <td data-zh="{{b5c2_qc1_p2}}"><span class="blank-wrap"><input class="blank" data-id="b5c2_qc1_p2" data-ans="8" style="width:60px;" /><span class="teacher-ans">8</span></span></td>
+                </tr>
+                <tr>
+                  <td><strong>Q</strong></td>
+                  <td><span class="nuc"><span class="nuc-az"><span>12</span><span>5</span></span><span class="nuc-sym">Q</span></span></td>
+                  <td data-zh="{{b5c2_qc1_q1}}"><span class="blank-wrap"><input class="blank" data-id="b5c2_qc1_q1" data-ans="5" style="width:60px;" /><span class="teacher-ans">5</span></span></td>
+                  <td data-zh="{{b5c2_qc1_q2}}"><span class="blank-wrap"><input class="blank" data-id="b5c2_qc1_q2" data-ans="7" style="width:60px;" /><span class="teacher-ans">7</span></span></td>
+                </tr>
+                <tr>
+                  <td><strong>R</strong></td>
+                  <td data-zh="<span class='nuc nuc-in'><span class='nuc-az'><span>{{b5c2_qc1_rA}}</span><span>{{b5c2_qc1_rZ}}</span></span><span class='nuc-sym'>R</span></span>">
+                    <span class="nuc nuc-in"><span class="nuc-az"><span><span class="blank-wrap"><input class="blank" data-id="b5c2_qc1_rA" data-ans="11" style="width:42px;" /><span class="teacher-ans">11</span></span></span><span><span class="blank-wrap"><input class="blank" data-id="b5c2_qc1_rZ" data-ans="4" style="width:42px;" /><span class="teacher-ans">4</span></span></span></span><span class="nuc-sym">R</span></span>
+                  </td>
+                  <td>4</td>
+                  <td>7</td>
+                </tr>
+              </tbody>
+            </table>
+            <div data-zh="(a) 完成上表。<br/>(b) 以上哪些核素是同位素？">
+              (a) Complete the table.<br/>
+              (b) Which of the above nuclides are isotopes?
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(b) {{b5c2_qc1_b}}">
+                (b) <span class="blank-wrap"><input class="blank" data-id="b5c2_qc1_b" data-ans="P and R|R and P|P, R|P、R|P和R|R和P" style="width:110px;" /><span class="teacher-ans">P and R</span></span>
+              </div>
+              <div id="b5c2-qc1-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) P：质子数 = 4，中子数 = 12 − 4 = 8；Q：质子数 = 5，中子数 = 12 − 5 = 7；R：质量数 A = 4 + 7 = 11，原子序数 Z = 4，写作 ¹¹₄R。(b) P 和 R 的质子数同为 4（同一元素），但中子数不同（8 与 7），因此互为同位素。">
+                (a) P: protons = 4, neutrons = 12 − 4 = 8; Q: protons = 5, neutrons = 12 − 5 = 7; R: A = 4 + 7 = 11, Z = 4 ⇒ ¹¹₄R. (b) P and R have the same number of protons (Z = 4) but different numbers of neutrons (8 vs 7), so they are isotopes.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.2 RADIOACTIVE DECAY                                -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-2">
+        <div class="sec-banner">
+          <span class="sec-num">2.2</span>
+          <h2 class="sec-name" data-zh="放射衰变" data-i18n-mode="inline">Radioactive decay</h2>
+        </div>
+
+        <!-- Part A -->
+        <div class="part-block">
+          <div class="part-head">
+            <span class="part-badge">A</span>
+            <h3 class="part-title" data-zh="以方程表示衰变" data-i18n-mode="inline">Equation representation of decay</h3>
+          </div>
+          <ol class="ws-list">
+            <li data-zh="能够放出核辐射的核素称为 {{b5c2_2a1}}。这些核素拥有过多能量，因此并不稳定。它们可 {{b5c2_2a2}} 放出核辐射，释出多余的能量，这种核反应称为 {{b5c2_2a3}} 或蜕变。">
+              The nuclides that can emit nuclear radiation are called <span class="blank-wrap"><input class="blank" data-id="b5c2_2a1" data-ans="radionuclides|radionuclide|放射性核素" style="width:125px;" /><span class="teacher-ans">radionuclides</span></span>. They have too much energy and are unstable. They can release the excess energy <span class="blank-wrap"><input class="blank" data-id="b5c2_2a2" data-ans="spontaneously|自发地|自发" style="width:120px;" /><span class="teacher-ans">spontaneously</span></span> by emitting nuclear radiation. This kind of nuclear reaction is called <span class="blank-wrap"><input class="blank" data-id="b5c2_2a3" data-ans="radioactive decay|放射衰变|放射性衰变" style="width:135px;" /><span class="teacher-ans">radioactive decay</span></span> or disintegration.
+            </li>
+            <li data-zh="根据核素所放出的辐射种类，放射衰变可分为 {{b5c2_2a4}} 衰变、{{b5c2_2a5}} 衰变和 {{b5c2_2a6}} 发射（或衰变）。">
+              Based on the types of nuclear radiation emitted, radioactive decay can be categorised into <span class="blank-wrap"><input class="blank" data-id="b5c2_2a4" data-ans="α|alpha|a" style="width:55px;" /><span class="teacher-ans">α</span></span> decay, <span class="blank-wrap"><input class="blank" data-id="b5c2_2a5" data-ans="β|beta|b" style="width:55px;" /><span class="teacher-ans">β</span></span> decay and <span class="blank-wrap"><input class="blank" data-id="b5c2_2a6" data-ans="γ|gamma|g" style="width:55px;" /><span class="teacher-ans">γ</span></span> emission (or decay).
+            </li>
+            <li data-zh="在 α 衰变中，原子核会放射出一个 {{b5c2_2a7}}，即 {{b5c2_2a8}} 原子核（<span class='nuc'><span class='nuc-az'><span>4</span><span>2</span></span><span class='nuc-sym'>He</span></span>）。以下是 α 衰变的一个例子：<div class='math-box'><span class='nuc'><span class='nuc-az'><span>238</span><span>92</span></span><span class='nuc-sym'>U</span></span> → <span class='nuc'><span class='nuc-az'><span>234</span><span>90</span></span><span class='nuc-sym'>Th</span></span> + <span class='nuc'><span class='nuc-az'><span>4</span><span>2</span></span><span class='nuc-sym'>He</span></span> <span style='font-size:13px; color:var(--muted);'>（α 粒子）</span></div>">
+              In an α decay, a nucleus emits an <span class="blank-wrap"><input class="blank" data-id="b5c2_2a7" data-ans="α particle|alpha particle|α 粒子|α粒子" style="width:95px;" /><span class="teacher-ans">α particle</span></span>, which is a <span class="blank-wrap"><input class="blank" data-id="b5c2_2a8" data-ans="helium|氦" style="width:75px;" /><span class="teacher-ans">helium</span></span> nucleus (<span class="nuc"><span class="nuc-az"><span>4</span><span>2</span></span><span class="nuc-sym">He</span></span>). The following shows an example.
+              <div class="math-box">
+                <span class="nuc"><span class="nuc-az"><span>238</span><span>92</span></span><span class="nuc-sym">U</span></span>
+                <span>→</span>
+                <span class="nuc"><span class="nuc-az"><span>234</span><span>90</span></span><span class="nuc-sym">Th</span></span>
+                <span>+</span>
+                <span class="nuc"><span class="nuc-az"><span>4</span><span>2</span></span><span class="nuc-sym">He</span></span>
+                <span style="font-size:13px; color:var(--muted);">(α particle)</span>
+              </div>
+            </li>
+            <li data-zh="α 衰变可以用以下方程表示：<div class='math-box'><span class='nuc'><span class='nuc-az'><span><em>A</em></span><span><em>Z</em></span></span><span class='nuc-sym'>X</span></span> → <span class='nuc nuc-in'><span class='nuc-az'><span>{{b5c2_2a9}}</span><span>{{b5c2_2a10}}</span></span><span class='nuc-sym'>Y</span></span> + <span class='nuc nuc-in'><span class='nuc-az'><span>{{b5c2_2a11}}</span><span>{{b5c2_2a12}}</span></span><span class='nuc-sym'>He</span></span></div>">
+              The general equation for an α decay is shown below:
+              <div class="math-box">
+                <span class="nuc"><span class="nuc-az"><span><em>A</em></span><span><em>Z</em></span></span><span class="nuc-sym">X</span></span>
+                <span>→</span>
+                <span class="nuc nuc-in"><span class="nuc-az"><span><span class="blank-wrap"><input class="blank" data-id="b5c2_2a9" data-ans="A-4|A - 4|A−4|A − 4" style="width:58px;" /><span class="teacher-ans">A − 4</span></span></span><span><span class="blank-wrap"><input class="blank" data-id="b5c2_2a10" data-ans="Z-2|Z - 2|Z−2|Z − 2" style="width:58px;" /><span class="teacher-ans">Z − 2</span></span></span></span><span class="nuc-sym">Y</span></span>
+                <span>+</span>
+                <span class="nuc nuc-in"><span class="nuc-az"><span><span class="blank-wrap"><input class="blank" data-id="b5c2_2a11" data-ans="4" style="width:36px;" /><span class="teacher-ans">4</span></span></span><span><span class="blank-wrap"><input class="blank" data-id="b5c2_2a12" data-ans="2" style="width:36px;" /><span class="teacher-ans">2</span></span></span></span><span class="nuc-sym">He</span></span>
+              </div>
+            </li>
+            <li data-zh="在 β 衰变中，原子核内一个中子蜕变成一个质子和一个电子（<span class='nuc'><span class='nuc-az'><span>0</span><span>−1</span></span><span class='nuc-sym'>e</span></span>），{{b5c2_2a13}} 从原子放射出来，成为一个 {{b5c2_2a14}}。以下是 β 衰变的一个例子：<div class='math-box'><span class='nuc'><span class='nuc-az'><span>14</span><span>6</span></span><span class='nuc-sym'>C</span></span> → <span class='nuc'><span class='nuc-az'><span>14</span><span>7</span></span><span class='nuc-sym'>N</span></span> + <span class='nuc'><span class='nuc-az'><span>0</span><span>−1</span></span><span class='nuc-sym'>e</span></span> <span style='font-size:13px; color:var(--muted);'>（β 粒子）</span></div>">
+              In a β decay, a neutron in a nucleus changes into a proton and an electron (<span class="nuc"><span class="nuc-az"><span>0</span><span>−1</span></span><span class="nuc-sym">e</span></span>) and the <span class="blank-wrap"><input class="blank" data-id="b5c2_2a13" data-ans="electron|电子" style="width:85px;" /><span class="teacher-ans">electron</span></span> is then emitted as a <span class="blank-wrap"><input class="blank" data-id="b5c2_2a14" data-ans="β particle|beta particle|β 粒子|β粒子" style="width:95px;" /><span class="teacher-ans">β particle</span></span>. The following shows an example.
+              <div class="math-box">
+                <span class="nuc"><span class="nuc-az"><span>14</span><span>6</span></span><span class="nuc-sym">C</span></span>
+                <span>→</span>
+                <span class="nuc"><span class="nuc-az"><span>14</span><span>7</span></span><span class="nuc-sym">N</span></span>
+                <span>+</span>
+                <span class="nuc"><span class="nuc-az"><span>0</span><span>−1</span></span><span class="nuc-sym">e</span></span>
+                <span style="font-size:13px; color:var(--muted);">(β particle)</span>
+              </div>
+            </li>
+            <li data-zh="β 衰变可以用以下方程表示：<div class='math-box'><span class='nuc'><span class='nuc-az'><span><em>A</em></span><span><em>Z</em></span></span><span class='nuc-sym'>X</span></span> → <span class='nuc nuc-in'><span class='nuc-az'><span>{{b5c2_2a15}}</span><span>{{b5c2_2a16}}</span></span><span class='nuc-sym'>Y</span></span> + <span class='nuc nuc-in'><span class='nuc-az'><span>{{b5c2_2a17}}</span><span>{{b5c2_2a18}}</span></span><span class='nuc-sym'>e</span></span></div>">
+              The general equation for a β decay is shown below:
+              <div class="math-box">
+                <span class="nuc"><span class="nuc-az"><span><em>A</em></span><span><em>Z</em></span></span><span class="nuc-sym">X</span></span>
+                <span>→</span>
+                <span class="nuc nuc-in"><span class="nuc-az"><span><span class="blank-wrap"><input class="blank" data-id="b5c2_2a15" data-ans="A|a" style="width:56px;" /><span class="teacher-ans">A</span></span></span><span><span class="blank-wrap"><input class="blank" data-id="b5c2_2a16" data-ans="Z+1|Z + 1" style="width:56px;" /><span class="teacher-ans">Z + 1</span></span></span></span><span class="nuc-sym">Y</span></span>
+                <span>+</span>
+                <span class="nuc nuc-in"><span class="nuc-az"><span><span class="blank-wrap"><input class="blank" data-id="b5c2_2a17" data-ans="0" style="width:36px;" /><span class="teacher-ans">0</span></span></span><span><span class="blank-wrap"><input class="blank" data-id="b5c2_2a18" data-ans="-1|−1" style="width:36px;" /><span class="teacher-ans">−1</span></span></span></span><span class="nuc-sym">e</span></span>
+              </div>
+            </li>
+            <li data-zh="原子核成分会改变的核反应称为 {{b5c2_2a19}}，α 和 β 衰变都是嬗变的例子。">
+              α and β decays are examples of <span class="blank-wrap"><input class="blank" data-id="b5c2_2a19" data-ans="transmutation|嬗变" style="width:125px;" /><span class="teacher-ans">transmutation</span></span> in which the composition of a nucleus changes.
+            </li>
+            <li data-zh="在 γ 发射中，能量比正常多的原子核以 {{b5c2_2a20}} 的形式释放出多余的能量。以下是 γ 发射的一个例子：<div class='math-box'><span class='nuc'><span class='nuc-az'><span>60</span><span>27</span></span><span class='nuc-sym'>Co*</span></span> → <span class='nuc'><span class='nuc-az'><span>60</span><span>27</span></span><span class='nuc-sym'>Co</span></span> + γ <span style='font-size:13px; color:var(--muted);'>（γ 射线）</span></div>">
+              In a γ emission, a nucleus with more energy than normal emits the extra energy as <span class="blank-wrap"><input class="blank" data-id="b5c2_2a20" data-ans="γ ray|gamma ray|γ radiation|gamma radiation|γ 射线|γ射线" style="width:95px;" /><span class="teacher-ans">γ ray</span></span>. The following shows an example.
+              <div class="math-box">
+                <span class="nuc"><span class="nuc-az"><span>60</span><span>27</span></span><span class="nuc-sym">Co*</span></span>
+                <span>→</span>
+                <span class="nuc"><span class="nuc-az"><span>60</span><span>27</span></span><span class="nuc-sym">Co</span></span>
+                <span>+ γ</span>
+                <span style="font-size:13px; color:var(--muted);">(γ ray)</span>
+              </div>
+            </li>
+            <li data-zh="γ 发射可以用以下方程表示：<div class='math-box'><span class='nuc'><span class='nuc-az'><span><em>A</em></span><span><em>Z</em></span></span><span class='nuc-sym'>X*</span></span> → <span class='nuc'><span class='nuc-az'><span><em>A</em></span><span><em>Z</em></span></span><span class='nuc-sym'>X</span></span> + γ</div>（* 表示原子核的能量比正常多）">
+              The general equation for a γ emission is shown below:
+              <div class="math-box">
+                <span class="nuc"><span class="nuc-az"><span><em>A</em></span><span><em>Z</em></span></span><span class="nuc-sym">X*</span></span>
+                <span>→</span>
+                <span class="nuc"><span class="nuc-az"><span><em>A</em></span><span><em>Z</em></span></span><span class="nuc-sym">X</span></span>
+                <span>+ γ</span>
+              </div>
+              <br/><span style="font-size:13px; color:var(--muted);">(* means that the nucleus has more energy than normal.)</span>
+            </li>
+            <li data-zh="γ 发射 {{b5c2_2a21}}（是／不是）嬗变。">
+              A γ emission <span class="blank-wrap"><input class="blank" data-id="b5c2_2a21" data-ans="is not|不是" style="width:75px;" /><span class="teacher-ans">is not</span></span> (is / is not) a transmutation.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 2</span>
+              <button class="btn btn-sm no-print" data-toggle="b5c2-qc2-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="写出以下衰变的方程。<br/>(a) 钍-232（<span class='nuc'><span class='nuc-az'><span>232</span><span>90</span></span><span class='nuc-sym'>Th</span></span>）发生 α 衰变，变成镭 (Ra)。<br/>(b) 锕 (Ac) 发生 β 衰变，变成钍-228（<span class='nuc'><span class='nuc-az'><span>228</span><span>90</span></span><span class='nuc-sym'>Th</span></span>）。">
+              Write an equation for the decay.<br/>
+              (a) Thorium-232 (<span class="nuc"><span class="nuc-az"><span>232</span><span>90</span></span><span class="nuc-sym">Th</span></span>) undergoes α decay and becomes Radium (Ra).<br/>
+              (b) Actinium (Ac) undergoes β decay to form thorium-228 (<span class="nuc"><span class="nuc-az"><span>228</span><span>90</span></span><span class="nuc-sym">Th</span></span>).
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) <span class='nuc'><span class='nuc-az'><span>232</span><span>90</span></span><span class='nuc-sym'>Th</span></span> → <span class='nuc nuc-in'><span class='nuc-az'><span>{{b5c2_qc2_aA}}</span><span>{{b5c2_qc2_aZ}}</span></span><span class='nuc-sym'>Ra</span></span> + <span class='nuc nuc-in'><span class='nuc-az'><span>{{b5c2_qc2_aHeA}}</span><span>{{b5c2_qc2_aHeZ}}</span></span><span class='nuc-sym'>He</span></span>">
+                (a) <span class="nuc"><span class="nuc-az"><span>232</span><span>90</span></span><span class="nuc-sym">Th</span></span> →
+                <span class="nuc nuc-in"><span class="nuc-az"><span><span class="blank-wrap"><input class="blank" data-id="b5c2_qc2_aA" data-ans="228" style="width:48px;" /><span class="teacher-ans">228</span></span></span><span><span class="blank-wrap"><input class="blank" data-id="b5c2_qc2_aZ" data-ans="88" style="width:48px;" /><span class="teacher-ans">88</span></span></span></span><span class="nuc-sym">Ra</span></span> +
+                <span class="nuc nuc-in"><span class="nuc-az"><span><span class="blank-wrap"><input class="blank" data-id="b5c2_qc2_aHeA" data-ans="4" style="width:36px;" /><span class="teacher-ans">4</span></span></span><span><span class="blank-wrap"><input class="blank" data-id="b5c2_qc2_aHeZ" data-ans="2" style="width:36px;" /><span class="teacher-ans">2</span></span></span></span><span class="nuc-sym">He</span></span>
+              </div>
+              <div style="margin-top:8px;" data-zh="(b) <span class='nuc nuc-in'><span class='nuc-az'><span>{{b5c2_qc2_bA}}</span><span>{{b5c2_qc2_bZ}}</span></span><span class='nuc-sym'>Ac</span></span> → <span class='nuc'><span class='nuc-az'><span>228</span><span>90</span></span><span class='nuc-sym'>Th</span></span> + <span class='nuc nuc-in'><span class='nuc-az'><span>{{b5c2_qc2_beA}}</span><span>{{b5c2_qc2_beZ}}</span></span><span class='nuc-sym'>e</span></span>">
+                (b) <span class="nuc nuc-in"><span class="nuc-az"><span><span class="blank-wrap"><input class="blank" data-id="b5c2_qc2_bA" data-ans="228" style="width:48px;" /><span class="teacher-ans">228</span></span></span><span><span class="blank-wrap"><input class="blank" data-id="b5c2_qc2_bZ" data-ans="89" style="width:48px;" /><span class="teacher-ans">89</span></span></span></span><span class="nuc-sym">Ac</span></span> →
+                <span class="nuc"><span class="nuc-az"><span>228</span><span>90</span></span><span class="nuc-sym">Th</span></span> +
+                <span class="nuc nuc-in"><span class="nuc-az"><span><span class="blank-wrap"><input class="blank" data-id="b5c2_qc2_beA" data-ans="0" style="width:36px;" /><span class="teacher-ans">0</span></span></span><span><span class="blank-wrap"><input class="blank" data-id="b5c2_qc2_beZ" data-ans="-1|−1" style="width:36px;" /><span class="teacher-ans">−1</span></span></span></span><span class="nuc-sym">e</span></span>
+              </div>
+              <div id="b5c2-qc2-sol" class="model-sol teacher-reveal hidden" data-zh="示范答案：(a) ²³²₉₀Th → ²²⁸₈₈Ra + ⁴₂He（质量数 232 = 228 + 4，原子序数 90 = 88 + 2）；(b) ²²⁸₈₉Ac → ²²⁸₉₀Th + ⁰₋₁e（质量数 228 = 228 + 0，原子序数 89 = 90 − 1）。">
+                (a) ²³²₉₀Th → ²²⁸₈₈Ra + ⁴₂He (A: 232 = 228 + 4; Z: 90 = 88 + 2). (b) ²²⁸₈₉Ac → ²²⁸₉₀Th + ⁰₋₁e (A: 228 = 228 + 0; Z: 89 = 90 − 1).
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part B -->
+        <div class="part-block">
+          <div class="part-head">
+            <span class="part-badge">B</span>
+            <h3 class="part-title" data-zh="衰变系" data-i18n-mode="inline">Decay series</h3>
+          </div>
+          <ol class="ws-list">
+            <li data-zh="原子核或须发生一连串衰变才成为稳定的原子核。这一连串的衰变称为衰变系，可以用方程和图表来表示，例子如下（部分衰变产物省略）：">
+              A nucleus may undergo a series of decay until a stable nucleus forms. The following equation and graphs show a decay series. (Note that not all the decay products in each decay are shown.)
+            </li>
+          </ol>
+
+          <div class="math-box" style="font-size:14.5px; margin-left:22px; margin-bottom:10px;">
+            <span class="nuc"><span class="nuc-az"><span>238</span><span>92</span></span><span class="nuc-sym">U</span></span>
+            <span>→<sup>α</sup></span>
+            <span class="nuc"><span class="nuc-az"><span>234</span><span>90</span></span><span class="nuc-sym">Th</span></span>
+            <span>→<sup>β</sup></span>
+            <span class="nuc"><span class="nuc-az"><span>234</span><span>91</span></span><span class="nuc-sym">Pa</span></span>
+            <span>→<sup>β</sup></span>
+            <span class="nuc"><span class="nuc-az"><span>234</span><span>92</span></span><span class="nuc-sym">U</span></span>
+            <span>→<sup>α</sup></span>
+            <span class="nuc"><span class="nuc-az"><span>230</span><span>90</span></span><span class="nuc-sym">Th</span></span>
+            <span>→<sup>α</sup></span>
+            <span class="nuc"><span class="nuc-az"><span>226</span><span>88</span></span><span class="nuc-sym">Ra</span></span>
+            <span>→<sup>α</sup> … →</span>
+            <span class="nuc"><span class="nuc-az"><span>206</span><span>82</span></span><span class="nuc-sym">Pb</span></span>
+          </div>
+
+          <div class="diagram-row">
+            <!-- A-Z Decay Series Plot -->
+            <div class="diagram-card">
+              <svg viewBox="0 0 360 235" style="max-width:350px;">
+                <defs>
+                  <marker id="arr-a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#dc2626" />
+                  </marker>
+                  <marker id="arr-bt" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#2563eb" />
+                  </marker>
+                </defs>
+                <!-- Grid: x Z=81..93 (54..330, 23px/unit), y A=202..242 (190..30, 4px/unit) -->
+                <g stroke="#e2e8f0" stroke-width="0.9">
+                  <line x1="54" y1="30" x2="330" y2="30" /><line x1="54" y1="62" x2="330" y2="62" />
+                  <line x1="54" y1="94" x2="330" y2="94" /><line x1="54" y1="126" x2="330" y2="126" />
+                  <line x1="54" y1="158" x2="330" y2="158" /><line x1="54" y1="190" x2="330" y2="190" />
+                  <line x1="54" y1="30" x2="54" y2="190" /><line x1="100" y1="30" x2="100" y2="190" />
+                  <line x1="146" y1="30" x2="146" y2="190" /><line x1="192" y1="30" x2="192" y2="190" />
+                  <line x1="238" y1="30" x2="238" y2="190" /><line x1="284" y1="30" x2="284" y2="190" />
+                  <line x1="330" y1="30" x2="330" y2="190" />
+                </g>
+                <!-- Axes -->
+                <line x1="54" y1="190" x2="338" y2="190" stroke="#334155" stroke-width="1.6" />
+                <line x1="54" y1="190" x2="54" y2="20" stroke="#334155" stroke-width="1.6" />
+                <!-- Y ticks -->
+                <g font-size="9.5" fill="#475569" text-anchor="end">
+                  <text x="48" y="33">242</text><text x="48" y="65">234</text><text x="48" y="97">226</text>
+                  <text x="48" y="129">218</text><text x="48" y="161">210</text><text x="48" y="193">202</text>
+                </g>
+                <!-- X ticks -->
+                <g font-size="9.5" fill="#475569" text-anchor="middle">
+                  <text x="54" y="203">81</text><text x="100" y="203">83</text><text x="146" y="203">85</text>
+                  <text x="192" y="203">87</text><text x="238" y="203">89</text><text x="284" y="203">91</text>
+                  <text x="330" y="203">93</text>
+                </g>
+                <text x="194" y="223" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">atomic number</text>
+                <text x="16" y="110" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b" transform="rotate(-90 16 110)">mass number</text>
+                <!-- U-238 decay chain: x = 54 + (Z-81)*23, y = 190 - (A-202)*4 -->
+                <!-- (92,238)=(307,46) -> (90,234)=(261,62) -->
+                <line x1="307" y1="46" x2="265" y2="60.5" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-a)" />
+                <line x1="261" y1="62" x2="280" y2="62" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-bt)" />
+                <line x1="284" y1="62" x2="303" y2="62" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-bt)" />
+                <line x1="307" y1="62" x2="265" y2="76.5" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-a)" />
+                <line x1="261" y1="78" x2="219" y2="92.5" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-a)" />
+                <line x1="215" y1="94" x2="173" y2="108.5" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-a)" />
+                <line x1="169" y1="110" x2="127" y2="124.5" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-a)" />
+                <line x1="123" y1="126" x2="81" y2="140.5" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-a)" />
+                <line x1="77" y1="142" x2="96" y2="142" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-bt)" />
+                <line x1="100" y1="142" x2="119" y2="142" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-bt)" />
+                <line x1="123" y1="142" x2="81" y2="156.5" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-a)" />
+                <line x1="77" y1="158" x2="96" y2="158" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-bt)" />
+                <line x1="100" y1="158" x2="119" y2="158" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-bt)" />
+                <line x1="123" y1="158" x2="81" y2="172.5" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-a)" />
+                <!-- Endpoints -->
+                <circle cx="307" cy="46" r="3.8" fill="#0f3d7a" />
+                <text x="312" y="42" font-size="9.5" font-weight="700" fill="#0f3d7a">²³⁸U</text>
+                <circle cx="77" cy="174" r="3.8" fill="#15803d" />
+                <text x="84" y="182" font-size="9.5" font-weight="700" fill="#15803d">²⁰⁶Pb</text>
+                <!-- Legend -->
+                <line x1="70" y1="42" x2="94" y2="42" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-a)" />
+                <text x="102" y="45" font-size="10" font-weight="700" fill="#dc2626">α decay</text>
+                <line x1="70" y1="58" x2="94" y2="58" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-bt)" />
+                <text x="102" y="61" font-size="10" font-weight="700" fill="#2563eb">β decay</text>
+              </svg>
+              <div class="diagram-caption" data-zh="质量数 A 对原子序数 Z 图（α：ΔA = −4, ΔZ = −2；β：ΔA = 0, ΔZ = +1）" data-i18n-mode="inline">Mass number (A) vs atomic number (Z) decay chain</div>
+            </div>
+
+            <!-- N-Z Decay Series Plot -->
+            <div class="diagram-card">
+              <svg viewBox="0 0 360 235" style="max-width:350px;">
+                <!-- Grid: x Z=82..92 (64..324, 26px/unit), y N=124..146 (190..36, 7px/unit) -->
+                <g stroke="#e2e8f0" stroke-width="0.9">
+                  <line x1="64" y1="36" x2="324" y2="36" /><line x1="64" y1="64" x2="324" y2="64" />
+                  <line x1="64" y1="92" x2="324" y2="92" /><line x1="64" y1="120" x2="324" y2="120" />
+                  <line x1="64" y1="148" x2="324" y2="148" /><line x1="64" y1="176" x2="324" y2="176" />
+                  <line x1="64" y1="36" x2="64" y2="190" /><line x1="116" y1="36" x2="116" y2="190" />
+                  <line x1="168" y1="36" x2="168" y2="190" /><line x1="220" y1="36" x2="220" y2="190" />
+                  <line x1="272" y1="36" x2="272" y2="190" /><line x1="324" y1="36" x2="324" y2="190" />
+                </g>
+                <!-- Axes -->
+                <line x1="64" y1="190" x2="336" y2="190" stroke="#334155" stroke-width="1.6" />
+                <line x1="64" y1="190" x2="64" y2="20" stroke="#334155" stroke-width="1.6" />
+                <!-- Y ticks -->
+                <g font-size="9.5" fill="#475569" text-anchor="end">
+                  <text x="58" y="39">146</text><text x="58" y="67">142</text><text x="58" y="95">138</text>
+                  <text x="58" y="123">134</text><text x="58" y="151">130</text><text x="58" y="179">126</text>
+                  <text x="58" y="193">124</text>
+                </g>
+                <!-- X ticks -->
+                <g font-size="9.5" fill="#475569" text-anchor="middle">
+                  <text x="64" y="203">82</text><text x="116" y="203">84</text><text x="168" y="203">86</text>
+                  <text x="220" y="203">88</text><text x="272" y="203">90</text><text x="324" y="203">92</text>
+                </g>
+                <text x="194" y="223" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">number of protons</text>
+                <text x="18" y="110" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b" transform="rotate(-90 18 110)">number of neutrons</text>
+                <!-- x = 64 + (Z-82)*26, y = 190 - (N-124)*7 -->
+                <!-- (92,146)=(324,36) -> (90,144)=(272,50) -->
+                <line x1="324" y1="36" x2="276" y2="48.8" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-a)" />
+                <line x1="272" y1="50" x2="294" y2="55.8" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-bt)" />
+                <line x1="298" y1="57" x2="320" y2="62.8" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-bt)" />
+                <line x1="324" y1="64" x2="276" y2="76.8" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-a)" />
+                <line x1="272" y1="78" x2="224" y2="90.8" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-a)" />
+                <line x1="220" y1="92" x2="172" y2="104.8" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-a)" />
+                <line x1="168" y1="106" x2="120" y2="118.8" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-a)" />
+                <line x1="116" y1="120" x2="68" y2="132.8" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-a)" />
+                <line x1="64" y1="134" x2="86" y2="139.8" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-bt)" />
+                <line x1="90" y1="141" x2="112" y2="146.8" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-bt)" />
+                <line x1="116" y1="148" x2="68" y2="160.8" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-a)" />
+                <line x1="64" y1="162" x2="86" y2="167.8" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-bt)" />
+                <line x1="90" y1="169" x2="112" y2="174.8" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-bt)" />
+                <line x1="116" y1="176" x2="68" y2="188.8" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-a)" />
+                <circle cx="324" cy="36" r="3.8" fill="#0f3d7a" />
+                <text x="318" y="29" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f3d7a">²³⁸U</text>
+                <circle cx="64" cy="190" r="3.8" fill="#15803d" />
+                <text x="78" y="187" font-size="9.5" font-weight="700" fill="#15803d">²⁰⁶Pb</text>
+                <!-- Legend -->
+                <line x1="78" y1="42" x2="102" y2="42" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-a)" />
+                <text x="110" y="45" font-size="10" font-weight="700" fill="#dc2626">α decay</text>
+                <line x1="78" y1="58" x2="102" y2="58" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-bt)" />
+                <text x="110" y="61" font-size="10" font-weight="700" fill="#2563eb">β decay</text>
+              </svg>
+              <div class="diagram-caption" data-zh="中子数 N 对质子数 Z 图（α：ΔN = −2, ΔZ = −2；β：ΔN = −1, ΔZ = +1）" data-i18n-mode="inline">Neutron number (N) vs proton number (Z) decay chain</div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="原子核发生 {{b5c2_2b1}} 放射时并不会改变成分，所以未能在图表中表示。">
+              <span class="blank-wrap"><input class="blank" data-id="b5c2_2b1" data-ans="γ|gamma|g" style="width:55px;" /><span class="teacher-ans">γ</span></span> emission cannot be shown in these diagrams because nuclei do not change their composition in this kind of decay.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 3</span>
+              <button class="btn btn-sm no-print" data-toggle="b5c2-qc3-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="(a) 钋-214（<span class='nuc'><span class='nuc-az'><span>214</span><span>84</span></span><span class='nuc-sym'>Po</span></span>）经过一系列放射衰变后，产生核素 X。整个衰变系共放射出 2 个 α 粒子和 2 个 β 粒子。求核素 X 的中子数目。<br/>(b) 镎-237 (Np-237) 如下图所示经一连串衰变，产生铊-205 (Tl-205)。在整个衰变系中，共放射出多少 α 粒子和 β 粒子？">
+              (a) A polonium-214 (<span class="nuc"><span class="nuc-az"><span>214</span><span>84</span></span><span class="nuc-sym">Po</span></span>) nuclide undergoes a series of decays to form nuclide X. Two α particles and two β particles are emitted in the series. Find the number of neutrons in X.<br/>
+              (b) A neptunium-237 (Np-237) nuclide decays to a thallium-205 (Tl-205) nuclide as follows. How many α particle(s) and β particle(s) are emitted?
+            </div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 360 155" style="max-width:340px;">
+                <line x1="65" y1="118" x2="325" y2="118" stroke="#334155" stroke-width="1.6" />
+                <line x1="65" y1="118" x2="65" y2="18" stroke="#334155" stroke-width="1.6" />
+                <!-- Dashed references -->
+                <line x1="65" y1="32" x2="285" y2="32" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3" />
+                <line x1="285" y1="32" x2="285" y2="118" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3" />
+                <line x1="65" y1="96" x2="115" y2="96" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3" />
+                <line x1="115" y1="96" x2="115" y2="118" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3" />
+                <!-- Decay path -->
+                <line x1="285" y1="32" x2="120" y2="94" stroke="#0f3d7a" stroke-width="2.4" stroke-dasharray="6 4" />
+                <circle cx="285" cy="32" r="4.5" fill="#dc2626" />
+                <text x="292" y="29" font-size="11" font-weight="700" fill="#dc2626">Np-237</text>
+                <circle cx="115" cy="96" r="4.5" fill="#15803d" />
+                <text x="124" y="102" font-size="11" font-weight="700" fill="#15803d">Tl-205</text>
+                <!-- Labels -->
+                <text x="58" y="36" text-anchor="end" font-size="11" font-weight="700" fill="#1e293b">237</text>
+                <text x="58" y="100" text-anchor="end" font-size="11" font-weight="700" fill="#1e293b">205</text>
+                <text x="115" y="132" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">81</text>
+                <text x="285" y="132" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">93</text>
+                <text x="195" y="149" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">atomic number</text>
+                <text x="18" y="68" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b" transform="rotate(-90 18 68)">mass number</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) X 的质量数 = 214 − 2 × 4 = {{b5c2_qc3_a1}}<br/>X 的原子序数 = 84 − 2 × 2 − 2 × (−1) = {{b5c2_qc3_a2}}<br/>X 的中子数目 = 质量数 − 原子序数 = {{b5c2_qc3_a3}}">
+                (a) Mass number of X = 214 − 2 × 4 = <span class="blank-wrap"><input class="blank" data-id="b5c2_qc3_a1" data-ans="206" style="width:65px;" /><span class="teacher-ans">206</span></span><br/>
+                Atomic number of X = 84 − 2 × 2 − 2 × (−1) = <span class="blank-wrap"><input class="blank" data-id="b5c2_qc3_a2" data-ans="82" style="width:65px;" /><span class="teacher-ans">82</span></span><br/>
+                Number of neutrons in X = mass number − atomic number = <span class="blank-wrap"><input class="blank" data-id="b5c2_qc3_a3" data-ans="124" style="width:65px;" /><span class="teacher-ans">124</span></span>
+              </div>
+              <div style="margin-top:8px;" data-zh="(b) 放射出 α 粒子的数目 = (237 − 205) / 4 = {{b5c2_qc3_b1}}<br/>设整个衰变系共放射出 <em>y</em> 个 β 粒子。<br/>衰变的方程可以写成：<span class='nuc'><span class='nuc-az'><span>237</span><span>93</span></span><span class='nuc-sym'>Np</span></span> → <span class='nuc'><span class='nuc-az'><span>205</span><span>81</span></span><span class='nuc-sym'>Tl</span></span> + 8 <span class='nuc'><span class='nuc-az'><span>4</span><span>2</span></span><span class='nuc-sym'>He</span></span> + <em>y</em> <span class='nuc'><span class='nuc-az'><span>0</span><span>−1</span></span><span class='nuc-sym'>e</span></span><br/>考虑原子序数：93 = 81 + 8 × 2 + <em>y</em> × (−1) ⇒ <em>y</em> = {{b5c2_qc3_b2}}<br/>整个衰变系共放射出 {{b5c2_qc3_b3}} 个 β 粒子。">
+                (b) Number of α particles emitted = <span class="frac"><span class="num">237 − 205</span><span class="den">4</span></span> = <span class="blank-wrap"><input class="blank" data-id="b5c2_qc3_b1" data-ans="8" style="width:55px;" /><span class="teacher-ans">8</span></span><br/>
+                Let the number of β particles emitted in the complete series be <em>y</em>.<br/>
+                The decay equation can be written as:
+                <span class="nuc"><span class="nuc-az"><span>237</span><span>93</span></span><span class="nuc-sym">Np</span></span> →
+                <span class="nuc"><span class="nuc-az"><span>205</span><span>81</span></span><span class="nuc-sym">Tl</span></span> +
+                8 <span class="nuc"><span class="nuc-az"><span>4</span><span>2</span></span><span class="nuc-sym">He</span></span> +
+                <em>y</em> <span class="nuc"><span class="nuc-az"><span>0</span><span>−1</span></span><span class="nuc-sym">e</span></span><br/>
+                Consider the atomic numbers before and after the decay: 93 = 81 + 8 × 2 + <em>y</em>(−1) ⇒ <em>y</em> = <span class="blank-wrap"><input class="blank" data-id="b5c2_qc3_b2" data-ans="4" style="width:55px;" /><span class="teacher-ans">4</span></span><br/>
+                The nuclide emits <span class="blank-wrap"><input class="blank" data-id="b5c2_qc3_b3" data-ans="4" style="width:55px;" /><span class="teacher-ans">4</span></span> β particles.
+              </div>
+              <div id="b5c2-qc3-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) A = 214 − 2×4 = 206，Z = 84 − 2×2 − 2×(−1) = 82，中子数 = 206 − 82 = 124。(b) α 粒子数 = (237 − 205) / 4 = 8；由原子序数守恒 93 = 81 + 8×2 + y(−1) ⇒ y = 4，即放出 8 个 α 粒子和 4 个 β 粒子。">
+                (a) A = 214 − 8 = 206, Z = 84 − 4 + 2 = 82, neutrons = 206 − 82 = 124. (b) α particles = (237 − 205)/4 = 8; 93 = 81 + 16 − y ⇒ y = 4 β particles.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part C -->
+        <div class="part-block">
+          <div class="part-head">
+            <span class="part-badge">C</span>
+            <h3 class="part-title" data-zh="衰变曲线" data-i18n-mode="inline">Decay curve</h3>
+          </div>
+
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：放射衰变 — 掷骰类比" data-i18n-mode="inline">Experiment: Radioactive decay — a dice analogy</div>
+            <div data-zh="① 把 100 颗骰子放在一个大鞋盒里，并加上盖子。<br/>② 摇动盒子来掷骰，然后打开盒子。数一数掷得「1」的骰子数目，然后以黑色钮扣取代这些骰子。<br/>③ 重复步骤 ②，直至盒中只剩下几颗骰子。绘画线图，显示余下骰子数目对掷骰次数的关系。<br/><strong>实验结果：</strong>">
+              ① Place 100 dice into a large shoe box. Cover the box.<br/>
+              ② Throw the dice by shaking the box. Open the box. Count the number of dice with side ‘1’ facing up and replace them with black buttons.<br/>
+              ③ Repeat step ② until only a few dice remain in the box. Plot a graph of the number of dice remaining against the number of throws.<br/>
+              <strong>Result:</strong>
+            </div>
+          </div>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 430 220" style="max-width:410px;">
+              <!-- Grid: x=56..396 (34px per throw, 0..10), y=184..24 (16px per 10 dice, 0..100) -->
+              <g stroke="#e2e8f0" stroke-width="0.9">
+                <line x1="56" y1="24" x2="396" y2="24" /><line x1="56" y1="40" x2="396" y2="40" />
+                <line x1="56" y1="56" x2="396" y2="56" /><line x1="56" y1="72" x2="396" y2="72" />
+                <line x1="56" y1="88" x2="396" y2="88" /><line x1="56" y1="104" x2="396" y2="104" />
+                <line x1="56" y1="120" x2="396" y2="120" /><line x1="56" y1="136" x2="396" y2="136" />
+                <line x1="56" y1="152" x2="396" y2="152" /><line x1="56" y1="168" x2="396" y2="168" />
+                <line x1="90" y1="24" x2="90" y2="184" /><line x1="124" y1="24" x2="124" y2="184" />
+                <line x1="158" y1="24" x2="158" y2="184" /><line x1="192" y1="24" x2="192" y2="184" />
+                <line x1="226" y1="24" x2="226" y2="184" /><line x1="260" y1="24" x2="260" y2="184" />
+                <line x1="294" y1="24" x2="294" y2="184" /><line x1="328" y1="24" x2="328" y2="184" />
+                <line x1="362" y1="24" x2="362" y2="184" /><line x1="396" y1="24" x2="396" y2="184" />
+              </g>
+              <line x1="56" y1="184" x2="408" y2="184" stroke="#334155" stroke-width="1.6" />
+              <line x1="56" y1="184" x2="56" y2="14" stroke="#334155" stroke-width="1.6" />
+              <g font-size="9.5" fill="#475569" text-anchor="end">
+                <text x="50" y="27">100</text><text x="50" y="43">90</text><text x="50" y="59">80</text>
+                <text x="50" y="75">70</text><text x="50" y="91">60</text><text x="50" y="107">50</text>
+                <text x="50" y="123">40</text><text x="50" y="139">30</text><text x="50" y="155">20</text>
+                <text x="50" y="171">10</text><text x="50" y="187">0</text>
+              </g>
+              <g font-size="9.5" fill="#475569" text-anchor="middle">
+                <text x="56" y="197">0</text><text x="90" y="197">1</text><text x="124" y="197">2</text>
+                <text x="158" y="197">3</text><text x="192" y="197">4</text><text x="226" y="197">5</text>
+                <text x="260" y="197">6</text><text x="294" y="197">7</text><text x="328" y="197">8</text>
+                <text x="362" y="197">9</text><text x="396" y="197">10</text>
+              </g>
+              <!-- Theoretical curve N = 100*(5/6)^n -->
+              <path d="M 56 24 C 110 72, 190 128, 396 158" fill="none" stroke="#0f3d7a" stroke-width="2.4" />
+              <!-- Sample data dots -->
+              <g fill="#dc2626">
+                <circle cx="56" cy="24" r="3.2" /><circle cx="90" cy="51" r="3.2" /><circle cx="124" cy="73" r="3.2" />
+                <circle cx="158" cy="91" r="3.2" /><circle cx="192" cy="107" r="3.2" /><circle cx="226" cy="120" r="3.2" />
+                <circle cx="260" cy="130" r="3.2" /><circle cx="294" cy="139" r="3.2" /><circle cx="328" cy="147" r="3.2" />
+                <circle cx="362" cy="153" r="3.2" /><circle cx="396" cy="158" r="3.2" />
+              </g>
+              <!-- Half-life guide (~3.8 throws) -->
+              <line x1="56" y1="104" x2="185" y2="104" stroke="#16a34a" stroke-width="1.3" stroke-dasharray="4 3" />
+              <line x1="185" y1="104" x2="185" y2="184" stroke="#16a34a" stroke-width="1.3" stroke-dasharray="4 3" />
+              <text x="226" y="213" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">no. of throws</text>
+              <text x="16" y="104" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b" transform="rotate(-90 16 104)">no. of dice remaining</text>
+            </svg>
+          </div>
+
+          <div style="margin-top:6px; font-size:13px; color:var(--muted);" data-zh="<strong>手绘画板（可在此记录并绘制你的掷骰实验衰减曲线）：</strong>"><strong>Sketch pad (plot your own dice decay curve here):</strong></div>
+          <div class="canvas-shell">
+            <div class="canvas-bar no-print">
+              <div class="pen-group">
+                <span>Pen:</span>
+                <button class="pen-dot active" data-color="#0f172a" style="background:#0f172a;"></button>
+                <button class="pen-dot" data-color="#dc2626" style="background:#dc2626;"></button>
+                <button class="pen-dot" data-color="#2563eb" style="background:#2563eb;"></button>
+              </div>
+              <button class="btn btn-sm btn-canvas-clear">Clear</button>
+            </div>
+            <canvas class="draw-pad" width="760" height="150"></canvas>
+          </div>
+
+          <ol class="ws-list">
+            <li data-zh="下表显示这掷骰类比怎样模拟放射衰变。">The above experiment demonstrates a dice analogy which can simulate radioactive decay in the following way:</li>
+          </ol>
+
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th data-zh="掷骰类比" data-i18n-mode="inline">Dice analogy</th>
+                <th style="width:110px;"></th>
+                <th data-zh="放射衰变" data-i18n-mode="inline">Radioactive decay</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-zh="骰子" data-i18n-mode="inline">dice</td>
+                <td data-zh="代表" data-i18n-mode="inline">represents</td>
+                <td data-zh="{{b5c2_2c1}}"><span class="blank-wrap"><input class="blank" data-id="b5c2_2c1" data-ans="radioactive nuclei|undecayed nuclei|放射性原子核" style="width:155px;" /><span class="teacher-ans">radioactive nuclei</span></span></td>
+              </tr>
+              <tr>
+                <td data-zh="掷得「1」的骰子" data-i18n-mode="inline">dice showing ‘1’</td>
+                <td data-zh="代表" data-i18n-mode="inline">represents</td>
+                <td data-zh="{{b5c2_2c2}}"><span class="blank-wrap"><input class="blank" data-id="b5c2_2c2" data-ans="decaying nucleus|decaying nuclei|发生衰变的原子核" style="width:155px;" /><span class="teacher-ans">decaying nucleus</span></span></td>
+              </tr>
+              <tr>
+                <td data-zh="黑色钮扣" data-i18n-mode="inline">black button</td>
+                <td data-zh="代表" data-i18n-mode="inline">represents</td>
+                <td data-zh="{{b5c2_2c3}}"><span class="blank-wrap"><input class="blank" data-id="b5c2_2c3" data-ans="daughter nucleus|daughter nuclei|子核" style="width:155px;" /><span class="teacher-ans">daughter nucleus</span></span></td>
+              </tr>
+              <tr>
+                <td data-zh="掷骰次数" data-i18n-mode="inline">turn of throw</td>
+                <td data-zh="代表" data-i18n-mode="inline">represents</td>
+                <td data-zh="{{b5c2_2c4}}"><span class="blank-wrap"><input class="blank" data-id="b5c2_2c4" data-ans="fixed period of time|fixed time interval|固定时段" style="width:155px;" /><span class="teacher-ans">fixed period of time</span></span></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="我们不能预测在某一段时间内哪个原子核会衰变，就像我们不能预测每次掷骰中哪粒骰子掷得「1」。<br/>放射衰变是 {{b5c2_2c5}} 的。">
+              We cannot predict which nuclei will decay at a particular time, just like we cannot predict which dice will show side ‘1’ facing up in each throw.<br/>
+              Radioactive decay is <span class="blank-wrap"><input class="blank" data-id="b5c2_2c5" data-ans="random|随机" style="width:90px;" /><span class="teacher-ans">random</span></span> in nature.
+            </li>
+            <li data-zh="放射样本的衰变率称为 {{b5c2_2c6}}，单位是每秒钟的衰变次数（s<sup>−1</sup>）或 {{b5c2_2c7}} (Bq)。">
+              The rate of decay of a sample is called its <span class="blank-wrap"><input class="blank" data-id="b5c2_2c6" data-ans="activity|放射强度" style="width:95px;" /><span class="teacher-ans">activity</span></span>. It is measured in number of decays per second (s<sup>−1</sup>) or <span class="blank-wrap"><input class="blank" data-id="b5c2_2c7" data-ans="becquerels|becquerel|贝可|贝克" style="width:105px;" /><span class="teacher-ans">becquerels</span></span> (Bq).
+            </li>
+            <li data-zh="放射样本的放射强度 <em>A</em> 与未衰变原子核数目 <em>N</em> 成 {{b5c2_2c8}}，即<div class='math-box'><em>A</em> = {{b5c2_2c9}}</div>其中 <em>k</em> 是 {{b5c2_2c10}}，单位通常是 s<sup>−1</sup>。">
+              The activity <em>A</em> of a sample is <span class="blank-wrap"><input class="blank" data-id="b5c2_2c8" data-ans="directly proportional|正比|成正比" style="width:155px;" /><span class="teacher-ans">directly proportional</span></span> to the number of undecayed nuclei <em>N</em> in a sample, i.e.
+              <div class="math-box"><span class="math-var">A</span> = <span class="blank-wrap"><input class="blank" data-id="b5c2_2c9" data-ans="kN|k*N|k N" style="width:65px;" /><span class="teacher-ans">kN</span></span></div>
+              where <em>k</em> is called the <span class="blank-wrap"><input class="blank" data-id="b5c2_2c10" data-ans="decay constant|衰变常数" style="width:125px;" /><span class="teacher-ans">decay constant</span></span> and is usually measured in s<sup>−1</sup>.
+            </li>
+            <li data-zh="在掷骰类比中，半数「未衰变」骰子「衰变」所需的掷骰次数大致 {{b5c2_2c11}}。核衰变中，每过一段特定时间，未衰变的放射核数目就减少一半，这段特定的时间称为 {{b5c2_2c12}} (<em>t</em><sub>1/2</sub>)。<br/>放射性物质的半衰期是指放射性原子核数目减少 {{b5c2_2c13}} 所需的时间，也相等于放射性样本的 {{b5c2_2c14}} 减半所需的时间。">
+              In the dice analogy, the number of throws needed for half of the ‘undecayed’ dice to ‘decay’ is roughly a <span class="blank-wrap"><input class="blank" data-id="b5c2_2c11" data-ans="constant|不变|恒定" style="width:95px;" /><span class="teacher-ans">constant</span></span>. In radioactive decay, the number of undecayed nuclei also halves at a regular time interval called <span class="blank-wrap"><input class="blank" data-id="b5c2_2c12" data-ans="half-life|half life|半衰期" style="width:95px;" /><span class="teacher-ans">half-life</span></span> (<em>t</em><sub>1/2</sub>).<br/>
+              The half-life of a radioactive substance is the time over which the number of radioactive nuclei decreases by <span class="blank-wrap"><input class="blank" data-id="b5c2_2c13" data-ans="half|一半" style="width:70px;" /><span class="teacher-ans">half</span></span>. It is also equal to the time taken for the <span class="blank-wrap"><input class="blank" data-id="b5c2_2c14" data-ans="activity|放射强度" style="width:90px;" /><span class="teacher-ans">activity</span></span> of a radioactive sample to fall by half.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 430 198" style="max-width:410px;">
+              <!-- Axes: x=62..396, y=166..22 -->
+              <line x1="62" y1="166" x2="404" y2="166" stroke="#334155" stroke-width="1.6" />
+              <line x1="62" y1="166" x2="62" y2="16" stroke="#334155" stroke-width="1.6" />
+              <!-- Exponential curve A = A0 * 2^(-t/t1/2): A0 at y=30 (h=136), t1/2=95px -->
+              <!-- (0,30), (95,98), (190,132), (285,149), (332,154) -->
+              <path d="M 62 30 Q 104 75 157 98 T 252 132 T 347 149 L 385 154" fill="none" stroke="#0f3d7a" stroke-width="2.8" />
+              <!-- Half-life dashed guidelines -->
+              <g stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4 3">
+                <line x1="62" y1="98" x2="157" y2="98" /><line x1="157" y1="98" x2="157" y2="166" />
+                <line x1="62" y1="132" x2="252" y2="132" /><line x1="252" y1="132" x2="252" y2="166" />
+                <line x1="62" y1="149" x2="347" y2="149" /><line x1="347" y1="149" x2="347" y2="166" />
+              </g>
+              <g fill="#dc2626">
+                <circle cx="62" cy="30" r="3.6" /><circle cx="157" cy="98" r="3.6" />
+                <circle cx="252" cy="132" r="3.6" /><circle cx="347" cy="149" r="3.6" />
+              </g>
+              <!-- Y labels -->
+              <text x="55" y="34" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f3d7a">A₀</text>
+              <text x="55" y="102" text-anchor="end" font-size="11" font-weight="700" fill="#dc2626">½ A₀</text>
+              <text x="55" y="136" text-anchor="end" font-size="11" font-weight="700" fill="#dc2626">¼ A₀</text>
+              <text x="55" y="153" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">⅛ A₀</text>
+              <text x="55" y="170" text-anchor="end" font-size="10.5" fill="#475569">0</text>
+              <!-- X labels -->
+              <text x="157" y="180" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">t₁/₂</text>
+              <text x="252" y="180" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">2t₁/₂</text>
+              <text x="347" y="180" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">3t₁/₂</text>
+              <text x="404" y="182" text-anchor="end" font-size="11" font-weight="700" fill="#1e293b">time</text>
+              <text x="18" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b" transform="rotate(-90 18 92)">activity</text>
+              <!-- Formula badge -->
+              <rect x="210" y="26" width="174" height="44" rx="7" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+              <text x="297" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#0f3d7a">N = N₀e⁻ᵏᵗ  |  A = A₀e⁻ᵏᵗ</text>
+              <text x="297" y="61" text-anchor="middle" font-size="10" font-weight="600" fill="#dc2626">activity reduced by half in one half-life</text>
+            </svg>
+          </div>
+
+          <ol class="ws-list" start="6">
+            <li data-zh="每种核素都有独特的 {{b5c2_2c15}}，不同核素的半衰期可以有很大的分别，可由超过 100 万年至少于 1 秒，下表列出一些例子：">
+              Each radionuclide has a unique <span class="blank-wrap"><input class="blank" data-id="b5c2_2c15" data-ans="half-life|half life|半衰期" style="width:95px;" /><span class="teacher-ans">half-life</span></span> and may vary from millions of years to less than a second. The table below shows some examples.
+            </li>
+          </ol>
+
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th data-zh="核素" data-i18n-mode="inline">Radionuclide</th>
+                <th data-zh="半衰期" data-i18n-mode="inline">Half-life</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td data-zh="铀-235" data-i18n-mode="inline">Uranium-235</td><td data-zh="7 × 10<sup>8</sup> 年" data-i18n-mode="inline">7 × 10<sup>8</sup> years</td></tr>
+              <tr><td data-zh="碳-14" data-i18n-mode="inline">Carbon-14</td><td data-zh="5730 年" data-i18n-mode="inline">5730 years</td></tr>
+              <tr><td data-zh="铯-137" data-i18n-mode="inline">Caesium-137</td><td data-zh="30 年" data-i18n-mode="inline">30 years</td></tr>
+              <tr><td data-zh="碘-131" data-i18n-mode="inline">Iodine-131</td><td data-zh="8 天" data-i18n-mode="inline">8 days</td></tr>
+              <tr><td data-zh="氡-220" data-i18n-mode="inline">Radon-220</td><td data-zh="56 秒" data-i18n-mode="inline">56 s</td></tr>
+              <tr><td data-zh="氦-5" data-i18n-mode="inline">Helium-5</td><td data-zh="7.6 × 10<sup>−22</sup> 秒" data-i18n-mode="inline">7.6 × 10<sup>−22</sup> s</td></tr>
+            </tbody>
+          </table>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button class="btn btn-sm no-print" data-toggle="b5c2-qc4-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="学生用盖革弥勒计数器量度某放射性样本的放射强度。下图显示所得的计数率怎样随时间而改变。">
+              A GM counter is used to measure the activity of a sample. The graph shows how the measured count rate varies with time.
+            </div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 430 226" style="max-width:410px;">
+                <!-- x: time 0..40 min -> x=62..382 (8px/min); y: count rate 0..140 -> y=184..23 (1.15px/unit, 23px per 20 units) -->
+                <g stroke="#e2e8f0" stroke-width="0.9">
+                  <!-- Horizontal grid every 20 -->
+                  <line x1="62" y1="23" x2="382" y2="23" /><line x1="62" y1="46" x2="382" y2="46" />
+                  <line x1="62" y1="69" x2="382" y2="69" /><line x1="62" y1="92" x2="382" y2="92" />
+                  <line x1="62" y1="115" x2="382" y2="115" /><line x1="62" y1="138" x2="382" y2="138" />
+                  <line x1="62" y1="161" x2="382" y2="161" />
+                  <!-- Vertical grid every 5 min (40px) -->
+                  <line x1="102" y1="23" x2="102" y2="184" /><line x1="142" y1="23" x2="142" y2="184" />
+                  <line x1="182" y1="23" x2="182" y2="184" /><line x1="222" y1="23" x2="222" y2="184" />
+                  <line x1="262" y1="23" x2="262" y2="184" /><line x1="302" y1="23" x2="302" y2="184" />
+                  <line x1="342" y1="23" x2="342" y2="184" /><line x1="382" y1="23" x2="382" y2="184" />
+                </g>
+                <!-- Axes -->
+                <line x1="62" y1="184" x2="394" y2="184" stroke="#334155" stroke-width="1.6" />
+                <line x1="62" y1="184" x2="62" y2="14" stroke="#334155" stroke-width="1.6" />
+                <!-- Background asymptote at y=161 (count rate = 20) -->
+                <line x1="62" y1="161" x2="382" y2="161" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5 4" />
+                <!-- Exact polyline/curve for R(t) = 20 + 120 * 2^(-t/7) -->
+                <!-- t=0:(62,23), t=3.5:(90,63.4), t=7:(118,92), t=10.5:(146,112.2), t=14:(174,126.5), t=21:(230,143.8), t=28:(286,152.4), t=35:(342,156.7), t=40:(382,158.4) -->
+                <polyline fill="none" stroke="#0f3d7a" stroke-width="2.6"
+                  points="62,23 70,35.6 78,47 86,57.4 94,66.9 102,75.5 110,83.4 118,92 126,97.2 134,103.1 142,108.5 150,113.4 158,117.9 166,121.9 174,126.5 190,132.4 206,137.4 222,141.6 238,145.1 254,148 270,150.4 286,152.4 302,154 318,155.3 334,156.4 350,157.3 366,158 382,158.5" />
+                <!-- Y ticks -->
+                <g font-size="9.5" fill="#475569" text-anchor="end">
+                  <text x="56" y="26">140</text><text x="56" y="49">120</text><text x="56" y="72">100</text>
+                  <text x="56" y="95">80</text><text x="56" y="118">60</text><text x="56" y="141">40</text>
+                  <text x="56" y="164">20</text><text x="56" y="187">0</text>
+                </g>
+                <!-- X ticks -->
+                <g font-size="9.5" fill="#475569" text-anchor="middle">
+                  <text x="62" y="197">0</text><text x="142" y="197">10</text>
+                  <text x="222" y="197">20</text><text x="302" y="197">30</text><text x="382" y="197">40</text>
+                </g>
+                <text x="222" y="216" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">time / min</text>
+                <text x="16" y="104" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e293b" transform="rotate(-90 16 104)">count rate / counts per min</text>
+              </svg>
+            </div>
+
+            <div data-zh="(a) 估算本底计数率 <em>B</em>。<br/>(b) 估算样本的半衰期。">
+              (a) Estimate the background count rate <em>B</em>.<br/>
+              (b) Estimate the half-life of the sample.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) <em>B</em> = {{b5c2_qc4_a}} 每分钟次数">
+                (a) <em>B</em> = <span class="blank-wrap"><input class="blank" data-id="b5c2_qc4_a" data-ans="20|20 counts per min|20 min^-1|20 min-1|每分钟20次" style="width:70px;" /><span class="teacher-ans">20</span></span> counts per min
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 样本的初始计数率 <em>R</em><sub>0</sub> = 140 − 20 = {{b5c2_qc4_b1}} 每分钟次数<br/>预计一个半衰期后的计数率 = ½ <em>R</em><sub>0</sub> + <em>B</em> = ½ (120) + 20 = {{b5c2_qc4_b2}} min<sup>−1</sup><br/>根据线图，样本的半衰期是 {{b5c2_qc4_b3}}。">
+                (b) Initial count rate due to the sample <em>R</em><sub>0</sub> = 140 − 20 = <span class="blank-wrap"><input class="blank" data-id="b5c2_qc4_b1" data-ans="120|120 counts per min" style="width:70px;" /><span class="teacher-ans">120</span></span> counts per min<br/>
+                Expected count rate measured after 1 half-life = <span class="frac"><span class="num"><em>R</em><sub>0</sub></span><span class="den">2</span></span> + <em>B</em> = <span class="frac"><span class="num">120</span><span class="den">2</span></span> + 20 = <span class="blank-wrap"><input class="blank" data-id="b5c2_qc4_b2" data-ans="80|80 min^-1|80 min-1|80 counts per min" style="width:70px;" /><span class="teacher-ans">80</span></span> min<sup>−1</sup><br/>
+                From the graph, the half-life of the sample is <span class="blank-wrap"><input class="blank" data-id="b5c2_qc4_b3" data-ans="7 minutes|7 min|7|7分钟|7 分钟" style="width:105px;" /><span class="teacher-ans">7 minutes</span></span>.
+              </div>
+              <div id="b5c2-qc4-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 线图趋于平稳处为本底计数率 B = 每分钟 20 次。(b) 初始样本计数率 R₀ = 140 − 20 = 120 min⁻¹；1 个半衰期后测得计数率 = 120/2 + 20 = 80 min⁻¹；由线图读出计数率 80 min⁻¹ 对应的时间为 7 分钟。">
+                (a) The curve levels off at B = 20 counts per min. (b) R₀ = 140 − 20 = 120 min⁻¹; after 1 half-life, measured count rate = 120/2 + 20 = 80 min⁻¹; from the graph, t₁/₂ = 7 minutes.
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="7">
+            <li data-zh="放射性样本的未衰变原子核数目 <em>N</em> 和放射强度 <em>A</em> 会随所经过的半衰期数目 <em>n</em> 变化，它们的关系如下：<div class='math-box'><em>N</em> = <em>N</em><sub>0</sub> (½)<sup><em>n</em></sup> &nbsp; 和 &nbsp; <em>A</em> = {{b5c2_2c16}}</div>其中 <em>N</em><sub>0</sub> 是未衰变原子核的初始数目，<em>A</em><sub>0</sub> 是初始放射强度。">
+              For a radioactive sample, the number of undecayed nuclei <em>N</em> and the activity <em>A</em> vary with the number of half-lives passed <em>n</em> as follows:
+              <div class="math-box">
+                <span class="math-var">N</span> = <span class="math-var">N</span><sub>0</sub><span style="font-size:15px;">(<span class="frac"><span class="num">1</span><span class="den">2</span></span>)<sup><em>n</em></sup></span>
+                &nbsp; and &nbsp;
+                <span class="math-var">A</span> = <span class="blank-wrap"><input class="blank" data-id="b5c2_2c16" data-ans="A0(1/2)^n|A0 (1/2)^n|A0(0.5)^n|A_0(1/2)^n|A0*(1/2)^n|A₀(1/2)ⁿ|A₀(½)ⁿ" style="width:105px;" /><span class="teacher-ans">A₀(½)ⁿ</span></span>
+              </div>
+              <br/>where <em>N</em><sub>0</sub> is the initial number of undecayed nuclei, <em>A</em><sub>0</sub> is the initial activity.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 5</span>
+              <button class="btn btn-sm no-print" data-toggle="b5c2-qc5-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="氡-220 的半衰期约为 1 分钟。一个氡-220 样本的放射强度为 <em>A</em><sub>0</sub>，5 分钟后，它的放射强度大约是多少？<br/><strong>A</strong> (1/5) <em>A</em><sub>0</sub> &nbsp;&nbsp; <strong>B</strong> (1/10) <em>A</em><sub>0</sub> &nbsp;&nbsp; <strong>C</strong> (1/16) <em>A</em><sub>0</sub> &nbsp;&nbsp; <strong>D</strong> (1/32) <em>A</em><sub>0</sub>">
+              Radon-220 has a half-life of approximately 1 minute. A sample of radon-220 has an activity of <em>A</em><sub>0</sub>. Estimate its activity after 5 minutes.<br/>
+              <strong>A</strong> <span class="frac"><span class="num">1</span><span class="den">5</span></span><em>A</em><sub>0</sub> &nbsp;&nbsp;&nbsp;
+              <strong>B</strong> <span class="frac"><span class="num">1</span><span class="den">10</span></span><em>A</em><sub>0</sub> &nbsp;&nbsp;&nbsp;
+              <strong>C</strong> <span class="frac"><span class="num">1</span><span class="den">16</span></span><em>A</em><sub>0</sub> &nbsp;&nbsp;&nbsp;
+              <strong>D</strong> <span class="frac"><span class="num">1</span><span class="den">32</span></span><em>A</em><sub>0</sub>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="答案：{{b5c2_qc5}}">
+                Answer: <span class="blank-wrap"><select class="blank-select" data-id="b5c2_qc5" data-ans="D"><option value="">--</option><option>A</option><option>B</option><option>C</option><option>D</option></select><span class="teacher-ans">D</span></span>
+              </div>
+              <div id="b5c2-qc5-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：经过的半衰期数目 n = 5 / 1 = 5，故 A = A₀(1/2)⁵ = (1/32) A₀，选 D。">
+                Number of half-lives n = 5 / 1 = 5 ⇒ A = A₀(1/2)⁵ = (1/32) A₀. Answer: D.
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="8">
+            <li data-zh="放射性样本的未衰变原子核数目 <em>N</em> 和放射强度 <em>A</em> 随时间 <em>t</em> 变化的关系如下：<div class='math-box'><em>N</em> = <em>N</em><sub>0</sub><em>e</em><sup>−<em>kt</em></sup> &nbsp; 和 &nbsp; <em>A</em> = {{b5c2_2c17}}</div>其中 <em>N</em><sub>0</sub> 是未衰变原子核的初始数目，<em>A</em><sub>0</sub> 是初始放射强度，<em>k</em> 是衰变常数。">
+              The number of undecayed nuclei <em>N</em> and the activity <em>A</em> vary with time <em>t</em> as follows:
+              <div class="math-box">
+                <span class="math-var">N</span> = <span class="math-var">N</span><sub>0</sub><span class="math-var">e</span><sup>−<em>kt</em></sup>
+                &nbsp; and &nbsp;
+                <span class="math-var">A</span> = <span class="blank-wrap"><input class="blank" data-id="b5c2_2c17" data-ans="A0e^-kt|A0 e^-kt|A0e^(-kt)|A0 e^(-kt)|A_0e^(-kt)|A₀e⁻ᵏᵗ|A₀e^(-kt)" style="width:105px;" /><span class="teacher-ans">A₀e⁻ᵏᵗ</span></span>
+              </div>
+              <br/>where <em>N</em><sub>0</sub> is the initial number of undecayed nuclei, <em>A</em><sub>0</sub> is the initial activity, <em>k</em> is the decay constant.
+            </li>
+            <li data-zh="半衰期 <em>t</em><sub>1/2</sub> 和衰变常数 <em>k</em> 的关系如下：<div class='math-box'><em>t</em><sub>1/2</sub> = {{b5c2_2c18}}</div>">
+              The half-life <em>t</em><sub>1/2</sub> and the decay constant <em>k</em> are related by:
+              <div class="math-box">
+                <span class="math-var">t</span><sub>1/2</sub> = <span class="blank-wrap"><input class="blank" data-id="b5c2_2c18" data-ans="ln 2 / k|ln2/k|ln(2)/k|0.693/k" style="width:95px;" /><span class="teacher-ans">ln 2 / k</span></span>
+              </div>
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 6</span>
+              <button class="btn btn-sm no-print" data-toggle="b5c2-qc6-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="放射性核素 X 的半衰期是 50 s。一个 X 的样本放射强度为 1000 Bq。<br/>(a) 求 X 的衰变常数。<br/>(b) 求这样本 2 分钟后的放射强度。<br/>(c) 要经过多久，这样本的放射强度才会下降至 400 Bq？">
+              The half-life of radionuclide X is 50 s. A sample of X has an activity of 1000 Bq.<br/>
+              (a) Find the decay constant of X.<br/>
+              (b) Estimate the activity of the sample after 2 minutes.<br/>
+              (c) Find the time needed for the activity of the sample to drop to 400 Bq.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 根据 <em>t</em><sub>1/2</sub> = (ln 2)/<em>k</em>，<em>k</em> = (ln 2)/50 = 0.013863 s<sup>−1</sup> ≈ {{b5c2_qc6_a}} s<sup>−1</sup>">
+                (a) By <em>t</em><sub>1/2</sub> = <span class="frac"><span class="num">ln 2</span><span class="den"><em>k</em></span></span>,
+                <em>k</em> = <span class="frac"><span class="num">ln 2</span><span class="den">50</span></span> = 0.013863 s<sup>−1</sup> ≈ <span class="blank-wrap"><input class="blank" data-id="b5c2_qc6_a" data-ans="0.0139|0.0139 s^-1|0.0139 s-1|0.01386" style="width:80px;" /><span class="teacher-ans">0.0139</span></span> s<sup>−1</sup>
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 2 分钟后的放射强度 = <em>A</em><sub>0</sub><em>e</em><sup>−<em>kt</em></sup> = 1000 × <em>e</em><sup>−0.013863 × (2 × 60)</sup> = {{b5c2_qc6_b1}} Bq<br/><em>另解：</em>经过的半衰期数目 <em>n</em> = (2 × 60) / 50 = {{b5c2_qc6_b2}}；<em>A</em> = <em>A</em><sub>0</sub>(½)<sup><em>n</em></sup> = 1000 × (½)<sup>2.4</sup> = {{b5c2_qc6_b3}} Bq">
+                (b) Activity after 2 minutes = <em>A</em><sub>0</sub><em>e</em><sup>−<em>kt</em></sup> = 1000 × <em>e</em><sup>−0.013863 × (2 × 60)</sup> = <span class="blank-wrap"><input class="blank" data-id="b5c2_qc6_b1" data-ans="189|189 Bq|189.5" style="width:70px;" /><span class="teacher-ans">189</span></span> Bq<br/>
+                <em>Alternative method:</em> Number of half-lives <em>n</em> = <span class="frac"><span class="num">2 × 60</span><span class="den">50</span></span> = <span class="blank-wrap"><input class="blank" data-id="b5c2_qc6_b2" data-ans="2.4" style="width:60px;" /><span class="teacher-ans">2.4</span></span>;
+                <em>A</em> = <em>A</em><sub>0</sub>(½)<sup><em>n</em></sup> = 1000 × (½)<sup>2.4</sup> = <span class="blank-wrap"><input class="blank" data-id="b5c2_qc6_b3" data-ans="189|189 Bq|189.5" style="width:70px;" /><span class="teacher-ans">189</span></span> Bq
+              </div>
+              <div style="margin-top:6px;" data-zh="(c) 根据 <em>A</em> = <em>A</em><sub>0</sub><em>e</em><sup>−<em>kt</em></sup>，得 <em>A</em>/<em>A</em><sub>0</sub> = <em>e</em><sup>−<em>kt</em></sup> ⇒ ln(<em>A</em>/<em>A</em><sub>0</sub>) = ln <em>e</em><sup>−<em>kt</em></sup> ⇒ ln(<em>A</em>/<em>A</em><sub>0</sub>) = −<em>kt</em> ⇒ <em>t</em> = −(1/<em>k</em>) ln(400/1000) = {{b5c2_qc6_c}} s">
+                (c) By <em>A</em> = <em>A</em><sub>0</sub><em>e</em><sup>−<em>kt</em></sup>,
+                <span class="frac"><span class="num"><em>A</em></span><span class="den"><em>A</em><sub>0</sub></span></span> = <em>e</em><sup>−<em>kt</em></sup> ⇒
+                ln <span class="frac"><span class="num"><em>A</em></span><span class="den"><em>A</em><sub>0</sub></span></span> = ln <em>e</em><sup>−<em>kt</em></sup> ⇒
+                ln <span class="frac"><span class="num"><em>A</em></span><span class="den"><em>A</em><sub>0</sub></span></span> = −<em>kt</em> ⇒
+                <em>t</em> = −<span class="frac"><span class="num">1</span><span class="den"><em>k</em></span></span> ln <span class="frac"><span class="num">400</span><span class="den">1000</span></span> = <span class="blank-wrap"><input class="blank" data-id="b5c2_qc6_c" data-ans="66.1|66.1 s" style="width:70px;" /><span class="teacher-ans">66.1</span></span> s
+              </div>
+              <div id="b5c2-qc6-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) k = ln 2 / 50 = 0.013863 s⁻¹ ≈ 0.0139 s⁻¹；(b) A = 1000 e^(−0.013863 × 120) = 189 Bq（或 n = 120/50 = 2.4，A = 1000 × 0.5^2.4 = 189 Bq）；(c) t = −ln(400/1000) / 0.013863 = 66.1 s。">
+                (a) k = ln 2 / 50 = 0.013863 s⁻¹ ≈ 0.0139 s⁻¹. (b) A = 1000 × e^(−0.013863 × 120) = 189 Bq (or n = 2.4, A = 1000 × (1/2)^2.4 = 189 Bq). (c) t = −(1/0.013863) ln(400/1000) = 66.1 s.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.3 USES OF RADIOACTIVE ISOTOPES                     -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-3">
+        <div class="sec-banner">
+          <span class="sec-num">2.3</span>
+          <h2 class="sec-name" data-zh="放射性同位素的应用" data-i18n-mode="inline">Uses of radioactive isotopes</h2>
+        </div>
+
+        <!-- Part A -->
+        <div class="part-block">
+          <div class="part-head">
+            <span class="part-badge">A</span>
+            <h3 class="part-title" data-zh="致电离能力" data-i18n-mode="inline">Ionizing power</h3>
+          </div>
+          <ol class="ws-list">
+            <li data-zh="有些装置需要产生离子来运作。由于 α 辐射的致电离能力最 {{b5c2_3a1}}，因此 α 放射源适用于这类装置上。">
+              Some appliances work by relying on the production of ions. Since α radiation has the <span class="blank-wrap"><input class="blank" data-id="b5c2_3a1" data-ans="strongest|strong|强|最强" style="width:95px;" /><span class="teacher-ans">strongest</span></span> ionizing power, α sources are suitable for the purposes of these appliances.
+            </li>
+          </ol>
+
+          <div class="sub-block">
+            <div class="sub-head" data-zh="(a) 电离式烟雾探测器" data-i18n-mode="inline">(a) Ionization smoke detector</div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 430 155" style="max-width:410px;">
+                <!-- Outer housing -->
+                <rect x="26" y="20" width="215" height="114" rx="12" fill="#f8fafc" stroke="#475569" stroke-width="1.8" stroke-dasharray="6 3" />
+                <!-- Metal plates -->
+                <rect x="52" y="34" width="125" height="9" rx="2" fill="#2563eb" />
+                <text x="184" y="42" font-size="11" font-weight="800" fill="#2563eb">+</text>
+                <rect x="52" y="112" width="125" height="9" rx="2" fill="#dc2626" />
+                <text x="184" y="120" font-size="11" font-weight="800" fill="#dc2626">−</text>
+                <!-- Alpha source -->
+                <rect x="34" y="65" width="24" height="24" rx="4" fill="#f59e0b" stroke="#b45309" stroke-width="1.6" />
+                <text x="46" y="81" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">α</text>
+                <!-- Ions -->
+                <circle cx="92" cy="64" r="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2" />
+                <text x="92" y="67.5" text-anchor="middle" font-size="9" font-weight="800" fill="#dc2626">+</text>
+                <circle cx="114" cy="90" r="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2" />
+                <text x="114" y="93.5" text-anchor="middle" font-size="9" font-weight="800" fill="#2563eb">−</text>
+                <circle cx="145" cy="72" r="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2" />
+                <text x="145" y="75.5" text-anchor="middle" font-size="9" font-weight="800" fill="#dc2626">+</text>
+                <!-- Smoke particles entering -->
+                <circle cx="204" cy="68" r="8" fill="#94a3b8" opacity="0.7" />
+                <circle cx="218" cy="82" r="7" fill="#64748b" opacity="0.7" />
+                <circle cx="196" cy="88" r="6" fill="#94a3b8" opacity="0.7" />
+                <text x="210" y="106" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">Smoke</text>
+                <!-- External circuit to detector / alarm -->
+                <path d="M 114 34 L 114 10 L 330 10 L 330 54" fill="none" stroke="#334155" stroke-width="1.8" />
+                <path d="M 114 121 L 114 144 L 330 144 L 330 102" fill="none" stroke="#334155" stroke-width="1.8" />
+                <rect x="278" y="54" width="124" height="48" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8" />
+                <text x="340" y="74" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">Current sensor</text>
+                <text x="340" y="90" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">&amp; Alarm</text>
+              </svg>
+            </div>
+            <div class="flow-strip" data-zh="<strong>一般情况：</strong><span class='flow-step'>α 辐射把空气电离</span><span class='flow-arrow'>→</span><span class='flow-step'>金属板之间有电流流过</span>">
+              <strong>In normal situation:</strong>
+              <span class="flow-step">α radiation ionizes the air</span>
+              <span class="flow-arrow">→</span>
+              <span class="flow-step">a current flows between metal plates</span>
+            </div>
+            <div class="flow-strip" data-zh="<strong>烟雾进入探测器：</strong><span class='flow-step'>烟雾粒子与离子互相碰撞</span><span class='flow-arrow'>→</span><span class='flow-step'>电流 {{b5c2_3a2}}</span><span class='flow-arrow'>→</span><span class='flow-step'>警钟响起</span>">
+              <strong>When there is smoke:</strong>
+              <span class="flow-step">smoke particles collide with ions</span>
+              <span class="flow-arrow">→</span>
+              <span class="flow-step">current <span class="blank-wrap"><input class="blank" data-id="b5c2_3a2" data-ans="drops|decreases|falls|下降|减小" style="width:80px;" /><span class="teacher-ans">drops</span></span></span>
+              <span class="flow-arrow">→</span>
+              <span class="flow-step">alarm sounds</span>
+            </div>
+          </div>
+
+          <div class="sub-block">
+            <div class="sub-head" data-zh="(b) 防静电刷" data-i18n-mode="inline">(b) Anti-static brush</div>
+            <div data-zh="防静电刷内的 α 放射源放射 α 粒子，把周围的空气分子电离。所产生的离子中和灰尘上的电荷后，刷子就可轻易把灰尘扫走。">
+              α particles emitted from the α source in an anti-static brush ionize air molecules near its surface. The ions produced then neutralize the charges on the dust, making it easier to be removed.
+            </div>
+          </div>
+        </div>
+
+        <!-- Part B -->
+        <div class="part-block">
+          <div class="part-head">
+            <span class="part-badge">B</span>
+            <h3 class="part-title" data-zh="穿透能力" data-i18n-mode="inline">Penetrating power</h3>
+          </div>
+          <ol class="ws-list">
+            <li data-zh="γ 辐射和 β 辐射的穿透能力比 α 辐射强，因此，γ 放射源和 β 放射源可用于需要穿透物体的装置中。">
+              γ and β radiations have stronger penetrating power than α radiation. γ and β sources are therefore used in appliances that need to penetrate objects.
+            </li>
+          </ol>
+
+          <div class="sub-block">
+            <div class="sub-head" data-zh="(a) 放射性核素造影" data-i18n-mode="inline">(a) Radioactive tracers</div>
+            <div data-zh="造影前会先把 {{b5c2_3b2}} 半衰期（约数小时）的弱 {{b5c2_3b1}} 放射源（如锝-99m）注入病人体内。一段时间后，再用伽玛摄影机观察体内放射性核素的分布情况。这种技术可以揭示器官有没有出现异常。">
+              A weak <span class="blank-wrap"><input class="blank" data-id="b5c2_3b1" data-ans="γ|gamma|g" style="width:55px;" /><span class="teacher-ans">γ</span></span> source with a <span class="blank-wrap"><input class="blank" data-id="b5c2_3b2" data-ans="short|短" style="width:70px;" /><span class="teacher-ans">short</span></span> half-life of several hours (e.g. technetium-99m) is injected into a patient. After some time, a gamma camera is used to view the distribution of the radionuclides inside the body. This technique can reveal abnormalities in organs.
+            </div>
+          </div>
+
+          <div class="sub-block">
+            <div class="sub-head" data-zh="(b) 放射疗法" data-i18n-mode="inline">(b) Radiotherapy</div>
+            <div data-zh="γ 放射源发出 γ 射线，辐射集中在癌变部位，破坏癌细胞；癌变部位附近组织所接受的平均辐射剂量少得多，所受的损害较少。">
+              A rotating γ source directs γ rays so that radiation concentrates at the cancerous region to destroy the cancer cells; nearby region receives much less radiation on average and therefore less damage is caused.
+            </div>
+          </div>
+
+          <div class="sub-block">
+            <div class="sub-head" data-zh="(c) 消毒" data-i18n-mode="inline">(c) Sterilization</div>
+            <div data-zh="食物和医疗器材可以用 γ 辐射消毒。">Food and medical instruments can be sterilized when exposed to γ radiation.</div>
+          </div>
+
+          <div class="sub-block">
+            <div class="sub-head" data-zh="(d) 厚度计" data-i18n-mode="inline">(d) Thickness gauge</div>
+            <div class="flow-strip" data-zh="<span class='flow-step'>铝片的厚度改变</span><span class='flow-arrow'>→</span><span class='flow-step'>{{b5c2_3b3}} 辐射的计数率改变</span><span class='flow-arrow'>→</span><span class='flow-step'>调整滚轮之间的距离</span>">
+              <span class="flow-step">Thickness of foil changes</span>
+              <span class="flow-arrow">→</span>
+              <span class="flow-step">count rate measured due to <span class="blank-wrap"><input class="blank" data-id="b5c2_3b3" data-ans="β|beta|b" style="width:55px;" /><span class="teacher-ans">β</span></span> radiation changes</span>
+              <span class="flow-arrow">→</span>
+              <span class="flow-step">adjustment on the distance between rollers made</span>
+            </div>
+          </div>
+
+          <div class="diagram-row">
+            <!-- Radiotherapy SVG -->
+            <div class="diagram-card">
+              <svg viewBox="0 0 360 180" style="max-width:340px;">
+                <!-- Body cross-section -->
+                <ellipse cx="180" cy="100" rx="88" ry="56" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+                <!-- Tumour -->
+                <circle cx="192" cy="96" r="14" fill="#dc2626" opacity="0.85" />
+                <text x="192" y="100" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">Tumour</text>
+                <!-- Rotating γ beams -->
+                <polygon points="104,26 122,26 198,96 186,96" fill="#2563eb" opacity="0.22" />
+                <polygon points="184,18 202,18 198,96 186,96" fill="#2563eb" opacity="0.22" />
+                <polygon points="262,28 278,36 198,100 188,92" fill="#2563eb" opacity="0.22" />
+                <!-- Source positions -->
+                <rect x="179" y="6" width="28" height="15" rx="3" fill="#0f3d7a" />
+                <text x="193" y="17" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">γ</text>
+                <path d="M 106 24 A 105 90 0 0 1 276 28" fill="none" stroke="#0f3d7a" stroke-width="1.5" stroke-dasharray="4 3" />
+                <text x="180" y="170" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">cross-section of patient’s body</text>
+              </svg>
+              <div class="diagram-caption" data-zh="放射疗法：多角度旋转 γ 射线聚焦于癌细胞" data-i18n-mode="inline">Radiotherapy: rotating γ beams focus dose on tumour</div>
+            </div>
+
+            <!-- Thickness Gauge SVG -->
+            <div class="diagram-card">
+              <svg viewBox="0 0 360 180" style="max-width:340px;">
+                <!-- Rollers -->
+                <circle cx="88" cy="58" r="24" fill="#cbd5e1" stroke="#334155" stroke-width="2" />
+                <circle cx="88" cy="116" r="24" fill="#cbd5e1" stroke="#334155" stroke-width="2" />
+                <text x="88" y="62" text-anchor="middle" font-size="10" font-weight="700" fill="#1e293b">roller</text>
+                <text x="88" y="120" text-anchor="middle" font-size="10" font-weight="700" fill="#1e293b">roller</text>
+                <!-- Aluminium foil -->
+                <rect x="26" y="83" width="288" height="8" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+                <text x="300" y="76" text-anchor="end" font-size="10" font-weight="700" fill="#334155">aluminium foil</text>
+                <!-- Direction arrow -->
+                <line x1="255" y1="104" x2="305" y2="104" stroke="#0f3d7a" stroke-width="2" />
+                <polygon points="305,100 314,104 305,108" fill="#0f3d7a" />
+                <text x="284" y="118" text-anchor="middle" font-size="9.5" fill="#475569">direction of movement</text>
+                <!-- Beta source -->
+                <rect x="176" y="126" width="38" height="22" rx="4" fill="#f59e0b" stroke="#b45309" stroke-width="1.6" />
+                <text x="195" y="140" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">β source</text>
+                <!-- Beta rays -->
+                <line x1="195" y1="126" x2="195" y2="56" stroke="#dc2626" stroke-width="2" stroke-dasharray="4 3" />
+                <!-- GM counter -->
+                <rect x="165" y="28" width="60" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" />
+                <text x="195" y="45" text-anchor="middle" font-size="10" font-weight="700" fill="#1d4ed8">GM counter</text>
+                <!-- Feedback loop to rollers -->
+                <path d="M 165 41 L 128 41 L 128 58 L 114 58" fill="none" stroke="#15803d" stroke-width="1.8" stroke-dasharray="4 2" />
+                <text x="195" y="170" text-anchor="middle" font-size="10" font-weight="700" fill="#15803d">Feedback adjusts roller gap</text>
+              </svg>
+              <div class="diagram-caption" data-zh="厚度计：利用 β 辐射计数率自动反馈调节铝片厚度" data-i18n-mode="inline">Thickness gauge: β count rate controls roller spacing</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part C -->
+        <div class="part-block">
+          <div class="part-head">
+            <span class="part-badge">C</span>
+            <h3 class="part-title" data-zh="其他应用" data-i18n-mode="inline">Other applications</h3>
+          </div>
+          <ol class="ws-list">
+            <li data-zh="碳-14 年代测定法有助测定古代生物遗骸的年龄，方法是量度遗骸中碳-14 的放射强度。碳-14 会放射 β 辐射，半衰期为 {{b5c2_3c1}} 年。碳-14 在大气中的浓度大致 {{b5c2_3c2}}。由于生物活着时不断吸收和排出碳，碳-14 在生物体内的浓度与大气中的浓度相同。">
+              Carbon-14 dating helps determine the age of ancient remains of an organism that was once alive. This is achieved by measuring the activity of carbon-14 (C-14) atoms in the remains. C-14 emits β radiation and has a half-life of <span class="blank-wrap"><input class="blank" data-id="b5c2_3c1" data-ans="5730|5 730" style="width:75px;" /><span class="teacher-ans">5730</span></span> years. The concentration of C-14 is almost <span class="blank-wrap"><input class="blank" data-id="b5c2_3c2" data-ans="constant|不变|恒定" style="width:95px;" /><span class="teacher-ans">constant</span></span> in the atmosphere. As living organisms keep absorbing and releasing carbon, the concentrations of C-14 in them are the same as that in the atmosphere.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 470 96" style="max-width:460px;">
+              <g font-size="10" text-anchor="middle">
+                <rect x="6" y="14" width="80" height="66" rx="7" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+                <text x="46" y="38" font-weight="700" fill="#14532d">living organism</text>
+                <text x="46" y="60" font-weight="700" fill="#0f3d7a">activity = A</text>
+
+                <text x="96" y="51" font-size="14" font-weight="800" fill="#64748b">→</text>
+
+                <rect x="106" y="14" width="76" height="66" rx="7" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+                <text x="144" y="38" font-weight="700" fill="#92400e">just dead</text>
+                <text x="144" y="60" font-weight="700" fill="#0f3d7a">activity = A</text>
+
+                <text x="192" y="51" font-size="14" font-weight="800" fill="#64748b">→</text>
+
+                <rect x="202" y="14" width="80" height="66" rx="7" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+                <text x="242" y="36" font-weight="700" fill="#1e40af">after 5730 yr</text>
+                <text x="242" y="60" font-weight="700" fill="#dc2626">activity = ½ A</text>
+
+                <text x="292" y="51" font-size="14" font-weight="800" fill="#64748b">→</text>
+
+                <rect x="302" y="14" width="82" height="66" rx="7" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+                <text x="343" y="36" font-weight="700" fill="#1e40af">after 2×5730 yr</text>
+                <text x="343" y="60" font-weight="700" fill="#dc2626">activity = ¼ A</text>
+
+                <text x="394" y="51" font-size="14" font-weight="800" fill="#64748b">→</text>
+
+                <rect x="404" y="14" width="60" height="66" rx="7" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
+                <text x="434" y="36" font-weight="700" fill="#334155">? years</text>
+                <text x="434" y="60" font-weight="700" fill="#334155">act. = ?</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 7</span>
+              <button class="btn btn-sm no-print" data-toggle="b5c2-qc7-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="考古学家以碳-14 年代测定法研究某古树木样本的年代。该样本的放射强度为 0.1 Bq，另一质量相同的活树样本，放射强度则为 0.5 Bq。试估算古树木样本的年代。碳-14 的半衰期是 5730 年。">
+              A piece of ancient wood sample is examined using carbon-14 dating. Its activity is 0.1 Bq. Another sample of the same mass taken from a living tree has an activity of 0.5 Bq. Estimate the age of the ancient wood sample in years. The half-life of carbon-14 is 5730 years.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="根据 <em>A</em> = <em>A</em><sub>0</sub>(½)<sup><em>n</em></sup> 和 <em>n</em> = <em>t</em> / <em>t</em><sub>1/2</sub>，<br/>0.1 = 0.5 × (½)<sup><em>t</em> / 5730</sup> ⇒ {{b5c2_qc7_1}} = (½)<sup><em>t</em> / 5730</sup> ⇒ ln 0.2 = (<em>t</em> / 5730) ln(½)<br/>古树木样本的年龄是 {{b5c2_qc7_2}} 年。">
+                By <em>A</em> = <em>A</em><sub>0</sub>(½)<sup><em>n</em></sup> and <em>n</em> = <span class="frac"><span class="num"><em>t</em></span><span class="den"><em>t</em><sub>1/2</sub></span></span>,<br/>
+                0.1 = 0.5 × (½)<sup><em>t</em> / 5730</sup> ⇒ <span class="blank-wrap"><input class="blank" data-id="b5c2_qc7_1" data-ans="0.2|1/5" style="width:60px;" /><span class="teacher-ans">0.2</span></span> = (½)<sup><em>t</em> / 5730</sup> ⇒ ln 0.2 = <span class="frac"><span class="num"><em>t</em></span><span class="den">5730</span></span> ln(½)<br/>
+                The age of the ancient wood sample is <span class="blank-wrap"><input class="blank" data-id="b5c2_qc7_2" data-ans="13 300|13300|13,300|1.33e4" style="width:95px;" /><span class="teacher-ans">13 300</span></span> years.
+              </div>
+              <div id="b5c2-qc7-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：0.1 = 0.5 × (1/2)^(t/5730) ⇒ 0.2 = (1/2)^(t/5730) ⇒ ln 0.2 = (t/5730) ln(1/2) ⇒ t = 5730 × ln(0.2)/ln(0.5) ≈ 13 300 年。">
+                0.1 = 0.5 × (1/2)^(t/5730) ⇒ 0.2 = (1/2)^(t/5730) ⇒ ln 0.2 = (t/5730) ln(1/2) ⇒ t = 5730 × ln(0.2)/ln(0.5) ≈ 13 300 years.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="b5_ch1_radiation_radioactivity.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一课：第 1 课 辐射与放射性" data-i18n-mode="inline">← Prev: B5 Chapter 1</a>
+        <span data-zh="牛津 HKDSE 物理 · 第五册 第 2 课" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book 5 Chapter 2</span>
+        <a href="b5_ch3_nuclear_energy.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="下一课：第 3 课 核能 →" data-i18n-mode="inline">Next: B5 Chapter 3 →</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script>
+    if (window.I18N_ANS) {
+      Object.assign(window.I18N_ANS, {
+        "empty space": { zh: "空间", accept: ["空间", "空間", "真空", "空隙"] },
+        "protons": { zh: "质子", accept: ["质子", "質子"] },
+        "neutrons": { zh: "中子", accept: ["中子"] },
+        "nucleons": { zh: "核子", accept: ["核子"] },
+        "atomic number": { zh: "原子序数", accept: ["原子序数", "原子序數"] },
+        "mass number": { zh: "质量数", accept: ["质量数", "質量數"] },
+        "nuclide": { zh: "核素", accept: ["核素"] },
+        "isotopes": { zh: "同位素", accept: ["同位素"] },
+        "p and r": { zh: "P 和 R", accept: ["p和r", "p 和 r", "p、r", "r和p", "r 和 p"] },
+        "radionuclides": { zh: "放射性核素", accept: ["放射性核素", "放射核素"] },
+        "spontaneously": { zh: "自发地", accept: ["自发", "自發", "自发地", "自發地"] },
+        "radioactive decay": { zh: "放射衰变", accept: ["放射衰变", "放射衰變", "放射性衰变", "放射性衰變"] },
+        "α particle": { zh: "α 粒子", accept: ["α粒子", "α 粒子", "alpha粒子"] },
+        "helium": { zh: "氦", accept: ["氦", "氦原子核"] },
+        "electron": { zh: "电子", accept: ["电子", "電子"] },
+        "β particle": { zh: "β 粒子", accept: ["β粒子", "β 粒子", "beta粒子"] },
+        "transmutation": { zh: "嬗变", accept: ["嬗变", "嬗變"] },
+        "γ ray": { zh: "γ 射线", accept: ["γ射线", "γ 射线", "γ射線", "γ 射線", "伽马射线", "伽瑪射線"] },
+        "radioactive nuclei": { zh: "放射性原子核", accept: ["放射性原子核", "未衰变原子核", "未衰變原子核"] },
+        "decaying nucleus": { zh: "发生衰变的原子核", accept: ["发生衰变的原子核", "發生衰變的原子核", "衰变的原子核", "衰變的原子核"] },
+        "daughter nucleus": { zh: "子核", accept: ["子核", "衰变产物", "衰變產物"] },
+        "fixed period of time": { zh: "固定时段", accept: ["固定时段", "固定時段", "固定时间", "固定時間"] },
+        "activity": { zh: "放射强度", accept: ["放射强度", "放射強度", "活度"] },
+        "becquerels": { zh: "贝可", accept: ["贝可", "貝可", "贝克", "貝克", "bq"] },
+        "decay constant": { zh: "衰变常数", accept: ["衰变常数", "衰變常數"] },
+        "half-life": { zh: "半衰期", accept: ["半衰期"] },
+        "7 minutes": { zh: "7 分钟", accept: ["7分钟", "7 分鐘", "7分钟", "7min", "7 min", "7"] },
+        "strongest": { zh: "强", accept: ["强", "強", "最强", "最強"] },
+        "short": { zh: "短", accept: ["短", "较短", "較短"] }
+      });
+    }
+    if (window.I18N_SVG) {
+      Object.assign(window.I18N_SVG, {
+        "α source": "α 放射源",
+        "Gold foil (tiny + nuclei)": "金箔（极小正电原子核）",
+        "Most pass straight": "大多数直线穿过",
+        "Small deflection": "小角度偏转",
+        "Very few rebound": "极少数大角度反弹",
+        "Nucleus": "原子核",
+        "(protons + neutrons)": "（质子 + 中子）",
+        "Electron (e⁻)": "电子 (e⁻)",
+        "Mostly empty space": "绝大部分为空间",
+        "mass number": "质量数",
+        "atomic number": "原子序数",
+        "symbol of": "元素的",
+        "the element": "符号",
+        "number of protons": "质子数目",
+        "number of neutrons": "中子数目",
+        "α decay": "α 衰变",
+        "β decay": "β 衰变",
+        "no. of throws": "掷骰次数",
+        "no. of dice remaining": "余下的骰子数目",
+        "time": "时间",
+        "activity": "放射强度",
+        "activity reduced by half in one half-life": "放射强度在 1 个半衰期内减半",
+        "time / min": "时间 / 分钟",
+        "count rate / counts per min": "计数率 / 每分钟次数",
+        "Smoke": "烟雾",
+        "Current sensor": "电流探测器",
+        "& Alarm": "与警钟",
+        "Tumour": "癌变部位",
+        "cross-section of patient’s body": "病人身体的横切面",
+        "roller": "滚轮",
+        "aluminium foil": "铝片",
+        "direction of movement": "移动方向",
+        "β source": "β 放射源",
+        "GM counter": "盖革弥勒计数器",
+        "Feedback adjusts roller gap": "自动反馈调整滚轮间距",
+        "living organism": "生物",
+        "activity = A": "放射强度 = A",
+        "just dead": "刚死去",
+        "after 5730 yr": "5730 年后",
+        "activity = ½ A": "放射强度 = ½ A",
+        "after 2×5730 yr": "2×5730 年后",
+        "activity = ¼ A": "放射强度 = ¼ A",
+        "? years": "? 年后",
+        "act. = ?": "强度 = ?"
+      });
+    }
+  </script>
+  <script src="shared.js"></script>
+</body>
+</html>

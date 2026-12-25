@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E1 Ch 2 Motions of Celestial Bodies under Gravity · HKDSE Book E1 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body data-chapter="e1ch2">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="e1_ch1_intro_astronomy.html">E1 Ch 1</a>
+        <a class="nav-link active" href="e1_ch2_celestial_motions.html">E1 Ch 2</a>
+        <a class="nav-link" href="e1_ch3_stars_universe.html">E1 Ch 3</a>
+        <a class="nav-link" href="index.html#book5" style="opacity:0.85;">☢️ Book 5</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 选修 E1 天文学和航天科学课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book E1 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 2 课 · 天体在重力下的运动" data-i18n-mode="inline">Chapter 2 · Motions of Celestial Bodies under Gravity</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s2-1" data-zh="2.1 行星运动定律" data-i18n-mode="inline">2.1 Laws of planetary motion</a>
+        <a href="#s2-2" data-zh="2.2 无重状态（失重）" data-i18n-mode="inline">2.2 Weightlessness</a>
+        <a href="#s2-3" data-zh="2.3 轨道运动中的能量守恒" data-i18n-mode="inline">2.3 Conservation of energy in orbital motions</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.1 LAWS OF PLANETARY MOTION                         -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-1">
+        <div class="sec-banner"><span class="sec-num">2.1</span><h2 class="sec-name" data-zh="行星运动定律" data-i18n-mode="inline">Laws of planetary motion</h2></div>
+
+        <!-- PART A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="开普勒行星运动定律" data-i18n-mode="inline">Kepler’s laws of planetary motion</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="开普勒是与伽利略同期的天文学家。他相信哥白尼的日心模型是正确的，但后来发现行星实际上沿 {{e1c2_1a1}} 轨道运行，而不是以圆形轨道加上本轮的方式运行。">
+              Kepler was an astronomer at about the same time as Galileo. He had believed in the Copernican model but later found that planets moved in
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_1a1" data-ans="ellipses|ellipse|椭圆|椭圆形" style="width:100px;" /><span class="teacher-ans">ellipses</span></span>
+              instead of circular orbits with epicycles.
+            </li>
+            <li data-zh="椭圆是一个压扁了的圆，有两个 {{e1c2_1a2}}（<em>F</em><sub>1</sub> 和 <em>F</em><sub>2</sub>）。连接椭圆上相隔最远的两个点并穿过两个焦点的直线，称为长轴。长轴的一半是 {{e1c2_1a3}}，长度以符号 <em>a</em> 表示。<br/>如果两个焦点重叠，椭圆形就变成了圆形。圆形是椭圆形的特例，{{e1c2_1a4}} <em>r</em> 等于半长轴 <em>a</em>。">
+              An ellipse is a flattened circle. It has two
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_1a2" data-ans="foci|focuses|焦点" style="width:75px;" /><span class="teacher-ans">foci</span></span>
+              (<em>F</em><sub>1</sub> and <em>F</em><sub>2</sub>). The line that passes through the foci and joins two furthest points on the ellipse is called the major axis. Half the length of this line is the
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_1a3" data-ans="semi-major|semi major|semimajor|半长轴" style="width:110px;" /><span class="teacher-ans">semi-major</span></span>
+              axis, denoted by <em>a</em>.<br/>
+              If the two foci coincide, the ellipse becomes a circle. A circle is a special type of ellipse with its
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_1a4" data-ans="radius|半径" style="width:85px;" /><span class="teacher-ans">radius</span></span>
+              <em>r</em> equals to the semi-major axis <em>a</em>.
+            </li>
+          </ol>
+
+          <div class="diagram-row">
+            <div class="diagram-card">
+              <svg viewBox="0 0 340 175" style="max-width:340px;">
+                <defs>
+                  <marker id="arr-b-21a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+                  </marker>
+                  <marker id="arr-s-21a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+                  </marker>
+                </defs>
+                <ellipse cx="170" cy="84" rx="130" ry="62" fill="#f8fafc" stroke="#0f3d7a" stroke-width="2.4" />
+                <line x1="40" y1="84" x2="300" y2="84" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4" />
+                <line x1="170" y1="22" x2="170" y2="146" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3" />
+                <!-- Foci -->
+                <circle cx="105" cy="84" r="5" fill="#dc2626" />
+                <text x="105" y="72" text-anchor="middle" font-size="13" font-weight="700" font-style="italic" fill="#dc2626">F₁</text>
+                <circle cx="235" cy="84" r="5" fill="#dc2626" />
+                <text x="235" y="72" text-anchor="middle" font-size="13" font-weight="700" font-style="italic" fill="#dc2626">F₂</text>
+                <!-- Centre -->
+                <circle cx="170" cy="84" r="3.2" fill="#0f3d7a" />
+                <!-- Semi-major axis a -->
+                <line x1="172" y1="103" x2="298" y2="103" stroke="#2563eb" stroke-width="2" marker-start="url(#arr-b-21a)" marker-end="url(#arr-b-21a)" />
+                <text x="235" y="119" text-anchor="middle" font-size="13" font-weight="800" font-style="italic" fill="#1d4ed8">a (semi-major axis)</text>
+                <!-- Major axis 2a -->
+                <line x1="42" y1="158" x2="298" y2="158" stroke="#475569" stroke-width="1.6" marker-start="url(#arr-s-21a)" marker-end="url(#arr-s-21a)" />
+                <rect x="122" y="148" width="96" height="18" fill="#ffffff" />
+                <text x="170" y="162" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">major axis = 2a</text>
+              </svg>
+              <div class="diagram-caption" data-zh="椭圆的两个焦点 F₁、F₂、长轴 (2a) 与半长轴 (a)" data-i18n-mode="inline">Ellipse: two foci F₁, F₂, major axis (2a) and semi-major axis (a)</div>
+            </div>
+
+            <div class="diagram-card">
+              <svg viewBox="0 0 340 175" style="max-width:340px;">
+                <defs>
+                  <marker id="arr-c-21a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e" />
+                  </marker>
+                </defs>
+                <circle cx="170" cy="84" r="62" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.4" />
+                <circle cx="170" cy="84" r="5" fill="#dc2626" />
+                <text x="170" y="70" text-anchor="middle" font-size="12.5" font-weight="700" fill="#dc2626">F₁ = F₂ (centre)</text>
+                <line x1="174" y1="84" x2="230" y2="84" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr-c-21a)" />
+                <text x="202" y="102" text-anchor="middle" font-size="13.5" font-weight="800" font-style="italic" fill="#0f766e">r = a</text>
+                <text x="170" y="164" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">Circle: special ellipse (foci coincide)</text>
+              </svg>
+              <div class="diagram-caption" data-zh="当 F₁ 与 F₂ 重叠时成为圆形，半径 r = a" data-i18n-mode="inline">When F₁ and F₂ coincide, the ellipse becomes a circle with r = a</div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="3">
+            <li data-zh="开普勒研究行星的运动，发现行星运动都会遵从一些定律，这些定律现称为开普勒行星运动定律。<br/>(a) <strong>开普勒第一定律：</strong><br/>行星以 {{e1c2_1a5}} 轨道移动，以太阳为 {{e1c2_1a6}}。<br/>(b) <strong>开普勒第二定律：</strong><br/>连接太阳和行星的直线，在相等时间内会扫过相等的 {{e1c2_1a7}}。这定律也意味着，行星离太阳较近时会移动得较 {{e1c2_1a8}}。<br/>(c) <strong>开普勒第三定律：</strong><br/>(i) 行星轨道 {{e1c2_1a9}} <em>T</em> 的平方与轨道 {{e1c2_1a10}} <em>a</em> 的立方成正比：<br/><em>T</em>² ∝ <em>a</em>³ &nbsp; 或 &nbsp; <em>T</em>² / <em>a</em>³ = 常数<br/>(ii) 这定律说明半长轴较长（通常距离太阳较远）的行星围绕太阳运行一周，所花的时间较 {{e1c2_1a11}}。<br/>(iii) 对所有围绕 {{e1c2_1a12}} 恒星运行的行星，上述关系的比例常数 {{e1c2_1a13}}。">
+              Kepler studied the motion of planets and his work can be summarized in Kepler’s laws of planetary motion.<br/>
+              (a) <strong>Kepler’s first law:</strong><br/>
+              A planet moves in an
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_1a5" data-ans="elliptical|ellipse|椭圆|椭圆形" style="width:100px;" /><span class="teacher-ans">elliptical</span></span>
+              orbit with the Sun at one
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_1a6" data-ans="focus|焦点" style="width:75px;" /><span class="teacher-ans">focus</span></span>.<br/>
+              (b) <strong>Kepler’s second law:</strong><br/>
+              A line from the Sun to any given planet sweeps out equal
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_1a7" data-ans="areas|area|面积" style="width:80px;" /><span class="teacher-ans">areas</span></span>
+              in equal time intervals. This law implies that the planet moves
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_1a8" data-ans="faster|fast|快|较快" style="width:80px;" /><span class="teacher-ans">faster</span></span>
+              when it is closer to the Sun.<br/>
+              (c) <strong>Kepler’s third law:</strong><br/>
+              (i) The square of a planet’s
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_1a9" data-ans="orbital period|period|周期|轨道周期" style="width:125px;" /><span class="teacher-ans">orbital period</span></span>
+              <em>T</em> is proportional to the cube of its
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_1a10" data-ans="semi-major|semi major|semimajor|半长轴" style="width:110px;" /><span class="teacher-ans">semi-major</span></span>
+              axis <em>a</em> of its orbit, i.e.<br/>
+              <span class="math-box"><em>T</em><sup>2</sup> &prop; <em>a</em><sup>3</sup> &nbsp;&nbsp;or&nbsp;&nbsp; <span class="frac"><span class="num"><em>T</em><sup>2</sup></span><span class="den"><em>a</em><sup>3</sup></span></span> = constant</span><br/>
+              (ii) This law implies that a planet with a longer semi-major axis, which usually means it is further away from the Sun, takes a
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_1a11" data-ans="longer|long|长|较长" style="width:80px;" /><span class="teacher-ans">longer</span></span>
+              time to orbit the Sun once.<br/>
+              (iii) For planets orbiting the
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_1a12" data-ans="same|同一|相同" style="width:75px;" /><span class="teacher-ans">same</span></span>
+              star, the proportionality constant is the
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_1a13" data-ans="same|相同" style="width:75px;" /><span class="teacher-ans">same</span></span>.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 460 190" style="max-width:450px;">
+              <defs>
+                <marker id="arr-k2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                </marker>
+              </defs>
+              <!-- Elliptical orbit -->
+              <ellipse cx="230" cy="96" rx="185" ry="74" fill="#f8fafc" stroke="#0f3d7a" stroke-width="2.4" />
+              <!-- Shaded equal area near Sun (perihelion) -->
+              <path d="M 122 96 L 68 52 A 185 74 0 0 0 68 140 Z" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5" opacity="0.85" />
+              <!-- Shaded equal area far from Sun (aphelion) -->
+              <path d="M 122 96 L 410 78 A 185 74 0 0 1 410 114 Z" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5" opacity="0.85" />
+              <!-- Sun at focus F1 -->
+              <circle cx="122" cy="96" r="14" fill="#f59e0b" stroke="#b45309" stroke-width="2.2" />
+              <text x="122" y="100" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">Sun</text>
+              <!-- Empty focus F2 -->
+              <circle cx="338" cy="96" r="3" fill="#94a3b8" />
+              <text x="338" y="87" text-anchor="middle" font-size="10.5" fill="#64748b">F₂</text>
+              <!-- Planet at perihelion (faster) -->
+              <circle cx="45" cy="96" r="6" fill="#1d4ed8" />
+              <line x1="45" y1="103" x2="45" y2="146" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arr-k2)" />
+              <text x="24" y="138" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">faster</text>
+              <text x="72" y="99" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1e3a8a">A₁</text>
+              <!-- Planet at aphelion (slower) -->
+              <circle cx="415" cy="96" r="6" fill="#1d4ed8" />
+              <line x1="415" y1="89" x2="415" y2="66" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arr-k2)" />
+              <text x="436" y="74" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">slower</text>
+              <text x="355" y="100" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1e3a8a">A₂</text>
+              <!-- Labels -->
+              <text x="90" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">Perihelion (closest)</text>
+              <text x="372" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">Aphelion (farthest)</text>
+              <text x="230" y="185" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">Equal time Δt ⇒ Equal swept areas: A₁ = A₂</text>
+            </svg>
+            <div class="diagram-caption" data-zh="开普勒第一及第二定律：太阳位于焦点，相等时间 Δt 内扫过相等面积 (A₁ = A₂)，近日点较快，远日点较慢" data-i18n-mode="inline">Kepler’s 1st &amp; 2nd laws: Sun at a focus; equal areas (A₁ = A₂) in equal time Δt; faster at perihelion, slower at aphelion</div>
+          </div>
+
+          <ol class="ws-list" start="4">
+            <li data-zh="开普勒定律不限于描述围绕太阳运行的行星，如果物体在引力下围绕质量比它大得多的天体运行，例如卫星围绕行星，也可以应用开普勒定律。第三定律中的比例常数，只有在物体围绕 {{e1c2_1a14}} 天体运行时才会相同。">
+              Kepler’s laws can describe the motion of any objects orbiting a much more massive celestial body under the influence of gravity, such as satellites orbiting a planet. The proportionality constant in the third law is the same only for objects orbiting the
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_1a14" data-ans="same|同一|相同" style="width:75px;" /><span class="teacher-ans">same</span></span>
+              celestial body.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 1</span>
+              <button class="btn btn-sm no-print" data-toggle="e1c2-qc1-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="地球和水星都围绕太阳运行，地球的轨道半长轴是 1 AU，周期是 1 年，水星的轨道半长轴是 0.387 AU。<br/>(a) 求水星的轨道周期。<br/>(b) 月球围绕地球转动，周期是 0.0748 年。我们可否利用上述数据，运用开普勒第三定律来估计月球的半长轴？解释你的答案。">
+              The Earth orbits the Sun with a semi-major axis of 1 AU and a period of 1 year. Mercury orbits the Sun with a semi-major axis of 0.387 AU.<br/>
+              (a) Find the orbital period of Mercury.<br/>
+              (b) The Moon orbits the Earth with a period of 0.0748 years. Can we use the above data to estimate the semi-major axis of the Moon by applying Kepler’s third law? Explain your answer.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 根据开普勒第三定律，<em>T</em><sub>M</sub>² / <em>a</em><sub>M</sub>³ = <em>T</em><sub>E</sub>² / <em>a</em><sub>E</sub>³ ⇒ <em>T</em><sub>M</sub>² / 0.387³ = 1² / 1³ ⇒ <em>T</em><sub>M</sub> = {{e1c2_qc1a}} 年 (yr)">
+                (a) By Kepler’s third law,
+                <span class="frac"><span class="num"><em>T</em><sub>M</sub><sup>2</sup></span><span class="den"><em>a</em><sub>M</sub><sup>3</sup></span></span>
+                =
+                <span class="frac"><span class="num"><em>T</em><sub>E</sub><sup>2</sup></span><span class="den"><em>a</em><sub>E</sub><sup>3</sup></span></span>
+                &rArr;
+                <span class="frac"><span class="num"><em>T</em><sub>M</sub><sup>2</sup></span><span class="den">0.387<sup>3</sup></span></span>
+                =
+                <span class="frac"><span class="num">1<sup>2</sup></span><span class="den">1<sup>3</sup></span></span>
+                &rArr; <em>T</em><sub>M</sub> =
+                <span class="blank-wrap"><input class="blank" data-id="e1c2_qc1a" data-ans="0.241|0.241 yr|0.241 year|0.241 years|0.241年" style="width:85px;" /><span class="teacher-ans">0.241</span></span> yr
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) {{e1c2_qc1b1}}，因为月球与地球围绕 {{e1c2_qc1b2}} 天体运行。">
+                (b) <span class="blank-wrap"><input class="blank" data-id="e1c2_qc1b1" data-ans="No|不可以|不能|否" style="width:75px;" /><span class="teacher-ans">No</span></span>,
+                this is because the Moon and the Earth orbit
+                <span class="blank-wrap"><input class="blank" data-id="e1c2_qc1b2" data-ans="different|不同|不同的" style="width:95px;" /><span class="teacher-ans">different</span></span>
+                celestial bodies.
+              </div>
+              <div id="e1c2-qc1-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) T_M² / a_M³ = T_E² / a_E³ ⇒ T_M² / 0.387³ = 1² / 1³ ⇒ T_M = √(0.387³) = 0.241 年。(b) 不可以，因为月球围绕地球运行，而地球和水星围绕太阳运行（中心天体不同，比例常数不同）。">
+                (a) <em>T</em><sub>M</sub><sup>2</sup> / <em>a</em><sub>M</sub><sup>3</sup> = <em>T</em><sub>E</sub><sup>2</sup> / <em>a</em><sub>E</sub><sup>3</sup> &rArr; <em>T</em><sub>M</sub><sup>2</sup> / 0.387<sup>3</sup> = 1<sup>2</sup> / 1<sup>3</sup> &rArr; <em>T</em><sub>M</sub> = &radic;(0.387<sup>3</sup>) = 0.241 yr.<br/>
+                (b) No, this is because the Moon orbits the Earth while the Earth orbits the Sun (they orbit different celestial bodies, so the proportionality constant is different).
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="牛顿万有引力定律和开普勒定律" data-i18n-mode="inline">Newton’s law of gravitation and Kepler’s law</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="开普勒定律可预测行星运动，比以往的模型准确得多，但开普勒并不理解行星为什么会移动，也不理解行星为什么会以椭圆路径移动。直至牛顿发表他的运动定律，才能够解释开普勒定律。">
+              Kepler’s laws can predict the motion of planets with much greater predictive accuracy than the previous models, although Kepler did not understand why the planets moved or why they followed ellipses. Later, Newton published his laws of motion which explain Kepler’s laws.
+            </li>
+            <li data-zh="重温牛顿万有引力定律，当两个质量为 <em>M</em> 和 <em>m</em> 的天体相距 <em>r</em>，它们之间的引力 <em>F</em> 就是<br/><em>F</em> = {{e1c2_1b1}}<br/>其中 <em>G</em> 是万有引力常数，量值为 6.67 × 10⁻¹¹ N m² kg⁻²。">
+              Recall Newton’s law of universal gravitation. When two celestial bodies of masses <em>M</em> and <em>m</em> separated by a distance <em>r</em>, the gravitational force <em>F</em> between them is<br/>
+              <span class="math-box"><em>F</em> = <span class="blank-wrap"><input class="blank" data-id="e1c2_1b1" data-ans="GMm/r^2|GMm/r2|GMm/r²|G*M*m/r^2" style="width:110px;" /><span class="teacher-ans">GMm / r²</span></span></span><br/>
+              where <em>G</em> is the universal gravitational constant, i.e. 6.67 &times; 10<sup>&minus;11</sup> N m<sup>2</sup> kg<sup>&minus;2</sup>.
+            </li>
+            <li data-zh="当一个天体的质量比另一个大得多，牛顿证明在较重天体的 {{e1c2_1b2}} 作用下，较轻天体可以用不同形状的路径来围绕较重天体运行，开普勒第一定律所描述的椭圆形路径就是其中之一。">
+              When one body is much more massive than the other, Newton showed that the lighter body may move around the heavier body in different shapes of paths under the
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_1b2" data-ans="gravitational|引力|万有引力" style="width:120px;" /><span class="teacher-ans">gravitational</span></span>
+              pull of the heavier body. One such path is the ellipse as stated in Kepler’s first law.
+            </li>
+            <li data-zh="假设质量为 <em>m</em> 的物体围绕另一质量为 <em>M</em> (<em>M</em> ≫ <em>m</em>) 的物体以圆形轨道运行，而轨道半径是 <em>r</em>，周期是 <em>T</em>，圆周运动所需的向心力 <em>mrω</em>² 由引力提供。<br/>根据 <em>GMm</em> / <em>r</em>² = <em>mrω</em>² 和 <em>ω</em> = 2π / <em>T</em>，<br/><em>GMm</em> / <em>r</em>² = <em>mr</em>(2π / <em>T</em>)²<br/><em>T</em>² = {{e1c2_1b3}}<br/>这就是圆形轨道的开普勒第三定律。">
+              For an object of mass <em>m</em> orbiting a much more massive object of mass <em>M</em> in a circular orbit with radius <em>r</em> and period <em>T</em>, the centripetal force <em>mr&omega;</em><sup>2</sup> is provided by the gravitational force. By
+              <span class="frac"><span class="num"><em>GMm</em></span><span class="den"><em>r</em><sup>2</sup></span></span> = <em>mr&omega;</em><sup>2</sup> and <em>&omega;</em> = <span class="frac"><span class="num">2&pi;</span><span class="den"><em>T</em></span></span>,<br/>
+              <span class="math-box"><span class="frac"><span class="num"><em>GMm</em></span><span class="den"><em>r</em><sup>2</sup></span></span> = <em>mr</em>(<span class="frac"><span class="num">2&pi;</span><span class="den"><em>T</em></span></span>)<sup>2</sup></span><br/>
+              <span class="math-box"><em>T</em><sup>2</sup> = <span class="blank-wrap"><input class="blank" data-id="e1c2_1b3" data-ans="(4pi^2/GM)r^3|4pi^2r^3/(GM)|4pi^2r^3/GM|(4π²/GM)r³|4π²r³/(GM)|4π²r³/GM|4pi2r3/GM" style="width:140px;" /><span class="teacher-ans">(4π² / GM) r³</span></span></span><br/>
+              This is Kepler’s third law for circular orbits.
+            </li>
+            <li data-zh="假设质量为 <em>m</em> 的物体围绕另一质量为 <em>M</em> (<em>M</em> ≫ <em>m</em>) 的物体以椭圆轨道运行，而轨道半长轴是 <em>a</em>，周期是 <em>T</em>，开普勒第三定律可以表示为：<br/><em>T</em>² = {{e1c2_1b4}}">
+              For an object of mass <em>m</em> orbiting a much more massive object of mass <em>M</em> in an elliptical orbit with semi-major axis <em>a</em> and period <em>T</em>, it can be shown that<br/>
+              <span class="math-box"><em>T</em><sup>2</sup> = <span class="blank-wrap"><input class="blank" data-id="e1c2_1b4" data-ans="(4pi^2/GM)a^3|4pi^2a^3/(GM)|4pi^2a^3/GM|(4π²/GM)a³|4π²a³/(GM)|4π²a³/GM|4pi2a3/GM" style="width:140px;" /><span class="teacher-ans">(4π² / GM) a³</span></span></span>
+            </li>
+            <li data-zh="开普勒第三定律中的比例常数 4π² / (<em>GM</em>) 只取决于 <em>M</em>，因此所有围绕 {{e1c2_1b5}} 大质量物体运行的物体，<em>T</em>² / <em>a</em>³ 的比都是相同的。">
+              The proportionality constant <span class="frac"><span class="num">4&pi;<sup>2</sup></span><span class="den"><em>GM</em></span></span> depends on <em>M</em> only. The ratio <span class="frac"><span class="num"><em>T</em><sup>2</sup></span><span class="den"><em>a</em><sup>3</sup></span></span> is the same for all objects orbiting the
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_1b5" data-ans="same|同一|相同" style="width:75px;" /><span class="teacher-ans">same</span></span>
+              massive object.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 420 155" style="max-width:410px;">
+              <defs>
+                <marker id="arr-g-21b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                </marker>
+                <marker id="arr-v-21b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+                </marker>
+              </defs>
+              <!-- Circular orbit -->
+              <circle cx="115" cy="78" r="56" fill="none" stroke="#0f3d7a" stroke-width="2" stroke-dasharray="5 3" />
+              <circle cx="115" cy="78" r="15" fill="#f59e0b" stroke="#b45309" stroke-width="2" />
+              <text x="115" y="82" text-anchor="middle" font-size="13" font-weight="800" font-style="italic" fill="#ffffff">M</text>
+              <!-- Satellite m -->
+              <circle cx="171" cy="78" r="7" fill="#2563eb" />
+              <text x="184" y="82" font-size="13" font-weight="800" font-style="italic" fill="#1e3a8a">m</text>
+              <!-- Centripetal gravitational force -->
+              <line x1="163" y1="78" x2="136" y2="78" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-g-21b)" />
+              <text x="148" y="69" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">F = GMm/r²</text>
+              <!-- Tangential velocity -->
+              <line x1="171" y1="70" x2="171" y2="38" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-v-21b)" />
+              <text x="182" y="46" font-size="12" font-weight="800" font-style="italic" fill="#2563eb">v</text>
+              <!-- Radius label -->
+              <line x1="115" y1="93" x2="115" y2="134" stroke="#64748b" stroke-width="1.3" stroke-dasharray="3 2" />
+              <text x="103" y="118" font-size="12" font-weight="700" font-style="italic" fill="#475569">r</text>
+              <!-- Formula summary card -->
+              <rect x="218" y="24" width="188" height="106" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6" />
+              <text x="312" y="46" text-anchor="middle" font-size="12" font-weight="800" fill="#0f3d7a">Gravity = Centripetal Force</text>
+              <text x="312" y="68" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">GMm / r² = mr(2π/T)²</text>
+              <line x1="236" y1="80" x2="388" y2="80" stroke="#cbd5e1" stroke-width="1" />
+              <text x="312" y="100" text-anchor="middle" font-size="13" font-weight="800" fill="#dc2626">T² = (4π² / GM) a³</text>
+              <text x="312" y="119" text-anchor="middle" font-size="11" fill="#475569">Depends ONLY on central mass M</text>
+            </svg>
+            <div class="diagram-caption" data-zh="万有引力提供向心力推导出开普勒第三定律：T² = (4π² / GM) a³" data-i18n-mode="inline">Gravitational force provides centripetal force, giving Kepler’s third law: T² = (4π² / GM) a³</div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 2</span>
+              <button class="btn btn-sm no-print" data-toggle="e1c2-qc2-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="泰坦是土星最大的卫星，轨道周期是 15.9 天，土星的质量是 5.68 × 10²⁶ kg。求泰坦轨道的半长轴。">
+              Titan is the largest moon of Saturn. The orbital period of Titan is 15.9 days and the mass of Saturn is 5.68 &times; 10<sup>26</sup> kg. Find the semi-major axis of Titan.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="根据 <em>T</em>² = (4π² / <em>GM</em>) <em>a</em>³，得 <em>a</em> = (<em>GMT</em>² / 4π²)<sup>1/3</sup>。<br/>代入 <em>T</em> = 15.9 × 24 × 3600 s，求得半长轴 <em>a</em> = {{e1c2_qc2_1}} m。">
+                By <em>T</em><sup>2</sup> = <span class="frac"><span class="num">4&pi;<sup>2</sup></span><span class="den"><em>GM</em></span></span> <em>a</em><sup>3</sup>,
+                <em>a</em> = (<span class="frac"><span class="num"><em>GMT</em><sup>2</sup></span><span class="den">4&pi;<sup>2</sup></span></span>)<sup>1/3</sup>.<br/>
+                Substituting <em>T</em> = 15.9 &times; 24 &times; 3600 s, semi-major axis <em>a</em> =
+                <span class="blank-wrap"><input class="blank" data-id="e1c2_qc2_1" data-ans="1.22e9|1.22*10^9|1.22×10^9|1.22×10⁹|1.22 x 10^9" style="width:125px;" /><span class="teacher-ans">1.22 × 10⁹</span></span> m.
+              </div>
+              <div id="e1c2-qc2-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：T = 15.9 × 24 × 3600 = 1.374 × 10⁶ s；a = [ (6.67 × 10⁻¹¹)(5.68 × 10²⁶)(15.9 × 24 × 3600)² / (4π²) ]^(1/3) = 1.22 × 10⁹ m。">
+                <em>T</em> = 15.9 &times; 24 &times; 3600 = 1.374 &times; 10<sup>6</sup> s;<br/>
+                <em>a</em> = [ (6.67 &times; 10<sup>&minus;11</sup>)(5.68 &times; 10<sup>26</sup>)(15.9 &times; 24 &times; 3600)<sup>2</sup> / (4&pi;<sup>2</sup>) ]<sup>1/3</sup> = 1.22 &times; 10<sup>9</sup> m.
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 3</span>
+              <button class="btn btn-sm no-print" data-toggle="e1c2-qc3-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="行星 X 围绕质量为 <em>M</em> 的恒星 A 以椭圆轨道运行，轨道半长轴是 <em>a</em>，周期是 <em>T</em>。<br/>行星 Y 围绕质量为 2<em>M</em> 的恒星 B 以圆形轨道运行，轨道半径是 <em>a</em>，求 Y 的周期，答案以 <em>T</em> 表示。">
+              Planet X orbits star A of mass <em>M</em> in an elliptical orbit with semi-major axis <em>a</em> and period <em>T</em>.<br/>
+              Planet Y orbits star B of mass 2<em>M</em> in a circular orbit with radius <em>a</em>. Find the period of Y in terms of <em>T</em>.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="考虑 X，根据 <em>T</em>² = (4π² / <em>GM</em>) <em>a</em>³：<br/><em>T</em>² = {{e1c2_qc3_1}} &nbsp;&hellip; (1)<br/>考虑 Y，根据 <em>T</em>² = (4π² / <em>GM</em><sub>B</sub>) <em>r</em>³：<br/><em>T</em><sub>Y</sub>² = {{e1c2_qc3_2}} &nbsp;&hellip; (2)<br/>(2) ÷ (1)：<em>T</em><sub>Y</sub>² / <em>T</em>² = {{e1c2_qc3_3}} ⇒ <em>T</em><sub>Y</sub> = {{e1c2_qc3_4}}">
+                For X, by <em>T</em><sup>2</sup> = <span class="frac"><span class="num">4&pi;<sup>2</sup></span><span class="den"><em>GM</em></span></span> <em>a</em><sup>3</sup>,<br/>
+                <em>T</em><sup>2</sup> =
+                <span class="blank-wrap"><input class="blank" data-id="e1c2_qc3_1" data-ans="4pi^2a^3/(GM)|4pi^2a^3/GM|(4pi^2/GM)a^3|4π²a³/(GM)|4π²a³/GM|(4π²/GM)a³" style="width:130px;" /><span class="teacher-ans">(4π² / GM) a³</span></span>
+                &nbsp;&hellip; (1)<br/>
+                For Y, by <em>T</em><sup>2</sup> = <span class="frac"><span class="num">4&pi;<sup>2</sup></span><span class="den"><em>GM</em><sub>B</sub></span></span> <em>r</em><sup>3</sup>,<br/>
+                <em>T</em><sub>Y</sub><sup>2</sup> =
+                <span class="blank-wrap"><input class="blank" data-id="e1c2_qc3_2" data-ans="4pi^2a^3/(2GM)|4pi^2a^3/2GM|(4pi^2/2GM)a^3|(4pi^2/(2GM))a^3|4π²a³/(2GM)|2π²a³/(GM)|(2π²/GM)a³" style="width:135px;" /><span class="teacher-ans">(4π² / 2GM) a³</span></span>
+                &nbsp;&hellip; (2)<br/>
+                (2) &divide; (1),
+                <span class="frac"><span class="num"><em>T</em><sub>Y</sub><sup>2</sup></span><span class="den"><em>T</em><sup>2</sup></span></span> =
+                <span class="blank-wrap"><input class="blank" data-id="e1c2_qc3_3" data-ans="1/2|0.5|½" style="width:65px;" /><span class="teacher-ans">1/2</span></span>
+                &rArr; <em>T</em><sub>Y</sub> =
+                <span class="blank-wrap"><input class="blank" data-id="e1c2_qc3_4" data-ans="T/sqrt(2)|T/√2|0.707T|0.707 T|T / √2" style="width:90px;" /><span class="teacher-ans">T / √2</span></span>
+              </div>
+              <div id="e1c2-qc3-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(1) T² = (4π²/GM)a³；(2) T_Y² = [4π²/(G·2M)]a³；(2) ÷ (1) 得 T_Y² / T² = 1/2 ⇒ T_Y = T / √2 (≈ 0.707 T)。">
+                (1) <em>T</em><sup>2</sup> = (4&pi;<sup>2</sup> / <em>GM</em>) <em>a</em><sup>3</sup>; (2) <em>T</em><sub>Y</sub><sup>2</sup> = (4&pi;<sup>2</sup> / 2<em>GM</em>) <em>a</em><sup>3</sup>.<br/>
+                (2) &divide; (1) &rArr; <em>T</em><sub>Y</sub><sup>2</sup> / <em>T</em><sup>2</sup> = 1/2 &rArr; <em>T</em><sub>Y</sub> = <em>T</em> / &radic;2 (&approx; 0.707 <em>T</em>).
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.2 WEIGHTLESSNESS                                   -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-2">
+        <div class="sec-banner"><span class="sec-num">2.2</span><h2 class="sec-name" data-zh="无重状态（失重）" data-i18n-mode="inline">Weightlessness</h2></div>
+
+        <!-- PART A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="表观重量" data-i18n-mode="inline">Apparent weight</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="你学过人的重量就是地球施于人的引力，而地面施于人的支撑力 <em>N</em> 就是人感受到的重量。支撑力 <em>N</em> 称为 {{e1c2_2a1}} 重量。">
+              Recall that your weight is the gravitational force acting on you by the Earth. However, it is the supporting force <em>N</em> from the ground that gives you the feeling of your own weight. The supporting force <em>N</em> is your
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_2a1" data-ans="apparent|表观" style="width:95px;" /><span class="teacher-ans">apparent</span></span>
+              weight.
+            </li>
+            <li data-zh="人静止不动时，表观重量 {{e1c2_2a2}} 真实重量（<em>N</em> = <em>mg</em>）。">
+              When you are stationary, your apparent weight is
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_2a2" data-ans="equal to|equal|等于" style="width:95px;" /><span class="teacher-ans">equal to</span></span>
+              your weight (<em>N</em> = <em>mg</em>).
+            </li>
+            <li data-zh="当物体 X 与支撑它的物体 Y 在引力作用下以同一 {{e1c2_2a3}} 下跌，即两者一起 {{e1c2_2a4}} 下落，X 就会处于表观无重状态（<em>N</em> = 0）。">
+              An object experiences apparent weightlessness (<em>N</em> = 0) if the object and the thing that supports it fall with the same
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_2a3" data-ans="acceleration|加速度" style="width:115px;" /><span class="teacher-ans">acceleration</span></span>
+              due to gravity, i.e. both undergo
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_2a4" data-ans="free-fall|free fall|自由|自由落体" style="width:95px;" /><span class="teacher-ans">free-fall</span></span>
+              motion.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 430 165" style="max-width:420px;">
+              <defs>
+                <marker id="arr-ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                </marker>
+              </defs>
+              <!-- Left: Stationary reference -->
+              <rect x="26" y="128" width="128" height="10" fill="#94a3b8" rx="2" />
+              <rect x="46" y="96" width="88" height="32" rx="5" fill="#e2e8f0" stroke="#334155" stroke-width="2" />
+              <rect x="64" y="104" width="52" height="16" rx="2" fill="#ffffff" stroke="#64748b" stroke-width="1.2" />
+              <text x="90" y="116" text-anchor="middle" font-size="11" font-weight="800" fill="#0f3d7a">N = mg</text>
+              <rect x="52" y="66" width="76" height="28" rx="3" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2" />
+              <text x="90" y="84" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">book</text>
+              <text x="90" y="42" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">At rest (a = 0)</text>
+              <text x="90" y="156" text-anchor="middle" font-size="11.5" fill="#475569">Balance reads mg</text>
+
+              <!-- Divider -->
+              <line x1="190" y1="22" x2="190" y2="152" stroke="#cbd5e1" stroke-width="1.4" stroke-dasharray="4 4" />
+
+              <!-- Right: Free-fall motion -->
+              <rect x="246" y="76" width="88" height="32" rx="5" fill="#e2e8f0" stroke="#334155" stroke-width="2" />
+              <rect x="264" y="84" width="52" height="16" rx="2" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2" />
+              <text x="290" y="96" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">0.0 N</text>
+              <rect x="252" y="44" width="76" height="28" rx="3" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2" />
+              <text x="290" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">book</text>
+              <!-- Downward acceleration arrows -->
+              <line x1="226" y1="44" x2="226" y2="90" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-ff)" />
+              <text x="215" y="106" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">a = g</text>
+              <line x1="354" y1="76" x2="354" y2="122" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-ff)" />
+              <text x="382" y="104" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">fall with g</text>
+              <text x="290" y="26" text-anchor="middle" font-size="12" font-weight="800" fill="#dc2626">Free-fall motion (N = 0)</text>
+              <text x="290" y="148" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">Both fall freely with acceleration g</text>
+            </svg>
+          </div>
+
+          <div class="expt-box">
+            <div class="expt-title" data-zh="自由下落运动（失重原理）" data-i18n-mode="inline">Free-fall motion</div>
+            <div data-zh="若释放两个互相接触的物体（如放在秤上的书本），它们会以同一加速度 <em>g</em> 自由下落，两者之间的法向力会变为 {{e1c2_2a5}}。因此，秤的读数变为 {{e1c2_2a6}}。">
+              When two objects in contact (e.g. a book on a balance) are released, they fall freely with the same acceleration <em>g</em>. The normal force between them becomes
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_2a5" data-ans="zero|0|零" style="width:70px;" /><span class="teacher-ans">zero</span></span>.
+              Therefore, the balance reads
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_2a6" data-ans="zero|0|零" style="width:70px;" /><span class="teacher-ans">zero</span></span>.
+            </div>
+          </div>
+        </div>
+
+        <!-- PART B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="轨道上太空船内的表观无重状态" data-i18n-mode="inline">Apparent weightlessness in an orbiting spacecraft</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="考虑太空船内的太空人，地球的质量为 <em>M</em>，太空船与地球中心的距离是 <em>r</em>，太空船和太空人都受引力作用，以相同的 {{e1c2_2b1}} 向地球「坠落」。结果，太空人处于 {{e1c2_2b2}} 无重状态。注意太空人的真实重量 {{e1c2_2b3}}（是／不是）零。">
+              Consider an astronaut in a spacecraft orbiting the Earth of mass <em>M</em>. When the spacecraft is <em>r</em> from the Earth’s centre, both the astronaut and the spacecraft ‘fall’ with the same
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_2b1" data-ans="acceleration|加速度" style="width:115px;" /><span class="teacher-ans">acceleration</span></span>
+              towards the Earth due to gravity. As a result, the astronaut experiences
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_2b2" data-ans="apparent|表观" style="width:95px;" /><span class="teacher-ans">apparent</span></span>
+              weightlessness. Note that the actual weight of the astronaut
+              <span class="blank-wrap"><select class="blank-select" data-id="e1c2_2b3" data-ans="is not|不是"><option value="">—</option><option value="is">is</option><option value="is not">is not</option></select><span class="teacher-ans">is not</span></span>
+              (is / is not) zero.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 440 190" style="max-width:430px;">
+              <defs>
+                <marker id="arr-orb-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                </marker>
+                <marker id="arr-orb-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+                </marker>
+              </defs>
+              <!-- Orbit arc -->
+              <circle cx="135" cy="96" r="82" fill="none" stroke="#64748b" stroke-width="1.8" stroke-dasharray="6 4" />
+              <!-- Earth -->
+              <circle cx="135" cy="96" r="32" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2.4" />
+              <text x="135" y="93" text-anchor="middle" font-size="12" font-weight="800" fill="#1e3a8a">Earth</text>
+              <text x="135" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e3a8a">(mass M)</text>
+              <!-- Radius r line -->
+              <line x1="167" y1="96" x2="205" y2="96" stroke="#475569" stroke-width="1.3" stroke-dasharray="3 2" />
+              <text x="186" y="88" text-anchor="middle" font-size="12" font-weight="700" font-style="italic" fill="#334155">r</text>
+              <!-- Orbiting spacecraft -->
+              <rect x="206" y="79" width="28" height="34" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+              <!-- Astronaut inside -->
+              <circle cx="220" cy="90" r="4.5" fill="#0f3d7a" />
+              <line x1="220" y1="95" x2="220" y2="106" stroke="#0f3d7a" stroke-width="2.2" />
+              <!-- Velocity arrow -->
+              <line x1="220" y1="77" x2="220" y2="42" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-orb-b)" />
+              <text x="232" y="54" font-size="11.5" font-weight="700" fill="#2563eb">v</text>
+              <!-- Acceleration arrows -->
+              <line x1="204" y1="96" x2="173" y2="96" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-orb-r)" />
+              <!-- Info box on right -->
+              <rect x="254" y="28" width="174" height="134" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6" />
+              <text x="341" y="50" text-anchor="middle" font-size="12" font-weight="800" fill="#0f3d7a">Orbital Motion</text>
+              <text x="341" y="73" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">Spacecraft: a = GM / r²</text>
+              <text x="341" y="94" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">Astronaut: a = GM / r²</text>
+              <line x1="270" y1="106" x2="412" y2="106" stroke="#cbd5e1" stroke-width="1" />
+              <text x="341" y="125" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">Normal force N = 0</text>
+              <text x="341" y="144" text-anchor="middle" font-size="11" fill="#475569">Weight = GMm/r² ≠ 0!</text>
+            </svg>
+            <div class="diagram-caption" data-zh="轨道运动：太空人和太空船以同一加速度 GM / r² 自由下落，它们之间的法向力为零（真实重量不为零）" data-i18n-mode="inline">Orbital motion: Both the astronaut and the spacecraft fall freely with the same acceleration GM / r² and the normal force between them is zero</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.3 CONSERVATION OF ENERGY IN ORBITAL MOTIONS        -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-3">
+        <div class="sec-banner"><span class="sec-num">2.3</span><h2 class="sec-name" data-zh="轨道运动中的能量守恒" data-i18n-mode="inline">Conservation of energy in orbital motions</h2></div>
+
+        <!-- PART A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="重力势能（引力势能）" data-i18n-mode="inline">Gravitational potential energy</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="当物体在引力场中从一个位置移动到另一个位置，它的重力 {{e1c2_3a1}} <em>U</em> 或会改变。">
+              When an object moves from one place to another in a gravitational field, its gravitational
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_3a1" data-ans="potential energy|势能" style="width:130px;" /><span class="teacher-ans">potential energy</span></span>
+              <em>U</em> may change.
+            </li>
+            <li data-zh="地球表面附近，我们通常会取 {{e1c2_3a2}} 的 <em>U</em> 为 0。如果质量为 <em>m</em> 的物体与地面的距离是 <em>h</em>，<br/><em>U</em> = {{e1c2_3a3}}<br/>其中 <em>g</em> 是重力加速度，在地面表面附近大致恒定不变。">
+              Near the Earth’s surface, we usually choose <em>U</em> = 0 at the
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_3a2" data-ans="ground|地面" style="width:85px;" /><span class="teacher-ans">ground</span></span>
+              level. If an object of mass <em>m</em> is at a height <em>h</em> above the ground level,<br/>
+              <span class="math-box"><em>U</em> = <span class="blank-wrap"><input class="blank" data-id="e1c2_3a3" data-ans="mgh" style="width:70px;" /><span class="teacher-ans">mgh</span></span></span><br/>
+              where <em>g</em> is the acceleration due to gravity and is approximately constant near the Earth’s surface.
+            </li>
+            <li data-zh="如果高度（或与地球的距离）<em>h</em> 太大，<em>g</em> 就不再恒定，<em>U</em> 也 {{e1c2_3a4}}（会／不会）等于 <em>mgh</em>。">
+              If the height (or distance from the Earth) <em>h</em> is large, <em>g</em> is no longer constant. In this case, <em>U</em>
+              <span class="blank-wrap"><select class="blank-select" data-id="e1c2_3a4" data-ans="is not|不会|不是"><option value="">—</option><option value="is">is</option><option value="is not">is not</option></select><span class="teacher-ans">is not</span></span>
+              (is / is not) equal to <em>mgh</em>.
+            </li>
+            <li data-zh="在天文学中，我们会取 {{e1c2_3a5}} 的 <em>U</em> 为 0。如果质量为 <em>m</em> 的物体 X 与质量为 <em>M</em> 的物体 Y 相距 <em>r</em>，X 的重力（引力）势能 <em>U</em> 就是<br/><em>U</em> = {{e1c2_3a6}}">
+              In astronomy, we choose <em>U</em> = 0 at
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_3a5" data-ans="infinity|无穷远处|无限远处" style="width:95px;" /><span class="teacher-ans">infinity</span></span>.
+              For an object X of mass <em>m</em> at a distance <em>r</em> from another object Y of mass <em>M</em>, the gravitational potential energy <em>U</em> of X due to Y is given by<br/>
+              <span class="math-box"><em>U</em> = <span class="blank-wrap"><input class="blank" data-id="e1c2_3a6" data-ans="-GMm/r|−GMm/r|-G*M*m/r" style="width:115px;" /><span class="teacher-ans">−GMm / r</span></span></span>
+            </li>
+            <li data-zh="如果 X 移到离 Y 较远的位置，<em>U</em> 会 {{e1c2_3a7}}，所以 <em>U</em> 在无穷远处最大，由于我们取无穷远处的 <em>U</em> 为 0，因此在任何有限的距离 <em>r</em>，<em>U</em> 必然为 {{e1c2_3a8}} 数。">
+              When X is moved away from Y, <em>U</em>
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_3a7" data-ans="increases|increase|增加|增大" style="width:95px;" /><span class="teacher-ans">increases</span></span>.
+              At infinity, <em>U</em> is the maximum and is equal to 0. Therefore, at any finite distance <em>r</em> from Y, <em>U</em> must be
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_3a8" data-ans="negative|负" style="width:95px;" /><span class="teacher-ans">negative</span></span>.
+            </li>
+            <li data-zh="以下是 <em>U</em> 随 <em>r</em> 变化的关系线图（<em>R</em> &le; <em>r</em> &lt; &infin;，<em>R</em> 是 Y 的半径）。">
+              The graph shows the variation of <em>U</em> against <em>r</em> for <em>R</em> &le; <em>r</em> &lt; &infin;, where <em>R</em> is the radius of Y.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 420 195" style="max-width:410px;">
+              <defs>
+                <marker id="arr-ax-u" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+                </marker>
+              </defs>
+              <!-- Shaded interior r < R -->
+              <rect x="76" y="34" width="46" height="145" fill="#f1f5f9" />
+              <!-- Axes -->
+              <line x1="76" y1="182" x2="76" y2="18" stroke="#334155" stroke-width="2" marker-end="url(#arr-ax-u)" />
+              <line x1="68" y1="36" x2="395" y2="36" stroke="#334155" stroke-width="2" marker-end="url(#arr-ax-u)" />
+              <text x="64" y="24" text-anchor="end" font-size="13" font-weight="800" font-style="italic" fill="#0f3d7a">U</text>
+              <text x="404" y="40" font-size="13" font-weight="800" font-style="italic" fill="#0f3d7a">r</text>
+              <text x="66" y="40" text-anchor="end" font-size="12" font-weight="700" fill="#334155">0</text>
+              <!-- r = R dashed guide -->
+              <line x1="122" y1="36" x2="122" y2="162" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3" />
+              <text x="122" y="28" text-anchor="middle" font-size="12" font-weight="800" font-style="italic" fill="#0f3d7a">R</text>
+              <!-- U = -GMm/R guide -->
+              <line x1="76" y1="162" x2="122" y2="162" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3" />
+              <text x="70" y="166" text-anchor="end" font-size="11.5" font-weight="700" fill="#dc2626">−GMm / R</text>
+              <!-- Curve U = -GMm/r starting at (122, 162) approaching y=36 -->
+              <path d="M 122 162 C 142 104, 178 68, 232 54 C 282 44, 336 40, 385 38.5" fill="none" stroke="#dc2626" stroke-width="2.8" />
+              <circle cx="122" cy="162" r="4" fill="#dc2626" />
+              <!-- Label on curve -->
+              <text x="255" y="92" font-size="13" font-weight="800" fill="#dc2626">U = −GMm / r</text>
+              <text x="255" y="110" font-size="11" fill="#475569">U &lt; 0 for all finite r; U → 0 as r → ∞</text>
+            </svg>
+            <div class="diagram-caption" data-zh="引力势能 U 随距离 r 的变化曲线（R ≤ r < ∞）：永远为负，随 r 增大而趋近 0" data-i18n-mode="inline">Variation of gravitational potential energy U with distance r (R ≤ r &lt; ∞): always negative, approaching 0 as r → ∞</div>
+          </div>
+
+          <div class="canvas-shell">
+            <div class="canvas-bar no-print">
+              <div class="pen-group">
+                <span data-zh="✏️ 练习画板：试手绘引力势能 U–r 曲线并标示 r = R 及渐近线 U = 0" data-i18n-mode="inline">✏️ Sketch Pad: Practice sketching the U–r curve and labelling r = R and U = 0</span>
+                <button type="button" class="pen-dot active" data-color="#0f172a" style="background:#0f172a;" title="Black"></button>
+                <button type="button" class="pen-dot" data-color="#dc2626" style="background:#dc2626;" title="Red"></button>
+                <button type="button" class="pen-dot" data-color="#2563eb" style="background:#2563eb;" title="Blue"></button>
+              </div>
+              <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+            </div>
+            <canvas class="draw-pad" width="760" height="150"></canvas>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button class="btn btn-sm no-print" data-toggle="e1c2-qc4-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="质量为 500 kg 的卫星从地球表面发射到离地面 1000 km 的高度。取地球的质量为 5.97 × 10²⁴ kg，半径为 6370 km。求卫星重力势能的变化。">
+              A satellite of mass 500 kg is launched from the Earth’s surface to a height 1000 km above. Find the change in gravitational potential energy of the satellite. The Earth’s radius and mass are 6370 km and 5.97 &times; 10<sup>24</sup> kg respectively.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="最终轨道半径 <em>r</em><sub>2</sub> = 6370 + 1000 = {{e1c2_qc4_1}} km。<br/>&Delta;<em>U</em> = (−<em>GMm</em> / <em>r</em><sub>2</sub>) − (−<em>GMm</em> / <em>r</em><sub>1</sub>) = <em>GMm</em>(1/<em>r</em><sub>1</sub> − 1/<em>r</em><sub>2</sub>) = {{e1c2_qc4_2}} J。">
+                Final distance from Earth’s centre <em>r</em><sub>2</sub> = 6370 + 1000 =
+                <span class="blank-wrap"><input class="blank" data-id="e1c2_qc4_1" data-ans="7370|7.37e3|7.37×10^3" style="width:75px;" /><span class="teacher-ans">7370</span></span> km.<br/>
+                &Delta;<em>U</em> = (<span class="frac"><span class="num">&minus;<em>GMm</em></span><span class="den"><em>r</em><sub>2</sub></span></span>) &minus; (<span class="frac"><span class="num">&minus;<em>GMm</em></span><span class="den"><em>r</em><sub>1</sub></span></span>) = <em>GMm</em>(<span class="frac"><span class="num">1</span><span class="den"><em>r</em><sub>1</sub></span></span> &minus; <span class="frac"><span class="num">1</span><span class="den"><em>r</em><sub>2</sub></span></span>) =
+                <span class="blank-wrap"><input class="blank" data-id="e1c2_qc4_2" data-ans="4.24e9|4.24*10^9|4.24×10^9|4.24×10⁹|4.24 x 10^9" style="width:120px;" /><span class="teacher-ans">4.24 × 10⁹</span></span> J.
+              </div>
+              <div id="e1c2-qc4-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：r₁ = 6.37 × 10⁶ m，r₂ = (6370 + 1000) × 10³ = 7.37 × 10⁶ m；ΔU = (6.67 × 10⁻¹¹)(5.97 × 10²⁴)(500)(1 / 6.37 × 10⁶ − 1 / 7.37 × 10⁶) = 4.24 × 10⁹ J。">
+                <em>r</em><sub>1</sub> = 6.37 &times; 10<sup>6</sup> m, <em>r</em><sub>2</sub> = (6370 + 1000) &times; 10<sup>3</sup> = 7.37 &times; 10<sup>6</sup> m.<br/>
+                &Delta;<em>U</em> = (6.67 &times; 10<sup>&minus;11</sup>)(5.97 &times; 10<sup>24</sup>)(500)(1 / (6.37 &times; 10<sup>6</sup>) &minus; 1 / (7.37 &times; 10<sup>6</sup>)) = 4.24 &times; 10<sup>9</sup> J.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="能量守恒" data-i18n-mode="inline">Conservation of energy</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="天体的总机械能 {{e1c2_3b1}}，所以<br/><em>K</em><sub>1</sub> + <em>U</em><sub>1</sub> = <em>K</em><sub>2</sub> + <em>U</em><sub>2</sub><br/>其中 <em>K</em> 是天体的动能。">
+              The total mechanical energy of a celestial body is
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_3b1" data-ans="conserved|守恒" style="width:100px;" /><span class="teacher-ans">conserved</span></span>, so<br/>
+              <span class="math-box"><em>K</em><sub>1</sub> + <em>U</em><sub>1</sub> = <em>K</em><sub>2</sub> + <em>U</em><sub>2</sub></span><br/>
+              where <em>K</em> is the kinetic energy of the body.
+            </li>
+            <li data-zh="当质量为 <em>m</em> 的物体 X 以圆形轨道围绕质量为 <em>M</em> 的物体 Y 运行，而轨道的半径是 <em>r</em>，X 的运行速率是 <em>v</em>，<br/><em>GMm</em> / <em>r</em>² = <em>mv</em>² / <em>r</em> ⇒ <em>K</em> = ½<em>mv</em>² = {{e1c2_3b2}}<br/>总机械能 = <em>K</em> + <em>U</em> = <em>GMm</em> / (2<em>r</em>) + ({{e1c2_3b3}}) = {{e1c2_3b4}} = {{e1c2_3b5}} <em>U</em> &lt; 0">
+              For object X of mass <em>m</em> moving around object Y of mass <em>M</em> in a circular orbit with orbital radius <em>r</em> and orbital speed <em>v</em>,<br/>
+              <span class="math-box"><span class="frac"><span class="num"><em>GMm</em></span><span class="den"><em>r</em><sup>2</sup></span></span> = <span class="frac"><span class="num"><em>mv</em><sup>2</sup></span><span class="den"><em>r</em></span></span> &rArr; <em>K</em> = <span class="frac"><span class="num">1</span><span class="den">2</span></span><em>mv</em><sup>2</sup> = <span class="blank-wrap"><input class="blank" data-id="e1c2_3b2" data-ans="GMm/(2r)|GMm/2r|G*M*m/(2r)" style="width:105px;" /><span class="teacher-ans">GMm / (2r)</span></span></span><br/>
+              Total mechanical energy = <em>K</em> + <em>U</em> =
+              <span class="frac"><span class="num"><em>GMm</em></span><span class="den">2<em>r</em></span></span> +
+              (<span class="blank-wrap"><input class="blank" data-id="e1c2_3b3" data-ans="-GMm/r|−GMm/r|-G*M*m/r" style="width:95px;" /><span class="teacher-ans">−GMm / r</span></span>)
+              =
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_3b4" data-ans="-GMm/(2r)|-GMm/2r|−GMm/(2r)|−GMm/2r" style="width:110px;" /><span class="teacher-ans">−GMm / (2r)</span></span>
+              =
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_3b5" data-ans="1/2|0.5|½" style="width:55px;" /><span class="teacher-ans">1/2</span></span> <em>U</em> &lt; 0
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 430 220" style="max-width:420px;">
+              <defs>
+                <marker id="arr-ax-e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+                </marker>
+              </defs>
+              <!-- Axes -->
+              <line x1="68" y1="208" x2="68" y2="14" stroke="#334155" stroke-width="2" marker-end="url(#arr-ax-e)" />
+              <line x1="60" y1="92" x2="405" y2="92" stroke="#334155" stroke-width="2" marker-end="url(#arr-ax-e)" />
+              <text x="56" y="22" text-anchor="end" font-size="12.5" font-weight="800" fill="#0f3d7a">Energy</text>
+              <text x="414" y="96" font-size="13" font-weight="800" font-style="italic" fill="#0f3d7a">r</text>
+              <text x="56" y="96" text-anchor="end" font-size="12" font-weight="700" fill="#334155">0</text>
+              <!-- Guide at r = r0 -->
+              <line x1="120" y1="36" x2="120" y2="204" stroke="#cbd5e1" stroke-width="1.3" stroke-dasharray="4 3" />
+              <!-- Kinetic Energy K = +GMm/(2r) -->
+              <path d="M 100 22 C 122 52, 165 72, 235 81 C 295 86, 345 88.5, 392 90" fill="none" stroke="#2563eb" stroke-width="2.6" />
+              <text x="275" y="48" font-size="12" font-weight="800" fill="#2563eb">K = +GMm / (2r) &gt; 0</text>
+              <!-- Total Mechanical Energy E = -GMm/(2r) -->
+              <path d="M 100 162 C 122 132, 165 112, 235 103 C 295 98, 345 95.5, 392 94" fill="none" stroke="#dc2626" stroke-width="2.8" />
+              <text x="275" y="128" font-size="12" font-weight="800" fill="#dc2626">E = K + U = −GMm / (2r) &lt; 0</text>
+              <!-- Potential Energy U = -GMm/r -->
+              <path d="M 114 205 C 142 156, 185 128, 250 112 C 305 102, 350 98, 392 96" fill="none" stroke="#15803d" stroke-width="2.6" stroke-dasharray="7 4" />
+              <text x="262" y="168" font-size="12" font-weight="800" fill="#15803d">U = −GMm / r &lt; 0</text>
+              <!-- Relation callout -->
+              <text x="262" y="194" font-size="11.5" font-weight="700" fill="#475569">Circular orbit: E = −K = ½ U</text>
+            </svg>
+            <div class="diagram-caption" data-zh="圆形轨道卫星的动能 K、总机械能 E 与引力势能 U 随轨道半径 r 的变化关系图" data-i18n-mode="inline">Variation of kinetic energy K, total mechanical energy E and gravitational PE U with orbital radius r for a circular orbit</div>
+          </div>
+
+          <ol class="ws-list" start="3">
+            <li data-zh="如果物体 X 以椭圆轨道围绕物体 Y 运行，由于 <em>K</em> + <em>U</em> 恒定：<br/>当 <em>r</em> 减小（↓）&rArr; <em>U</em> {{e1c2_3b6}} &rArr; <em>K</em> {{e1c2_3b7}} &rArr; <em>v</em> {{e1c2_3b8}}。<br/>这符合开普勒第二定律。">
+              For object X orbiting object Y in an elliptical orbit, since <em>K</em> + <em>U</em> is constant:<br/>
+              When <em>r</em> decreases (&darr;) &rArr; <em>U</em>
+              <span class="blank-wrap"><select class="blank-select" data-id="e1c2_3b6" data-ans="decreases|减小|↓"><option value="">—</option><option value="increases">increases</option><option value="decreases">decreases</option></select><span class="teacher-ans">decreases</span></span>
+              &rArr; <em>K</em>
+              <span class="blank-wrap"><select class="blank-select" data-id="e1c2_3b7" data-ans="increases|增大|↑"><option value="">—</option><option value="increases">increases</option><option value="decreases">decreases</option></select><span class="teacher-ans">increases</span></span>
+              &rArr; <em>v</em>
+              <span class="blank-wrap"><select class="blank-select" data-id="e1c2_3b8" data-ans="increases|增大|↑"><option value="">—</option><option value="increases">increases</option><option value="decreases">decreases</option></select><span class="teacher-ans">increases</span></span>.<br/>
+              This agrees with Kepler’s second law.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 5</span>
+              <button class="btn btn-sm no-print" data-toggle="e1c2-qc5-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="哈雷彗星沿椭圆轨道围绕太阳运动。它与太阳的最近距离是 0.586 AU，最远距离是 35.1 AU，它在轨道内的最高速率是 54 600 m s⁻¹。试估算它在轨道内的最低速率 <em>v</em>。太阳的质量是 1.99 × 10³⁰ kg，1 AU = 1.50 × 10¹¹ m。">
+              Comet Halley moves around the Sun in an elliptical orbit. Its closest and farthest distances from the Sun are 0.586 AU and 35.1 AU respectively. The highest speed along its orbit is 54 600 m s<sup>&minus;1</sup>. Estimate the lowest speed <em>v</em> along its orbit. The mass of the Sun is 1.99 &times; 10<sup>30</sup> kg and 1 AU = 1.50 &times; 10<sup>11</sup> m.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="根据能量守恒定律，<em>K</em><sub>1</sub> + <em>U</em><sub>1</sub> = <em>K</em><sub>2</sub> + <em>U</em><sub>2</sub>：<br/>½<em>m</em>(54 600)² − <em>GMm</em> / (0.586 × 1.50 × 10¹¹) = ½<em>mv</em>² − <em>GMm</em> / (35.1 × 1.50 × 10¹¹)<br/>消去彗星质量 <em>m</em> 后，求得最低速率 <em>v</em> = {{e1c2_qc5_1}} m s⁻¹。">
+                By the conservation of energy, <em>K</em><sub>1</sub> + <em>U</em><sub>1</sub> = <em>K</em><sub>2</sub> + <em>U</em><sub>2</sub>:<br/>
+                <span class="frac"><span class="num">1</span><span class="den">2</span></span><em>m</em>(54 600)<sup>2</sup> &minus; <span class="frac"><span class="num"><em>GMm</em></span><span class="den">0.586 &times; 1.50 &times; 10<sup>11</sup></span></span>
+                = <span class="frac"><span class="num">1</span><span class="den">2</span></span><em>mv</em><sup>2</sup> &minus; <span class="frac"><span class="num"><em>GMm</em></span><span class="den">35.1 &times; 1.50 &times; 10<sup>11</sup></span></span><br/>
+                Cancelling <em>m</em>, the lowest speed <em>v</em> =
+                <span class="blank-wrap"><input class="blank" data-id="e1c2_qc5_1" data-ans="3390|3390 m s^-1|3.39e3|3.39×10^3" style="width:90px;" /><span class="teacher-ans">3390</span></span> m s<sup>&minus;1</sup>.
+              </div>
+              <div id="e1c2-qc5-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：近日点 r₁ = 0.586 × 1.50 × 10¹¹ = 8.79 × 10¹⁰ m (v₁ = 54 600 m s⁻¹)，远日点 r₂ = 35.1 × 1.50 × 10¹¹ = 5.265 × 10¹² m；由 ½v₁² − GM/r₁ = ½v² − GM/r₂，GM = (6.67 × 10⁻¹¹)(1.99 × 10³⁰) = 1.327 × 10²⁰，解得 v² = 54 600² − 2(1.327 × 10²⁰)(1/8.79 × 10¹⁰ − 1/5.265 × 10¹²) = 1.15 × 10⁷ ⇒ v = 3390 m s⁻¹。">
+                <em>r</em><sub>1</sub> = 0.586 &times; 1.50 &times; 10<sup>11</sup> = 8.79 &times; 10<sup>10</sup> m (highest speed 54 600 m s<sup>&minus;1</sup>), <em>r</em><sub>2</sub> = 35.1 &times; 1.50 &times; 10<sup>11</sup> = 5.265 &times; 10<sup>12</sup> m.<br/>
+                <em>v</em><sup>2</sup> = 54 600<sup>2</sup> &minus; 2(6.67 &times; 10<sup>&minus;11</sup>)(1.99 &times; 10<sup>30</sup>)(1/<em>r</em><sub>1</sub> &minus; 1/<em>r</em><sub>2</sub>) &rArr; <em>v</em> = 3390 m s<sup>&minus;1</sup>.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="逃逸速度" data-i18n-mode="inline">Escape velocity</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="物体从天体表面射出，摆脱天体引力的束缚所需的 {{e1c2_3c2}} 速率称为 {{e1c2_3c1}} 速度。">
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_3c1" data-ans="Escape|escape|逃逸" style="width:85px;" /><span class="teacher-ans">Escape</span></span>
+              velocity is the
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_3c2" data-ans="minimum|min|最低|最小" style="width:95px;" /><span class="teacher-ans">minimum</span></span>
+              speed required for an object on the surface of a celestial body to escape from the gravitational influence of the body.
+            </li>
+            <li data-zh="假设天体的质量是 <em>M</em>，半径是 <em>R</em>，当质量为 <em>m</em> 的物体以逃逸速度 <em>v</em><sub>e</sub> 从天体表面射出，它的动能仅仅足够让它移动到无穷远处，因此它在无穷远处的总机械能（KE + PE）为 {{e1c2_3c3}}。因此，<br/>½<em>mv</em><sub>e</sub>² + ({{e1c2_3c4}}) = 0<br/><em>v</em><sub>e</sub> = {{e1c2_3c5}}">
+              If an object of mass <em>m</em> is projected from a celestial body of mass <em>M</em> and radius <em>R</em> at the escape velocity <em>v</em><sub>e</sub>, its KE is just enough for it to travel to infinity, i.e. its total mechanical energy (KE + PE) at infinity is
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_3c3" data-ans="zero|0|零" style="width:70px;" /><span class="teacher-ans">zero</span></span>.
+              Therefore,<br/>
+              <span class="math-box"><span class="frac"><span class="num">1</span><span class="den">2</span></span><em>mv</em><sub>e</sub><sup>2</sup> + (<span class="blank-wrap"><input class="blank" data-id="e1c2_3c4" data-ans="-GMm/R|−GMm/R|-G*M*m/R" style="width:105px;" /><span class="teacher-ans">−GMm / R</span></span>) = 0</span><br/>
+              <span class="math-box"><em>v</em><sub>e</sub> = <span class="blank-wrap"><input class="blank" data-id="e1c2_3c5" data-ans="sqrt(2GM/R)|√(2GM/R)|(2GM/R)^0.5|(2GM/R)^(1/2)|√(2GM / R)" style="width:120px;" /><span class="teacher-ans">√(2GM / R)</span></span></span>
+            </li>
+            <li data-zh="逃逸速度与逃逸物体的质量 {{e1c2_3c6}}。">
+              The escape velocity is
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_3c6" data-ans="independent|无关" style="width:115px;" /><span class="teacher-ans">independent</span></span>
+              of the mass of the projected objects.
+            </li>
+            <li data-zh="这公式适用于射出后没有推进力的物体。如物体有推进力（如火箭），则无须达到逃逸速度也可以逃离天体。">
+              The formula applies to objects that are not powered after projection. A powered vehicle (such as a rocket) does not need to achieve this speed to escape from the celestial body to infinity.
+            </li>
+            <li data-zh="物体以逃逸速度向 {{e1c2_3c7}} 方向射出，都可以逃离天体。">
+              An object can be projected in
+              <span class="blank-wrap"><input class="blank" data-id="e1c2_3c7" data-ans="different|any|不同|任意" style="width:95px;" /><span class="teacher-ans">different</span></span>
+              directions with the escape velocity to escape from the celestial body.
+            </li>
+            <li data-zh="如果物体开始时与天体中心的距离为 <em>r</em>，逃离天体所需的最低速率便是 &radic;(2<em>GM</em> / <em>r</em>)。">
+              If an object is at a distance <em>r</em> from the centre of a celestial body, it could escape with a minimum speed of &radic;(2<em>GM</em> / <em>r</em>).
+            </li>
+            <li data-zh="当一个没有推进力的物体在天体表面附近沿水平方向射出，后续运动取决于射出的速率。">
+              When an unpowered object is projected horizontally near the surface of a celestial body, its subsequent motion is determined by its projecting speed.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 460 210" style="max-width:450px;">
+              <defs>
+                <marker id="arr-esc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f3d7a" />
+                </marker>
+              </defs>
+              <!-- Planet -->
+              <circle cx="150" cy="112" r="36" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2.4" />
+              <text x="150" y="116" text-anchor="middle" font-size="12" font-weight="800" fill="#1e3a8a">Planet (M, R)</text>
+              <!-- Launch point at top -->
+              <circle cx="150" cy="68" r="4" fill="#dc2626" />
+              <line x1="150" y1="68" x2="188" y2="68" stroke="#0f3d7a" stroke-width="2" marker-end="url(#arr-esc)" />
+              <text x="168" y="61" text-anchor="middle" font-size="11" font-weight="800" font-style="italic" fill="#0f3d7a">v</text>
+              <!-- Trajectory 1: v < vc (falls back) -->
+              <path d="M 150 68 Q 186 70, 184 102" fill="none" stroke="#64748b" stroke-width="1.8" stroke-dasharray="4 3" />
+              <!-- Trajectory 2: v = vc (circular) -->
+              <circle cx="150" cy="112" r="44" fill="none" stroke="#2563eb" stroke-width="2.2" />
+              <!-- Trajectory 3: vc < v < ve (elliptical) -->
+              <ellipse cx="150" cy="128" rx="66" ry="60" fill="none" stroke="#16a34a" stroke-width="2" stroke-dasharray="6 3" />
+              <!-- Trajectory 4: v = ve (parabolic escape) -->
+              <path d="M 150 68 Q 255 68, 300 186" fill="none" stroke="#ea580c" stroke-width="2.3" />
+              <!-- Trajectory 5: v > ve (hyperbolic escape) -->
+              <path d="M 150 68 Q 255 58, 345 106" fill="none" stroke="#dc2626" stroke-width="2.3" />
+              <!-- Legend box -->
+              <rect x="275" y="12" width="176" height="114" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" opacity="0.96" />
+              <text x="285" y="30" font-size="11" font-weight="700" fill="#475569">--- v &lt; v_c : falls back</text>
+              <text x="285" y="49" font-size="11" font-weight="700" fill="#2563eb">── v = v_c = √(GM/R) : circle</text>
+              <text x="285" y="68" font-size="11" font-weight="700" fill="#16a34a">- - v_c &lt; v &lt; v_e : ellipse</text>
+              <text x="285" y="87" font-size="11" font-weight="700" fill="#ea580c">── v = v_e = √(2GM/R) : escape</text>
+              <text x="285" y="106" font-size="11" font-weight="700" fill="#dc2626">── v &gt; v_e : escape (E &gt; 0)</text>
+              <text x="285" y="121" font-size="10" fill="#64748b">(parabola E = 0; hyperbola E &gt; 0)</text>
+            </svg>
+            <div class="diagram-caption" data-zh="水平射出速率对无推进力物体运动轨迹的影响（圆形、椭圆、抛物线及双曲线逃逸轨迹）" data-i18n-mode="inline">Effect of horizontal projection speed on an unpowered object’s trajectory (falls back, circular, elliptical, and escape trajectories)</div>
+          </div>
+
+          <div class="canvas-shell">
+            <div class="canvas-bar no-print">
+              <div class="pen-group">
+                <span data-zh="✏️ 练习画板：试绘出不同水平发射速率 (v = v_c, v_c &lt; v &lt; v_e, v &ge; v_e) 的轨道轨迹" data-i18n-mode="inline">✏️ Sketch Pad: Practice sketching orbits for different launch speeds (v = v_c, v_c &lt; v &lt; v_e, v ≥ v_e)</span>
+                <button type="button" class="pen-dot active" data-color="#0f172a" style="background:#0f172a;" title="Black"></button>
+                <button type="button" class="pen-dot" data-color="#2563eb" style="background:#2563eb;" title="Blue"></button>
+                <button type="button" class="pen-dot" data-color="#dc2626" style="background:#dc2626;" title="Red"></button>
+              </div>
+              <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+            </div>
+            <canvas class="draw-pad" width="760" height="150"></canvas>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 6</span>
+              <button class="btn btn-sm no-print" data-toggle="e1c2-qc6-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="地球的质量为 5.97 × 10²⁴ kg，半径为 6.37 × 10⁶ m。<br/>(a) 证明在地球表面的逃逸速度是 11 200 m s⁻¹。<br/>(b) 如果质量为 <em>m</em> 的物体从离地球表面 1 × 10⁶ m 高的位置以 11 200 m s⁻¹ 发射，它在距离地球极远时的速率 <em>v</em> 大约是多少？">
+              The mass and radius of the Earth are 5.97 &times; 10<sup>24</sup> kg and 6.37 &times; 10<sup>6</sup> m respectively.<br/>
+              (a) Show that the escape velocity from the Earth’s surface is 11 200 m s<sup>&minus;1</sup>.<br/>
+              (b) If an object of mass <em>m</em> is launched at 11 200 m s<sup>&minus;1</sup> from 1 &times; 10<sup>6</sup> m above the Earth’s surface, what is its speed <em>v</em> when it is very far away from the Earth?
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 逃逸速度 <em>v</em><sub>e</sub> = {{e1c2_qc6a1}} = &radic;[2(6.67 × 10⁻¹¹)(5.97 × 10²⁴) / (6.37 × 10⁶)] = {{e1c2_qc6a2}} m s⁻¹">
+                (a) Escape velocity <em>v</em><sub>e</sub> =
+                <span class="blank-wrap"><input class="blank" data-id="e1c2_qc6a1" data-ans="sqrt(2GM/R)|√(2GM/R)|(2GM/R)^0.5|(2GM/R)^(1/2)|√(2GM / R)" style="width:115px;" /><span class="teacher-ans">√(2GM / R)</span></span>
+                = &radic;[2(6.67 &times; 10<sup>&minus;11</sup>)(5.97 &times; 10<sup>24</sup>) / (6.37 &times; 10<sup>6</sup>)] =
+                <span class="blank-wrap"><input class="blank" data-id="e1c2_qc6a2" data-ans="11200|11 200|1.12e4|1.12×10^4" style="width:90px;" /><span class="teacher-ans">11 200</span></span> m s<sup>&minus;1</sup>
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 根据能量守恒定律，<em>K</em><sub>1</sub> + <em>U</em><sub>1</sub> = <em>K</em><sub>2</sub> + <em>U</em><sub>2</sub>（在极远处 <em>U</em><sub>2</sub> = {{e1c2_qc6b1}}）：<br/>½<em>m</em>(11 200)² − <em>GMm</em> / (6.37 × 10⁶ + 1 × 10⁶) = ½<em>mv</em>² + 0 &rArr; <em>v</em> = {{e1c2_qc6b2}} m s⁻¹。">
+                (b) By the conservation of energy, <em>K</em><sub>1</sub> + <em>U</em><sub>1</sub> = <em>K</em><sub>2</sub> + <em>U</em><sub>2</sub> (very far away, <em>U</em><sub>2</sub> =
+                <span class="blank-wrap"><input class="blank" data-id="e1c2_qc6b1" data-ans="0|zero|零" style="width:55px;" /><span class="teacher-ans">0</span></span>):<br/>
+                <span class="frac"><span class="num">1</span><span class="den">2</span></span><em>m</em>(11 200)<sup>2</sup> &minus; <span class="frac"><span class="num"><em>GMm</em></span><span class="den">6.37 &times; 10<sup>6</sup> + 1 &times; 10<sup>6</sup></span></span>
+                = <span class="frac"><span class="num">1</span><span class="den">2</span></span><em>mv</em><sup>2</sup> + 0 &rArr; <em>v</em> =
+                <span class="blank-wrap"><input class="blank" data-id="e1c2_qc6b2" data-ans="4170|4170 m s^-1|4.17e3|4.17×10^3" style="width:90px;" /><span class="teacher-ans">4170</span></span> m s<sup>&minus;1</sup>.
+              </div>
+              <div id="e1c2-qc6-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) v_e = √(2GM/R) = √[2(6.67×10⁻¹¹)(5.97×10²⁴)/(6.37×10⁶)] = 11 181 ≈ 11 200 m s⁻¹。(b) 起始距地心 r₁ = 6.37×10⁶ + 1×10⁶ = 7.37×10⁶ m；½(11 200)² − (6.67×10⁻¹¹)(5.97×10²⁴)/(7.37×10⁶) = ½v² ⇒ v² = 1.738×10⁷ ⇒ v = 4170 m s⁻¹。">
+                (a) <em>v</em><sub>e</sub> = &radic;(2<em>GM</em>/<em>R</em>) = &radic;[2(6.67 &times; 10<sup>&minus;11</sup>)(5.97 &times; 10<sup>24</sup>) / (6.37 &times; 10<sup>6</sup>)] = 11 181 &approx; 11 200 m s<sup>&minus;1</sup>.<br/>
+                (b) <em>r</em><sub>1</sub> = 6.37 &times; 10<sup>6</sup> + 1 &times; 10<sup>6</sup> = 7.37 &times; 10<sup>6</sup> m;
+                &frac12;(11 200)<sup>2</sup> &minus; (6.67 &times; 10<sup>&minus;11</sup>)(5.97 &times; 10<sup>24</sup>) / (7.37 &times; 10<sup>6</sup>) = &frac12;<em>v</em><sup>2</sup> &rArr; <em>v</em> = 4170 m s<sup>&minus;1</sup>.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="e1_ch1_intro_astronomy.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一课：E1 第 1 课" data-i18n-mode="inline">← Prev: E1 Chapter 1</a>
+        <span data-zh="牛津 HKDSE 物理 · 选修 E1 第 2 课" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book E1 Chapter 2</span>
+        <a href="e1_ch3_stars_universe.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="下一课：E1 第 3 课 →" data-i18n-mode="inline">Next: E1 Chapter 3 →</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

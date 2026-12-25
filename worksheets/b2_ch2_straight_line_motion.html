@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ch 2 Straight-line Motion · HKDSE Book 2 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body data-chapter="b2ch2">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="b2_ch1_motion.html">C1</a>
+        <a class="nav-link active" href="b2_ch2_straight_line_motion.html">C2</a>
+        <a class="nav-link" href="b2_ch3_force_motion_1.html">C3</a>
+        <a class="nav-link" href="b2_ch4_force_motion_2.html">C4</a>
+        <a class="nav-link" href="b2_ch5_moment.html">C5</a>
+        <a class="nav-link" href="b2_ch6_work_energy_power.html">C6</a>
+        <a class="nav-link" href="b2_ch7_momentum.html">C7</a>
+        <a class="nav-link" href="b2_ch8_projectile_motion.html">C8</a>
+        <a class="nav-link" href="b2_ch9_circular_motion.html">C9</a>
+        <a class="nav-link" href="b2_ch10_gravitation.html">C10</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 第二册课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book 2 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 2 课 · 直线运动" data-i18n-mode="inline">Chapter 2 · Straight-line Motion</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s2-1" data-zh="2.1 描述直线运动" data-i18n-mode="inline">2.1 Describing motion along a straight line</a>
+        <a href="#s2-2" data-zh="2.2 运动线图" data-i18n-mode="inline">2.2 Motion graphs</a>
+        <a href="#s2-3" data-zh="2.3 匀加速运动方程" data-i18n-mode="inline">2.3 Equations of uniformly accelerated motion</a>
+        <a href="#s2-4" data-zh="2.4 重力下的垂直运动" data-i18n-mode="inline">2.4 Vertical motion under gravity</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.1 DESCRIBING MOTION ALONG A STRAIGHT LINE          -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-1">
+        <div class="sec-banner"><span class="sec-num">2.1</span><h2 class="sec-name" data-zh="描述直线运动" data-i18n-mode="inline">Describing motion along a straight line</h2></div>
+
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="表达一维空间的矢量" data-i18n-mode="inline">Expressing vectors in one dimension</h3></div>
+          <ol class="ws-list">
+            <li data-zh="物体沿直线运动时，位移和速度的方向可以用 {{b2c2_21a1}} (+) 和 {{b2c2_21a2}} (−) 表示。">Consider the motion along a straight line, the direction of displacement and velocity can be represented by <span class="blank-wrap"><input class="blank" data-id="b2c2_21a1" data-ans="positive|正号|正" style="width:90px;" /><span class="teacher-ans">positive</span></span> (+) or <span class="blank-wrap"><input class="blank" data-id="b2c2_21a2" data-ans="negative|负号|负" style="width:90px;" /><span class="teacher-ans">negative</span></span> (−) signs.</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 1</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c2-qc1-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="咏仪在时间 <em>t</em> = 0 时从 <em>A</em> 点开始行走。首 10 s 她向东走 20 m，到达 <em>B</em> 点，在随后的 8 s 再向东走 24 m 到达 <em>C</em> 点，最后以恒速率 1 m s⁻¹ 走回 <em>B</em> 点。">Janice starts walking from <em>A</em> at time <em>t</em> = 0. She first walks 20 m towards the east in 10 s to reach <em>B</em>, and then walks 24 m towards the east in 8 s to reach <em>C</em>. Finally, she walks at a constant speed of 1 m s<sup>−1</sup> to go back to <em>B</em>.</div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 460 115" style="max-width:440px;">
+                <defs>
+                  <marker id="arr-b2-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8" />
+                  </marker>
+                  <marker id="arr-b2-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                  </marker>
+                  <marker id="arr-b2-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+                  </marker>
+                </defs>
+                <!-- Ground line -->
+                <line x1="35" y1="78" x2="410" y2="78" stroke="#334155" stroke-width="2" />
+                <!-- Points A, B, C -->
+                <circle cx="55" cy="78" r="4.5" fill="#0f3d7a" />
+                <text x="55" y="98" text-anchor="middle" font-size="13" font-weight="800" fill="#0f3d7a">A</text>
+                <circle cx="195" cy="78" r="4.5" fill="#0f3d7a" />
+                <text x="195" y="98" text-anchor="middle" font-size="13" font-weight="800" fill="#0f3d7a">B</text>
+                <circle cx="365" cy="78" r="4.5" fill="#0f3d7a" />
+                <text x="365" y="98" text-anchor="middle" font-size="13" font-weight="800" fill="#0f3d7a">C</text>
+                <!-- A to B -->
+                <line x1="62" y1="62" x2="188" y2="62" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arr-b2-blue)" />
+                <text x="125" y="54" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">20 m (10 s)</text>
+                <!-- B to C -->
+                <line x1="202" y1="62" x2="358" y2="62" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arr-b2-blue)" />
+                <text x="280" y="54" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">24 m (8 s)</text>
+                <!-- C to B return -->
+                <path d="M 365 44 C 365 24, 200 24, 198 44" fill="none" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-b2-red)" />
+                <text x="280" y="21" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">1 m s⁻¹</text>
+                <!-- East compass -->
+                <line x1="392" y1="40" x2="442" y2="40" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                <text x="417" y="33" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">east (+)</text>
+              </svg>
+            </div>
+
+            <div data-zh="(a) 取向东为正。计算咏仪在不同时段的位移、所用时间和速度，以完成下表，如有需要请写出计算步骤。">(a) Take the direction towards the east as positive. Find the displacement, time of travel and velocity in each part of the journey. Complete the table below with appropriate steps.</div>
+
+            <table class="ws-table">
+              <thead>
+                <tr>
+                  <th data-zh="路段" data-i18n-mode="inline">Part of journey</th>
+                  <th data-zh="位移" data-i18n-mode="inline">Displacement</th>
+                  <th data-zh="所用时间" data-i18n-mode="inline">Time of travel</th>
+                  <th data-zh="速度" data-i18n-mode="inline">Velocity</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-zh="从 A 至 B" data-i18n-mode="inline">From <em>A</em> to <em>B</em></td>
+                  <td>+20 m</td>
+                  <td>10 s</td>
+                  <td>(+20) / 10 = +2 m s<sup>−1</sup></td>
+                </tr>
+                <tr>
+                  <td data-zh="从 B 至 C" data-i18n-mode="inline">From <em>B</em> to <em>C</em></td>
+                  <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc1_s1" data-ans="+24 m|+24m|24 m|24m" style="width:78px;" /><span class="teacher-ans">+24 m</span></span></td>
+                  <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc1_t1" data-ans="8 s|8s|8" style="width:65px;" /><span class="teacher-ans">8 s</span></span></td>
+                  <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc1_v1" data-ans="+3 m s^-1|+3 m s-1|+3 m/s|3 m s^-1|3 m/s|+3" style="width:105px;" /><span class="teacher-ans">+3 m s⁻¹</span></span></td>
+                </tr>
+                <tr>
+                  <td data-zh="从 C 至 B" data-i18n-mode="inline">From <em>C</em> to <em>B</em></td>
+                  <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc1_s2" data-ans="-24 m|-24m|−24 m" style="width:78px;" /><span class="teacher-ans">−24 m</span></span></td>
+                  <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc1_t2" data-ans="24 s|24s|24" style="width:65px;" /><span class="teacher-ans">24 s</span></span></td>
+                  <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc1_v2" data-ans="-1 m s^-1|-1 m s-1|-1 m/s|−1 m s⁻¹|-1" style="width:105px;" /><span class="teacher-ans">−1 m s⁻¹</span></span></td>
+                </tr>
+                <tr>
+                  <td data-zh="整个路程" data-i18n-mode="inline">Whole journey</td>
+                  <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc1_s3" data-ans="+20 m|+20m|20 m|20m" style="width:78px;" /><span class="teacher-ans">+20 m</span></span></td>
+                  <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc1_t3" data-ans="42 s|42s|42" style="width:65px;" /><span class="teacher-ans">42 s</span></span></td>
+                  <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc1_v3" data-ans="+0.476 m s^-1|+0.476 m/s|0.476 m s^-1|0.476 m/s|+0.476" style="width:115px;" /><span class="teacher-ans">+0.476 m s⁻¹</span></span></td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div class="qc-solution">
+              <div data-zh="(b) 如果取向西为正，(a) 部的 {{b2c2_qc1_b1}} 和 {{b2c2_qc1_b2}} 会改变正负值，而 {{b2c2_qc1_b3}} 则不变。">(b) If the direction towards the west is taken as positive, the <span class="blank-wrap"><input class="blank" data-id="b2c2_qc1_b1" data-ans="displacement|位移" style="width:110px;" /><span class="teacher-ans">displacement</span></span> and <span class="blank-wrap"><input class="blank" data-id="b2c2_qc1_b2" data-ans="velocity|速度" style="width:90px;" /><span class="teacher-ans">velocity</span></span> in (a) will change their signs while the <span class="blank-wrap"><input class="blank" data-id="b2c2_qc1_b3" data-ans="time of travel|time|所用时间" style="width:115px;" /><span class="teacher-ans">time of travel</span></span> will remain unchanged.</div>
+              <div id="b2c2-qc1-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：B→C：s = +24 m，t = 8 s，v = (+24)/8 = +3 m s⁻¹；C→B：s = −24 m，t = 24/1 = 24 s，v = −1 m s⁻¹；全程：s = +20 + 24 − 24 = +20 m，t = 10 + 8 + 24 = 42 s，v = (+20)/42 = +0.476 m s⁻¹。">
+                B→C: s = +24 m, t = 8 s, v = (+24)/8 = +3 m s⁻¹. C→B: s = −24 m, t = 24/1 = 24 s, v = −1 m s⁻¹. Whole journey: s = +20 m, t = 10 + 8 + 24 = 42 s, v = (+20)/42 = +0.476 m s⁻¹.
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li>
+              <div data-zh="留意以下要点：">Note that:</div>
+              <div style="margin-top:4px;" data-zh="(a) 在任何时段内，平均速度与位移总是带 {{b2c2_21a3}} 的正负号。">(a) The sign of the average velocity is always the <span class="blank-wrap"><input class="blank" data-id="b2c2_21a3" data-ans="same|相同" style="width:80px;" /><span class="teacher-ans">same</span></span> as the sign of the displacement.</div>
+              <div style="margin-top:4px;" data-zh="(b) 瞬时速度的正负号显示在该瞬间的移动 {{b2c2_21a4}}。">(b) The sign of the instantaneous velocity tells the moving <span class="blank-wrap"><input class="blank" data-id="b2c2_21a4" data-ans="direction|方向" style="width:95px;" /><span class="teacher-ans">direction</span></span> at that instant.</div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="直线运动的加速度" data-i18n-mode="inline">Acceleration along a straight line</h3></div>
+          <ol class="ws-list">
+            <li>
+              <div data-zh="考虑某个沿直线运动的物体。如果在时间 <em>t</em> 内，物体的速度从 <em>u</em> 变成 <em>v</em>，它的平均加速度 <em>a</em> 可用以下方程计算：">Consider an object moving along a straight line. If its velocity changes from <em>u</em> to <em>v</em> in time <em>t</em>, its average acceleration <em>a</em> is given by</div>
+              <div class="math-box">
+                <span class="math-var">a</span> = <span class="frac"><span class="num"><span class="math-var">v</span> − <span class="math-var">u</span></span><span class="den"><span class="math-var">t</span></span></span>
+              </div>
+            </li>
+            <li data-zh="加速度的正负号 {{b2c2_21b1}} 物体的运动方向，也不能表示物体正在加快还是减慢。">The sign of acceleration of an object <span class="blank-wrap"><select class="blank-select" data-id="b2c2_21b1" data-ans="cannot|不表示"><option value="">—</option><option value="can">can</option><option value="cannot">cannot</option></select><span class="teacher-ans">cannot</span></span> tell the direction of motion, nor whether the object is speeding up or slowing down.</li>
+            <li>
+              <div data-zh="<em>v</em> 和 <em>a</em> 带相同的正负号，这代表物体正在 {{b2c2_21b2}}；">If <em>a</em> and <em>v</em> have the same sign, the object is <span class="blank-wrap"><select class="blank-select" data-id="b2c2_21b2" data-ans="speeding up|加快"><option value="">—</option><option value="speeding up">speeding up</option><option value="slowing down">slowing down</option></select><span class="teacher-ans">speeding up</span></span>.</div>
+              <div style="margin-top:4px;" data-zh="<em>v</em> 和 <em>a</em> 带相反的正负号，这表示物体正在 {{b2c2_21b3}}。">If <em>a</em> and <em>v</em> have opposite signs, the object is <span class="blank-wrap"><select class="blank-select" data-id="b2c2_21b3" data-ans="slowing down|减慢"><option value="">—</option><option value="speeding up">speeding up</option><option value="slowing down">slowing down</option></select><span class="teacher-ans">slowing down</span></span>.</div>
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header"><span class="qc-badge">⚡ Quick Check 2</span></div>
+            <div data-zh="汽车如图所示沿直路行驶。取向右为正。汽车以匀加速度 +1 m s⁻² 行驶。在图示一刻，速度是 −2 m s⁻¹。试描述汽车接下来的运动。">A car travels along a straight road as shown. Take the direction to the right as positive. The car has a uniform acceleration of +1 m s<sup>−2</sup>. It has a velocity of −2 m s<sup>−1</sup> at the moment shown. Describe the subsequent motion of the car.</div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 380 105" style="max-width:360px;">
+                <line x1="20" y1="82" x2="360" y2="82" stroke="#334155" stroke-width="2" />
+                <!-- Car body -->
+                <rect x="135" y="54" width="90" height="22" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+                <path d="M 152 54 L 164 38 L 200 38 L 212 54 Z" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2" />
+                <circle cx="155" cy="77" r="7" fill="#334155" />
+                <circle cx="205" cy="77" r="7" fill="#334155" />
+                <!-- Velocity arrow left -->
+                <line x1="128" y1="62" x2="62" y2="62" stroke="#1d4ed8" stroke-width="2.4" marker-end="url(#arr-b2-blue)" />
+                <text x="92" y="53" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">v = −2 m s⁻¹</text>
+                <!-- Acceleration arrow right -->
+                <line x1="232" y1="62" x2="298" y2="62" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-b2-red)" />
+                <text x="268" y="53" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">a = +1 m s⁻²</text>
+                <!-- Positive direction -->
+                <line x1="295" y1="22" x2="345" y2="22" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                <text x="320" y="16" text-anchor="middle" font-size="12" font-weight="800" fill="#334155">+</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label">Solution</div>
+              <div data-zh="在图示的一刻，汽车正向 {{b2c2_qc2_1}} 行驶，并不断 {{b2c2_qc2_2}}，最后沿 {{b2c2_qc2_3}} 方向行驶。">The car is moving to the <span class="blank-wrap"><select class="blank-select" data-id="b2c2_qc2_1" data-ans="left|左"><option value="">—</option><option value="left">left</option><option value="right">right</option></select><span class="teacher-ans">left</span></span> at the moment shown. It <span class="blank-wrap"><select class="blank-select" data-id="b2c2_qc2_2" data-ans="slows down|减速|减慢"><option value="">—</option><option value="speeds up">speeds up</option><option value="slows down">slows down</option></select><span class="teacher-ans">slows down</span></span> and finally travels in the <span class="blank-wrap"><input class="blank" data-id="b2c2_qc2_3" data-ans="opposite|right|相反" style="width:90px;" /><span class="teacher-ans">opposite</span></span> direction.</div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 3</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c2-qc3-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="学生把小球向上抛到半空，然后让它跌回地上。下图显示小球的移动路径，它先以 12 m s⁻¹ 经过 <em>A</em> 点，然后在 2 s 后以 8 m s⁻¹ 经过 <em>B</em> 点。求小球从 <em>A</em> 点至 <em>B</em> 点的平均加速度。">A ball is thrown upwards and then drops back to the ground. The figure shows the path of the ball. The ball first passes <em>A</em> at 12 m s<sup>−1</sup> and then passes <em>B</em> at 8 m s<sup>−1</sup> after 2 s. Find the average acceleration of the ball from <em>A</em> to <em>B</em>.</div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 280 135" style="max-width:265px;">
+                <path d="M 95 122 C 95 14, 185 14, 185 122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4" />
+                <circle cx="101" cy="82" r="7" fill="#2563eb" />
+                <line x1="101" y1="73" x2="101" y2="42" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arr-b2-blue)" />
+                <text x="88" y="86" text-anchor="end" font-size="12.5" font-weight="800" fill="#0f3d7a">A</text>
+                <text x="90" y="64" text-anchor="end" font-size="11" font-weight="700" fill="#1d4ed8">12 m s⁻¹</text>
+                <circle cx="179" cy="65" r="7" fill="#dc2626" />
+                <line x1="179" y1="74" x2="179" y2="104" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-b2-red)" />
+                <text x="192" y="69" text-anchor="start" font-size="12.5" font-weight="800" fill="#dc2626">B</text>
+                <text x="192" y="92" text-anchor="start" font-size="11" font-weight="700" fill="#dc2626">8 m s⁻¹</text>
+                <line x1="40" y1="124" x2="240" y2="124" stroke="#334155" stroke-width="2" />
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label">Solution</div>
+              <div data-zh="取向上为正。<br/>平均加速度 = {{b2c2_qc3_1}} = {{b2c2_qc3_2}} m s⁻²<br/>小球从 <em>A</em> 点至 <em>B</em> 点的平均加速度是 {{b2c2_qc3_3}}。">
+                Take the upward direction as positive.<br/>
+                Average acceleration = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc3_1" data-ans="(-8-12)/2|(-8 - 12)/2|(-8 - 12) / 2" style="width:115px;" /><span class="teacher-ans">(−8 − 12) / 2</span></span> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc3_2" data-ans="-10|−10" style="width:65px;" /><span class="teacher-ans">−10</span></span> m s<sup>−2</sup><br/>
+                The average acceleration of the ball from <em>A</em> to <em>B</em> is <span class="blank-wrap"><input class="blank" data-id="b2c2_qc3_3" data-ans="10 m s^-2 (downwards)|10 m s^-2 downwards|-10 m s^-2|10 m s-2 downwards|10 m s⁻²（向下）" style="width:180px;" /><span class="teacher-ans">10 m s⁻² (downwards)</span></span>.
+              </div>
+              <div id="b2c2-qc3-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：取向上为正，u = +12 m s⁻¹，v = −8 m s⁻¹，t = 2 s；a = (v − u)/t = (−8 − 12)/2 = −10 m s⁻²，即 10 m s⁻²（向下）。">
+                Take upwards as positive: u = +12 m s⁻¹, v = −8 m s⁻¹, t = 2 s. a = (−8 − 12) / 2 = −10 m s⁻², i.e. 10 m s⁻² (downwards).
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.2 MOTION GRAPHS                                    -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-2">
+        <div class="sec-banner"><span class="sec-num">2.2</span><h2 class="sec-name" data-zh="运动线图" data-i18n-mode="inline">Motion graphs</h2></div>
+
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="直线运动的运动线图" data-i18n-mode="inline">Motion graphs of straight-line motion</h3></div>
+          <ol class="ws-list">
+            <li>
+              <div data-zh="<strong>位移–时间关系线图（<em>s–t</em> 线图）</strong>"><strong>Displacement–time graph (<em>s–t</em> graph)</strong></div>
+              <div style="margin-top:4px;" data-zh="(a) 位移–时间关系线图显示物体在不同时刻从参考点测量的位移。">(a) A displacement–time graph shows the displacement of an object from a reference point at different instants.</div>
+              <div style="margin-top:4px;" data-zh="(b) <em>s–t</em> 线图的斜率 = Δ<em>s</em> / Δ<em>t</em> = {{b2c2_22a1}}">(b) Slope of <em>s–t</em> graph = <span class="frac"><span class="num">&Delta;<em>s</em></span><span class="den">&Delta;<em>t</em></span></span> = <span class="blank-wrap"><input class="blank" data-id="b2c2_22a1" data-ans="velocity|速度" style="width:95px;" /><span class="teacher-ans">velocity</span></span></div>
+              <div style="margin-top:4px;" data-zh="(c) (i) 如果 <em>s–t</em> 线图是一条直线，就代表物体以 {{b2c2_22a2}} 速度移动，即物体的运动是匀速运动。">(c) (i) If the <em>s–t</em> graph is a straight line, the object moves with a <span class="blank-wrap"><input class="blank" data-id="b2c2_22a2" data-ans="constant|uniform|恒|恒定" style="width:95px;" /><span class="teacher-ans">constant</span></span> velocity, i.e. it is in uniform motion.</div>
+              <div style="margin-top:4px;" data-zh="(ii) 较斜的线图代表速率 {{b2c2_22a3}}。线图的斜率是零，即速度是零，代表物体静止。">(ii) A steeper slope represents a <span class="blank-wrap"><input class="blank" data-id="b2c2_22a3" data-ans="higher|greater|larger|较高" style="width:85px;" /><span class="teacher-ans">higher</span></span> speed. Zero slope means zero velocity, i.e. at rest.</div>
+              <div style="margin-top:4px;" data-zh="(iii) 斜率的正负号代表速度的 {{b2c2_22a4}}。">(iii) The sign of the slope gives the <span class="blank-wrap"><input class="blank" data-id="b2c2_22a4" data-ans="direction|方向" style="width:95px;" /><span class="teacher-ans">direction</span></span> of velocity.</div>
+              <div style="margin-top:4px;" data-zh="(iv) 如果 <em>s–t</em> 线图是曲线，物体的 {{b2c2_22a5}} 速度等于曲线在该时刻的斜率。">(iv) If the <em>s–t</em> graph is a curve, the <span class="blank-wrap"><input class="blank" data-id="b2c2_22a5" data-ans="instantaneous|瞬时" style="width:120px;" /><span class="teacher-ans">instantaneous</span></span> velocity of the object is given by the slope of the curve at that instant.</div>
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 280 140" style="max-width:260px;">
+              <line x1="40" y1="115" x2="255" y2="115" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+              <line x1="40" y1="115" x2="40" y2="15" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+              <text x="260" y="119" font-size="12" font-style="italic" font-weight="700" fill="#334155">t</text>
+              <text x="32" y="18" font-size="12" font-style="italic" font-weight="700" fill="#334155">s</text>
+              <text x="30" y="127" font-size="11" fill="#475569">0</text>
+              <line x1="40" y1="115" x2="225" y2="30" stroke="#1d4ed8" stroke-width="2.5" />
+              <line x1="100" y1="87.4" x2="185" y2="87.4" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4 3" />
+              <line x1="185" y1="87.4" x2="185" y2="48.4" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4 3" />
+              <text x="142" y="102" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">Δt</text>
+              <text x="195" y="72" font-size="11.5" font-weight="700" fill="#dc2626">Δs</text>
+              <text x="125" y="34" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">v = slope = Δs / Δt</text>
+            </svg>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c2-qc4-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="逸朗沿直线走。下图显示他首 60 s 的 <em>s–t</em> 线图。取他前进的方向为正。<br/>(a) 描述逸朗在首 60 s 的运动。<br/>(b) 他在首 60 s 的总位移是多少？">Jason walks along a straight line. The figure below shows his <em>s–t</em> graph in the first 60 s. The forward direction is taken as positive.<br/>(a) Describe the motion of Jason in the first 60 s.<br/>(b) What is his total displacement in the first 60 s?</div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 340 165" style="max-width:320px;">
+                <line x1="50" y1="135" x2="315" y2="135" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                <line x1="50" y1="135" x2="50" y2="15" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                <text x="318" y="140" font-size="11.5" font-weight="700" fill="#334155">t / s</text>
+                <text x="46" y="13" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">s / m</text>
+                <!-- Grid guides -->
+                <line x1="50" y1="35" x2="170" y2="35" stroke="#cbd5e1" stroke-dasharray="4 3" />
+                <line x1="110" y1="35" x2="110" y2="135" stroke="#cbd5e1" stroke-dasharray="4 3" />
+                <line x1="170" y1="35" x2="170" y2="135" stroke="#cbd5e1" stroke-dasharray="4 3" />
+                <!-- Plot: (0,10)->(50,95), (15,25)->(110,35), (30,25)->(170,35), (60,0)->(290,135) -->
+                <polyline points="50,95 110,35 170,35 290,135" fill="none" stroke="#1d4ed8" stroke-width="2.6" />
+                <!-- Labels -->
+                <text x="42" y="139" text-anchor="end" font-size="11" fill="#475569">0</text>
+                <text x="42" y="99" text-anchor="end" font-size="11" font-weight="700" fill="#334155">10</text>
+                <text x="42" y="39" text-anchor="end" font-size="11" font-weight="700" fill="#334155">25</text>
+                <text x="110" y="151" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">15</text>
+                <text x="170" y="151" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">30</text>
+                <text x="290" y="151" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">60</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label">Solution</div>
+              <table class="ws-table">
+                <thead>
+                  <tr>
+                    <th data-zh="时段" data-i18n-mode="inline">Time interval</th>
+                    <th data-zh="位置" data-i18n-mode="inline">Position</th>
+                    <th data-zh="s 的变化" data-i18n-mode="inline">Change in <em>s</em></th>
+                    <th data-zh="速度 v" data-i18n-mode="inline">Velocity <em>v</em></th>
+                    <th data-zh="运动方向 (+ 或 −)" data-i18n-mode="inline">Direction (+ or −)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>(i) 0–15 s</td>
+                    <td data-zh="由 10 m 变为 25 m" data-i18n-mode="inline">change from 10 m to 25 m</td>
+                    <td>25 − 10 = +15 m</td>
+                    <td>(+15)/15 = +1 m s<sup>−1</sup></td>
+                    <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc4_t1" data-ans="+" style="width:45px;" /><span class="teacher-ans">+</span></span></td>
+                  </tr>
+                  <tr>
+                    <td>(ii) 15–30 s</td>
+                    <td data-zh="维持 25 m" data-i18n-mode="inline">stay at 25 m</td>
+                    <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc4_t2" data-ans="0|zero|0 m" style="width:60px;" /><span class="teacher-ans">zero</span></span></td>
+                    <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc4_t3" data-ans="0|zero|0 m s^-1" style="width:60px;" /><span class="teacher-ans">zero</span></span></td>
+                    <td data-zh="（静止）" data-i18n-mode="inline">(at rest)</td>
+                  </tr>
+                  <tr>
+                    <td>(iii) 30–60 s</td>
+                    <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc4_t4" data-ans="change from 25 m to 0|from 25 m to 0|25 m to 0|由25 m变为0|由 25 m 变为 0" style="width:140px;" /><span class="teacher-ans">change from 25 m to 0</span></span></td>
+                    <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc4_t5" data-ans="-25 m|0 - 25 = -25 m|−25 m" style="width:95px;" /><span class="teacher-ans">−25 m</span></span></td>
+                    <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc4_t6" data-ans="-0.833 m s^-1|-0.833 m/s|−0.833 m s⁻¹|-0.833" style="width:110px;" /><span class="teacher-ans">−0.833 m s⁻¹</span></span></td>
+                    <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc4_t7" data-ans="-|−" style="width:45px;" /><span class="teacher-ans">−</span></span></td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div style="margin-top:6px;" data-zh="(a) 从 0 至 15 s，逸朗以 {{b2c2_qc4_a1}} 速率 {{b2c2_qc4_a2}} 向前移动。<br/>从 15 至 30 s，逸朗 {{b2c2_qc4_a3}}。<br/>从 30 至 60 s，逸朗以 {{b2c2_qc4_a5}} 速率 {{b2c2_qc4_a6}} 向 {{b2c2_qc4_a4}} 移动。">
+                (a) During 0–15 s, Jason moves forwards at a <span class="blank-wrap"><input class="blank" data-id="b2c2_qc4_a1" data-ans="constant|uniform|恒" style="width:85px;" /><span class="teacher-ans">constant</span></span> speed of <span class="blank-wrap"><input class="blank" data-id="b2c2_qc4_a2" data-ans="1 m s^-1|1 m/s|1 m s-1|1 m s⁻¹" style="width:85px;" /><span class="teacher-ans">1 m s⁻¹</span></span>.<br/>
+                During 15–30 s, Jason is <span class="blank-wrap"><input class="blank" data-id="b2c2_qc4_a3" data-ans="at rest|stationary|静止" style="width:85px;" /><span class="teacher-ans">at rest</span></span>.<br/>
+                During 30–60 s, Jason moves <span class="blank-wrap"><input class="blank" data-id="b2c2_qc4_a4" data-ans="backwards|backward|后" style="width:90px;" /><span class="teacher-ans">backwards</span></span> at a <span class="blank-wrap"><input class="blank" data-id="b2c2_qc4_a5" data-ans="constant|uniform|恒" style="width:85px;" /><span class="teacher-ans">constant</span></span> speed of <span class="blank-wrap"><input class="blank" data-id="b2c2_qc4_a6" data-ans="0.833 m s^-1|0.833 m/s|0.833 m s-1|0.833 m s⁻¹" style="width:105px;" /><span class="teacher-ans">0.833 m s⁻¹</span></span>.
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 首 60 s 的总位移 = 0 − 10 = {{b2c2_qc4_b1}}">
+                (b) Total displacement in the first 60 s = 0 − 10 = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc4_b1" data-ans="-10 m|-10m|−10 m" style="width:80px;" /><span class="teacher-ans">−10 m</span></span>
+              </div>
+              <div id="b2c2-qc4-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：30–60 s：Δs = 0 − 25 = −25 m，v = −25 / 30 = −0.833 m s⁻¹；首 60 s 总位移 = 末位置 − 初位置 = 0 − 10 = −10 m。">
+                30–60 s: Δs = 0 − 25 = −25 m, v = −25/30 = −0.833 m s⁻¹. Total displacement in first 60 s = 0 − 10 = −10 m.
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 5</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c2-qc5-sol" data-zh="👁️ 查看示范线图" data-i18n-mode="inline">👁️ Show Model Graph</button>
+            </div>
+            <div data-zh="下图显示汽车 A 的 <em>s–t</em> 线图。<br/>(a) 线图怎样显示出汽车 A 在减慢？<br/>(b) 在 <em>t</em> = 0，汽车 B 在 <em>s</em> = 2 m 的位置由静止开始加速。试草绘汽车 B 的 <em>s–t</em> 线图。">The figure below shows the <em>s–t</em> graph of car A.<br/>(a) Explain how the graph shows that the car slows down.<br/>(b) At <em>t</em> = 0, another car B resting at <em>s</em> = 2 m starts to speed up. Sketch the <em>s–t</em> graph of B.</div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 240 135" style="max-width:225px;">
+                <line x1="35" y1="115" x2="215" y2="115" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                <line x1="35" y1="115" x2="35" y2="15" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                <text x="220" y="119" font-size="12" font-style="italic" font-weight="700" fill="#334155">t</text>
+                <text x="28" y="18" font-size="12" font-style="italic" font-weight="700" fill="#334155">s</text>
+                <text x="25" y="126" font-size="11" fill="#475569">0</text>
+                <path d="M 35 115 Q 75 40, 200 28" fill="none" stroke="#1d4ed8" stroke-width="2.6" />
+                <text x="155" y="55" font-size="11.5" font-weight="700" fill="#1d4ed8">Car A</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label">Solution</div>
+              <div data-zh="(a) 随着 <em>t</em> 增加，曲线的 {{b2c2_qc5_a1}} 不断 {{b2c2_qc5_a2}}，由此可见汽车 A 的速度正在 {{b2c2_qc5_a3}}。">(a) As time goes on (<em>t</em> increases), the <span class="blank-wrap"><input class="blank" data-id="b2c2_qc5_a1" data-ans="slope|gradient|斜率" style="width:75px;" /><span class="teacher-ans">slope</span></span> of the curve <span class="blank-wrap"><input class="blank" data-id="b2c2_qc5_a2" data-ans="decreases|减少|减小" style="width:90px;" /><span class="teacher-ans">decreases</span></span>, i.e. the velocity of A <span class="blank-wrap"><input class="blank" data-id="b2c2_qc5_a3" data-ans="decreases|减少|减小" style="width:90px;" /><span class="teacher-ans">decreases</span></span>.</div>
+              <div style="margin-top:6px;" data-zh="(b) 在 <em>t</em> = 0，<em>s–t</em> 线图的斜率 = <em>v</em> = {{b2c2_qc5_b1}}。在下画板草绘汽车 B 的 <em>s–t</em> 线图：">(b) At <em>t</em> = 0, slope of the <em>s–t</em> graph = <em>v</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc5_b1" data-ans="0|zero" style="width:55px;" /><span class="teacher-ans">0</span></span>. Sketch the <em>s–t</em> graph of B below:</div>
+              <div class="canvas-shell">
+                <div class="canvas-bar">
+                  <span data-zh="草绘区：汽车 B 的 s–t 线图（从 s = 2 m 静止出发并加速）" data-i18n-mode="inline">Sketch pad: s–t graph of Car B (starts from rest at s = 2 m, speeds up)</span>
+                  <div class="pen-group">
+                    <button type="button" class="pen-dot active" data-color="#0f172a" style="background:#0f172a;"></button>
+                    <button type="button" class="pen-dot" data-color="#1d4ed8" style="background:#1d4ed8;"></button>
+                    <button type="button" class="pen-dot" data-color="#dc2626" style="background:#dc2626;"></button>
+                    <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+                  </div>
+                </div>
+                <canvas class="draw-pad" width="520" height="175"></canvas>
+              </div>
+              <div id="b2c2-qc5-sol" class="model-sol teacher-reveal hidden">
+                <div class="diagram-card" style="margin:4px 0;">
+                  <svg viewBox="0 0 240 135" style="max-width:225px;">
+                    <line x1="35" y1="115" x2="215" y2="115" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                    <line x1="35" y1="115" x2="35" y2="15" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                    <text x="220" y="119" font-size="12" font-style="italic" font-weight="700" fill="#334155">t</text>
+                    <text x="24" y="18" font-size="11.5" font-weight="700" fill="#334155">s / m</text>
+                    <text x="25" y="126" font-size="11" fill="#475569">0</text>
+                    <text x="27" y="94" text-anchor="end" font-size="11" font-weight="700" fill="#dc2626">2</text>
+                    <path d="M 35 90 Q 130 90, 195 22" fill="none" stroke="#dc2626" stroke-width="2.6" />
+                    <text x="150" y="75" font-size="11" font-weight="700" fill="#dc2626">Car B (slope 0 at t=0)</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li>
+              <div data-zh="<strong>速度–时间关系线图（<em>v–t</em> 线图）</strong>"><strong>Velocity–time graph (<em>v–t</em> graph)</strong></div>
+              <div style="margin-top:4px;" data-zh="(a) 速度–时间关系线图显示物体在不同时刻的速度。">(a) A velocity–time graph is a graph that shows the velocity of an object at different instants.</div>
+              <div style="margin-top:4px;" data-zh="(b) <em>v–t</em> 线图的斜率 = Δ<em>v</em> / Δ<em>t</em> = {{b2c2_22a6}}">(b) Slope of <em>v–t</em> graph = <span class="frac"><span class="num">&Delta;<em>v</em></span><span class="den">&Delta;<em>t</em></span></span> = <span class="blank-wrap"><input class="blank" data-id="b2c2_22a6" data-ans="acceleration|加速度" style="width:110px;" /><span class="teacher-ans">acceleration</span></span></div>
+              <div style="margin-top:4px;" data-zh="(c) (i) 如果 <em>v–t</em> 线图是一条直线，就代表物体以 {{b2c2_22a7}} 加速度移动。">(c) (i) If the <em>v–t</em> graph is a straight line, the object moves with a <span class="blank-wrap"><input class="blank" data-id="b2c2_22a7" data-ans="uniform|constant|匀|恒定" style="width:90px;" /><span class="teacher-ans">uniform</span></span> acceleration.</div>
+              <div style="margin-top:4px;" data-zh="(ii) 较斜的线图代表量值 {{b2c2_22a8}} 的加速度。斜率是零，代表加速度是零，即物体正在进行匀速运动。">(ii) A steeper slope represents an acceleration with a <span class="blank-wrap"><input class="blank" data-id="b2c2_22a8" data-ans="larger|greater|higher|较大" style="width:85px;" /><span class="teacher-ans">larger</span></span> magnitude. Zero slope means zero acceleration, i.e. uniform motion.</div>
+              <div style="margin-top:4px;" data-zh="(iii) 斜率的正负号代表加速度的 {{b2c2_22a9}}。">(iii) The sign of the slope gives the <span class="blank-wrap"><input class="blank" data-id="b2c2_22a9" data-ans="direction|方向" style="width:95px;" /><span class="teacher-ans">direction</span></span> of acceleration.</div>
+              <div style="margin-top:4px;" data-zh="(d) 以下资料可以直接从 <em>v–t</em> 线图读出速度而知晓：<br/>(i) <em>v</em> 的量值愈大，物体的速率愈 {{b2c2_22a10}}。<br/>(ii) 图线穿过横轴，代表它的运动 {{b2c2_22a11}} 改变。<br/>(iii) 速度为零时，代表物体 {{b2c2_22a12}}。">(d) The following can be obtained from the velocities read directly from the <em>v–t</em> graph:<br/>(i) The larger the magnitude of <em>v</em>, the <span class="blank-wrap"><input class="blank" data-id="b2c2_22a10" data-ans="higher|greater|larger|高" style="width:80px;" /><span class="teacher-ans">higher</span></span> speed of the object.<br/>(ii) When the graph crosses the horizontal axis, the object changes its <span class="blank-wrap"><input class="blank" data-id="b2c2_22a11" data-ans="direction|方向" style="width:95px;" /><span class="teacher-ans">direction</span></span> of motion.<br/>(iii) The object is <span class="blank-wrap"><input class="blank" data-id="b2c2_22a12" data-ans="at rest|stationary|静止" style="width:85px;" /><span class="teacher-ans">at rest</span></span> when its velocity is zero.</div>
+              <div style="margin-top:4px;" data-zh="(e) <em>v–t</em> 线图下方的面积 = 总 {{b2c2_22a13}}<br/>(i) 时间轴以上的面积取为 {{b2c2_22a14}}，时间轴以下的面积取为 {{b2c2_22a15}}。<br/>(ii) 面积的正负号代表位移的 {{b2c2_22a16}}。">(e) Area under <em>v–t</em> graph = total <span class="blank-wrap"><input class="blank" data-id="b2c2_22a13" data-ans="displacement|位移" style="width:110px;" /><span class="teacher-ans">displacement</span></span><br/>(i) The area above the time axis is taken as <span class="blank-wrap"><input class="blank" data-id="b2c2_22a14" data-ans="positive|正数|正" style="width:85px;" /><span class="teacher-ans">positive</span></span>, and the area below the time axis is taken as <span class="blank-wrap"><input class="blank" data-id="b2c2_22a15" data-ans="negative|负数|负" style="width:85px;" /><span class="teacher-ans">negative</span></span>.<br/>(ii) The sign of the area gives the <span class="blank-wrap"><input class="blank" data-id="b2c2_22a16" data-ans="direction|方向" style="width:95px;" /><span class="teacher-ans">direction</span></span> of displacement.</div>
+              <div style="margin-top:6px;" data-zh="(f) 参考下方 <em>v–t</em> 线图，完成下表：">(f) Refer to the <em>v–t</em> graph below and complete the tables:</div>
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 380 185" style="max-width:360px;">
+              <!-- Axes: y=115 is v=0; scale x: 5px per s (origin at x=55); scale y: 4.5px per m/s -->
+              <line x1="55" y1="115" x2="345" y2="115" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+              <line x1="55" y1="170" x2="55" y2="15" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+              <text x="348" y="119" font-size="11.5" font-weight="700" fill="#334155">t / s</text>
+              <text x="58" y="16" font-size="11.5" font-weight="700" fill="#334155">v / m s⁻¹</text>
+              <!-- Shaded areas -->
+              <polygon points="55,155.5 80,115 55,115" fill="#fee2e2" opacity="0.7" />
+              <polygon points="80,115 130,34 230,34 305,115" fill="#dbeafe" opacity="0.7" />
+              <!-- Dashed guides -->
+              <line x1="55" y1="34" x2="130" y2="34" stroke="#94a3b8" stroke-dasharray="4 3" />
+              <line x1="130" y1="34" x2="130" y2="115" stroke="#94a3b8" stroke-dasharray="4 3" />
+              <line x1="230" y1="34" x2="230" y2="115" stroke="#94a3b8" stroke-dasharray="4 3" />
+              <!-- Graph line: (0,-9)->(55,155.5), (5,0)->(80,115), (15,18)->(130,34), (35,18)->(230,34), (50,0)->(305,115) -->
+              <polyline points="55,155.5 80,115 130,34 230,34 305,115" fill="none" stroke="#1d4ed8" stroke-width="2.6" />
+              <!-- Axis labels -->
+              <text x="47" y="119" text-anchor="end" font-size="11" fill="#475569">0</text>
+              <text x="47" y="38" text-anchor="end" font-size="11" font-weight="700" fill="#334155">18</text>
+              <text x="47" y="159" text-anchor="end" font-size="11" font-weight="700" fill="#dc2626">−9</text>
+              <text x="80" y="131" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">5</text>
+              <text x="130" y="131" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">15</text>
+              <text x="230" y="131" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">35</text>
+              <text x="305" y="131" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">50</text>
+            </svg>
+          </div>
+
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th data-zh="时间" data-i18n-mode="inline">Time</th>
+                <th data-zh="运动方向（按 v 正负值）" data-i18n-mode="inline">Direction of motion (sign of <em>v</em>)</th>
+                <th data-zh="a / m s⁻²（斜率）" data-i18n-mode="inline"><em>a</em> / m s<sup>−2</sup> (slope)</th>
+                <th data-zh="加快 / 减慢 / 恒速" data-i18n-mode="inline">Speed up / slow down / constant velocity</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>(i) <em>t</em> = 2 s</td>
+                <td>−</td>
+                <td>[0 − (−9)] / 5 = +1.8</td>
+                <td data-zh="减慢" data-i18n-mode="inline">slow down</td>
+              </tr>
+              <tr>
+                <td>(ii) <em>t</em> = 5 s</td>
+                <td data-zh="（静止）" data-i18n-mode="inline">(at rest)</td>
+                <td><span class="blank-wrap"><input class="blank" data-id="b2c2_22f_1" data-ans="+1.8|1.8" style="width:68px;" /><span class="teacher-ans">+1.8</span></span></td>
+                <td data-zh="（不适用）" data-i18n-mode="inline">(N/A)</td>
+              </tr>
+              <tr>
+                <td>(iii) <em>t</em> = 8 s</td>
+                <td><span class="blank-wrap"><input class="blank" data-id="b2c2_22f_2" data-ans="+" style="width:45px;" /><span class="teacher-ans">+</span></span></td>
+                <td><span class="blank-wrap"><input class="blank" data-id="b2c2_22f_3" data-ans="+1.8|1.8" style="width:68px;" /><span class="teacher-ans">+1.8</span></span></td>
+                <td><span class="blank-wrap"><select class="blank-select" data-id="b2c2_22f_4" data-ans="speed up|加快"><option value="">—</option><option value="speed up">speed up</option><option value="slow down">slow down</option><option value="constant velocity">constant velocity</option></select><span class="teacher-ans">speed up</span></span></td>
+              </tr>
+              <tr>
+                <td>(iv) <em>t</em> = 20 s</td>
+                <td><span class="blank-wrap"><input class="blank" data-id="b2c2_22f_5" data-ans="+" style="width:45px;" /><span class="teacher-ans">+</span></span></td>
+                <td><span class="blank-wrap"><input class="blank" data-id="b2c2_22f_6" data-ans="0" style="width:68px;" /><span class="teacher-ans">0</span></span></td>
+                <td><span class="blank-wrap"><select class="blank-select" data-id="b2c2_22f_7" data-ans="constant velocity|恒速"><option value="">—</option><option value="speed up">speed up</option><option value="slow down">slow down</option><option value="constant velocity">constant velocity</option></select><span class="teacher-ans">constant velocity</span></span></td>
+              </tr>
+              <tr>
+                <td>(v) <em>t</em> = 40 s</td>
+                <td><span class="blank-wrap"><input class="blank" data-id="b2c2_22f_8" data-ans="+" style="width:45px;" /><span class="teacher-ans">+</span></span></td>
+                <td><span class="blank-wrap"><input class="blank" data-id="b2c2_22f_9" data-ans="-1.2|−1.2" style="width:68px;" /><span class="teacher-ans">−1.2</span></span></td>
+                <td><span class="blank-wrap"><select class="blank-select" data-id="b2c2_22f_10" data-ans="slow down|减慢"><option value="">—</option><option value="speed up">speed up</option><option value="slow down">slow down</option><option value="constant velocity">constant velocity</option></select><span class="teacher-ans">slow down</span></span></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th data-zh="时段" data-i18n-mode="inline">Time interval</th>
+                <th data-zh="位移变化 Δs" data-i18n-mode="inline">Change of displacement &Delta;<em>s</em></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>(vi) 0–5 s</td>
+                <td>&Delta;<em>s</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_22f_11" data-ans="-22.5 m|-22.5m|−22.5 m|-22.5" style="width:105px;" /><span class="teacher-ans">−22.5 m</span></span></td>
+              </tr>
+              <tr>
+                <td>(vii) 5–50 s</td>
+                <td>&Delta;<em>s</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_22f_12" data-ans="585 m|+585 m|585m|585" style="width:105px;" /><span class="teacher-ans">585 m</span></span></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 6</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c2-qc6-sol" data-zh="👁️ 查看示范步骤与线图" data-i18n-mode="inline">👁️ Show Model Steps &amp; Graph</button>
+            </div>
+            <div data-zh="汽车在直路上行驶。下图显示汽车首 100 s 的 <em>v–t</em> 线图。取汽车前进的方向为正。<br/>(a) 求汽车首 100 s 的平均速度和平均速率。<br/>(b) 改取汽车后退的方向为正，并在同一幅图中草绘新的 <em>v–t</em> 线图。">A car travels along a straight road. The figure below shows its <em>v–t</em> graph in the first 100 s. The forward direction is taken as positive.<br/>(a) Find the average velocity and the average speed of the car in the first 100 s.<br/>(b) Sketch the <em>v–t</em> graph in the same figure if the backward direction is taken as positive.</div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 360 175" style="max-width:340px;">
+                <!-- y=105 is v=0; x=50 is t=0 (2.7px per s); y scale: 4.5px per m/s -->
+                <line x1="50" y1="105" x2="340" y2="105" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                <line x1="50" y1="162" x2="50" y2="15" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                <text x="342" y="109" font-size="11.5" font-weight="700" fill="#334155">t / s</text>
+                <text x="54" y="16" font-size="11.5" font-weight="700" fill="#334155">v / m s⁻¹</text>
+                <!-- Dashed guides -->
+                <line x1="50" y1="37.5" x2="185" y2="37.5" stroke="#cbd5e1" stroke-dasharray="4 3" />
+                <line x1="185" y1="37.5" x2="185" y2="105" stroke="#cbd5e1" stroke-dasharray="4 3" />
+                <!-- Plot: (0,-10)->(50,150), (20,0)->(104,105), (50,15)->(185,37.5), (100,0)->(320,105) -->
+                <polyline points="50,150 104,105 185,37.5 320,105" fill="none" stroke="#1d4ed8" stroke-width="2.6" />
+                <text x="42" y="109" text-anchor="end" font-size="11" fill="#475569">0</text>
+                <text x="42" y="41" text-anchor="end" font-size="11" font-weight="700" fill="#334155">15</text>
+                <text x="42" y="154" text-anchor="end" font-size="11" font-weight="700" fill="#dc2626">−10</text>
+                <text x="104" y="121" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">20</text>
+                <text x="185" y="121" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">50</text>
+                <text x="320" y="121" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">100</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label">Solution</div>
+              <div data-zh="(a) 平均速度 = 总位移 / 总时间 = (−100 + 600) / 100 = {{b2c2_qc6_1}} m s⁻¹<br/>平均速率 = 总距离 / 总时间 = (100 + 600) / 100 = {{b2c2_qc6_2}} m s⁻¹">
+                (a) Average velocity = total displacement / total time = (−100 + 600) / 100 = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc6_1" data-ans="5|5 m s^-1|+5" style="width:70px;" /><span class="teacher-ans">5</span></span> m s<sup>−1</sup><br/>
+                Average speed = total distance / total time = (100 + 600) / 100 = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc6_2" data-ans="7|7 m s^-1" style="width:70px;" /><span class="teacher-ans">7</span></span> m s<sup>−1</sup>
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 改取后退方向为正后，在下方画板草绘新的 <em>v–t</em> 线图：">(b) Sketch the new <em>v–t</em> graph (backward as positive) below:</div>
+              <div class="canvas-shell">
+                <div class="canvas-bar">
+                  <span data-zh="草绘区：取后退方向为正的 v–t 线图" data-i18n-mode="inline">Sketch pad: v–t graph with backward direction as positive</span>
+                  <div class="pen-group">
+                    <button type="button" class="pen-dot active" data-color="#0f172a" style="background:#0f172a;"></button>
+                    <button type="button" class="pen-dot" data-color="#dc2626" style="background:#dc2626;"></button>
+                    <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+                  </div>
+                </div>
+                <canvas class="draw-pad" width="520" height="170"></canvas>
+              </div>
+              <div id="b2c2-qc6-sol" class="model-sol teacher-reveal hidden">
+                <div data-zh="示范步骤：0–20 s 面积 = −½ × 20 × 10 = −100 m；20–100 s 面积 = ½ × 80 × 15 = +600 m。平均速度 = 500/100 = 5 m s⁻¹；平均速率 = 700/100 = 7 m s⁻¹。(b) 线图沿时间轴上下翻转（过 (0, +10)、(20, 0)、(50, −15)、(100, 0)）。">
+                  0–20 s area = −½ × 20 × 10 = −100 m; 20–100 s area = ½ × 80 × 15 = +600 m. Average velocity = 500/100 = 5 m s⁻¹; Average speed = 700/100 = 7 m s⁻¹. (b) Reflect graph across the t-axis: passes through (0, +10), (20, 0), (50, −15), (100, 0).
+                </div>
+                <div class="diagram-card" style="margin-top:8px;">
+                  <svg viewBox="0 0 360 175" style="max-width:340px;">
+                    <line x1="50" y1="88" x2="340" y2="88" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                    <line x1="50" y1="165" x2="50" y2="12" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                    <text x="342" y="92" font-size="11" font-weight="700" fill="#334155">t / s</text>
+                    <text x="54" y="14" font-size="11" font-weight="700" fill="#334155">v / m s⁻¹</text>
+                    <polyline points="50,128 104,88 185,28 320,88" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="5 4" />
+                    <polyline points="50,48 104,88 185,148 320,88" fill="none" stroke="#dc2626" stroke-width="2.6" />
+                    <text x="42" y="51" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">10</text>
+                    <text x="42" y="151" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">−15</text>
+                    <text x="104" y="102" text-anchor="middle" font-size="10.5" fill="#334155">20</text>
+                    <text x="185" y="102" text-anchor="middle" font-size="10.5" fill="#334155">50</text>
+                    <text x="320" y="102" text-anchor="middle" font-size="10.5" fill="#334155">100</text>
+                    <text x="245" y="42" font-size="10.5" fill="#64748b">forward as +</text>
+                    <text x="245" y="146" font-size="10.5" font-weight="700" fill="#dc2626">backward as +</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 7</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c2-qc7-sol" data-zh="👁️ 查看示范线图" data-i18n-mode="inline">👁️ Show Model Graphs</button>
+            </div>
+            <div data-zh="洛莹以 1.5 m s⁻¹ 向右走了 10 s。休息 20 s 后，她用 15 s 走回起点。试草绘洛莹的 <em>s–t</em> 线图和 <em>v–t</em> 线图。">Annie walks at 1.5 m s<sup>−1</sup> towards the right for 10 s. After resting for 20 s, she walks back to the starting position in 15 s. Sketch the <em>s–t</em> graph and <em>v–t</em> graph of Annie for her journey.</div>
+            <div class="diagram-row">
+              <div class="canvas-shell">
+                <div class="canvas-bar">
+                  <span data-zh="s–t 线图草绘区" data-i18n-mode="inline">s–t graph sketch</span>
+                  <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+                </div>
+                <canvas class="draw-pad" width="320" height="165"></canvas>
+              </div>
+              <div class="canvas-shell">
+                <div class="canvas-bar">
+                  <span data-zh="v–t 线图草绘区" data-i18n-mode="inline">v–t graph sketch</span>
+                  <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+                </div>
+                <canvas class="draw-pad" width="320" height="165"></canvas>
+              </div>
+            </div>
+            <div id="b2c2-qc7-sol" class="model-sol teacher-reveal hidden">
+              <div class="diagram-row" style="margin:4px 0;">
+                <div class="diagram-card">
+                  <svg viewBox="0 0 260 140" style="max-width:250px;">
+                    <line x1="38" y1="115" x2="235" y2="115" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                    <line x1="38" y1="115" x2="38" y2="15" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                    <text x="238" y="119" font-size="11" font-weight="700" fill="#334155">t / s</text>
+                    <text x="38" y="13" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">s / m</text>
+                    <!-- (0,0)->(38,115), (10,15)->(78,35), (30,15)->(158,35), (45,0)->(218,115) -->
+                    <polyline points="38,115 78,35 158,35 218,115" fill="none" stroke="#dc2626" stroke-width="2.5" />
+                    <line x1="38" y1="35" x2="78" y2="35" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                    <line x1="78" y1="35" x2="78" y2="115" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                    <line x1="158" y1="35" x2="158" y2="115" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                    <text x="31" y="39" text-anchor="end" font-size="10.5" font-weight="700" fill="#334155">15</text>
+                    <text x="78" y="129" text-anchor="middle" font-size="10.5" fill="#334155">10</text>
+                    <text x="158" y="129" text-anchor="middle" font-size="10.5" fill="#334155">30</text>
+                    <text x="218" y="129" text-anchor="middle" font-size="10.5" fill="#334155">45</text>
+                  </svg>
+                </div>
+                <div class="diagram-card">
+                  <svg viewBox="0 0 260 140" style="max-width:250px;">
+                    <line x1="38" y1="80" x2="235" y2="80" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                    <line x1="38" y1="130" x2="38" y2="12" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                    <text x="238" y="84" font-size="11" font-weight="700" fill="#334155">t / s</text>
+                    <text x="42" y="14" font-size="11" font-weight="700" fill="#334155">v / m s⁻¹</text>
+                    <!-- 0-10: +1.5 (y=35), 10-30: 0 (y=80), 30-45: -1 (y=110) -->
+                    <line x1="38" y1="35" x2="78" y2="35" stroke="#dc2626" stroke-width="2.6" />
+                    <line x1="78" y1="80" x2="158" y2="80" stroke="#dc2626" stroke-width="3" />
+                    <line x1="158" y1="110" x2="218" y2="110" stroke="#dc2626" stroke-width="2.6" />
+                    <line x1="78" y1="35" x2="78" y2="80" stroke="#94a3b8" stroke-dasharray="3 3" />
+                    <line x1="158" y1="80" x2="158" y2="110" stroke="#94a3b8" stroke-dasharray="3 3" />
+                    <line x1="218" y1="80" x2="218" y2="110" stroke="#94a3b8" stroke-dasharray="3 3" />
+                    <text x="31" y="39" text-anchor="end" font-size="10.5" font-weight="700" fill="#334155">1.5</text>
+                    <text x="31" y="114" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">−1</text>
+                    <text x="78" y="95" text-anchor="middle" font-size="10.5" fill="#334155">10</text>
+                    <text x="158" y="72" text-anchor="middle" font-size="10.5" fill="#334155">30</text>
+                    <text x="218" y="72" text-anchor="middle" font-size="10.5" fill="#334155">45</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 8</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c2-qc8-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="指出在以下情况中，物体 X 和 Y 在什么时间相遇（假设两者在 <em>t</em> = 0 时位于同一出发点）。">In each of the following cases, find the time at which objects X and Y meet (assume both start from the same position at <em>t</em> = 0).</div>
+
+            <div class="diagram-row">
+              <div class="diagram-card">
+                <svg viewBox="0 0 260 155" style="max-width:250px;">
+                  <line x1="40" y1="125" x2="240" y2="125" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                  <line x1="40" y1="125" x2="40" y2="15" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                  <text x="242" y="129" font-size="11" font-weight="700" fill="#334155">t / s</text>
+                  <text x="40" y="13" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">s / m</text>
+                  <!-- X: horizontal at s=15 (y=57.5) -->
+                  <line x1="40" y1="57.5" x2="225" y2="57.5" stroke="#1d4ed8" stroke-width="2.4" />
+                  <text x="215" y="51" text-anchor="end" font-size="10.5" font-weight="700" fill="#1d4ed8">object X</text>
+                  <!-- Y: (0,0)->(40,125), (3,15)->(130,57.5), (4,20)->(160,35), horizontal to (225,35) -->
+                  <polyline points="40,125 160,35 225,35" fill="none" stroke="#dc2626" stroke-width="2.4" />
+                  <text x="215" y="29" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">object Y</text>
+                  <line x1="130" y1="57.5" x2="130" y2="125" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                  <line x1="160" y1="35" x2="160" y2="125" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                  <line x1="40" y1="35" x2="160" y2="35" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                  <text x="33" y="61" text-anchor="end" font-size="10.5" font-weight="700" fill="#334155">15</text>
+                  <text x="33" y="39" text-anchor="end" font-size="10.5" font-weight="700" fill="#334155">20</text>
+                  <text x="130" y="139" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">3</text>
+                  <text x="160" y="139" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">4</text>
+                </svg>
+                <div class="diagram-caption">(a) <em>s–t</em> graph</div>
+              </div>
+              <div class="diagram-card">
+                <svg viewBox="0 0 260 155" style="max-width:250px;">
+                  <line x1="40" y1="125" x2="240" y2="125" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                  <line x1="40" y1="125" x2="40" y2="15" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                  <text x="242" y="129" font-size="11" font-weight="700" fill="#334155">t / s</text>
+                  <text x="44" y="14" font-size="11" font-weight="700" fill="#334155">v / m s⁻¹</text>
+                  <line x1="40" y1="57.5" x2="225" y2="57.5" stroke="#1d4ed8" stroke-width="2.4" />
+                  <text x="215" y="51" text-anchor="end" font-size="10.5" font-weight="700" fill="#1d4ed8">object X</text>
+                  <polyline points="40,125 160,35 225,35" fill="none" stroke="#dc2626" stroke-width="2.4" />
+                  <text x="215" y="29" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">object Y</text>
+                  <line x1="130" y1="57.5" x2="130" y2="125" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                  <line x1="160" y1="35" x2="160" y2="125" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                  <line x1="40" y1="35" x2="160" y2="35" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                  <text x="33" y="61" text-anchor="end" font-size="10.5" font-weight="700" fill="#334155">15</text>
+                  <text x="33" y="39" text-anchor="end" font-size="10.5" font-weight="700" fill="#334155">20</text>
+                  <text x="130" y="139" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">3</text>
+                  <text x="160" y="139" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">4</text>
+                </svg>
+                <div class="diagram-caption">(b) <em>v–t</em> graph</div>
+              </div>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label">Solution</div>
+              <div data-zh="(a) 两个物体在 <em>t</em> = {{b2c2_qc8_a}} s 相遇。">(a) The two objects meet at <em>t</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc8_a" data-ans="3|3 s" style="width:60px;" /><span class="teacher-ans">3</span></span> s.</div>
+              <div style="margin-top:5px;" data-zh="(b) 设两个物体在 <em>t</em> = <em>T</em> 相遇。由 <em>v–t</em> 线图下方的面积相等：½ × 4 × 20 + 20 × (<em>T</em> − 4) = 15<em>T</em> ⇒ <em>T</em> = {{b2c2_qc8_b}} s。">(b) Let the two objects meet at <em>t</em> = <em>T</em>. Equating areas under the <em>v–t</em> graphs: ½ × 4 × 20 + 20 × (<em>T</em> − 4) = 15<em>T</em> ⇒ <em>T</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc8_b" data-ans="8|8 s" style="width:60px;" /><span class="teacher-ans">8</span></span> s.</div>
+              <div id="b2c2-qc8-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) s–t 线图交点表示位置相同，故 t = 3 s；(b) v–t 线图下方总面积相等时位移相同：40 + 20T − 80 = 15T ⇒ 5T = 40 ⇒ T = 8 s。">
+                (a) Intersection of s–t graphs means same position: t = 3 s. (b) Equal areas under v–t graphs: 40 + 20(T − 4) = 15T ⇒ 5T = 40 ⇒ T = 8 s.
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header"><span class="qc-badge">⚡ Quick Check 9</span></div>
+            <div data-zh="欣庭和嘉琪在直路上跑步。在时间 <em>t</em> = 0，她们身处的位置相同。下图显示两人的 <em>v–t</em> 线图。判断下列叙述是否正确。">Amy and Betty run along a straight road. They are at the same position at time <em>t</em> = 0. The figure below shows their <em>v–t</em> graphs. Determine whether each of the following statements is correct.</div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 250 140" style="max-width:235px;">
+                <line x1="35" y1="115" x2="225" y2="115" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                <line x1="35" y1="115" x2="35" y2="15" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                <text x="228" y="119" font-size="11" font-weight="700" fill="#334155">t / s</text>
+                <text x="28" y="18" font-size="11.5" font-style="italic" font-weight="700" fill="#334155">v</text>
+                <!-- Amy (concave down, higher area) -->
+                <path d="M 35 115 Q 75 40, 175 35" fill="none" stroke="#1d4ed8" stroke-width="2.5" />
+                <text x="85" y="48" font-size="11" font-weight="700" fill="#1d4ed8">Amy</text>
+                <!-- Betty (straight line) -->
+                <line x1="35" y1="115" x2="175" y2="35" stroke="#dc2626" stroke-width="2.4" />
+                <text x="128" y="88" font-size="11" font-weight="700" fill="#dc2626">Betty</text>
+                <line x1="175" y1="35" x2="175" y2="115" stroke="#94a3b8" stroke-dasharray="3 3" />
+                <text x="175" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">5</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div data-zh="(a) 欣庭和嘉琪在 <em>t</em> = 5 s 时相遇。 {{b2c2_qc9_a}}">(a) Amy meets Betty at <em>t</em> = 5 s. <span class="blank-wrap"><select class="blank-select" data-id="b2c2_qc9_a" data-ans="Incorrect|不正确"><option value="">—</option><option value="Correct">Correct</option><option value="Incorrect">Incorrect</option></select><span class="teacher-ans">Incorrect</span></span></div>
+              <div style="margin-top:5px;" data-zh="(b) 从 <em>t</em> = 0 至 <em>t</em> = 5 s，欣庭的平均速率比嘉琪高。 {{b2c2_qc9_b}}">(b) The average speed of Amy from <em>t</em> = 0 to <em>t</em> = 5 s is higher than that of Betty. <span class="blank-wrap"><select class="blank-select" data-id="b2c2_qc9_b" data-ans="Correct|正确"><option value="">—</option><option value="Correct">Correct</option><option value="Incorrect">Incorrect</option></select><span class="teacher-ans">Correct</span></span></div>
+              <div style="margin-top:5px;" data-zh="(c) 从 <em>t</em> = 0 至 <em>t</em> = 5 s，欣庭的平均加速度比嘉琪大。 {{b2c2_qc9_c}}">(c) The average acceleration of Amy from <em>t</em> = 0 to <em>t</em> = 5 s is greater than that of Betty. <span class="blank-wrap"><select class="blank-select" data-id="b2c2_qc9_c" data-ans="Incorrect|不正确"><option value="">—</option><option value="Correct">Correct</option><option value="Incorrect">Incorrect</option></select><span class="teacher-ans">Incorrect</span></span></div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="3">
+            <li data-zh="<strong>加速度–时间关系线图（<em>a–t</em> 线图）</strong>：加速度–时间关系线图显示物体在不同时刻的加速度。"><strong>Acceleration–time graph (<em>a–t</em> graph)</strong>: An acceleration–time graph is a graph that shows the acceleration of an object at different instants.</li>
+            <li data-zh="<em>s–t</em> 线图、<em>v–t</em> 线图和 <em>a–t</em> 线图之间的关系如下：">The <em>s–t</em> graph, <em>v–t</em> graph and <em>a–t</em> graph have the following relationships:</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 460 105" style="max-width:445px;">
+              <rect x="14" y="34" width="104" height="36" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2" />
+              <text x="66" y="56" text-anchor="middle" font-size="13" font-weight="800" fill="#0f3d7a">s–t graph</text>
+              <rect x="178" y="34" width="104" height="36" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2" />
+              <text x="230" y="56" text-anchor="middle" font-size="13" font-weight="800" fill="#0f3d7a">v–t graph</text>
+              <rect x="342" y="34" width="104" height="36" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2" />
+              <text x="394" y="56" text-anchor="middle" font-size="13" font-weight="800" fill="#0f3d7a">a–t graph</text>
+              <!-- Slope arrows -->
+              <path d="M 118 44 Q 148 18, 176 42" fill="none" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arr-b2-blue)" />
+              <text x="148" y="21" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4ed8">slope</text>
+              <path d="M 282 44 Q 312 18, 340 42" fill="none" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arr-b2-blue)" />
+              <text x="312" y="21" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4ed8">slope</text>
+              <!-- Area arrows -->
+              <path d="M 178 62 Q 148 88, 120 64" fill="none" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-b2-red)" />
+              <text x="148" y="97" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">area → Δs</text>
+              <path d="M 342 62 Q 312 88, 284 64" fill="none" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-b2-red)" />
+              <text x="312" y="97" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">area → Δv</text>
+            </svg>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 10</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c2-qc10-sol" data-zh="👁️ 查看示范线图" data-i18n-mode="inline">👁️ Show Model Graphs</button>
+            </div>
+            <div data-zh="以下是两个不同物体的 <em>v–t</em> 线图。试草绘它们的 <em>s–t</em> 线图和 <em>a–t</em> 线图。假设两个物体在 <em>t</em> = 0 时位于 <em>s</em> = 0 的位置。">The <em>v–t</em> graphs of two different objects are given below. Sketch their <em>s–t</em> graphs and <em>a–t</em> graphs. Assume that both objects start at <em>s</em> = 0 when <em>t</em> = 0.</div>
+
+            <div class="diagram-row">
+              <div class="diagram-card">
+                <svg viewBox="0 0 240 130" style="max-width:225px;">
+                  <line x1="35" y1="105" x2="215" y2="105" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                  <line x1="35" y1="105" x2="35" y2="15" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                  <text x="218" y="109" font-size="10.5" font-weight="700" fill="#334155">t / s</text>
+                  <text x="28" y="18" font-size="11.5" font-style="italic" font-weight="700" fill="#334155">v</text>
+                  <polyline points="35,105 155,35 195,35" fill="none" stroke="#1d4ed8" stroke-width="2.5" />
+                  <line x1="155" y1="35" x2="155" y2="105" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                  <line x1="195" y1="35" x2="195" y2="105" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                  <text x="155" y="119" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">15</text>
+                  <text x="195" y="119" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">20</text>
+                </svg>
+                <div class="diagram-caption">(a) Given <em>v–t</em> graph</div>
+              </div>
+              <div class="diagram-card">
+                <svg viewBox="0 0 240 130" style="max-width:225px;">
+                  <line x1="35" y1="72" x2="215" y2="72" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                  <line x1="35" y1="120" x2="35" y2="12" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+                  <text x="218" y="76" font-size="10.5" font-weight="700" fill="#334155">t / s</text>
+                  <text x="28" y="16" font-size="11.5" font-style="italic" font-weight="700" fill="#334155">v</text>
+                  <polyline points="35,32 115,32 155,72 195,112" fill="none" stroke="#1d4ed8" stroke-width="2.5" />
+                  <line x1="115" y1="32" x2="115" y2="72" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                  <line x1="195" y1="72" x2="195" y2="112" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                  <text x="115" y="86" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">10</text>
+                  <text x="155" y="86" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">15</text>
+                  <text x="195" y="65" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">20</text>
+                </svg>
+                <div class="diagram-caption">(b) Given <em>v–t</em> graph</div>
+              </div>
+            </div>
+
+            <div class="diagram-row">
+              <div class="canvas-shell">
+                <div class="canvas-bar">
+                  <span data-zh="(a) 草绘 s–t 与 a–t 线图" data-i18n-mode="inline">(a) Sketch s–t &amp; a–t graphs</span>
+                  <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+                </div>
+                <canvas class="draw-pad" width="320" height="155"></canvas>
+              </div>
+              <div class="canvas-shell">
+                <div class="canvas-bar">
+                  <span data-zh="(b) 草绘 s–t 与 a–t 线图" data-i18n-mode="inline">(b) Sketch s–t &amp; a–t graphs</span>
+                  <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+                </div>
+                <canvas class="draw-pad" width="320" height="155"></canvas>
+              </div>
+            </div>
+
+            <div id="b2c2-qc10-sol" class="model-sol teacher-reveal hidden">
+              <div data-zh="(a) s–t：0–15 s 向上凹曲线，15–20 s 斜率恒定直线；a–t：0–15 s 正水平线，15–20 s 为 0。<br/>(b) s–t：0–10 s 直线上升，10–15 s 上凸至 15 s 达峰值，15–20 s 向下弯曲；a–t：0–10 s 为 0，10–20 s 负水平线。">
+                (a) s–t: curves up (0–15 s), straight line (15–20 s); a–t: positive constant (0–15 s), zero (15–20 s).<br/>
+                (b) s–t: straight line up (0–10 s), curves to peak at t = 15 s, curves down (15–20 s); a–t: zero (0–10 s), negative constant (10–20 s).
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header"><span class="qc-badge">⚡ Quick Check 11</span></div>
+            <div data-zh="以下是不同物体的运动线图。判断在哪个情况中物体曾改变运动方向，并指出发生的时间。">The motion graphs of different objects are shown below. Identify in which of the cases the object changes its moving direction and state when this occurs.</div>
+
+            <div class="diagram-row">
+              <div class="diagram-card">
+                <svg viewBox="0 0 220 115" style="max-width:210px;">
+                  <line x1="30" y1="92" x2="200" y2="92" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <line x1="30" y1="92" x2="30" y2="12" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <text x="202" y="96" font-size="10" font-weight="700" fill="#334155">t / s</text>
+                  <text x="22" y="16" font-size="11" font-style="italic" font-weight="700" fill="#334155">v</text>
+                  <polyline points="30,92 70,28 180,92" fill="none" stroke="#1d4ed8" stroke-width="2.3" />
+                  <line x1="70" y1="28" x2="70" y2="92" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                  <text x="70" y="106" text-anchor="middle" font-size="10" fill="#334155">5</text>
+                  <text x="180" y="106" text-anchor="middle" font-size="10" fill="#334155">20</text>
+                </svg>
+                <div class="diagram-caption">(a) <em>v–t</em> graph</div>
+              </div>
+              <div class="diagram-card">
+                <svg viewBox="0 0 220 115" style="max-width:210px;">
+                  <line x1="30" y1="58" x2="200" y2="58" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <line x1="30" y1="105" x2="30" y2="10" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <text x="202" y="62" font-size="10" font-weight="700" fill="#334155">t / s</text>
+                  <text x="22" y="14" font-size="11" font-style="italic" font-weight="700" fill="#334155">v</text>
+                  <line x1="30" y1="22" x2="180" y2="94" stroke="#1d4ed8" stroke-width="2.3" />
+                  <text x="105" y="72" text-anchor="middle" font-size="10" fill="#334155">10</text>
+                  <text x="180" y="51" text-anchor="middle" font-size="10" fill="#334155">20</text>
+                </svg>
+                <div class="diagram-caption">(b) <em>v–t</em> graph</div>
+              </div>
+              <div class="diagram-card">
+                <svg viewBox="0 0 220 115" style="max-width:210px;">
+                  <line x1="30" y1="92" x2="200" y2="92" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <line x1="30" y1="92" x2="30" y2="12" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <text x="202" y="96" font-size="10" font-weight="700" fill="#334155">t / s</text>
+                  <text x="22" y="16" font-size="11" font-style="italic" font-weight="700" fill="#334155">s</text>
+                  <polyline points="30,68 70,24 180,92" fill="none" stroke="#1d4ed8" stroke-width="2.3" />
+                  <line x1="70" y1="24" x2="70" y2="92" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                  <text x="23" y="72" text-anchor="end" font-size="10" fill="#334155">3</text>
+                  <text x="70" y="106" text-anchor="middle" font-size="10" fill="#334155">5</text>
+                  <text x="180" y="106" text-anchor="middle" font-size="10" fill="#334155">20</text>
+                </svg>
+                <div class="diagram-caption">(c) <em>s–t</em> graph</div>
+              </div>
+              <div class="diagram-card">
+                <svg viewBox="0 0 220 115" style="max-width:210px;">
+                  <line x1="30" y1="58" x2="200" y2="58" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <line x1="30" y1="105" x2="30" y2="10" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <text x="202" y="62" font-size="10" font-weight="700" fill="#334155">t / s</text>
+                  <text x="22" y="14" font-size="11" font-style="italic" font-weight="700" fill="#334155">a</text>
+                  <line x1="30" y1="26" x2="105" y2="26" stroke="#1d4ed8" stroke-width="2.3" />
+                  <line x1="105" y1="88" x2="180" y2="88" stroke="#1d4ed8" stroke-width="2.3" />
+                  <line x1="105" y1="26" x2="105" y2="88" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                </svg>
+                <div class="diagram-caption">(d) <em>a–t</em> graph</div>
+              </div>
+            </div>
+
+            <div class="qc-solution">
+              <div data-zh="(a) {{b2c2_qc11_a}}">(a) <span class="blank-wrap"><input class="blank" data-id="b2c2_qc11_a" data-ans="Does not change direction|The object does not change its moving direction|No|没有改变运动方向" style="width:270px;" /><span class="teacher-ans">The object does not change its moving direction.</span></span></div>
+              <div style="margin-top:5px;" data-zh="(b) 物体在 <em>t</em> = {{b2c2_qc11_b}} 改变运动方向。">(b) The object changes its moving direction at <em>t</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc11_b" data-ans="10 s|10" style="width:70px;" /><span class="teacher-ans">10 s</span></span>.</div>
+              <div style="margin-top:5px;" data-zh="(c) 物体在 <em>t</em> = {{b2c2_qc11_c}} 改变运动方向。">(c) The object changes its moving direction at <em>t</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc11_c" data-ans="5 s|5" style="width:70px;" /><span class="teacher-ans">5 s</span></span>.</div>
+              <div style="margin-top:5px;" data-zh="(d) {{b2c2_qc11_d}}">(d) <span class="blank-wrap"><input class="blank" data-id="b2c2_qc11_d" data-ans="Cannot be determined|无法确定" style="width:175px;" /><span class="teacher-ans">Cannot be determined</span></span></div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header"><span class="qc-badge">⚡ Quick Check 12</span></div>
+            <div data-zh="汽车 A、B 和 C 沿直路行驶，过程中都经过城镇 P。假设位移 <em>s</em> 由城镇 P 开始量度，试把以下运动线图与所描述的车配对。">Cars A, B and C travel along a straight road that passes through town P. The displacement <em>s</em> is measured from town P. Match each car to the graph describing its motion.</div>
+
+            <div class="diagram-row">
+              <div class="diagram-card">
+                <svg viewBox="0 0 180 105" style="max-width:170px;">
+                  <line x1="25" y1="84" x2="165" y2="84" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <line x1="25" y1="84" x2="25" y2="12" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <text x="168" y="88" font-size="10.5" font-style="italic" font-weight="700" fill="#334155">t</text>
+                  <text x="18" y="16" font-size="10.5" font-style="italic" font-weight="700" fill="#334155">s</text>
+                  <polyline points="25,24 90,84 155,24" fill="none" stroke="#1d4ed8" stroke-width="2.3" />
+                </svg>
+                <div class="diagram-caption">Graph W (<em>s–t</em>)</div>
+              </div>
+              <div class="diagram-card">
+                <svg viewBox="0 0 180 105" style="max-width:170px;">
+                  <line x1="25" y1="84" x2="165" y2="84" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <line x1="25" y1="84" x2="25" y2="12" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <text x="168" y="88" font-size="10.5" font-style="italic" font-weight="700" fill="#334155">t</text>
+                  <text x="18" y="16" font-size="10.5" font-style="italic" font-weight="700" fill="#334155">v</text>
+                  <polyline points="25,24 90,84 155,24" fill="none" stroke="#1d4ed8" stroke-width="2.3" />
+                </svg>
+                <div class="diagram-caption">Graph X (<em>v–t</em>)</div>
+              </div>
+              <div class="diagram-card">
+                <svg viewBox="0 0 180 105" style="max-width:170px;">
+                  <line x1="25" y1="52" x2="165" y2="52" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <line x1="25" y1="96" x2="25" y2="10" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <text x="168" y="56" font-size="10.5" font-style="italic" font-weight="700" fill="#334155">t</text>
+                  <text x="18" y="14" font-size="10.5" font-style="italic" font-weight="700" fill="#334155">s</text>
+                  <line x1="25" y1="20" x2="155" y2="84" stroke="#1d4ed8" stroke-width="2.3" />
+                </svg>
+                <div class="diagram-caption">Graph Y (<em>s–t</em>)</div>
+              </div>
+              <div class="diagram-card">
+                <svg viewBox="0 0 180 105" style="max-width:170px;">
+                  <line x1="25" y1="52" x2="165" y2="52" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <line x1="25" y1="96" x2="25" y2="10" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <text x="168" y="56" font-size="10.5" font-style="italic" font-weight="700" fill="#334155">t</text>
+                  <text x="18" y="14" font-size="10.5" font-style="italic" font-weight="700" fill="#334155">v</text>
+                  <line x1="25" y1="20" x2="155" y2="84" stroke="#1d4ed8" stroke-width="2.3" />
+                </svg>
+                <div class="diagram-caption">Graph Z (<em>v–t</em>)</div>
+              </div>
+            </div>
+
+            <div class="qc-solution">
+              <div data-zh="(a) 汽车 A 以恒速率向城镇 P 行驶。到达城镇 P 后，汽车沿相反方向以同一速率行驶：{{b2c2_qc12_a}}">(a) Car A travels towards town P at a constant speed. After arriving at town P, it makes a U-turn and travels back at the same speed: <span class="blank-wrap"><select class="blank-select" data-id="b2c2_qc12_a" data-ans="Graph W|W|线图W"><option value="">—</option><option value="Graph W">Graph W</option><option value="Graph X">Graph X</option><option value="Graph Y">Graph Y</option><option value="Graph Z">Graph Z</option></select><span class="teacher-ans">Graph W</span></span></div>
+              <div style="margin-top:5px;" data-zh="(b) 汽车 B 以匀减速度行驶，待速度降至零后便匀加速，但不改变运动方向：{{b2c2_qc12_b}}">(b) Car B leaves town P with a uniform deceleration. When its velocity becomes zero, it accelerates uniformly without changing its direction of motion: <span class="blank-wrap"><select class="blank-select" data-id="b2c2_qc12_b" data-ans="Graph X|X|线图X"><option value="">—</option><option value="Graph W">Graph W</option><option value="Graph X">Graph X</option><option value="Graph Y">Graph Y</option><option value="Graph Z">Graph Z</option></select><span class="teacher-ans">Graph X</span></span></div>
+              <div style="margin-top:5px;" data-zh="(c) 汽车 C 向城镇 P 行驶，到达后以恒速率继续向前移动：{{b2c2_qc12_c}}">(c) Car C travels towards town P and goes straight on at a constant speed: <span class="blank-wrap"><select class="blank-select" data-id="b2c2_qc12_c" data-ans="Graph Y|Y|线图Y"><option value="">—</option><option value="Graph W">Graph W</option><option value="Graph X">Graph X</option><option value="Graph Y">Graph Y</option><option value="Graph Z">Graph Z</option></select><span class="teacher-ans">Graph Y</span></span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="运动分析仪器" data-i18n-mode="inline">Motion analysing tools</h3></div>
+          <ol class="ws-list">
+            <li data-zh="以下工具可以用来制作运动线图：<br/>• 运动感应器 (Motion sensor)<br/>• 内置了感应器的小车 (Trolleys with built-in sensors)<br/>• 分析运动影片的电脑软件 (Motion tracking software)">The following tools can be used to produce motion graphs:<br/>• Motion sensor<br/>• Trolleys with built-in sensors<br/>• Motion tracking software</li>
+          </ol>
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：使用运动分析工具" data-i18n-mode="inline">Experiment: Using motion analysing tools</div>
+            <div data-zh="① 装置运动感应器。开始记录数据，然后移近或远离感应器，以得出 <em>s–t</em> 和 <em>v–t</em> 线图。<br/>② 把运动感应器安置在微微倾斜的跑道顶部。开始记录数据并放开小车。观察所得的 <em>s–t</em> 和 <em>v–t</em> 线图。<br/>③ 再次在跑道上放开小车，从侧边拍摄小车运动的影片。把影片汇入运动追踪软件，观察所得的 <em>s–t</em> 和 <em>v–t</em> 线图。">① Start the data-logging program of the motion sensor. Walk towards and away from the sensor to obtain the <em>s–t</em> and <em>v–t</em> graphs.<br/>② Put the motion sensor at the upper end of the gently inclined runway. Start data-logging. Release the trolley at the top of the runway. Note the <em>s–t</em> and <em>v–t</em> graphs obtained.<br/>③ Release a trolley on the runway again and record a video of its motion from sideways. Import the video to the motion tracking software. Note the <em>s–t</em> and <em>v–t</em> graphs obtained.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.3 EQUATIONS OF UNIFORMLY ACCELERATED MOTION        -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-3">
+        <div class="sec-banner"><span class="sec-num">2.3</span><h2 class="sec-name" data-zh="匀加速运动方程" data-i18n-mode="inline">Equations of uniformly accelerated motion</h2></div>
+
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="推导运动方程" data-i18n-mode="inline">Deriving the equations of motion</h3></div>
+          <ol class="ws-list">
+            <li>
+              <div data-zh="<strong>匀加速运动方程：</strong>对于以匀加速度沿直线移动的物体，"><strong>Equations of uniformly accelerated motion:</strong> For an object moving along a straight line with uniform acceleration,</div>
+              <div style="margin-top:6px;" data-zh="(1) <em>v</em> = <em>u</em> + <em>at</em>">(1) <strong><em>v</em> = <em>u</em> + <em>at</em></strong></div>
+              <div style="margin-top:5px;" data-zh="(2) <em>s</em> = {{b2c2_23a1}}">(2) <em>s</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_23a1" data-ans="1/2(u+v)t|½(u+v)t|(u+v)t/2|0.5(u+v)t" style="width:120px;" /><span class="teacher-ans">½(u + v)t</span></span></div>
+              <div style="margin-top:5px;" data-zh="(3) <em>s</em> = {{b2c2_23a2}}">(3) <em>s</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_23a2" data-ans="ut+1/2at^2|ut + 1/2at^2|ut + ½at²|ut+0.5at^2" style="width:130px;" /><span class="teacher-ans">ut + ½at²</span></span></div>
+              <div style="margin-top:5px;" data-zh="(4) <em>v</em>² = {{b2c2_23a3}}">(4) <em>v</em><sup>2</sup> = <span class="blank-wrap"><input class="blank" data-id="b2c2_23a3" data-ans="u^2+2as|u^2 + 2as|u² + 2as" style="width:115px;" /><span class="teacher-ans">u² + 2as</span></span></div>
+              <div style="margin-top:6px; font-size:13px; color:var(--muted);" data-zh="* <em>u</em>：初速度，<em>v</em>：末速度，<em>s</em>：位移，<em>a</em>：加速度，<em>t</em>：时间">* <em>u</em>: initial velocity, <em>v</em>: final velocity, <em>s</em>: displacement, <em>a</em>: acceleration, <em>t</em>: time</div>
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 280 140" style="max-width:265px;">
+              <line x1="40" y1="115" x2="255" y2="115" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+              <line x1="40" y1="115" x2="40" y2="15" stroke="#334155" stroke-width="2" marker-end="url(#arr-b2-slate)" />
+              <polygon points="40,115 40,75 210,30 210,115" fill="#dbeafe" opacity="0.65" />
+              <line x1="40" y1="75" x2="210" y2="30" stroke="#1d4ed8" stroke-width="2.6" />
+              <line x1="40" y1="30" x2="210" y2="30" stroke="#94a3b8" stroke-dasharray="3 3" />
+              <line x1="210" y1="30" x2="210" y2="115" stroke="#94a3b8" stroke-dasharray="3 3" />
+              <text x="32" y="79" text-anchor="end" font-size="11.5" font-style="italic" font-weight="700" fill="#0f3d7a">u</text>
+              <text x="32" y="34" text-anchor="end" font-size="11.5" font-style="italic" font-weight="700" fill="#0f3d7a">v</text>
+              <text x="210" y="129" text-anchor="middle" font-size="11.5" font-style="italic" font-weight="700" fill="#0f3d7a">t</text>
+              <text x="125" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">Area = s = ½(u + v)t</text>
+              <text x="125" y="42" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">slope = a = (v − u)/t</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="应用运动方程" data-i18n-mode="inline">Applying the equations of motion</h3></div>
+          <ol class="ws-list">
+            <li>
+              <div data-zh="注意下列几点：">Note that:</div>
+              <div style="margin-top:4px;" data-zh="(a) 这些方程只适用于 {{b2c2_23b1}} 运动（<em>a</em> = 常数）。">(a) These equations apply to <span class="blank-wrap"><input class="blank" data-id="b2c2_23b1" data-ans="uniformly|匀加速" style="width:95px;" /><span class="teacher-ans">uniformly</span></span> accelerated motion only (<em>a</em> = constant).</div>
+              <div style="margin-top:4px;" data-zh="(b) 如果知道 <em>a</em>、<em>u</em>、<em>v</em>、<em>s</em> 和 <em>t</em> 之中任何 {{b2c2_23b2}} 个的数值，就可以运用这些方程来求得余下物理量的数值。">(b) If we know any <span class="blank-wrap"><input class="blank" data-id="b2c2_23b2" data-ans="three|3|三" style="width:70px;" /><span class="teacher-ans">three</span></span> among the quantities <em>a</em>, <em>u</em>, <em>v</em>, <em>s</em> and <em>t</em>, the remaining quantities can be found using these equations.</div>
+              <div style="margin-top:4px;" data-zh="(c) <em>s</em>、<em>u</em>、<em>v</em> 和 <em>a</em> 的正负号必须与选取的正方向 {{b2c2_23b3}}。">(c) The signs of <em>s</em>, <em>u</em>, <em>v</em> and <em>a</em> should be <span class="blank-wrap"><input class="blank" data-id="b2c2_23b3" data-ans="consistent|一致" style="width:95px;" /><span class="teacher-ans">consistent</span></span> with the positive direction defined for the problem.</div>
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 13</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c2-qc13-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="快艇沿直线匀加速，在 5 s 内从静止加速至 43.2 km h⁻¹。<br/>(a) 计算快艇的加速度。<br/>(b) 接着，快艇在 1.5 s 内减速至 36 km h⁻¹。计算快艇在减速时行驶的距离。">A boat accelerates uniformly along a straight line from rest to 43.2 km h<sup>−1</sup> in 5 s.<br/>(a) Find the acceleration of the boat.<br/>(b) The boat then decelerates to 36 km h<sup>−1</sup> in 1.5 s. Find the distance travelled by the boat when it decelerates.</div>
+            <div class="qc-solution">
+              <div class="sol-label">Solution</div>
+              <div data-zh="取快艇前进的方向为正。<br/>(a) <em>u</em> = {{b2c2_qc13_a1}}，<em>v</em> = 43.2 km h⁻¹ = {{b2c2_qc13_a2}} m s⁻¹，<em>t</em> = {{b2c2_qc13_a3}} s，<em>a</em> = ?<br/>根据 <em>v</em> = <em>u</em> + <em>at</em>，<em>a</em> = (12 − 0) / 5 = {{b2c2_qc13_a4}}。<br/>快艇的加速度是 {{b2c2_qc13_a5}}。">
+                Take the forward direction as positive.<br/>
+                (a) <em>u</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc13_a1" data-ans="0|0 m s^-1" style="width:55px;" /><span class="teacher-ans">0</span></span>, <em>v</em> = 43.2 km h<sup>−1</sup> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc13_a2" data-ans="12" style="width:55px;" /><span class="teacher-ans">12</span></span> m s<sup>−1</sup>, <em>t</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc13_a3" data-ans="5" style="width:50px;" /><span class="teacher-ans">5</span></span> s, <em>a</em> = ?<br/>
+                By <em>v</em> = <em>u</em> + <em>at</em>, <em>a</em> = (12 − 0) / 5 = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc13_a4" data-ans="2.4 m s^-2|2.4 m/s^2|2.4" style="width:90px;" /><span class="teacher-ans">2.4 m s⁻²</span></span>.<br/>
+                The acceleration of the boat is <span class="blank-wrap"><input class="blank" data-id="b2c2_qc13_a5" data-ans="2.4 m s^-2|2.4 m/s^2|2.4 m s⁻²" style="width:95px;" /><span class="teacher-ans">2.4 m s⁻²</span></span>.
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) <em>u</em> = {{b2c2_qc13_b1}} m s⁻¹，<em>v</em> = 36 km h⁻¹ = {{b2c2_qc13_b2}} m s⁻¹，<em>t</em> = {{b2c2_qc13_b3}} s，<em>s</em> = ?<br/>根据 <em>s</em> = ½(<em>u</em> + <em>v</em>)<em>t</em>，快艇行驶的距离是 {{b2c2_qc13_b4}}。">
+                (b) <em>u</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc13_b1" data-ans="12" style="width:55px;" /><span class="teacher-ans">12</span></span> m s<sup>−1</sup>, <em>v</em> = 36 km h<sup>−1</sup> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc13_b2" data-ans="10" style="width:55px;" /><span class="teacher-ans">10</span></span> m s<sup>−1</sup>, <em>t</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc13_b3" data-ans="1.5" style="width:55px;" /><span class="teacher-ans">1.5</span></span> s, <em>s</em> = ?<br/>
+                By <em>s</em> = ½(<em>u</em> + <em>v</em>)<em>t</em>, the distance travelled is <span class="blank-wrap"><input class="blank" data-id="b2c2_qc13_b4" data-ans="16.5 m|16.5m|16.5" style="width:85px;" /><span class="teacher-ans">16.5 m</span></span>.
+              </div>
+              <div id="b2c2-qc13-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 43.2 km h⁻¹ = 43.2 / 3.6 = 12 m s⁻¹，a = (12 − 0)/5 = 2.4 m s⁻²；(b) 36 km h⁻¹ = 10 m s⁻¹，s = ½(12 + 10)(1.5) = 16.5 m。">
+                (a) v = 43.2 / 3.6 = 12 m s⁻¹, a = (12 − 0) / 5 = 2.4 m s⁻². (b) v = 36 / 3.6 = 10 m s⁻¹, s = ½(12 + 10)(1.5) = 16.5 m.
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 14</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c2-qc14-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="粒子以匀加速度 −2 m s⁻² 沿直线运动。如果粒子的初速度是 8 m s⁻¹，它在 10 s 内移动的总距离是多少？">A particle travels as shown below with uniform acceleration −2 m s<sup>−2</sup> along a straight line. If its initial velocity is 8 m s<sup>−1</sup>, what is the total distance travelled by the particle in 10 s?</div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 380 95" style="max-width:360px;">
+                <line x1="25" y1="68" x2="355" y2="68" stroke="#334155" stroke-width="1.8" />
+                <circle cx="185" cy="68" r="4.5" fill="#0f3d7a" />
+                <text x="185" y="85" text-anchor="middle" font-size="11" font-weight="700" fill="#0f3d7a">start (u = 8 m s⁻¹)</text>
+                <!-- Forward path s1 -->
+                <path d="M 185 52 L 310 52 C 325 52, 325 32, 310 32 L 60 32" fill="none" stroke="#1d4ed8" stroke-width="2.3" marker-end="url(#arr-b2-blue)" />
+                <text x="250" y="47" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">s₁ = 16 m</text>
+                <text x="330" y="45" font-size="10.5" font-weight="700" fill="#dc2626">v = 0</text>
+                <text x="120" y="25" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">s₂ = −20 m (at t = 10 s)</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label">Solution</div>
+              <div data-zh="先计算粒子改变运动方向前所移动的距离 <em>s</em>₁：<br/><em>u</em> = {{b2c2_qc14_1}}，<em>v</em> = {{b2c2_qc14_2}}，<em>a</em> = {{b2c2_qc14_3}}，<em>s</em>₁ = ?<br/>由 <em>v</em>² = <em>u</em>² + 2<em>as</em>，得 <em>s</em>₁ = {{b2c2_qc14_4}}。">
+                First find the distance travelled <em>s</em><sub>1</sub> until the particle changes its moving direction.<br/>
+                <em>u</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc14_1" data-ans="8 m s^-1|8 m/s|8" style="width:75px;" /><span class="teacher-ans">8 m s⁻¹</span></span>, <em>v</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc14_2" data-ans="0" style="width:45px;" /><span class="teacher-ans">0</span></span>, <em>a</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc14_3" data-ans="-2 m s^-2|-2 m/s^2|−2 m s⁻²|-2" style="width:85px;" /><span class="teacher-ans">−2 m s⁻²</span></span>, <em>s</em><sub>1</sub> = ?<br/>
+                By <em>v</em><sup>2</sup> = <em>u</em><sup>2</sup> + 2<em>as</em>, <em>s</em><sub>1</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc14_4" data-ans="16 m|16m|16" style="width:65px;" /><span class="teacher-ans">16 m</span></span>.
+              </div>
+              <div style="margin-top:6px;" data-zh="然后计算粒子在 10 s 内的总位移 <em>s</em>₂：<br/><em>u</em> = {{b2c2_qc14_5}}，<em>a</em> = {{b2c2_qc14_6}}，<em>t</em> = {{b2c2_qc14_7}}，<em>s</em>₂ = ?<br/>由 <em>s</em> = <em>ut</em> + ½<em>at</em>²，得 <em>s</em>₂ = {{b2c2_qc14_8}}。<br/>粒子移动的总距离 = 16 + 16 + 20 = {{b2c2_qc14_9}}。">
+                Then find the total displacement <em>s</em><sub>2</sub> in 10 s.<br/>
+                <em>u</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc14_5" data-ans="8 m s^-1|8 m/s|8" style="width:75px;" /><span class="teacher-ans">8 m s⁻¹</span></span>, <em>a</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc14_6" data-ans="-2 m s^-2|-2 m/s^2|−2 m s⁻²|-2" style="width:85px;" /><span class="teacher-ans">−2 m s⁻²</span></span>, <em>t</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc14_7" data-ans="10 s|10s|10" style="width:60px;" /><span class="teacher-ans">10 s</span></span>, <em>s</em><sub>2</sub> = ?<br/>
+                By <em>s</em> = <em>ut</em> + ½<em>at</em><sup>2</sup>, <em>s</em><sub>2</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc14_8" data-ans="-20 m|-20m|−20 m|-20" style="width:75px;" /><span class="teacher-ans">−20 m</span></span>.<br/>
+                Total distance travelled = 16 + 16 + 20 = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc14_9" data-ans="52 m|52m|52" style="width:70px;" /><span class="teacher-ans">52 m</span></span>.
+              </div>
+              <div id="b2c2-qc14-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：s₁ = (0 − 8²) / [2(−2)] = 16 m；s₂ = 8(10) + ½(−2)(10²) = 80 − 100 = −20 m；总距离 = 16 + 16 + 20 = 52 m。">
+                s₁ = (0 − 8²) / [2(−2)] = 16 m. s₂ = 8(10) + ½(−2)(10²) = −20 m. Total distance = 16 + 16 + 20 = 52 m.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="运动方程和运动线图" data-i18n-mode="inline">Equations of motion and motion graphs</h3></div>
+          <ol class="ws-list">
+            <li>
+              <div data-zh="物体从某个初速度 <em>u</em> 开始以匀加速度 <em>a</em> 移动：">For an object moving with a given initial velocity <em>u</em> and uniform acceleration <em>a</em>:</div>
+              <div style="margin-top:6px;" data-zh="(a) <strong>已知 <em>a</em> 和 <em>u</em>：</strong><br/>(i) <em>v</em> = <em>u</em> + <em>at</em>：• <em>v</em> ∝ {{b2c2_23c1}}；• 斜率 = {{b2c2_23c2}}；• <em>y</em> 截距 = {{b2c2_23c3}}<br/>(ii) <em>s</em> = <em>ut</em> + ½<em>at</em>²：• 线图是 {{b2c2_23c4}}；• 通过 {{b2c2_23c5}}<br/>(iii) <em>v</em>² = <em>u</em>² + 2<em>as</em>：• <em>v</em>² ∝ {{b2c2_23c6}}；• 斜率 = {{b2c2_23c7}}；• <em>y</em> 截距 = {{b2c2_23c8}}">
+                (a) <strong>Given <em>a</em> and <em>u</em>:</strong><br/>
+                (i) <em>v</em> = <em>u</em> + <em>at</em>: • <em>v</em> ∝ <span class="blank-wrap"><input class="blank" data-id="b2c2_23c1" data-ans="t" style="width:45px;" /><span class="teacher-ans">t</span></span>; • slope = <span class="blank-wrap"><input class="blank" data-id="b2c2_23c2" data-ans="a" style="width:45px;" /><span class="teacher-ans">a</span></span>; • <em>y</em>-intercept = <span class="blank-wrap"><input class="blank" data-id="b2c2_23c3" data-ans="u" style="width:45px;" /><span class="teacher-ans">u</span></span><br/>
+                (ii) <em>s</em> = <em>ut</em> + ½<em>at</em><sup>2</sup>: • <span class="blank-wrap"><input class="blank" data-id="b2c2_23c4" data-ans="curved|curve|曲线" style="width:75px;" /><span class="teacher-ans">curved</span></span> graph; • passing through <span class="blank-wrap"><input class="blank" data-id="b2c2_23c5" data-ans="origin|the origin|原点" style="width:75px;" /><span class="teacher-ans">origin</span></span><br/>
+                (iii) <em>v</em><sup>2</sup> = <em>u</em><sup>2</sup> + 2<em>as</em>: • <em>v</em><sup>2</sup> ∝ <span class="blank-wrap"><input class="blank" data-id="b2c2_23c6" data-ans="s" style="width:45px;" /><span class="teacher-ans">s</span></span>; • slope = <span class="blank-wrap"><input class="blank" data-id="b2c2_23c7" data-ans="2a" style="width:50px;" /><span class="teacher-ans">2a</span></span>; • <em>y</em>-intercept = <span class="blank-wrap"><input class="blank" data-id="b2c2_23c8" data-ans="u^2|u2|u²" style="width:50px;" /><span class="teacher-ans">u²</span></span>
+              </div>
+              <div style="margin-top:8px;" data-zh="(b) <strong>已知 <em>a</em>，<em>u</em> = 0：</strong><br/>(i) <em>v</em> = <em>at</em>：• <em>v</em> ∝ {{b2c2_23c9}}；• 斜率 = {{b2c2_23c10}}<br/>(ii) <em>s</em> = ½<em>at</em>²：• <em>s</em> ∝ {{b2c2_23c11}}；• 斜率 = {{b2c2_23c12}}<br/>(iii) <em>v</em>² = 2<em>as</em>：• <em>v</em>² ∝ {{b2c2_23c13}}；• 斜率 = {{b2c2_23c14}}">
+                (b) <strong>Given <em>a</em>, <em>u</em> = 0:</strong><br/>
+                (i) <em>v</em> = <em>at</em>: • <em>v</em> ∝ <span class="blank-wrap"><input class="blank" data-id="b2c2_23c9" data-ans="t" style="width:45px;" /><span class="teacher-ans">t</span></span>; • slope = <span class="blank-wrap"><input class="blank" data-id="b2c2_23c10" data-ans="a" style="width:45px;" /><span class="teacher-ans">a</span></span><br/>
+                (ii) <em>s</em> = ½<em>at</em><sup>2</sup>: • <em>s</em> ∝ <span class="blank-wrap"><input class="blank" data-id="b2c2_23c11" data-ans="t^2|t2|t²" style="width:50px;" /><span class="teacher-ans">t²</span></span>; • slope = <span class="blank-wrap"><input class="blank" data-id="b2c2_23c12" data-ans="1/2a|0.5a|a/2|½a" style="width:55px;" /><span class="teacher-ans">½a</span></span><br/>
+                (iii) <em>v</em><sup>2</sup> = 2<em>as</em>: • <em>v</em><sup>2</sup> ∝ <span class="blank-wrap"><input class="blank" data-id="b2c2_23c13" data-ans="s" style="width:45px;" /><span class="teacher-ans">s</span></span>; • slope = <span class="blank-wrap"><input class="blank" data-id="b2c2_23c14" data-ans="2a" style="width:50px;" /><span class="teacher-ans">2a</span></span>
+              </div>
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 15</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c2-qc15-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="<em>y</em> 对 <em>x</em> 的直线线图可用 <em>y</em> = <em>mx</em> + <em>c</em> 表示，其中 <em>m</em> 是线图的斜率。以下显示一些描述匀加速运动的线图。试选择对应线图的运动方程，并完成下表，找出加速度 <em>a</em>。">A straight line graph of <em>y</em> against <em>x</em> can be represented by <em>y</em> = <em>mx</em> + <em>c</em> where <em>m</em> is the slope of the graph. Some graphs of uniformly accelerated motion are shown below. By choosing an equation of motion that fits the graph, complete the table and find the acceleration <em>a</em> in each case.</div>
+
+            <div class="diagram-row" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
+              <div class="diagram-card">
+                <svg viewBox="0 0 180 120" style="max-width:170px;">
+                  <line x1="30" y1="95" x2="165" y2="95" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <line x1="30" y1="95" x2="30" y2="12" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <text x="166" y="99" font-size="9.5" font-weight="700" fill="#334155">t / s</text>
+                  <text x="34" y="14" font-size="9.5" font-weight="700" fill="#334155">v / m s⁻¹</text>
+                  <line x1="30" y1="68" x2="145" y2="28" stroke="#1d4ed8" stroke-width="2.4" />
+                  <line x1="30" y1="28" x2="145" y2="28" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                  <line x1="145" y1="28" x2="145" y2="95" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                  <text x="24" y="72" text-anchor="end" font-size="10" font-weight="700" fill="#334155">2</text>
+                  <text x="24" y="32" text-anchor="end" font-size="10" font-weight="700" fill="#334155">5</text>
+                  <text x="145" y="109" text-anchor="middle" font-size="10" font-weight="700" fill="#334155">6</text>
+                </svg>
+                <div class="diagram-caption">(a)</div>
+              </div>
+              <div class="diagram-card">
+                <svg viewBox="0 0 180 120" style="max-width:170px;">
+                  <line x1="30" y1="95" x2="165" y2="95" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <line x1="30" y1="95" x2="30" y2="12" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <text x="166" y="99" font-size="9.5" font-weight="700" fill="#334155">t² / s²</text>
+                  <text x="34" y="14" font-size="9.5" font-weight="700" fill="#334155">s / m</text>
+                  <line x1="30" y1="95" x2="145" y2="28" stroke="#1d4ed8" stroke-width="2.4" />
+                  <line x1="30" y1="28" x2="145" y2="28" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                  <line x1="145" y1="28" x2="145" y2="95" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                  <text x="24" y="32" text-anchor="end" font-size="10" font-weight="700" fill="#334155">24</text>
+                  <text x="145" y="109" text-anchor="middle" font-size="10" font-weight="700" fill="#334155">16</text>
+                </svg>
+                <div class="diagram-caption">(b)</div>
+              </div>
+              <div class="diagram-card">
+                <svg viewBox="0 0 180 120" style="max-width:170px;">
+                  <line x1="30" y1="95" x2="165" y2="95" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <line x1="30" y1="95" x2="30" y2="12" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                  <text x="166" y="99" font-size="9.5" font-weight="700" fill="#334155">s / m</text>
+                  <text x="34" y="14" font-size="9.5" font-weight="700" fill="#334155">v² / m² s⁻²</text>
+                  <line x1="30" y1="68" x2="145" y2="28" stroke="#1d4ed8" stroke-width="2.4" />
+                  <line x1="30" y1="28" x2="145" y2="28" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                  <line x1="145" y1="28" x2="145" y2="95" stroke="#cbd5e1" stroke-dasharray="3 3" />
+                  <text x="24" y="72" text-anchor="end" font-size="10" font-weight="700" fill="#334155">9</text>
+                  <text x="24" y="32" text-anchor="end" font-size="10" font-weight="700" fill="#334155">25</text>
+                  <text x="145" y="109" text-anchor="middle" font-size="10" font-weight="700" fill="#334155">4</text>
+                </svg>
+                <div class="diagram-caption">(c)</div>
+              </div>
+            </div>
+
+            <table class="ws-table">
+              <thead>
+                <tr>
+                  <th></th>
+                  <th>(a)</th>
+                  <th>(b)</th>
+                  <th>(c)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-zh="运动方程" data-i18n-mode="inline">Equation of motion</td>
+                  <td><em>v</em> = <em>u</em> + <em>at</em></td>
+                  <td><em>s</em> = ½<em>at</em><sup>2</sup> (<em>u</em> = 0)</td>
+                  <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc15_c1" data-ans="v^2=u^2+2as|v^2 = u^2 + 2as|v² = u² + 2as" style="width:115px;" /><span class="teacher-ans">v² = u² + 2as</span></span></td>
+                </tr>
+                <tr>
+                  <td data-zh="斜率（以 a 表示）" data-i18n-mode="inline">Slope in terms of <em>a</em></td>
+                  <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc15_a1" data-ans="a|slope = a" style="width:75px;" /><span class="teacher-ans">a</span></span></td>
+                  <td>½<em>a</em></td>
+                  <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc15_c2" data-ans="2a|slope = 2a" style="width:75px;" /><span class="teacher-ans">2a</span></span></td>
+                </tr>
+                <tr>
+                  <td data-zh="a 的值" data-i18n-mode="inline">Value of <em>a</em></td>
+                  <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc15_a2" data-ans="0.5 m s^-2|0.5 m/s^2|0.5 m s⁻²|0.5" style="width:95px;" /><span class="teacher-ans">0.5 m s⁻²</span></span></td>
+                  <td>½<em>a</em> = 24/16 ⇒ <em>a</em> = 3 m s<sup>−2</sup></td>
+                  <td><span class="blank-wrap"><input class="blank" data-id="b2c2_qc15_c3" data-ans="2 m s^-2|2 m/s^2|2 m s⁻²|2" style="width:95px;" /><span class="teacher-ans">2 m s⁻²</span></span></td>
+                </tr>
+              </tbody>
+            </table>
+            <div id="b2c2-qc15-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 斜率 = a = (5 − 2)/6 = 0.5 m s⁻²；(b) ½a = 24/16 = 1.5 ⇒ a = 3 m s⁻²；(c) 斜率 = 2a = (25 − 9)/4 = 4 ⇒ a = 2 m s⁻²。">
+              (a) slope = a = (5 − 2)/6 = 0.5 m s⁻². (b) ½a = 24/16 ⇒ a = 3 m s⁻². (c) slope = 2a = (25 − 9)/4 = 4 ⇒ a = 2 m s⁻².
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.4 VERTICAL MOTION UNDER GRAVITY                    -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-4">
+        <div class="sec-banner"><span class="sec-num">2.4</span><h2 class="sec-name" data-zh="重力下的垂直运动" data-i18n-mode="inline">Vertical motion under gravity</h2></div>
+
+        <div class="expt-box">
+          <div class="expt-title" data-zh="实验：「硬币和羽毛」实验" data-i18n-mode="inline">Experiment: The ‘coin’ and ‘feather’ experiment</div>
+          <div data-zh="① 把一枚硬币和一块小纸片放在玻璃管内。<br/>② 让它们在管内下落。<br/>③ 抽掉管内的空气，重复步骤 ②。">① Put a coin and a small paper disc in a glass tube.<br/>② Allow them to fall in the tube.<br/>③ Remove air from the tube and repeat step ②.</div>
+        </div>
+
+        <ol class="ws-list">
+          <li data-zh="物体在半空中释放后，便会受 {{b2c2_24_1}} 作用而下落。同时，{{b2c2_24_2}} 会阻碍物体的运动。">An object falls from a height under <span class="blank-wrap"><input class="blank" data-id="b2c2_24_1" data-ans="gravity|重力" style="width:85px;" /><span class="teacher-ans">gravity</span></span>. At the same time, there is <span class="blank-wrap"><input class="blank" data-id="b2c2_24_2" data-ans="air resistance|空气阻力" style="width:120px;" /><span class="teacher-ans">air resistance</span></span> obstructing the motion of the object.</li>
+          <li data-zh="如果两个重量不同的物体在真空（即没有空气阻力）中下落，物体在重力作用下会以相同加速度下落。">If two objects of different weights fall in vacuum (i.e. no air resistance), they will fall equally fast under gravity.</li>
+        </ol>
+
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="自由下落" data-i18n-mode="inline">Free fall</h3></div>
+          <ol class="ws-list">
+            <li data-zh="如果物体下落时只受重力作用，它的运动就是 {{b2c2_24a1}} 运动。">When an object falls under the influence of gravity only, its motion is called <span class="blank-wrap"><input class="blank" data-id="b2c2_24a1" data-ans="free fall|自由下落|自由落体" style="width:105px;" /><span class="teacher-ans">free fall</span></span>.</li>
+          </ol>
+
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：估算自由落体的加速度" data-i18n-mode="inline">Experiment: Estimating the acceleration of free fall</div>
+            <div data-zh="① 如图所示装置器材，运动感应器的正面向下。<br/>② 开始记录数据。在感应器下方约 0.2 m 的位置放开砝码。<br/>③ 停止记录数据。所得的 <em>v–t</em> 线图是一条直线。计算线图的斜率，从而找出加速度。<br/>④ 以不同砝码重复步骤 ② 和 ③。">① Set up the apparatus as shown. Set the motion sensor to face downwards.<br/>② Start recording data. Release a mass at about 0.2 m below the sensor.<br/>③ Stop recording data. The <em>v–t</em> graph is obtained. Find this acceleration by calculating the slope of the graph.<br/>④ Repeat steps ② and ③ with different masses.</div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="在没有空气阻力的情况下，所有在地球表面附近下落的物体的 {{b2c2_24a2}} <em>g</em> 都是 {{b2c2_24a3}} m s⁻²，方向向下。">Near the Earth’s surface and in the absence of air resistance, all objects fall with the acceleration due to <span class="blank-wrap"><input class="blank" data-id="b2c2_24a2" data-ans="gravity|重力加速度" style="width:95px;" /><span class="teacher-ans">gravity</span></span> <em>g</em>, which is <span class="blank-wrap"><input class="blank" data-id="b2c2_24a3" data-ans="9.81" style="width:65px;" /><span class="teacher-ans">9.81</span></span> m s<sup>−2</sup> downwards.</li>
+            <li data-zh="球在自由下落时的运动线图（取向上为正）：">Motion graphs of a ball in a free fall (taking upward as positive):</li>
+          </ol>
+
+          <div class="diagram-row" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
+            <div class="diagram-card">
+              <svg viewBox="0 0 180 120" style="max-width:170px;">
+                <line x1="35" y1="24" x2="165" y2="24" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                <line x1="35" y1="108" x2="35" y2="10" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                <text x="166" y="28" font-size="9.5" font-weight="700" fill="#334155">t / s</text>
+                <text x="38" y="12" font-size="9.5" font-weight="700" fill="#334155">s / m</text>
+                <path d="M 35 24 Q 95 24, 145 102" fill="none" stroke="#1d4ed8" stroke-width="2.4" />
+                <text x="90" y="18" text-anchor="middle" font-size="9.5" fill="#334155">1</text>
+                <text x="145" y="18" text-anchor="middle" font-size="9.5" fill="#334155">2</text>
+              </svg>
+              <div class="diagram-caption"><em>s–t</em> graph</div>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 180 120" style="max-width:170px;">
+                <line x1="42" y1="24" x2="165" y2="24" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                <line x1="42" y1="108" x2="42" y2="10" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                <text x="166" y="28" font-size="9.5" font-weight="700" fill="#334155">t / s</text>
+                <text x="45" y="12" font-size="9.5" font-weight="700" fill="#334155">v / m s⁻¹</text>
+                <line x1="42" y1="24" x2="146" y2="98" stroke="#1d4ed8" stroke-width="2.4" />
+                <text x="38" y="64" text-anchor="end" font-size="8.5" font-weight="700" fill="#dc2626">−9.81</text>
+                <text x="38" y="101" text-anchor="end" font-size="8.5" font-weight="700" fill="#dc2626">−19.62</text>
+                <text x="94" y="18" text-anchor="middle" font-size="9.5" fill="#334155">1</text>
+                <text x="146" y="18" text-anchor="middle" font-size="9.5" fill="#334155">2</text>
+              </svg>
+              <div class="diagram-caption"><em>v–t</em> graph</div>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 180 120" style="max-width:170px;">
+                <line x1="42" y1="24" x2="165" y2="24" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                <line x1="42" y1="108" x2="42" y2="10" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                <text x="166" y="28" font-size="9.5" font-weight="700" fill="#334155">t / s</text>
+                <text x="45" y="12" font-size="9.5" font-weight="700" fill="#334155">a / m s⁻²</text>
+                <line x1="42" y1="68" x2="146" y2="68" stroke="#dc2626" stroke-width="2.4" />
+                <text x="38" y="72" text-anchor="end" font-size="9" font-weight="700" fill="#dc2626">−9.81</text>
+                <text x="94" y="18" text-anchor="middle" font-size="9.5" fill="#334155">1</text>
+                <text x="146" y="18" text-anchor="middle" font-size="9.5" fill="#334155">2</text>
+              </svg>
+              <div class="diagram-caption"><em>a–t</em> graph</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="详探重力下的垂直运动" data-i18n-mode="inline">More about vertical motion under gravity</h3></div>
+          <ol class="ws-list">
+            <li data-zh="物体只受重力影响时，总是以 {{b2c2_24b1}} m s⁻² 向下加速。">When an object moves under the influence of gravity only, it always accelerates downward at <span class="blank-wrap"><input class="blank" data-id="b2c2_24b1" data-ans="9.81" style="width:65px;" /><span class="teacher-ans">9.81</span></span> m s<sup>−2</sup>.</li>
+            <li>
+              <div data-zh="考虑一个向上射出的球（取向上方向为正）：">Consider a ball being thrown upward, its motion is as shown below (taking upward direction as positive):</div>
+              <div style="margin-top:4px;" data-zh="• 球有向上的初速度，并以向 {{b2c2_24b2}} 的恒加速度 <em>g</em> 移动，球正在减慢。">• The ball has an initial upward velocity and moves with a constant acceleration <em>g</em> pointing <span class="blank-wrap"><input class="blank" data-id="b2c2_24b2" data-ans="downwards|downward|下" style="width:95px;" /><span class="teacher-ans">downwards</span></span>. It is slowing down.</div>
+              <div style="margin-top:4px;" data-zh="• 在最高点，<em>v</em> = 0 且 <em>a</em> 向下。球 {{b2c2_24b3}}。">• At the maximum height, <em>v</em> = 0 and <em>a</em> is downwards. The ball is <span class="blank-wrap"><input class="blank" data-id="b2c2_24b3" data-ans="momentarily at rest|瞬时静止" style="width:155px;" /><span class="teacher-ans">momentarily at rest</span></span>.</div>
+              <div style="margin-top:4px;" data-zh="• <em>v</em> 和 <em>a</em> 都向下，球正在加快。">• Both <em>v</em> and <em>a</em> are downwards. The ball is speeding up.</div>
+              <div style="margin-top:4px;" data-zh="• 小球回到与起点相同的高度时，<em>s</em> = {{b2c2_24b4}}。">• When the ball drops back to the same level as its initial position, <em>s</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_24b4" data-ans="0" style="width:50px;" /><span class="teacher-ans">0</span></span>.</div>
+            </li>
+            <li data-zh="球被向上射出后的运动线图（取向上为正）：">Motion graphs of a ball projected upwards (taking upwards as positive):</li>
+          </ol>
+
+          <div class="diagram-row" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
+            <div class="diagram-card">
+              <svg viewBox="0 0 180 115" style="max-width:170px;">
+                <line x1="30" y1="92" x2="165" y2="92" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                <line x1="30" y1="98" x2="30" y2="12" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                <text x="166" y="96" font-size="9.5" font-weight="700" fill="#334155">t / s</text>
+                <text x="34" y="14" font-size="9.5" font-weight="700" fill="#334155">s / m</text>
+                <path d="M 30 92 Q 90 -18, 150 92" fill="none" stroke="#1d4ed8" stroke-width="2.4" />
+              </svg>
+              <div class="diagram-caption"><em>s–t</em> graph</div>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 180 115" style="max-width:170px;">
+                <line x1="30" y1="56" x2="165" y2="56" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                <line x1="30" y1="104" x2="30" y2="10" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                <text x="166" y="60" font-size="9.5" font-weight="700" fill="#334155">t / s</text>
+                <text x="34" y="13" font-size="9.5" font-weight="700" fill="#334155">v / m s⁻¹</text>
+                <line x1="30" y1="20" x2="150" y2="92" stroke="#1d4ed8" stroke-width="2.4" />
+              </svg>
+              <div class="diagram-caption"><em>v–t</em> graph</div>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 180 115" style="max-width:170px;">
+                <line x1="42" y1="30" x2="165" y2="30" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                <line x1="42" y1="104" x2="42" y2="10" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                <text x="166" y="34" font-size="9.5" font-weight="700" fill="#334155">t / s</text>
+                <text x="45" y="13" font-size="9.5" font-weight="700" fill="#334155">a / m s⁻²</text>
+                <line x1="42" y1="74" x2="152" y2="74" stroke="#dc2626" stroke-width="2.4" />
+                <text x="38" y="78" text-anchor="end" font-size="9" font-weight="700" fill="#dc2626">−9.81</text>
+              </svg>
+              <div class="diagram-caption"><em>a–t</em> graph</div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 16</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c2-qc16-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="在 <em>t</em> = 0，学生把小球从距离地面 0.8 m 的位置向上抛起，小球的初速率是 5 m s⁻¹。<br/>(a) 求小球到达的最大高度（从地面计）。<br/>(b) 小球什么时候回到起点？<br/>(c) 小球什么时候下坠到地面？">At <em>t</em> = 0, a ball is thrown vertically upwards from a height of 0.8 m above the ground. The initial speed of the ball is 5 m s<sup>−1</sup>.<br/>(a) Find the maximum height that the ball reaches (measured from the ground).<br/>(b) When does the ball return to the initial position?<br/>(c) When does the ball hit the ground?</div>
+            <div class="qc-solution">
+              <div class="sol-label">Solution</div>
+              <div data-zh="取向上为正。<br/>(a) 考虑小球上升时的运动：<em>u</em> = {{b2c2_qc16_a1}}，<em>v</em> = {{b2c2_qc16_a2}}，<em>a</em> = {{b2c2_qc16_a3}}，<em>s</em> = ?<br/>由 <em>v</em>² = <em>u</em>² + 2<em>as</em>，得 <em>s</em> = 1.27 m；小球到达的最大高度（从地面计）= 0.8 + 1.27 = {{b2c2_qc16_a4}}。">
+                Take upwards as positive.<br/>
+                (a) Consider the upward journey of the ball: <em>u</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc16_a1" data-ans="5 m s^-1|5 m/s|5" style="width:75px;" /><span class="teacher-ans">5 m s⁻¹</span></span>, <em>v</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc16_a2" data-ans="0" style="width:45px;" /><span class="teacher-ans">0</span></span>, <em>a</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc16_a3" data-ans="-9.81 m s^-2|-9.81 m/s^2|−9.81 m s⁻²|-9.81" style="width:95px;" /><span class="teacher-ans">−9.81 m s⁻²</span></span>, <em>s</em> = ?<br/>
+                By <em>v</em><sup>2</sup> = <em>u</em><sup>2</sup> + 2<em>as</em>, <em>s</em> = 1.27 m. Maximum height above the ground = 0.8 + 1.27 = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc16_a4" data-ans="2.07 m|2.07m|2.07" style="width:75px;" /><span class="teacher-ans">2.07 m</span></span>.
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 考虑小球从抛起直至回到起点的运动：<em>u</em> = {{b2c2_qc16_b1}}，<em>a</em> = {{b2c2_qc16_b2}}，<em>s</em> = {{b2c2_qc16_b3}}，<em>t</em> = ?<br/>小球在 {{b2c2_qc16_b4}} 后回到起点。">
+                (b) Consider the journey until the ball returns to the initial position: <em>u</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc16_b1" data-ans="5 m s^-1|5 m/s|5" style="width:75px;" /><span class="teacher-ans">5 m s⁻¹</span></span>, <em>a</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc16_b2" data-ans="-9.81 m s^-2|-9.81 m/s^2|−9.81 m s⁻²|-9.81" style="width:95px;" /><span class="teacher-ans">−9.81 m s⁻²</span></span>, <em>s</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc16_b3" data-ans="0|0 m" style="width:50px;" /><span class="teacher-ans">0</span></span>, <em>t</em> = ?<br/>
+                The ball returns to the initial position after <span class="blank-wrap"><input class="blank" data-id="b2c2_qc16_b4" data-ans="1.02 s|1.02s|1.02" style="width:75px;" /><span class="teacher-ans">1.02 s</span></span>.
+              </div>
+              <div style="margin-top:6px;" data-zh="(c) 考虑小球从抛起直至下坠到地面的运动：<em>u</em> = {{b2c2_qc16_c1}}，<em>a</em> = {{b2c2_qc16_c2}}，<em>s</em> = {{b2c2_qc16_c3}}，<em>t</em> = ?<br/>小球在 {{b2c2_qc16_c4}} 后下坠到地面。">
+                (c) Consider the journey before the ball hits the ground: <em>u</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc16_c1" data-ans="5 m s^-1|5 m/s|5" style="width:75px;" /><span class="teacher-ans">5 m s⁻¹</span></span>, <em>a</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc16_c2" data-ans="-9.81 m s^-2|-9.81 m/s^2|−9.81 m s⁻²|-9.81" style="width:95px;" /><span class="teacher-ans">−9.81 m s⁻²</span></span>, <em>s</em> = <span class="blank-wrap"><input class="blank" data-id="b2c2_qc16_c3" data-ans="-0.8 m|-0.8m|−0.8 m|-0.8" style="width:75px;" /><span class="teacher-ans">−0.8 m</span></span>, <em>t</em> = ?<br/>
+                The ball hits the ground after <span class="blank-wrap"><input class="blank" data-id="b2c2_qc16_c4" data-ans="1.16 s|1.16s|1.16" style="width:75px;" /><span class="teacher-ans">1.16 s</span></span>.
+              </div>
+              <div id="b2c2-qc16-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) s = (0 − 5²)/[2(−9.81)] = 1.27 m，最大高度 = 0.8 + 1.27 = 2.07 m；(b) 0 = 5t + ½(−9.81)t² ⇒ t = 0（舍去）或 1.02 s；(c) −0.8 = 5t + ½(−9.81)t² ⇒ t = −0.141 s（舍去）或 1.16 s。">
+                (a) s = (0 − 5²)/[2(−9.81)] = 1.27 m; max height = 0.8 + 1.27 = 2.07 m. (b) 0 = 5t + ½(−9.81)t² ⇒ t = 1.02 s. (c) −0.8 = 5t + ½(−9.81)t² ⇒ t = −0.141 s (rejected) or 1.16 s.
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 17</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c2-qc17-sol" data-zh="👁️ 查看示范线图" data-i18n-mode="inline">👁️ Show Model Graphs</button>
+            </div>
+            <div data-zh="假设在地球上从高处释放静止的小球，下图为小球的 <em>s–t</em> 线图和 <em>v–t</em> 线图。试在这两幅图上绘画线图，显示在月球上释放小球的情况（已知：月球的重力加速度 <em>g</em><sub>M</sub> 比地球 <em>g</em><sub>E</sub> 小）。">A ball is released from rest on the Earth. Its <em>s–t</em> and <em>v–t</em> graphs are shown below. On the same graphs, draw the <em>s–t</em> and <em>v–t</em> graphs of the same ball released from rest on the Moon where <em>g</em><sub>M</sub> &lt; <em>g</em><sub>E</sub>.</div>
+
+            <div class="diagram-row">
+              <div class="canvas-shell">
+                <div class="canvas-bar">
+                  <span data-zh="草绘区：s–t 线图（地球 vs 月球）" data-i18n-mode="inline">Sketch pad: s–t graph (Earth vs Moon)</span>
+                  <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+                </div>
+                <canvas class="draw-pad" width="320" height="155"></canvas>
+              </div>
+              <div class="canvas-shell">
+                <div class="canvas-bar">
+                  <span data-zh="草绘区：v–t 线图（地球 vs 月球）" data-i18n-mode="inline">Sketch pad: v–t graph (Earth vs Moon)</span>
+                  <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+                </div>
+                <canvas class="draw-pad" width="320" height="155"></canvas>
+              </div>
+            </div>
+
+            <div id="b2c2-qc17-sol" class="model-sol teacher-reveal hidden">
+              <div class="diagram-row" style="margin:4px 0;">
+                <div class="diagram-card">
+                  <svg viewBox="0 0 220 130" style="max-width:210px;">
+                    <line x1="30" y1="105" x2="200" y2="105" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                    <line x1="30" y1="105" x2="30" y2="12" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                    <text x="202" y="109" font-size="11" font-style="italic" font-weight="700" fill="#334155">t</text>
+                    <text x="22" y="16" font-size="11" font-style="italic" font-weight="700" fill="#334155">s</text>
+                    <path d="M 30 105 Q 85 105, 130 20" fill="none" stroke="#1d4ed8" stroke-width="2.4" />
+                    <text x="125" y="18" font-size="10" font-weight="700" fill="#1d4ed8">on the Earth</text>
+                    <path d="M 30 105 Q 115 105, 185 52" fill="none" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="5 3" />
+                    <text x="148" y="48" font-size="10" font-weight="700" fill="#dc2626">on the Moon</text>
+                  </svg>
+                </div>
+                <div class="diagram-card">
+                  <svg viewBox="0 0 220 130" style="max-width:210px;">
+                    <line x1="30" y1="105" x2="200" y2="105" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                    <line x1="30" y1="105" x2="30" y2="12" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-b2-slate)" />
+                    <text x="202" y="109" font-size="11" font-style="italic" font-weight="700" fill="#334155">t</text>
+                    <text x="22" y="16" font-size="11" font-style="italic" font-weight="700" fill="#334155">v</text>
+                    <line x1="30" y1="105" x2="135" y2="20" stroke="#1d4ed8" stroke-width="2.4" />
+                    <text x="132" y="18" font-size="10" font-weight="700" fill="#1d4ed8">on the Earth</text>
+                    <line x1="30" y1="105" x2="185" y2="58" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="5 3" />
+                    <text x="146" y="53" font-size="10" font-weight="700" fill="#dc2626">on the Moon</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="b2_ch1_motion.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一课：第 1 课 运动" data-i18n-mode="inline">← Prev: Chapter 1</a>
+        <span data-zh="牛津 HKDSE 物理 · 第二册 第 2 课" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book 2 Chapter 2</span>
+        <a href="b2_ch3_force_motion_1.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="下一课：第 3 课 力与运动(一) →" data-i18n-mode="inline">Next: Chapter 3 →</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

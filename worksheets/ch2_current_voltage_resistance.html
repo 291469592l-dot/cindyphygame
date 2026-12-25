@@ -1,0 +1,1450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ch 2 Current, Voltage &amp; Resistance · HKDSE Book 4 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body data-chapter="ch2">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="ch1_electrostatics.html">Ch 1</a>
+        <a class="nav-link active" href="ch2_current_voltage_resistance.html">Ch 2</a>
+        <a class="nav-link" href="ch3_circuits_in_practice.html">Ch 3</a>
+        <a class="nav-link" href="ch4_domestic_electricity.html">Ch 4</a>
+        <a class="nav-link" href="ch5_magnetic_fields.html">Ch 5</a>
+        <a class="nav-link" href="ch6_magnetic_force.html">Ch 6</a>
+        <a class="nav-link" href="ch7_electromagnetic_induction.html">Ch 7</a>
+        <a class="nav-link" href="ch8_transformers_transmission.html">Ch 8</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 第四册课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book 4 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 2 章 · 电流、电压与电阻" data-i18n-mode="inline">Chapter 2 · Current, Voltage and Resistance</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s2-1" data-zh="2.1 电流" data-i18n-mode="inline">2.1 Electric current</a>
+        <a href="#s2-2" data-zh="2.2 电压" data-i18n-mode="inline">2.2 Voltage</a>
+        <a href="#s2-3" data-zh="2.3 电阻" data-i18n-mode="inline">2.3 Resistance</a>
+        <a href="#s2-4" data-zh="2.4 电阻网络" data-i18n-mode="inline">2.4 Resistor networks</a>
+        <a href="#s2-5" data-zh="2.5 电功率" data-i18n-mode="inline">2.5 Electrical power</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.1 ELECTRIC CURRENT                                 -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-1">
+        <div class="sec-banner"><span class="sec-num">2.1</span><h2 class="sec-name" data-zh="电流" data-i18n-mode="inline">Electric current</h2></div>
+
+        <!-- 2.1 Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="电流的定义" data-i18n-mode="inline">Definition of electric current</h3></div>
+          <ol class="ws-list">
+            <li data-zh="电流是 {{21a1}} 的流动速率。">An electric current is the rate of flow of <span class="blank-wrap"><input class="blank" data-id="21a1" data-ans="electric charges|charges|electric charge" style="width:145px;" /><span class="teacher-ans">electric charges</span></span>.</li>
+            <li>
+              <div data-zh="在数学上，电流 <em>I</em> 定义为单位时间 <em>t</em> 内流过导线横截面的总电荷量 <em>Q</em>。">Mathematically, current <span class="math-var">I</span> is defined as the total amount of charges <span class="math-var">Q</span> flowing through a cross-section of a conducting wire per unit time <span class="math-var">t</span>.</div>
+              <div class="math-box"><span class="math-var">I</span> = <span class="frac"><span class="num"><span class="math-var">Q</span></span><span class="den"><span class="math-var">t</span></span></span></div>
+            </li>
+            <li data-zh="电流的单位：{{21a3}} (A)">Unit of current: <span class="blank-wrap"><input class="blank" data-id="21a3" data-ans="ampere|amperes" style="width:100px;" /><span class="teacher-ans">ampere</span></span> (A)</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 1</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc1-hint" data-zh="💡 提示" data-i18n-mode="inline">💡 Hint</button>
+            </div>
+            <div data-zh="灯泡开启后，2 分钟内共有 <strong>90 C</strong> 的电荷流过。求通过灯泡的电流。">When a light bulb is switched on, <strong>90 C</strong> of charge flows through it in <strong>2 minutes</strong>. Find the current passing through the bulb.</div>
+            <div id="c2-qc1-hint" class="hint-box hidden" data-zh="提示：先将 2 分钟换算为秒：2 × 60 = 120 s，再代入公式 I = Q / t。">Convert 2 minutes to seconds first: 2 × 60 = 120 s, then apply <em>I</em> = <em>Q</em> / <em>t</em>.</div>
+            <div class="qc-solution" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+              <span data-zh="电流" data-i18n-mode="inline">Current</span>
+              <span>=</span>
+              <span class="frac"><span class="num"><span class="math-var">Q</span></span><span class="den"><span class="math-var">t</span></span></span>
+              <span>=</span>
+              <span class="frac">
+                <span class="num"><span class="blank-wrap"><input class="blank" data-id="2qc1_n" data-ans="90" style="width:58px;" /><span class="teacher-ans">90</span></span></span>
+                <span class="den"><span class="blank-wrap"><input class="blank" data-id="2qc1_d" data-ans="2*60|2x60|120" style="width:74px;" /><span class="teacher-ans">2 × 60</span></span></span>
+              </span>
+              <span>= <span class="blank-wrap"><input class="blank" data-id="2qc1_a" data-ans="0.75|0.75 A" style="width:72px;" /><span class="teacher-ans">0.75</span></span> A</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2.1 Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="电路与电流方向" data-i18n-mode="inline">Circuit and current direction</h3></div>
+          <div class="diagram-card" style="margin-bottom:10px;">
+            <div class="no-print" style="display:flex; flex-wrap:wrap; gap:6px;">
+              <button id="btn-flow-both" class="btn btn-sm btn-primary" data-zh="同时显示" data-i18n-mode="inline">Both Flows</button>
+              <button id="btn-flow-conv" class="btn btn-sm" data-zh="传统电流 (+ → −)" data-i18n-mode="inline">Conventional (+ → −)</button>
+              <button id="btn-flow-elec" class="btn btn-sm" data-zh="电子流 (− → +)" data-i18n-mode="inline">Electron Flow (− → +)</button>
+            </div>
+            <svg viewBox="0 0 420 170" style="max-width:410px;">
+              <rect x="65" y="38" width="290" height="94" rx="10" fill="none" stroke="#1e293b" stroke-width="2.4" />
+              <rect x="52" y="68" width="26" height="32" fill="#ffffff" />
+              <line x1="46" y1="76" x2="84" y2="76" stroke="#0f172a" stroke-width="2.5" />
+              <line x1="55" y1="88" x2="75" y2="88" stroke="#0f172a" stroke-width="5" />
+              <text x="32" y="76" font-size="14" font-weight="bold" fill="#c81e1e">+</text>
+              <text x="33" y="96" font-size="15" font-weight="bold" fill="#2563eb">−</text>
+              <circle cx="355" cy="85" r="17" fill="#ffffff" stroke="#0f172a" stroke-width="2.2" />
+              <line x1="343" y1="73" x2="367" y2="97" stroke="#0f172a" stroke-width="1.8" />
+              <line x1="367" y1="73" x2="343" y2="97" stroke="#0f172a" stroke-width="1.8" />
+              <g id="svg-conv-flow">
+                <path d="M 105 18 L 305 18" fill="none" stroke="#c81e1e" stroke-width="2.4" class="flow-dash" />
+                <polygon points="310,18 299,13 299,23" fill="#c81e1e" />
+                <text x="210" y="13" text-anchor="middle" font-size="11.5" font-weight="700" fill="#c81e1e">Conventional current (+ → −)</text>
+              </g>
+              <g id="svg-elec-flow">
+                <path d="M 110 150 L 305 150" fill="none" stroke="#2563eb" stroke-width="2.4" class="flow-dash" />
+                <polygon points="310,150 299,145 299,155" fill="#2563eb" />
+                <text x="210" y="166" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">Electron flow e⁻ (− → +)</text>
+              </g>
+            </svg>
+          </div>
+          <ol class="ws-list">
+            <li data-zh="按惯例，电流经由电路从电池的 {{21b1}} 极流向 {{21b2}} 极。">By convention, current flows from the <span class="blank-wrap"><input class="blank" data-id="21b1" data-ans="positive|+" style="width:90px;" /><span class="teacher-ans">positive</span></span> terminal to the <span class="blank-wrap"><input class="blank" data-id="21b2" data-ans="negative|-" style="width:90px;" /><span class="teacher-ans">negative</span></span> terminal of a battery via a circuit.</li>
+          </ol>
+        </div>
+
+        <!-- 2.1 Part C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="测量电流" data-i18n-mode="inline">Measuring current</h3></div>
+          <div class="diagram-card" style="margin-bottom:10px;">
+            <svg viewBox="0 0 360 118" style="max-width:340px;">
+              <rect x="60" y="24" width="240" height="74" rx="8" fill="none" stroke="#1e293b" stroke-width="2.2" />
+              <rect x="48" y="47" width="24" height="28" fill="#ffffff" />
+              <line x1="43" y1="54" x2="77" y2="54" stroke="#0f172a" stroke-width="2.4" />
+              <line x1="51" y1="65" x2="69" y2="65" stroke="#0f172a" stroke-width="4.6" />
+              <text x="30" y="55" font-size="13" font-weight="bold" fill="#c81e1e">+</text>
+              <text x="31" y="72" font-size="14" font-weight="bold" fill="#2563eb">−</text>
+              <circle cx="180" cy="24" r="16" fill="#ffffff" stroke="#0f3d7a" stroke-width="2.2" />
+              <text x="180" y="29" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0f3d7a">A</text>
+              <circle cx="162" cy="24" r="4" fill="#dc2626" />
+              <text x="150" y="16" font-size="11.5" font-weight="700" fill="#dc2626">+</text>
+              <circle cx="198" cy="24" r="4" fill="#0f172a" />
+              <text x="202" y="16" font-size="12" font-weight="700" fill="#0f172a">−</text>
+              <polygon points="122,24 112,19 112,29" fill="#c81e1e" />
+              <text x="115" y="14" text-anchor="middle" font-size="11.5" font-style="italic" font-weight="700" fill="#c81e1e">I</text>
+              <circle cx="300" cy="61" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="2" />
+              <line x1="290" y1="51" x2="310" y2="71" stroke="#0f172a" stroke-width="1.7" />
+              <line x1="310" y1="51" x2="290" y2="71" stroke="#0f172a" stroke-width="1.7" />
+            </svg>
+          </div>
+          <ol class="ws-list">
+            <li data-zh="{{21c1}} 可用于测量电流。">An <span class="blank-wrap"><input class="blank" data-id="21c1" data-ans="ammeter" style="width:100px;" /><span class="teacher-ans">ammeter</span></span> can be used to measure current.</li>
+            <li data-zh="电流表应与被测元件 {{21c2}} 连接。">An ammeter should be connected in <span class="blank-wrap"><input class="blank" data-id="21c2" data-ans="series" style="width:90px;" /><span class="teacher-ans">series</span></span> with the component to be measured.</li>
+            <li data-zh="<strong>切勿将电流表直接并联接在电池两端。</strong>"><strong>Never connect an ammeter directly across a battery.</strong></li>
+            <li data-zh="电流应经由 {{21c3}}（正）接线柱流入电流表，并经由 {{21c4}}（负）接线柱流出。">The current should enter an ammeter via the <span class="blank-wrap"><input class="blank" data-id="21c3" data-ans="red" style="width:75px;" /><span class="teacher-ans">red</span></span> (positive) terminal and exit via the <span class="blank-wrap"><input class="blank" data-id="21c4" data-ans="black" style="width:75px;" /><span class="teacher-ans">black</span></span> (negative) one.</li>
+          </ol>
+        </div>
+
+        <!-- 2.1 Part D -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">D</span><h3 class="part-title" data-zh="电流与电荷守恒" data-i18n-mode="inline">Current and conservation of charges</h3></div>
+          <ol class="ws-list">
+            <li>
+              <div data-zh="<strong>串联电路</strong>"><strong>Series connection</strong></div>
+              <div class="diagram-card" style="margin:6px 0;">
+                <svg viewBox="0 0 340 105" style="max-width:320px;">
+                  <rect x="45" y="22" width="250" height="62" rx="6" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <rect x="35" y="42" width="20" height="22" fill="#ffffff" />
+                  <line x1="30" y1="48" x2="60" y2="48" stroke="#0f172a" stroke-width="2.2" />
+                  <line x1="38" y1="57" x2="52" y2="57" stroke="#0f172a" stroke-width="4.2" />
+                  <circle cx="140" cy="22" r="12" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                  <line x1="132" y1="14" x2="148" y2="30" stroke="#0f172a" stroke-width="1.5" />
+                  <line x1="148" y1="14" x2="132" y2="30" stroke="#0f172a" stroke-width="1.5" />
+                  <circle cx="220" cy="22" r="12" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                  <line x1="212" y1="14" x2="228" y2="30" stroke="#0f172a" stroke-width="1.5" />
+                  <line x1="228" y1="14" x2="212" y2="30" stroke="#0f172a" stroke-width="1.5" />
+                  <polygon points="96,22 87,18 87,26" fill="#c81e1e" />
+                  <text x="90" y="13" text-anchor="middle" font-size="11.5" font-weight="700" fill="#c81e1e">I₁</text>
+                  <polygon points="184,22 175,18 175,26" fill="#c81e1e" />
+                  <text x="180" y="13" text-anchor="middle" font-size="11.5" font-weight="700" fill="#c81e1e">I₂</text>
+                  <polygon points="266,22 257,18 257,26" fill="#c81e1e" />
+                  <text x="262" y="13" text-anchor="middle" font-size="11.5" font-weight="700" fill="#c81e1e">I₃</text>
+                </svg>
+              </div>
+              <div data-zh="<em>I</em><sub>1</sub> = <em>I</em><sub>2</sub> = {{21d1}}<br/>串联电路中各处的电流均 {{21d2}}。">
+                <em>I</em><sub>1</sub> = <em>I</em><sub>2</sub> = <span class="blank-wrap"><input class="blank" data-id="21d1" data-ans="I3|I_3|I₃" style="width:65px;" /><span class="teacher-ans">I₃</span></span><br/>
+                The current is the <span class="blank-wrap"><input class="blank" data-id="21d2" data-ans="same|equal" style="width:85px;" /><span class="teacher-ans">same</span></span> at all points in a series connection.
+              </div>
+            </li>
+            <li>
+              <div data-zh="<strong>并联电路</strong>"><strong>Parallel connection</strong></div>
+              <div class="diagram-card" style="margin:6px 0;">
+                <svg viewBox="0 0 340 120" style="max-width:320px;">
+                  <path d="M 45 48 L 45 24 L 295 24 L 295 96 L 45 96 L 45 72" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <path d="M 110 24 L 110 64 L 240 64 L 240 24" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <line x1="30" y1="48" x2="60" y2="48" stroke="#0f172a" stroke-width="2.2" />
+                  <line x1="38" y1="58" x2="52" y2="58" stroke="#0f172a" stroke-width="4.2" />
+                  <circle cx="175" cy="24" r="11" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                  <line x1="168" y1="17" x2="182" y2="31" stroke="#0f172a" stroke-width="1.5" />
+                  <line x1="182" y1="17" x2="168" y2="31" stroke="#0f172a" stroke-width="1.5" />
+                  <circle cx="175" cy="64" r="11" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                  <line x1="168" y1="57" x2="182" y2="71" stroke="#0f172a" stroke-width="1.5" />
+                  <line x1="182" y1="57" x2="168" y2="71" stroke="#0f172a" stroke-width="1.5" />
+                  <circle cx="110" cy="24" r="3" fill="#0f172a" />
+                  <circle cx="240" cy="24" r="3" fill="#0f172a" />
+                  <polygon points="84,24 75,20 75,28" fill="#c81e1e" />
+                  <text x="78" y="15" text-anchor="middle" font-size="11.5" font-weight="700" fill="#c81e1e">I₁</text>
+                  <polygon points="145,24 136,20 136,28" fill="#2563eb" />
+                  <text x="140" y="15" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">I₂</text>
+                  <polygon points="145,64 136,60 136,68" fill="#15803d" />
+                  <text x="140" y="55" text-anchor="middle" font-size="11.5" font-weight="700" fill="#15803d">I₃</text>
+                  <polygon points="274,24 265,20 265,28" fill="#c81e1e" />
+                  <text x="270" y="15" text-anchor="middle" font-size="11.5" font-weight="700" fill="#c81e1e">I₁</text>
+                </svg>
+              </div>
+              <div data-zh="<em>I</em><sub>1</sub> = {{21d3}}<br/>流入同一节点的电流等于流出该节点的总电流。">
+                <em>I</em><sub>1</sub> = <span class="blank-wrap"><input class="blank" data-id="21d3" data-ans="I2 + I3|I2+I3|I3 + I2|I3+I2|I₂ + I₃" style="width:105px;" /><span class="teacher-ans">I₂ + I₃</span></span><br/>
+                The current flowing into a junction is equal to the total currents flowing out from the same junction.
+              </div>
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 2</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc2-mod" data-zh="👁️ 查看示范电路图" data-i18n-mode="inline">👁️ Show Model Diagram</button>
+            </div>
+            <div data-zh="如图所示，两只灯泡 X 和 Y 并联接于一电池两端。">Two light bulbs X and Y are connected in parallel to a battery as shown.</div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 300 120" style="max-width:270px;">
+                <path d="M 50 48 L 50 22 L 245 22 L 245 96 L 50 96 L 50 70" fill="none" stroke="#1e293b" stroke-width="2" />
+                <path d="M 105 22 L 105 64 L 245 64" fill="none" stroke="#1e293b" stroke-width="2" />
+                <line x1="36" y1="48" x2="64" y2="48" stroke="#0f172a" stroke-width="2.2" />
+                <line x1="43" y1="58" x2="57" y2="58" stroke="#0f172a" stroke-width="4.2" />
+                <circle cx="175" cy="22" r="12" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                <line x1="167" y1="14" x2="183" y2="30" stroke="#0f172a" stroke-width="1.5" />
+                <line x1="183" y1="14" x2="167" y2="30" stroke="#0f172a" stroke-width="1.5" />
+                <text x="175" y="46" text-anchor="middle" font-size="12" font-weight="700" fill="#0f3d7a">X</text>
+                <circle cx="175" cy="64" r="12" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                <line x1="167" y1="56" x2="183" y2="72" stroke="#0f172a" stroke-width="1.5" />
+                <line x1="183" y1="56" x2="167" y2="72" stroke="#0f172a" stroke-width="1.5" />
+                <text x="175" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#0f3d7a">Y</text>
+              </svg>
+            </div>
+            <div data-zh="(a) 现加装电流表 A₁ 和 A₂，分别测量通过 X 的电流和从电池流出的电流。画出电路图显示 A₁ 和 A₂ 应如何连接。<br/>(b) 比较 A₁ 和 A₂ 的读数。">
+              (a) Ammeters A<sub>1</sub> and A<sub>2</sub> are added to measure the current passing through X and the current drawn from the battery respectively. Draw a circuit diagram to show how A<sub>1</sub> and A<sub>2</sub> should be connected.<br/>
+              (b) Compare the readings of A<sub>1</sub> and A<sub>2</sub>.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答 (a)" data-i18n-mode="inline">Solution (a)</div>
+              <div class="canvas-shell">
+                <div class="canvas-bar no-print">
+                  <div class="pen-group">
+                    <span>Pen:</span>
+                    <button class="pen-dot active" data-color="#0f172a" style="background:#0f172a;"></button>
+                    <button class="pen-dot" data-color="#dc2626" style="background:#dc2626;"></button>
+                    <button class="pen-dot" data-color="#2563eb" style="background:#2563eb;"></button>
+                  </div>
+                  <button class="btn btn-sm btn-canvas-clear">Clear</button>
+                </div>
+                <canvas class="draw-pad" width="760" height="155"></canvas>
+              </div>
+              <div id="c2-qc2-mod" class="model-sol teacher-reveal hidden">
+                <div data-zh="示范答案 (a)：A₂ 串联在电池干路上测总电流；A₁ 仅与灯泡 X 串联在 X 支路上。">Model (a): Place A<sub>2</sub> on the main branch next to the battery; place A<sub>1</sub> in series with bulb X on branch X only.</div>
+                <div class="diagram-card" style="margin-top:8px;">
+                  <svg viewBox="0 0 320 120" style="max-width:290px;">
+                    <path d="M 45 48 L 45 22 L 270 22 L 270 96 L 45 96 L 45 70" fill="none" stroke="#1e293b" stroke-width="2" />
+                    <path d="M 115 22 L 115 64 L 270 64" fill="none" stroke="#1e293b" stroke-width="2" />
+                    <line x1="31" y1="48" x2="59" y2="48" stroke="#0f172a" stroke-width="2.2" />
+                    <line x1="38" y1="58" x2="52" y2="58" stroke="#0f172a" stroke-width="4.2" />
+                    <circle cx="80" cy="22" r="12" fill="#fee2e2" stroke="#c81e1e" stroke-width="2" />
+                    <text x="80" y="26" text-anchor="middle" font-size="11" font-weight="800" fill="#c81e1e">A₂</text>
+                    <circle cx="152" cy="22" r="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+                    <text x="152" y="26" text-anchor="middle" font-size="11" font-weight="800" fill="#2563eb">A₁</text>
+                    <circle cx="212" cy="22" r="12" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                    <line x1="204" y1="14" x2="220" y2="30" stroke="#0f172a" stroke-width="1.5" />
+                    <line x1="220" y1="14" x2="204" y2="30" stroke="#0f172a" stroke-width="1.5" />
+                    <text x="212" y="46" text-anchor="middle" font-size="11.5" font-weight="700">X</text>
+                    <circle cx="195" cy="64" r="12" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                    <line x1="187" y1="56" x2="203" y2="72" stroke="#0f172a" stroke-width="1.5" />
+                    <line x1="203" y1="56" x2="187" y2="72" stroke="#0f172a" stroke-width="1.5" />
+                    <text x="195" y="88" text-anchor="middle" font-size="11.5" font-weight="700">Y</text>
+                  </svg>
+                </div>
+              </div>
+              <div style="margin-top:8px;" data-zh="(b) A₁ 的读数比 A₂ 的读数 {{2qc2b}}。">
+                (b) The reading of A<sub>1</sub> is <span class="blank-wrap"><input class="blank" data-id="2qc2b" data-ans="smaller|less|lower" style="width:95px;" /><span class="teacher-ans">smaller</span></span> than that of A<sub>2</sub>.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.2 VOLTAGE                                          -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-2">
+        <div class="sec-banner"><span class="sec-num">2.2</span><h2 class="sec-name" data-zh="电压" data-i18n-mode="inline">Voltage</h2></div>
+
+        <!-- 2.2 Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="电路中的能量转化" data-i18n-mode="inline">Energy transformation in a circuit</h3></div>
+          <ol class="ws-list">
+            <li data-zh="电路是一个 {{22a1}} 传递系统。">A circuit is an <span class="blank-wrap"><input class="blank" data-id="22a1" data-ans="energy" style="width:90px;" /><span class="teacher-ans">energy</span></span> transfer system.</li>
+            <li data-zh="电荷从电池获得电势能 (electric PE)，然后将能量传递给负载。">Charges gain electric potential energy (electric PE) from the battery and then transfer the energy to the loads.</li>
+          </ol>
+        </div>
+
+        <!-- 2.2 Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="电动势、电势差与电压" data-i18n-mode="inline">E.m.f., p.d. and voltage</h3></div>
+          <ol class="ws-list">
+            <li data-zh="<strong>电源的电动势 (e.m.f.)</strong><br/>(a) 电源赋予通过它的单位电荷的能量称为电源的 {{22b1a}} (e.m.f.)。<br/>(b) 单位：{{22b1b}} (V)">
+              <strong>Electromotive force (e.m.f.) of a source</strong><br/>
+              (a) The energy imparted by a source per unit charge passing through it is called the <span class="blank-wrap"><input class="blank" data-id="22b1a" data-ans="electromotive force|e.m.f.|emf" style="width:165px;" /><span class="teacher-ans">electromotive force</span></span> (e.m.f.) of the source.<br/>
+              (b) Unit: <span class="blank-wrap"><input class="blank" data-id="22b1b" data-ans="volt|volts" style="width:80px;" /><span class="teacher-ans">volt</span></span> (V)
+            </li>
+            <li data-zh="<strong>负载两端的电势差 (p.d.)</strong><br/>(a) 单位电荷流经外电路两点之间时转化为其他形式能量的电势能称为该两点间的 {{22b2a}} (p.d.)。<br/>(b) 单位：{{22b2b}} (V)">
+              <strong>P.d. across a load</strong><br/>
+              (a) The electric PE converted to other forms per unit charge passing between two points in the external circuit is called the <span class="blank-wrap"><input class="blank" data-id="22b2a" data-ans="potential difference|p.d.|pd" style="width:160px;" /><span class="teacher-ans">potential difference</span></span> (p.d.) between the points.<br/>
+              (b) Unit: <span class="blank-wrap"><input class="blank" data-id="22b2b" data-ans="volt|volts" style="width:80px;" /><span class="teacher-ans">volt</span></span> (V)
+            </li>
+            <li>
+              <div data-zh="<strong>电势</strong><br/>电势是单位电荷所具有的 {{22b3}}。电势的单位为 V。">
+                <strong>Electric potential</strong><br/>
+                The electric potential is the <span class="blank-wrap"><input class="blank" data-id="22b3" data-ans="electric potential energy|electric PE" style="width:185px;" /><span class="teacher-ans">electric potential energy</span></span> per unit charge. The unit of electric potential is V.
+              </div>
+              <div class="diagram-card" style="margin:8px 0;">
+                <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;" data-zh="电路电势阶梯图（ε = 4 V = 3 V + 1 V）" data-i18n-mode="inline">Electric Potential Staircase (&varepsilon; = 4 V = 3 V + 1 V)</div>
+                <svg viewBox="0 0 380 100" style="max-width:360px;">
+                  <line x1="30" y1="82" x2="355" y2="82" stroke="#64748b" stroke-width="1.5" />
+                  <path d="M 40 82 L 40 20 L 145 20 L 145 64 L 260 64 L 260 82 L 345 82" fill="none" stroke="#c81e1e" stroke-width="2.8" />
+                  <text x="58" y="52" font-size="11.5" font-weight="700" fill="#15803d">ε = 4 V</text>
+                  <text x="92" y="15" text-anchor="middle" font-size="11.5" font-weight="700" fill="#c81e1e">4 V</text>
+                  <text x="155" y="45" font-size="11.5" font-weight="700" fill="#2563eb">p.d. = 3 V</text>
+                  <text x="202" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="#d97706">1 V</text>
+                  <text x="268" y="74" font-size="11.5" font-weight="700" fill="#2563eb">p.d. = 1 V</text>
+                  <text x="330" y="76" font-size="11.5" font-weight="700" fill="#475569">0 V</text>
+                </svg>
+              </div>
+              <div data-zh="(a) 电池赋予的能量等于所有负载消耗的 {{22b3a}} 能量。<br/>(b) 两点间的电势差即该两点的电势之 {{22b3b}}。<br/>(c) 在外电路中，电流由 {{22b3c1}} 电势处流向 {{22b3c2}} 电势处。">
+                (a) The energy imparted by the battery is equal to the <span class="blank-wrap"><input class="blank" data-id="22b3a" data-ans="total" style="width:75px;" /><span class="teacher-ans">total</span></span> energy consumed by all the loads.<br/>
+                (b) The p.d. across two points is the <span class="blank-wrap"><input class="blank" data-id="22b3b" data-ans="difference" style="width:95px;" /><span class="teacher-ans">difference</span></span> in electric potential of the points.<br/>
+                (c) Current flows from a position of <span class="blank-wrap"><input class="blank" data-id="22b3c1" data-ans="higher" style="width:80px;" /><span class="teacher-ans">higher</span></span> potential to a position of <span class="blank-wrap"><input class="blank" data-id="22b3c2" data-ans="lower" style="width:80px;" /><span class="teacher-ans">lower</span></span> potential in the external circuit.
+              </div>
+            </li>
+            <li>
+              <div data-zh="<strong>电压</strong><br/>(a) 电压 <em>V</em> 是电路中单位电荷的电势能变化量。">
+                <strong>Voltage</strong><br/>
+                (a) Voltage <span class="math-var">V</span> is the change in electric PE per unit charge in a circuit.
+              </div>
+              <div class="math-box"><span class="math-var">V</span> = <span class="frac"><span class="num"><span class="math-var">E</span></span><span class="den"><span class="math-var">Q</span></span></span></div>
+              <div data-zh="(b) 电源的电压即为其 {{22b4b1}}。负载两端的电压即为其两端的 {{22b4b2}}。<br/>(c) 单位：{{22b4c}} (V)">
+                (b) The voltage of a source is its <span class="blank-wrap"><input class="blank" data-id="22b4b1" data-ans="electromotive force|e.m.f.|emf" style="width:165px;" /><span class="teacher-ans">electromotive force</span></span>.<br/>
+                &nbsp;&nbsp;&nbsp;&nbsp;The voltage across a load is the <span class="blank-wrap"><input class="blank" data-id="22b4b2" data-ans="potential difference|p.d.|pd" style="width:160px;" /><span class="teacher-ans">potential difference</span></span> across it.<br/>
+                (c) Unit: <span class="blank-wrap"><input class="blank" data-id="22b4c" data-ans="volt|volts" style="width:80px;" /><span class="teacher-ans">volt</span></span> (V)
+              </div>
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 3</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc3-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="灯泡开启后，有 <strong>2 A</strong> 的电流流过。若 <strong>5 分钟</strong>内传递到灯泡的总能量为 <strong>3000 J</strong>，求灯泡两端的电压。">When a light bulb is switched on, a current of <strong>2 A</strong> flows through it. If the total energy transferred to the bulb in <strong>5 minutes</strong> is <strong>3000 J</strong>, what is the voltage across the bulb?</div>
+            <div class="qc-solution" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+              <span data-zh="电压" data-i18n-mode="inline">Voltage</span>
+              <span>=</span>
+              <span class="frac"><span class="num"><span class="math-var">E</span></span><span class="den"><span class="math-var">Q</span></span></span>
+              <span>=</span>
+              <span class="frac"><span class="num"><span class="math-var">E</span></span><span class="den"><span class="math-var">It</span></span></span>
+              <span>=</span>
+              <span class="frac">
+                <span class="num"><span class="blank-wrap"><input class="blank" data-id="2qc3_n" data-ans="3000" style="width:65px;" /><span class="teacher-ans">3000</span></span></span>
+                <span class="den"><span class="blank-wrap"><input class="blank" data-id="2qc3_d" data-ans="2*5*60|2*300|600|2x5x60" style="width:92px;" /><span class="teacher-ans">2 × 5 × 60</span></span></span>
+              </span>
+              <span>= <span class="blank-wrap"><input class="blank" data-id="2qc3_a" data-ans="5|5 V" style="width:60px;" /><span class="teacher-ans">5</span></span> V</span>
+            </div>
+            <div id="c2-qc3-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：Q = It = 2 × (5 × 60) = 600 C ⇒ V = E / Q = 3000 / 600 = 5 V。">
+              Q = It = 2 × (5 × 60) = 600 C ⇒ V = E / Q = 3000 / 600 = 5 V.
+            </div>
+          </div>
+        </div>
+
+        <!-- 2.2 Part C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="测量电压" data-i18n-mode="inline">Measuring voltage</h3></div>
+          <div class="diagram-card" style="margin-bottom:10px;">
+            <svg viewBox="0 0 340 120" style="max-width:310px;">
+              <rect x="55" y="42" width="230" height="62" rx="8" fill="none" stroke="#1e293b" stroke-width="2.2" />
+              <rect x="43" y="60" width="24" height="26" fill="#ffffff" />
+              <line x1="38" y1="67" x2="72" y2="67" stroke="#0f172a" stroke-width="2.4" />
+              <line x1="46" y1="77" x2="64" y2="77" stroke="#0f172a" stroke-width="4.6" />
+              <text x="26" y="68" font-size="13" font-weight="bold" fill="#c81e1e">+</text>
+              <text x="27" y="84" font-size="14" font-weight="bold" fill="#2563eb">−</text>
+              <circle cx="170" cy="42" r="14" fill="#ffffff" stroke="#0f172a" stroke-width="2" />
+              <line x1="160" y1="32" x2="180" y2="52" stroke="#0f172a" stroke-width="1.6" />
+              <line x1="180" y1="32" x2="160" y2="52" stroke="#0f172a" stroke-width="1.6" />
+              <path d="M 118 42 L 118 14 L 222 14 L 222 42" fill="none" stroke="#0f3d7a" stroke-width="2" />
+              <circle cx="170" cy="14" r="13" fill="#ffffff" stroke="#0f3d7a" stroke-width="2.2" />
+              <text x="170" y="19" text-anchor="middle" font-size="13" font-weight="800" fill="#0f3d7a">V</text>
+              <circle cx="155" cy="14" r="3.6" fill="#dc2626" />
+              <text x="144" y="11" font-size="11" font-weight="700" fill="#dc2626">+</text>
+              <circle cx="185" cy="14" r="3.6" fill="#0f172a" />
+              <text x="191" y="11" font-size="11.5" font-weight="700" fill="#0f172a">−</text>
+            </svg>
+          </div>
+          <ol class="ws-list">
+            <li data-zh="{{22c1}} 用于测量两点间的电压。">A <span class="blank-wrap"><input class="blank" data-id="22c1" data-ans="voltmeter" style="width:100px;" /><span class="teacher-ans">voltmeter</span></span> is used to measure the voltage across two points.</li>
+            <li data-zh="电压表应与被测电路元件 {{22c2}} 连接。">A voltmeter should be connected in <span class="blank-wrap"><input class="blank" data-id="22c2" data-ans="parallel" style="width:90px;" /><span class="teacher-ans">parallel</span></span> with the circuit component to be measured.</li>
+            <li data-zh="其红色（正）接线柱应连接到电池的 {{22c3}} 极。">Its red (positive) terminal should be connected to the <span class="blank-wrap"><input class="blank" data-id="22c3" data-ans="positive|+" style="width:90px;" /><span class="teacher-ans">positive</span></span> terminal of the battery.</li>
+          </ol>
+        </div>
+
+        <!-- 2.2 Part D -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">D</span><h3 class="part-title" data-zh="电压与能量守恒" data-i18n-mode="inline">Voltage and conservation of energy</h3></div>
+          <ol class="ws-list">
+            <li>
+              <div data-zh="<strong>串联电路</strong>"><strong>Series connection</strong></div>
+              <div class="diagram-card" style="margin:6px 0;">
+                <svg viewBox="0 0 340 112" style="max-width:320px;">
+                  <rect x="45" y="42" width="250" height="56" rx="6" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <rect x="35" y="58" width="20" height="22" fill="#ffffff" />
+                  <line x1="30" y1="64" x2="60" y2="64" stroke="#0f172a" stroke-width="2.2" />
+                  <line x1="38" y1="73" x2="52" y2="73" stroke="#0f172a" stroke-width="4.2" />
+                  <text x="18" y="74" font-size="13" font-style="italic" font-weight="700" fill="#15803d">ε</text>
+                  <circle cx="125" cy="42" r="11" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                  <line x1="118" y1="35" x2="132" y2="49" stroke="#0f172a" stroke-width="1.5" />
+                  <line x1="132" y1="35" x2="118" y2="49" stroke="#0f172a" stroke-width="1.5" />
+                  <path d="M 98 42 L 98 16 L 152 16 L 152 42" fill="none" stroke="#2563eb" stroke-width="1.7" />
+                  <circle cx="125" cy="16" r="11" fill="#ffffff" stroke="#2563eb" stroke-width="1.8" />
+                  <text x="125" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563eb">V₁</text>
+                  <circle cx="220" cy="42" r="11" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                  <line x1="213" y1="35" x2="227" y2="49" stroke="#0f172a" stroke-width="1.5" />
+                  <line x1="227" y1="35" x2="213" y2="49" stroke="#0f172a" stroke-width="1.5" />
+                  <path d="M 193 42 L 193 16 L 247 16 L 247 42" fill="none" stroke="#2563eb" stroke-width="1.7" />
+                  <circle cx="220" cy="16" r="11" fill="#ffffff" stroke="#2563eb" stroke-width="1.8" />
+                  <text x="220" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563eb">V₂</text>
+                </svg>
+              </div>
+              <div data-zh="<em>&varepsilon;</em> = {{22d1a}}<br/>在串联电路中，各负载两端电势差的 {{22d1b}} 等于电源的电动势。">
+                &varepsilon; = <span class="blank-wrap"><input class="blank" data-id="22d1a" data-ans="V1 + V2|V1+V2|V2 + V1|V2+V1|V₁ + V₂" style="width:95px;" /><span class="teacher-ans">V₁ + V₂</span></span><br/>
+                In a series circuit, the <span class="blank-wrap"><input class="blank" data-id="22d1b" data-ans="sum" style="width:75px;" /><span class="teacher-ans">sum</span></span> of p.d. across each load is equal to the e.m.f. of the source.
+              </div>
+            </li>
+            <li>
+              <div data-zh="<strong>并联电路</strong>"><strong>Parallel connection</strong></div>
+              <div class="diagram-card" style="margin:6px 0;">
+                <svg viewBox="0 0 340 120" style="max-width:320px;">
+                  <path d="M 50 48 L 50 24 L 270 24 L 270 96 L 50 96 L 50 72" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <path d="M 110 24 L 110 66 L 270 66" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <line x1="36" y1="48" x2="64" y2="48" stroke="#0f172a" stroke-width="2.2" />
+                  <line x1="43" y1="58" x2="57" y2="58" stroke="#0f172a" stroke-width="4.2" />
+                  <text x="22" y="58" font-size="13" font-style="italic" font-weight="700" fill="#15803d">ε</text>
+                  <circle cx="190" cy="24" r="11" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                  <line x1="183" y1="17" x2="197" y2="31" stroke="#0f172a" stroke-width="1.5" />
+                  <line x1="197" y1="17" x2="183" y2="31" stroke="#0f172a" stroke-width="1.5" />
+                  <text x="190" y="10" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">V₁</text>
+                  <circle cx="190" cy="66" r="11" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                  <line x1="183" y1="59" x2="197" y2="73" stroke="#0f172a" stroke-width="1.5" />
+                  <line x1="197" y1="59" x2="183" y2="73" stroke="#0f172a" stroke-width="1.5" />
+                  <text x="190" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">V₂</text>
+                </svg>
+              </div>
+              <div data-zh="<em>&varepsilon;</em> = <em>V</em><sub>1</sub> = {{22d2a}}<br/>在并联电路中，每条支路两端的电势差都 {{22d2b}}。">
+                &varepsilon; = <em>V</em><sub>1</sub> = <span class="blank-wrap"><input class="blank" data-id="22d2a" data-ans="V2|V_2|V₂" style="width:60px;" /><span class="teacher-ans">V₂</span></span><br/>
+                In a parallel circuit, the p.d. across each branch is the <span class="blank-wrap"><input class="blank" data-id="22d2b" data-ans="same|equal" style="width:80px;" /><span class="teacher-ans">same</span></span>.
+              </div>
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc4-mod" data-zh="👁️ 查看示范电路图" data-i18n-mode="inline">👁️ Show Model Diagram</button>
+            </div>
+            <div data-zh="如图所示，两只灯泡 X 和 Y 串联接于一电池两端。">Two light bulbs X and Y are connected in series to a battery as shown.</div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 300 95" style="max-width:270px;">
+                <rect x="45" y="20" width="210" height="58" rx="6" fill="none" stroke="#1e293b" stroke-width="2" />
+                <rect x="35" y="38" width="20" height="22" fill="#ffffff" />
+                <line x1="31" y1="44" x2="59" y2="44" stroke="#0f172a" stroke-width="2.2" />
+                <line x1="38" y1="53" x2="52" y2="53" stroke="#0f172a" stroke-width="4.2" />
+                <circle cx="120" cy="20" r="12" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                <line x1="112" y1="12" x2="128" y2="28" stroke="#0f172a" stroke-width="1.5" />
+                <line x1="128" y1="12" x2="112" y2="28" stroke="#0f172a" stroke-width="1.5" />
+                <text x="120" y="44" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">X</text>
+                <circle cx="190" cy="20" r="12" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                <line x1="182" y1="12" x2="198" y2="28" stroke="#0f172a" stroke-width="1.5" />
+                <line x1="198" y1="12" x2="182" y2="28" stroke="#0f172a" stroke-width="1.5" />
+                <text x="190" y="44" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">Y</text>
+              </svg>
+            </div>
+            <div data-zh="(a) 现加装电压表 V₁ 和 V₂，分别测量灯泡 X 两端的电压和电池两端的电压。画出电路图显示 V₁ 和 V₂ 应如何连接。<br/>(b) 比较 V₁ 和 V₂ 的读数。">
+              (a) Voltmeters V<sub>1</sub> and V<sub>2</sub> are added to measure the voltage across X and the voltage across the battery respectively. Draw a circuit diagram to show how V<sub>1</sub> and V<sub>2</sub> should be connected.<br/>
+              (b) Compare the readings of V<sub>1</sub> and V<sub>2</sub>.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答 (a)" data-i18n-mode="inline">Solution (a)</div>
+              <div class="canvas-shell">
+                <div class="canvas-bar no-print">
+                  <div class="pen-group">
+                    <span>Pen:</span>
+                    <button class="pen-dot active" data-color="#0f172a" style="background:#0f172a;"></button>
+                    <button class="pen-dot" data-color="#dc2626" style="background:#dc2626;"></button>
+                    <button class="pen-dot" data-color="#2563eb" style="background:#2563eb;"></button>
+                  </div>
+                  <button class="btn btn-sm btn-canvas-clear">Clear</button>
+                </div>
+                <canvas class="draw-pad" width="760" height="150"></canvas>
+              </div>
+              <div id="c2-qc4-mod" class="model-sol teacher-reveal hidden">
+                <div data-zh="示范答案 (a)：V₁ 并联接在灯泡 X 两端；V₂ 并联接在电池两端。">Model (a): Connect V<sub>1</sub> in parallel across bulb X; connect V<sub>2</sub> in parallel across the battery.</div>
+                <div class="diagram-card" style="margin-top:8px;">
+                  <svg viewBox="0 0 320 120" style="max-width:290px;">
+                    <rect x="65" y="42" width="215" height="58" rx="6" fill="none" stroke="#1e293b" stroke-width="2" />
+                    <rect x="55" y="60" width="20" height="22" fill="#ffffff" />
+                    <line x1="51" y1="66" x2="79" y2="66" stroke="#0f172a" stroke-width="2.2" />
+                    <line x1="58" y1="75" x2="72" y2="75" stroke="#0f172a" stroke-width="4.2" />
+                    <path d="M 65 48 L 24 48 L 24 94 L 65 94" fill="none" stroke="#c81e1e" stroke-width="1.8" />
+                    <circle cx="24" cy="71" r="12" fill="#fee2e2" stroke="#c81e1e" stroke-width="1.8" />
+                    <text x="24" y="75" text-anchor="middle" font-size="11" font-weight="800" fill="#c81e1e">V₂</text>
+                    <circle cx="140" cy="42" r="12" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                    <line x1="132" y1="34" x2="148" y2="50" stroke="#0f172a" stroke-width="1.5" />
+                    <line x1="148" y1="34" x2="132" y2="50" stroke="#0f172a" stroke-width="1.5" />
+                    <text x="140" y="66" text-anchor="middle" font-size="11.5" font-weight="700">X</text>
+                    <path d="M 110 42 L 110 14 L 170 14 L 170 42" fill="none" stroke="#2563eb" stroke-width="1.8" />
+                    <circle cx="140" cy="14" r="12" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" />
+                    <text x="140" y="18" text-anchor="middle" font-size="11" font-weight="800" fill="#2563eb">V₁</text>
+                    <circle cx="220" cy="42" r="12" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                    <line x1="212" y1="34" x2="228" y2="50" stroke="#0f172a" stroke-width="1.5" />
+                    <line x1="228" y1="34" x2="212" y2="50" stroke="#0f172a" stroke-width="1.5" />
+                    <text x="220" y="66" text-anchor="middle" font-size="11.5" font-weight="700">Y</text>
+                  </svg>
+                </div>
+              </div>
+              <div style="margin-top:8px;" data-zh="(b) V₁ 的读数比 V₂ 的读数 {{2qc4b}}。">
+                (b) The reading of V<sub>1</sub> is <span class="blank-wrap"><input class="blank" data-id="2qc4b" data-ans="smaller|less|lower" style="width:95px;" /><span class="teacher-ans">smaller</span></span> than that of V<sub>2</sub>.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2.2 Part E -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">E</span><h3 class="part-title" data-zh="电池的串联与并联" data-i18n-mode="inline">Cells in series and parallel</h3></div>
+          <ol class="ws-list">
+            <li>
+              <div data-zh="当电池串联连接时（以 3 枚电动势均为 <em>&varepsilon;</em> 的相同电池为例）：">When cells are connected in series (e.g. 3 identical cells each of e.m.f. &varepsilon;),</div>
+              <div class="diagram-card" style="margin:6px 0;">
+                <svg viewBox="0 0 320 62" style="max-width:300px;">
+                  <line x1="25" y1="30" x2="90" y2="30" stroke="#1e293b" stroke-width="2" />
+                  <line x1="90" y1="14" x2="90" y2="46" stroke="#0f172a" stroke-width="2.2" />
+                  <line x1="100" y1="21" x2="100" y2="39" stroke="#0f172a" stroke-width="4.4" />
+                  <line x1="100" y1="30" x2="145" y2="30" stroke="#1e293b" stroke-width="2" />
+                  <line x1="145" y1="14" x2="145" y2="46" stroke="#0f172a" stroke-width="2.2" />
+                  <line x1="155" y1="21" x2="155" y2="39" stroke="#0f172a" stroke-width="4.4" />
+                  <line x1="155" y1="30" x2="200" y2="30" stroke="#1e293b" stroke-width="2" />
+                  <line x1="200" y1="14" x2="200" y2="46" stroke="#0f172a" stroke-width="2.2" />
+                  <line x1="210" y1="21" x2="210" y2="39" stroke="#0f172a" stroke-width="4.4" />
+                  <line x1="210" y1="30" x2="295" y2="30" stroke="#1e293b" stroke-width="2" />
+                  <text x="95" y="57" text-anchor="middle" font-size="11.5" font-style="italic" font-weight="700" fill="#0f3d7a">ε</text>
+                  <text x="150" y="57" text-anchor="middle" font-size="11.5" font-style="italic" font-weight="700" fill="#0f3d7a">ε</text>
+                  <text x="205" y="57" text-anchor="middle" font-size="11.5" font-style="italic" font-weight="700" fill="#0f3d7a">ε</text>
+                </svg>
+              </div>
+              <div data-zh="总电动势 = {{22e1a}}<br/>总电动势等于所有电池电动势的 {{22e1b}}。">
+                Total e.m.f. = <span class="blank-wrap"><input class="blank" data-id="22e1a" data-ans="3ε|3e|3 ε|3 e|3" style="width:75px;" placeholder="3ε" /><span class="teacher-ans">3&varepsilon;</span></span><br/>
+                the total e.m.f. is equal to the <span class="blank-wrap"><input class="blank" data-id="22e1b" data-ans="sum" style="width:75px;" /><span class="teacher-ans">sum</span></span> of the e.m.f. of all the cells.
+              </div>
+            </li>
+            <li>
+              <div data-zh="当相同电池并联连接时（以 3 枚电动势均为 <em>&varepsilon;</em> 的电池为例）：">When identical cells are connected in parallel (e.g. 3 identical cells each of e.m.f. &varepsilon;),</div>
+              <div class="diagram-card" style="margin:6px 0;">
+                <svg viewBox="0 0 320 96" style="max-width:300px;">
+                  <line x1="35" y1="48" x2="105" y2="48" stroke="#1e293b" stroke-width="2" />
+                  <line x1="215" y1="48" x2="285" y2="48" stroke="#1e293b" stroke-width="2" />
+                  <path d="M 105 18 L 105 78 M 215 18 L 215 78" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <line x1="105" y1="18" x2="155" y2="18" stroke="#1e293b" stroke-width="2" />
+                  <line x1="155" y1="8" x2="155" y2="28" stroke="#0f172a" stroke-width="2.2" />
+                  <line x1="165" y1="12" x2="165" y2="24" stroke="#0f172a" stroke-width="4.2" />
+                  <line x1="165" y1="18" x2="215" y2="18" stroke="#1e293b" stroke-width="2" />
+                  <text x="188" y="14" font-size="11" font-style="italic" font-weight="700" fill="#0f3d7a">ε</text>
+                  <line x1="105" y1="48" x2="155" y2="48" stroke="#1e293b" stroke-width="2" />
+                  <line x1="155" y1="38" x2="155" y2="58" stroke="#0f172a" stroke-width="2.2" />
+                  <line x1="165" y1="42" x2="165" y2="54" stroke="#0f172a" stroke-width="4.2" />
+                  <line x1="165" y1="48" x2="215" y2="48" stroke="#1e293b" stroke-width="2" />
+                  <text x="188" y="44" font-size="11" font-style="italic" font-weight="700" fill="#0f3d7a">ε</text>
+                  <line x1="105" y1="78" x2="155" y2="78" stroke="#1e293b" stroke-width="2" />
+                  <line x1="155" y1="68" x2="155" y2="88" stroke="#0f172a" stroke-width="2.2" />
+                  <line x1="165" y1="72" x2="165" y2="84" stroke="#0f172a" stroke-width="4.2" />
+                  <line x1="165" y1="78" x2="215" y2="78" stroke="#1e293b" stroke-width="2" />
+                  <text x="188" y="74" font-size="11" font-style="italic" font-weight="700" fill="#0f3d7a">ε</text>
+                </svg>
+              </div>
+              <div data-zh="总电动势 = {{22e2a}}<br/>总电动势等于 {{22e2b}} 电池的电动势。">
+                Total e.m.f. = <span class="blank-wrap"><input class="blank" data-id="22e2a" data-ans="ε|e|1ε|1e" style="width:70px;" placeholder="ε" /><span class="teacher-ans">&varepsilon;</span></span><br/>
+                the total e.m.f. is equal to the e.m.f. of a <span class="blank-wrap"><input class="blank" data-id="22e2b" data-ans="single|one" style="width:80px;" /><span class="teacher-ans">single</span></span> cell.
+              </div>
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 5</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc5-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="如图所示，四个相同的电池与四个灯泡连接在一起（电池组由两枚串联电池再与两枚并联电池串联而成，测得电池组总电压 V₁ = 6 V，下支路电压 V₂ = 4 V）。">Four identical cells and four light bulbs are connected as shown (two cells in parallel connected in series with two more cells in series; voltmeter V<sub>1</sub> = 6 V across the battery, V<sub>2</sub> = 4 V across the lower branch).</div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 420 155" style="max-width:400px;">
+                <!-- Battery top rail: 2 cells in parallel + 2 cells in series -->
+                <path d="M 65 40 L 65 135 L 365 135 L 365 40 L 310 40" fill="none" stroke="#1e293b" stroke-width="2" />
+                <path d="M 65 40 L 95 40 M 95 26 L 95 54 M 155 26 L 155 54" fill="none" stroke="#1e293b" stroke-width="2" />
+                <!-- Parallel pair -->
+                <line x1="95" y1="26" x2="120" y2="26" stroke="#1e293b" stroke-width="2" />
+                <line x1="120" y1="18" x2="120" y2="34" stroke="#0f172a" stroke-width="2" />
+                <line x1="127" y1="21" x2="127" y2="31" stroke="#0f172a" stroke-width="4" />
+                <line x1="127" y1="26" x2="155" y2="26" stroke="#1e293b" stroke-width="2" />
+                <line x1="95" y1="54" x2="120" y2="54" stroke="#1e293b" stroke-width="2" />
+                <line x1="120" y1="46" x2="120" y2="62" stroke="#0f172a" stroke-width="2" />
+                <line x1="127" y1="49" x2="127" y2="59" stroke="#0f172a" stroke-width="4" />
+                <line x1="127" y1="54" x2="155" y2="54" stroke="#1e293b" stroke-width="2" />
+                <!-- 2 series cells -->
+                <line x1="155" y1="40" x2="195" y2="40" stroke="#1e293b" stroke-width="2" />
+                <line x1="195" y1="28" x2="195" y2="52" stroke="#0f172a" stroke-width="2" />
+                <line x1="203" y1="33" x2="203" y2="47" stroke="#0f172a" stroke-width="4" />
+                <line x1="203" y1="40" x2="245" y2="40" stroke="#1e293b" stroke-width="2" />
+                <line x1="245" y1="28" x2="245" y2="52" stroke="#0f172a" stroke-width="2" />
+                <line x1="253" y1="33" x2="253" y2="47" stroke="#0f172a" stroke-width="4" />
+                <line x1="253" y1="40" x2="310" y2="40" stroke="#1e293b" stroke-width="2" />
+                <!-- Voltmeter V1 across battery -->
+                <path d="M 78 40 L 78 80 L 295 80 L 295 40" fill="none" stroke="#c81e1e" stroke-width="1.6" />
+                <circle cx="186" cy="80" r="12" fill="#fee2e2" stroke="#c81e1e" stroke-width="1.8" />
+                <text x="186" y="84" text-anchor="middle" font-size="11" font-weight="800" fill="#c81e1e">V</text>
+                <text x="236" y="75" font-size="11" font-weight="700" fill="#c81e1e">V₁ = 6 V</text>
+                <!-- Lower section: Bulb L in series with parallel/series bulbs across V2 -->
+                <circle cx="115" cy="135" r="11" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                <line x1="108" y1="128" x2="122" y2="142" stroke="#0f172a" stroke-width="1.5" />
+                <line x1="122" y1="128" x2="108" y2="142" stroke="#0f172a" stroke-width="1.5" />
+                <text x="115" y="120" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">L</text>
+                <!-- Point X -->
+                <circle cx="152" cy="135" r="3.5" fill="#15803d" />
+                <text x="152" y="151" text-anchor="middle" font-size="11.5" font-weight="700" fill="#15803d">X</text>
+                <!-- Remaining bulbs + V2 -->
+                <circle cx="210" cy="135" r="10" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                <line x1="204" y1="129" x2="216" y2="141" stroke="#0f172a" stroke-width="1.4" />
+                <line x1="216" y1="129" x2="204" y2="141" stroke="#0f172a" stroke-width="1.4" />
+                <circle cx="260" cy="135" r="10" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                <line x1="254" y1="129" x2="266" y2="141" stroke="#0f172a" stroke-width="1.4" />
+                <line x1="266" y1="129" x2="254" y2="141" stroke="#0f172a" stroke-width="1.4" />
+                <circle cx="310" cy="135" r="10" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+                <line x1="304" y1="129" x2="316" y2="141" stroke="#0f172a" stroke-width="1.4" />
+                <line x1="316" y1="129" x2="304" y2="141" stroke="#0f172a" stroke-width="1.4" />
+                <path d="M 172 135 L 172 108 L 348 108 L 348 135" fill="none" stroke="#2563eb" stroke-width="1.6" />
+                <circle cx="260" cy="108" r="11" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" />
+                <text x="260" y="112" text-anchor="middle" font-size="10.5" font-weight="800" fill="#2563eb">V</text>
+                <text x="308" y="103" font-size="11" font-weight="700" fill="#2563eb">V₂ = 4 V</text>
+              </svg>
+            </div>
+            <div data-zh="(a) 求每枚电池的电动势。<br/>(b) 求灯泡 L 两端的电势差。<br/>(c) 若将 X 点接地，V₁ 和 V₂ 的读数会变成多少？">
+              (a) Find the e.m.f. of each cell.<br/>
+              (b) Find the p.d. across bulb L.<br/>
+              (c) If point X is earthed, what will the readings V<sub>1</sub> and V<sub>2</sub> become?
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 每枚电池的电动势 = 6 / 3 = {{2qc5a}} V<br/>(b) 灯泡 L 两端的电势差 = 6 − 4 = {{2qc5b}} V<br/>(c) 若将 X 点接地，V₁ = {{2qc5c1}} V，V₂ = {{2qc5c2}} V">
+                (a) E.m.f. of each cell = 6 / 3 = <span class="blank-wrap"><input class="blank" data-id="2qc5a" data-ans="2|2 V" style="width:60px;" /><span class="teacher-ans">2</span></span> V<br/>
+                (b) P.d. across bulb L = 6 &minus; 4 = <span class="blank-wrap"><input class="blank" data-id="2qc5b" data-ans="2|2 V" style="width:60px;" /><span class="teacher-ans">2</span></span> V<br/>
+                (c) If point X is earthed, V<sub>1</sub> = <span class="blank-wrap"><input class="blank" data-id="2qc5c1" data-ans="6|6 V" style="width:60px;" /><span class="teacher-ans">6</span></span> V, &nbsp; V<sub>2</sub> = <span class="blank-wrap"><input class="blank" data-id="2qc5c2" data-ans="4|4 V" style="width:60px;" /><span class="teacher-ans">4</span></span> V
+              </div>
+              <div id="c2-qc5-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 两枚并联电池等效为 1 枚，再与另两枚串联 ⇒ 3ε = 6 V ⇒ ε = 2 V。(b) V_L = 6 − 4 = 2 V。(c) 接地仅改变电势参考零点，不改变各两点间的电势差，故 V₁ 仍为 6 V，V₂ 仍为 4 V。">
+                (a) 2 cells in parallel (e.m.f. &varepsilon;) in series with 2 cells ⇒ 3&varepsilon; = 6 V ⇒ &varepsilon; = 2 V. (b) V_L = 6 − 4 = 2 V. (c) Earthing shifts all potentials equally and does not alter potential differences, so V<sub>1</sub> = 6 V and V<sub>2</sub> = 4 V.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.3 RESISTANCE                                       -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-3">
+        <div class="sec-banner"><span class="sec-num">2.3</span><h2 class="sec-name" data-zh="电阻" data-i18n-mode="inline">Resistance</h2></div>
+
+        <!-- 2.3 Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="电阻的定义" data-i18n-mode="inline">Definition of resistance</h3></div>
+          <ol class="ws-list">
+            <li>
+              <div data-zh="导体的电阻 <em>R</em> 定义为导体两端的 {{23a1}} <em>V</em> 与流过它的 {{23a2}} <em>I</em> 之比。">
+                The resistance <span class="math-var">R</span> of a conductor is defined as the ratio of the <span class="blank-wrap"><input class="blank" data-id="23a1" data-ans="voltage|p.d.|potential difference" style="width:95px;" /><span class="teacher-ans">voltage</span></span> <span class="math-var">V</span> across it and the <span class="blank-wrap"><input class="blank" data-id="23a2" data-ans="current" style="width:90px;" /><span class="teacher-ans">current</span></span> <span class="math-var">I</span> flowing through it.
+              </div>
+              <div class="math-box"><span class="math-var">R</span> = <span class="frac"><span class="num"><span class="math-var">V</span></span><span class="den"><span class="math-var">I</span></span></span></div>
+            </li>
+            <li data-zh="单位：{{23a3}} (Ω)">Unit: <span class="blank-wrap"><input class="blank" data-id="23a3" data-ans="ohm|ohms" style="width:80px;" /><span class="teacher-ans">ohm</span></span> (&Omega;)</li>
+          </ol>
+        </div>
+
+        <!-- 2.3 Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="测量电阻" data-i18n-mode="inline">Measuring resistance</h3></div>
+          <ol class="ws-list">
+            <li data-zh="电路元件的电阻可通过<strong>伏安法 (voltmeter-ammeter method)</strong> 测得。">The resistance of a circuit component can be found by using the <strong>voltmeter-ammeter method</strong>.</li>
+          </ol>
+          <div class="diagram-card" style="margin:8px 0;">
+            <svg viewBox="0 0 340 120" style="max-width:310px;">
+              <rect x="50" y="42" width="240" height="62" rx="8" fill="none" stroke="#1e293b" stroke-width="2.2" />
+              <rect x="38" y="60" width="24" height="26" fill="#ffffff" />
+              <line x1="33" y1="67" x2="67" y2="67" stroke="#0f172a" stroke-width="2.4" />
+              <line x1="41" y1="77" x2="59" y2="77" stroke="#0f172a" stroke-width="4.6" />
+              <circle cx="105" cy="42" r="13" fill="#ffffff" stroke="#0f3d7a" stroke-width="2" />
+              <text x="105" y="47" text-anchor="middle" font-size="13" font-weight="800" fill="#0f3d7a">A</text>
+              <circle cx="205" cy="42" r="14" fill="#ffffff" stroke="#0f172a" stroke-width="2" />
+              <line x1="195" y1="32" x2="215" y2="52" stroke="#0f172a" stroke-width="1.6" />
+              <line x1="215" y1="32" x2="195" y2="52" stroke="#0f172a" stroke-width="1.6" />
+              <path d="M 162 42 L 162 14 L 248 14 L 248 42" fill="none" stroke="#2563eb" stroke-width="1.9" />
+              <circle cx="205" cy="14" r="13" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
+              <text x="205" y="19" text-anchor="middle" font-size="13" font-weight="800" fill="#2563eb">V</text>
+            </svg>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 6</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc6-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="用上述电路测量灯泡的电阻，测得电流表读数为 <strong>1.5 A</strong>，电压表读数为 <strong>6 V</strong>。<br/>(a) 求该灯泡的电阻。<br/>(b) 更换另一电池使电压表读数变为 <strong>9 V</strong>。若灯泡电阻保持不变，预期的电流表读数是多少？">
+              The resistance of a bulb is measured using the above circuit. The reading of the ammeter is <strong>1.5 A</strong> and the reading of the voltmeter is <strong>6 V</strong>.<br/>
+              (a) Find the resistance of the bulb.<br/>
+              (b) The battery is replaced by another one so that the reading of the voltmeter becomes <strong>9 V</strong>. If the resistance of the bulb remains unchanged, what is the expected reading of the ammeter?
+            </div>
+            <div class="qc-solution">
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+                <span>(a)</span>
+                <span data-zh="电阻" data-i18n-mode="inline">Resistance</span>
+                <span>=</span>
+                <span class="frac"><span class="num"><span class="math-var">V</span></span><span class="den"><span class="math-var">I</span></span></span>
+                <span>=</span>
+                <span class="frac">
+                  <span class="num"><span class="blank-wrap"><input class="blank" data-id="2qc6a_n" data-ans="6" style="width:52px;" /><span class="teacher-ans">6</span></span></span>
+                  <span class="den"><span class="blank-wrap"><input class="blank" data-id="2qc6a_d" data-ans="1.5" style="width:52px;" /><span class="teacher-ans">1.5</span></span></span>
+                </span>
+                <span>= <span class="blank-wrap"><input class="blank" data-id="2qc6a" data-ans="4|4 ohm" style="width:58px;" /><span class="teacher-ans">4</span></span> &Omega;</span>
+              </div>
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:8px;">
+                <span>(b)</span>
+                <span data-zh="预期读数" data-i18n-mode="inline">Expected reading</span>
+                <span>=</span>
+                <span class="frac"><span class="num"><span class="math-var">V</span></span><span class="den"><span class="math-var">R</span></span></span>
+                <span>=</span>
+                <span class="frac">
+                  <span class="num"><span class="blank-wrap"><input class="blank" data-id="2qc6b_n" data-ans="9" style="width:52px;" /><span class="teacher-ans">9</span></span></span>
+                  <span class="den"><span class="blank-wrap"><input class="blank" data-id="2qc6b_d" data-ans="4" style="width:52px;" /><span class="teacher-ans">4</span></span></span>
+                </span>
+                <span>= <span class="blank-wrap"><input class="blank" data-id="2qc6b" data-ans="2.25|2.25 A" style="width:65px;" /><span class="teacher-ans">2.25</span></span> A</span>
+              </div>
+              <div id="c2-qc6-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) R = V / I = 6 / 1.5 = 4 Ω；(b) I = V / R = 9 / 4 = 2.25 A。">
+                (a) R = V / I = 6 / 1.5 = 4 &Omega;; &nbsp; (b) I = V / R = 9 / 4 = 2.25 A.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2.3 Part C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="欧姆定律" data-i18n-mode="inline">Ohm’s law</h3></div>
+
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：欧姆定律" data-i18n-mode="inline">Experiment: Ohm’s law</div>
+            <div class="diagram-row">
+              <div class="diagram-card">
+                <svg viewBox="0 0 320 130" style="max-width:300px;">
+                  <rect x="40" y="44" width="240" height="68" rx="6" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <rect x="30" y="66" width="20" height="22" fill="#ffffff" />
+                  <line x1="25" y1="72" x2="55" y2="72" stroke="#0f172a" stroke-width="2.2" />
+                  <line x1="33" y1="81" x2="47" y2="81" stroke="#0f172a" stroke-width="4.2" />
+                  <!-- Rheostat -->
+                  <rect x="115" y="102" width="66" height="18" rx="3" fill="#fef3c7" stroke="#92400e" stroke-width="1.8" />
+                  <line x1="126" y1="126" x2="170" y2="95" stroke="#92400e" stroke-width="1.8" />
+                  <polygon points="173,93 164,95 169,101" fill="#92400e" />
+                  <text x="148" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">Rheostat</text>
+                  <!-- Ammeter -->
+                  <circle cx="88" cy="44" r="12" fill="#ffffff" stroke="#0f3d7a" stroke-width="2" />
+                  <text x="88" y="48" text-anchor="middle" font-size="12" font-weight="800" fill="#0f3d7a">A</text>
+                  <!-- Eureka wire -->
+                  <rect x="160" y="37" width="84" height="14" rx="2" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.8" />
+                  <text x="202" y="66" text-anchor="middle" font-size="11" font-weight="700" fill="#0f3d7a">Eureka wire</text>
+                  <!-- Voltmeter -->
+                  <path d="M 150 44 L 150 15 L 254 15 L 254 44" fill="none" stroke="#2563eb" stroke-width="1.8" />
+                  <circle cx="202" cy="15" r="12" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
+                  <text x="202" y="19" text-anchor="middle" font-size="12" font-weight="800" fill="#2563eb">V</text>
+                </svg>
+              </div>
+              <div class="diagram-card">
+                <svg viewBox="0 0 210 130" style="max-width:200px;">
+                  <line x1="35" y1="108" x2="185" y2="108" stroke="#334155" stroke-width="1.8" />
+                  <line x1="35" y1="108" x2="35" y2="18" stroke="#334155" stroke-width="1.8" />
+                  <polygon points="188,108 180,104 180,112" fill="#334155" />
+                  <polygon points="35,14 31,22 39,22" fill="#334155" />
+                  <line x1="35" y1="108" x2="165" y2="28" stroke="#c81e1e" stroke-width="2.6" />
+                  <text x="23" y="24" font-size="12.5" font-style="italic" font-weight="700" fill="#0f172a">V</text>
+                  <text x="184" y="124" font-size="12.5" font-style="italic" font-weight="700" fill="#0f172a">I</text>
+                  <text x="24" y="121" font-size="11.5" font-weight="700" fill="#475569">0</text>
+                </svg>
+              </div>
+            </div>
+            <ol class="ws-list">
+              <li data-zh="如图所示连接电路。">Connect the circuit as shown.</li>
+              <li data-zh="调节滑动变阻器以改变通过康铜丝的 {{23ex1}}。记录 {{23ex2}} 读数 <em>I</em> 和 {{23ex3}} 读数 <em>V</em>。">Adjust the rheostat to vary the <span class="blank-wrap"><input class="blank" data-id="23ex1" data-ans="current" style="width:85px;" /><span class="teacher-ans">current</span></span> through the eureka wire. Record the <span class="blank-wrap"><input class="blank" data-id="23ex2" data-ans="ammeter" style="width:90px;" /><span class="teacher-ans">ammeter</span></span> reading <em>I</em> and the <span class="blank-wrap"><input class="blank" data-id="23ex3" data-ans="voltmeter" style="width:90px;" /><span class="teacher-ans">voltmeter</span></span> reading <em>V</em>.</li>
+              <li data-zh="重复步骤 2 数次，并绘制 <em>V</em> 对 <em>I</em> 的关系图线。">Repeat step 2 several times. Plot a graph of <em>V</em> against <em>I</em>.</li>
+            </ol>
+            <div style="margin-top:8px;" data-zh="<strong>结果：</strong>图像是一条通过 {{23ex5}} 的 {{23ex4}}。这表明导线两端的电势差与流过它的电流 {{23ex6}} 成正比。">
+              <strong>Result:</strong> The graph is a <span class="blank-wrap"><input class="blank" data-id="23ex4" data-ans="straight line" style="width:110px;" /><span class="teacher-ans">straight line</span></span> passing through the <span class="blank-wrap"><input class="blank" data-id="23ex5" data-ans="origin" style="width:75px;" /><span class="teacher-ans">origin</span></span>. This shows that the p.d. across the wire is <span class="blank-wrap"><input class="blank" data-id="23ex6" data-ans="directly" style="width:85px;" /><span class="teacher-ans">directly</span></span> proportional to the current through it.
+            </div>
+          </div>
+
+          <ol class="ws-list">
+            <li data-zh="<strong>欧姆定律：</strong>在温度及其他物理条件保持不变的情况下，导体两端的电势差与流过它的电流 {{23c1}}（<em>V</em> &prop; <em>I</em>）。">
+              <strong>Ohm’s law:</strong><br/>
+              The p.d. across the ends of a conductor is <span class="blank-wrap"><input class="blank" data-id="23c1" data-ans="directly proportional" style="width:160px;" /><span class="teacher-ans">directly proportional</span></span> to the current flowing through it (<em>V</em> &prop; <em>I</em>), provided that temperature and other physical conditions are unchanged.
+            </li>
+            <li data-zh="{{23c2}} 导体遵守欧姆定律；当在其两端施加不同电势差时，它们的电阻保持不变。<br/>不遵守欧姆定律的导体称为 {{23c3}} 导体。">
+              <span class="blank-wrap"><input class="blank" data-id="23c2" data-ans="Ohmic|ohmic" style="width:90px;" /><span class="teacher-ans">Ohmic</span></span> conductors obey Ohm’s law. Their resistances remain the same when different p.d. is applied across them.<br/>
+              Conductors that do not obey Ohm’s law are called <span class="blank-wrap"><input class="blank" data-id="23c3" data-ans="non-ohmic|non ohmic" style="width:105px;" /><span class="teacher-ans">non-ohmic</span></span> conductors.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 7</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc7-sol" data-zh="👁️ 查看示范计算" data-i18n-mode="inline">👁️ Show Workings</button>
+            </div>
+            <div data-zh="下图显示了恒温下导体 P 和导体 Q 的 <em>V</em>–<em>I</em> 关系图像。完成下表并列出计算步骤。">The following graphs show the <em>V</em>–<em>I</em> relationships of conductors P and Q at constant temperature. Complete the table. Show your workings.</div>
+            <div class="diagram-row">
+              <div class="diagram-card">
+                <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;" data-zh="(a) 导体 P" data-i18n-mode="inline">(a) Conductor P</div>
+                <svg viewBox="0 0 220 155" style="max-width:210px;">
+                  <!-- Grid -->
+                  <line x1="40" y1="30" x2="180" y2="30" stroke="#e2e8f0" stroke-width="1" />
+                  <line x1="40" y1="55" x2="180" y2="55" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3" />
+                  <line x1="40" y1="80" x2="180" y2="80" stroke="#e2e8f0" stroke-width="1" />
+                  <line x1="110" y1="20" x2="110" y2="130" stroke="#e2e8f0" stroke-width="1" />
+                  <line x1="145" y1="20" x2="145" y2="130" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3" />
+                  <line x1="180" y1="20" x2="180" y2="130" stroke="#e2e8f0" stroke-width="1" />
+                  <!-- Axes -->
+                  <line x1="40" y1="130" x2="202" y2="130" stroke="#334155" stroke-width="1.8" />
+                  <line x1="40" y1="130" x2="40" y2="16" stroke="#334155" stroke-width="1.8" />
+                  <!-- Line P: (0,0) -> (10,20) -->
+                  <line x1="40" y1="130" x2="180" y2="30" stroke="#0f3d7a" stroke-width="2.6" />
+                  <circle cx="145" cy="55" r="3" fill="#c81e1e" />
+                  <circle cx="180" cy="30" r="3" fill="#c81e1e" />
+                  <!-- Labels -->
+                  <text x="16" y="16" font-size="11" font-weight="700" fill="#0f172a">V / V</text>
+                  <text x="190" y="148" font-size="11" font-weight="700" fill="#0f172a">I / A</text>
+                  <text x="27" y="34" font-size="10.5" fill="#475569">20</text>
+                  <text x="27" y="59" font-size="10" fill="#c81e1e">15</text>
+                  <text x="27" y="84" font-size="10.5" fill="#475569">10</text>
+                  <text x="30" y="142" font-size="10.5" fill="#475569">0</text>
+                  <text x="107" y="144" font-size="10.5" fill="#475569">5</text>
+                  <text x="137" y="144" font-size="10" fill="#c81e1e">7.5</text>
+                  <text x="174" y="144" font-size="10.5" fill="#475569">10</text>
+                </svg>
+              </div>
+              <div class="diagram-card">
+                <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;" data-zh="(b) 导体 Q" data-i18n-mode="inline">(b) Conductor Q</div>
+                <svg viewBox="0 0 220 155" style="max-width:210px;">
+                  <!-- Grid -->
+                  <line x1="40" y1="30" x2="180" y2="30" stroke="#e2e8f0" stroke-width="1" />
+                  <line x1="40" y1="55" x2="180" y2="55" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3" />
+                  <line x1="40" y1="80" x2="180" y2="80" stroke="#e2e8f0" stroke-width="1" />
+                  <line x1="110" y1="20" x2="110" y2="130" stroke="#e2e8f0" stroke-width="1" />
+                  <line x1="180" y1="20" x2="180" y2="130" stroke="#e2e8f0" stroke-width="1" />
+                  <!-- Axes -->
+                  <line x1="40" y1="130" x2="202" y2="130" stroke="#334155" stroke-width="1.8" />
+                  <line x1="40" y1="130" x2="40" y2="16" stroke="#334155" stroke-width="1.8" />
+                  <!-- Curve Q: (0,0) -> (5,15) -> (10,20) -->
+                  <path d="M 40 130 Q 75 76 110 55 T 180 30" fill="none" stroke="#c81e1e" stroke-width="2.6" />
+                  <circle cx="110" cy="55" r="3" fill="#0f3d7a" />
+                  <circle cx="180" cy="30" r="3" fill="#0f3d7a" />
+                  <!-- Labels -->
+                  <text x="16" y="16" font-size="11" font-weight="700" fill="#0f172a">V / V</text>
+                  <text x="190" y="148" font-size="11" font-weight="700" fill="#0f172a">I / A</text>
+                  <text x="27" y="34" font-size="10.5" fill="#475569">20</text>
+                  <text x="27" y="59" font-size="10" fill="#0f3d7a">15</text>
+                  <text x="27" y="84" font-size="10.5" fill="#475569">10</text>
+                  <text x="30" y="142" font-size="10.5" fill="#475569">0</text>
+                  <text x="107" y="144" font-size="10.5" fill="#475569">5</text>
+                  <text x="174" y="144" font-size="10.5" fill="#475569">10</text>
+                </svg>
+              </div>
+            </div>
+            <table class="ws-table">
+              <thead>
+                <tr>
+                  <th></th>
+                  <th data-zh="导体 P" data-i18n-mode="inline">Conductor P</th>
+                  <th data-zh="导体 Q" data-i18n-mode="inline">Conductor Q</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-zh="遵守欧姆定律？" data-i18n-mode="inline">Obey Ohm’s law?</td>
+                  <td><span class="blank-wrap"><select class="blank-select" data-id="2qc7_1" data-ans="Yes"><option value="">--</option><option>Yes</option><option>No</option></select><span class="teacher-ans">Yes</span></span></td>
+                  <td><span class="blank-wrap"><select class="blank-select" data-id="2qc7_2" data-ans="No"><option value="">--</option><option>Yes</option><option>No</option></select><span class="teacher-ans">No</span></span></td>
+                </tr>
+                <tr>
+                  <td data-zh="<em>V</em> = 15 V 时的电阻" data-i18n-mode="inline">Resistance when <em>V</em> = 15 V</td>
+                  <td><em>R</em> = <span class="frac"><span class="num">15</span><span class="den">7.5</span></span> = <span class="blank-wrap"><input class="blank" data-id="2qc7_3" data-ans="2|2 ohm" style="width:55px;" /><span class="teacher-ans">2</span></span> &Omega;</td>
+                  <td><em>R</em> = <span class="frac"><span class="num">15</span><span class="den">5</span></span> = <span class="blank-wrap"><input class="blank" data-id="2qc7_4" data-ans="3|3 ohm" style="width:55px;" /><span class="teacher-ans">3</span></span> &Omega;</td>
+                </tr>
+                <tr>
+                  <td data-zh="<em>V</em> = 20 V 时的电阻" data-i18n-mode="inline">Resistance when <em>V</em> = 20 V</td>
+                  <td><em>R</em> = <span class="frac"><span class="num">20</span><span class="den">10</span></span> = <span class="blank-wrap"><input class="blank" data-id="2qc7_5" data-ans="2|2 ohm" style="width:55px;" /><span class="teacher-ans">2</span></span> &Omega;</td>
+                  <td><em>R</em> = <span class="frac"><span class="num">20</span><span class="den">10</span></span> = <span class="blank-wrap"><input class="blank" data-id="2qc7_6" data-ans="2|2 ohm" style="width:55px;" /><span class="teacher-ans">2</span></span> &Omega;</td>
+                </tr>
+              </tbody>
+            </table>
+            <div id="c2-qc7-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：导体 P 的图像为过原点直线，遵守欧姆定律，V = 15 V 时 R = 15 / 7.5 = 2 Ω，V = 20 V 时 R = 20 / 10 = 2 Ω。导体 Q 为曲线，不遵守欧姆定律，V = 15 V 时 R = 15 / 5 = 3 Ω，V = 20 V 时 R = 20 / 10 = 2 Ω。">
+              Conductor P: straight line through origin (Yes); at 15 V, R = 15 / 7.5 = 2 &Omega;; at 20 V, R = 20 / 10 = 2 &Omega;. Conductor Q: curved (No); at 15 V, R = 15 / 5 = 3 &Omega;; at 20 V, R = 20 / 10 = 2 &Omega;.
+            </div>
+          </div>
+        </div>
+
+        <!-- 2.3 Part D -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">D</span><h3 class="part-title" data-zh="影响电阻的因素" data-i18n-mode="inline">Factors affecting resistance</h3></div>
+
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：长度与粗细对金属导线电阻的影响" data-i18n-mode="inline">Experiment: Effect of length and thickness on resistance of metal wire</div>
+            <div data-zh="如图所示连接电路。">Connect the circuit as shown.</div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 340 120" style="max-width:315px;">
+                <path d="M 45 55 L 45 38 L 285 38" fill="none" stroke="#1e293b" stroke-width="2" />
+                <path d="M 45 77 L 45 102 L 220 102 L 220 52" fill="none" stroke="#1e293b" stroke-width="2" />
+                <line x1="31" y1="55" x2="59" y2="55" stroke="#0f172a" stroke-width="2.2" />
+                <line x1="38" y1="65" x2="52" y2="65" stroke="#0f172a" stroke-width="4.2" />
+                <circle cx="92" cy="38" r="12" fill="#ffffff" stroke="#0f3d7a" stroke-width="2" />
+                <text x="92" y="42" text-anchor="middle" font-size="12" font-weight="800" fill="#0f3d7a">A</text>
+                <!-- Eureka wire -->
+                <line x1="138" y1="38" x2="295" y2="38" stroke="#0f3d7a" stroke-width="5" />
+                <text x="216" y="75" text-anchor="middle" font-size="11" font-weight="700" fill="#0f3d7a">Eureka wire</text>
+                <!-- Sliding plug -->
+                <polygon points="220,41 214,53 226,53" fill="#c81e1e" />
+                <text x="242" y="56" font-size="10.5" font-weight="700" fill="#c81e1e">plug</text>
+                <!-- Voltmeter -->
+                <path d="M 138 38 L 138 14 L 220 14 L 220 38" fill="none" stroke="#2563eb" stroke-width="1.8" />
+                <circle cx="179" cy="14" r="11" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
+                <text x="179" y="18" text-anchor="middle" font-size="11.5" font-weight="800" fill="#2563eb">V</text>
+              </svg>
+            </div>
+            <div style="margin-top:6px;" data-zh="<strong>第一部分：长度</strong><br/>1. 沿康铜丝滑动插头以改变接入电路的导线长度，记录电流表读数 <em>I</em> 和电压表读数 <em>V</em>。<br/>2. 计算电阻 <em>R</em>。">
+              <strong>Part I &nbsp; Length</strong><br/>
+              1. Slide the plug along the eureka wire to change the length of wire connected in the circuit. Take the ammeter readings <em>I</em> and voltmeter readings <em>V</em>.<br/>
+              2. Calculate the resistance <em>R</em>.
+            </div>
+            <div style="margin-top:6px;" data-zh="<strong>第二部分：粗细</strong><br/>1. 测量整条导线的电流与电势差，并计算其电阻。<br/>2. 换用同材料、同长度但更粗的导线重复步骤 1。">
+              <strong>Part II &nbsp; Thickness</strong><br/>
+              1. Measure the current and the p.d. across the whole wire and calculate its resistance.<br/>
+              2. Repeat step 1 with a thicker wire of the same material and length.
+            </div>
+          </div>
+
+          <ol class="ws-list">
+            <li data-zh="导线越 {{23d1a}}，其电阻越高。<br/>导线越 {{23d1b}}，其电阻越低。">
+              The <span class="blank-wrap"><select class="blank-select" data-id="23d1a" data-ans="longer"><option value="">--</option><option>longer</option><option>shorter</option></select><span class="teacher-ans">longer</span></span> the wire, the higher its resistance.<br/>
+              The <span class="blank-wrap"><select class="blank-select" data-id="23d1b" data-ans="thicker"><option value="">--</option><option>thicker</option><option>thinner</option></select><span class="teacher-ans">thicker</span></span> the wire, the lower its resistance.
+            </li>
+            <li>
+              <div data-zh="对于一条金属导线：">For a metal wire,</div>
+              <div class="math-box"><span class="math-var">R</span> = <span class="frac"><span class="num">&rho;<span class="math-var">l</span></span><span class="den"><span class="math-var">A</span></span></span></div>
+              <div data-zh="<em>R</em>：导线的电阻（单位：Ω）<br/><em>l</em>：导线的 {{23d2a}}（单位：m）<br/><em>A</em>：导线的 {{23d2b}}（单位：m²）<br/>&rho;：该金属的 {{23d2c}}（单位：Ω m）">
+                <span class="math-var">R</span>: resistance of the wire (unit: &Omega;)<br/>
+                <span class="math-var">l</span>: <span class="blank-wrap"><input class="blank" data-id="23d2a" data-ans="length" style="width:85px;" /><span class="teacher-ans">length</span></span> of the wire (unit: m)<br/>
+                <span class="math-var">A</span>: <span class="blank-wrap"><input class="blank" data-id="23d2b" data-ans="cross-sectional area|area" style="width:165px;" /><span class="teacher-ans">cross-sectional area</span></span> of the wire (unit: m<sup>2</sup>)<br/>
+                &rho;: <span class="blank-wrap"><input class="blank" data-id="23d2c" data-ans="resistivity" style="width:105px;" /><span class="teacher-ans">resistivity</span></span> of the metal (unit: &Omega; m)
+              </div>
+            </li>
+            <li data-zh="电阻率取决于材料的 {{23d3}}，而与导体的尺寸（长度和粗细）无关。">Resistivity depends on the <span class="blank-wrap"><input class="blank" data-id="23d3" data-ans="type|material" style="width:90px;" /><span class="teacher-ans">type</span></span> of material but not the dimension (length and thickness) of the conductor.</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 8</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc8-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="一段金属线长 <strong>20 cm</strong>，直径为 <strong>1 mm</strong>，其电阻为 <strong>0.08 Ω</strong>。<br/>(a) 该金属的电阻率 &rho; 是多少？<br/>(b) 技师想从该导线截取电阻为 <strong>0.05 Ω</strong> 的一段，应截取多长？">
+              A piece of metal wire has a length of <strong>20 cm</strong> and a diameter of <strong>1 mm</strong>. It has a resistance of <strong>0.08 &Omega;</strong>.<br/>
+              (a) What is the resistivity &rho; of the metal?<br/>
+              (b) A technician wants to cut a section with resistance <strong>0.05 &Omega;</strong> from the wire. How long should the section of wire be?
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 横截面积 <em>A</em> = &pi;<em>r</em>² = &pi;(0.5 × 10⁻³)² = {{2qc8a1}} m²<br/>由 <em>R</em> = &rho;<em>l</em> / <em>A</em>，得 &rho; = <em>RA</em> / <em>l</em> = {{2qc8a2}} Ω m">
+                (a) Cross-sectional area <em>A</em> = &pi;<em>r</em><sup>2</sup> = &pi;(0.5 &times; 10<sup>&minus;3</sup>)<sup>2</sup> = <span class="blank-wrap"><input class="blank" data-id="2qc8a1" data-ans="2.5π*10^-7|2.5pi*10^-7|2.5πe-7|7.85e-7|7.85*10^-7|7.85×10^-7" style="width:125px;" placeholder="e.g. 2.5π×10^-7" /><span class="teacher-ans">2.5&pi; &times; 10⁻⁷</span></span> m<sup>2</sup><br/>
+                By <em>R</em> = &rho;<em>l</em> / <em>A</em>, &nbsp; &rho; = <em>RA</em> / <em>l</em> = <span class="blank-wrap"><input class="blank" data-id="2qc8a2" data-ans="3.14e-7|3.14*10^-7|3.14×10^-7|π*10^-7|pi*10^-7" style="width:115px;" placeholder="e.g. 3.14e-7" /><span class="teacher-ans">3.14 &times; 10⁻⁷</span></span> &Omega; m
+              </div>
+              <div style="margin-top:8px;" data-zh="(b) 由 <em>R</em> = &rho;<em>l</em> / <em>A</em>，得 <em>l</em> = <em>RA</em> / &rho; = {{2qc8b1}} m<br/>&there4; 应截取的导线长度为 {{2qc8b2}}。">
+                (b) By <em>R</em> = &rho;<em>l</em> / <em>A</em>, &nbsp; <em>l</em> = <em>RA</em> / &rho; = <span class="blank-wrap"><input class="blank" data-id="2qc8b1" data-ans="0.125|0.125 m" style="width:75px;" /><span class="teacher-ans">0.125</span></span> m<br/>
+                &there4; The section of wire should be <span class="blank-wrap"><input class="blank" data-id="2qc8b2" data-ans="0.125 m|0.125m|12.5 cm|12.5cm" style="width:90px;" /><span class="teacher-ans">0.125 m</span></span> long.
+              </div>
+              <div style="margin-top:8px;" data-zh="<strong>(b) 另解：</strong><em>R</em> &prop; <em>l</em> &rArr; <em>l</em><sub>2</sub> / <em>l</em><sub>1</sub> = <em>R</em><sub>2</sub> / <em>R</em><sub>1</sub><br/><em>l</em><sub>2</sub> = (<em>R</em><sub>2</sub> / <em>R</em><sub>1</sub>) &times; <em>l</em><sub>1</sub> = (0.05 / 0.08) &times; 20 = {{2qc8b3}} cm<br/>&there4; 应截取的导线长度为 {{2qc8b4}}。">
+                <strong>Alternative method for (b):</strong> <em>R</em> &prop; <em>l</em> &rArr; <em>l</em><sub>2</sub> / <em>l</em><sub>1</sub> = <em>R</em><sub>2</sub> / <em>R</em><sub>1</sub><br/>
+                <em>l</em><sub>2</sub> = (<em>R</em><sub>2</sub> / <em>R</em><sub>1</sub>) &times; <em>l</em><sub>1</sub> = (0.05 / 0.08) &times; 20 = <span class="blank-wrap"><input class="blank" data-id="2qc8b3" data-ans="12.5|12.5 cm" style="width:75px;" /><span class="teacher-ans">12.5</span></span> cm<br/>
+                &there4; The section of wire should be <span class="blank-wrap"><input class="blank" data-id="2qc8b4" data-ans="12.5 cm|12.5cm|0.125 m|0.125m" style="width:90px;" /><span class="teacher-ans">12.5 cm</span></span> long.
+              </div>
+              <div id="c2-qc8-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) A = π × (0.5 × 10⁻³)² = 2.5π × 10⁻⁷ m² (≈ 7.85 × 10⁻⁷ m²) ⇒ ρ = (0.08 × 2.5π × 10⁻⁷) / 0.2 = 3.14 × 10⁻⁷ Ω m。(b) l = (0.05 × 2.5π × 10⁻⁷) / (3.14 × 10⁻⁷) = 0.125 m；或用比例 l₂ = (0.05 / 0.08) × 20 = 12.5 cm。">
+                (a) A = &pi;(0.5 &times; 10⁻³)² = 2.5&pi; &times; 10⁻⁷ m² ⇒ &rho; = (0.08 &times; 2.5&pi; &times; 10⁻⁷) / 0.2 = 3.14 &times; 10⁻⁷ &Omega; m. (b) l = (0.05 &times; 2.5&pi; &times; 10⁻⁷) / (3.14 &times; 10⁻⁷) = 0.125 m; or l₂ = (0.05 / 0.08) &times; 20 = 12.5 cm.
+              </div>
+            </div>
+          </div>
+
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：温度对金属导线电阻的影响" data-i18n-mode="inline">Experiment: Effect of temperature on resistance of metal wire</div>
+            <ol class="ws-list">
+              <li data-zh="将一条 1 m 长的金属导线绕成线圈。">Wind a 1-m metal wire into a coil.</li>
+              <li data-zh="把线圈连接到万用表并测量其电阻。">Connect the coil to a multimeter and measure its resistance.</li>
+              <li data-zh="加热线圈并再次测量其电阻。">Heat the coil and measure its resistance again.</li>
+            </ol>
+          </div>
+
+          <ol class="ws-list" start="4">
+            <li data-zh="导线的电阻取决于其长度、横截面积、电阻率（材料）以及 {{23d4}}。">The resistance of a wire depends on its length, cross-sectional area, resistivity (material) and <span class="blank-wrap"><input class="blank" data-id="23d4" data-ans="temperature" style="width:110px;" /><span class="teacher-ans">temperature</span></span>.</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.4 RESISTOR NETWORKS                                -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-4">
+        <div class="sec-banner"><span class="sec-num">2.4</span><h2 class="sec-name" data-zh="电阻网络" data-i18n-mode="inline">Resistor networks</h2></div>
+
+        <!-- 2.4 Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="等效电阻" data-i18n-mode="inline">Equivalent resistance</h3></div>
+          <ol class="ws-list">
+            <li data-zh="一个具有 {{24a1}} 电阻 <em>R</em><sub>eq</sub> 的单个电阻会产生与整个电阻网络相同的效果。">A resistor with <span class="blank-wrap"><input class="blank" data-id="24a1" data-ans="equivalent" style="width:100px;" /><span class="teacher-ans">equivalent</span></span> resistance <em>R</em><sub>eq</sub> causes the same effect as the resistor network.</li>
+          </ol>
+        </div>
+
+        <!-- 2.4 Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="串联电阻" data-i18n-mode="inline">Resistors in series</h3></div>
+          <ol class="ws-list">
+            <li>
+              <div data-zh="对于两个串联连接的电阻：">For two resistors connected in series:</div>
+              <div class="diagram-card" style="margin:6px 0;">
+                <svg viewBox="0 0 380 86" style="max-width:360px;">
+                  <!-- Left: R1, R2 in series -->
+                  <line x1="15" y1="44" x2="45" y2="44" stroke="#1e293b" stroke-width="2" />
+                  <polygon points="35,44 27,40 27,48" fill="#c81e1e" />
+                  <text x="27" y="34" text-anchor="middle" font-size="11" font-style="italic" font-weight="700" fill="#c81e1e">I</text>
+                  <rect x="45" y="33" width="46" height="22" rx="3" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.8" />
+                  <text x="68" y="48" text-anchor="middle" font-size="11.5" font-weight="700">R₁</text>
+                  <text x="68" y="25" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563eb">V₁</text>
+                  <line x1="91" y1="44" x2="115" y2="44" stroke="#1e293b" stroke-width="2" />
+                  <rect x="115" y="33" width="46" height="22" rx="3" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.8" />
+                  <text x="138" y="48" text-anchor="middle" font-size="11.5" font-weight="700">R₂</text>
+                  <text x="138" y="25" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563eb">V₂</text>
+                  <line x1="161" y1="44" x2="190" y2="44" stroke="#1e293b" stroke-width="2" />
+                  <text x="103" y="75" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">V</text>
+                  <!-- Equivalence arrow -->
+                  <text x="215" y="49" text-anchor="middle" font-size="16" font-weight="800" fill="#64748b">⇔</text>
+                  <!-- Right: Req -->
+                  <line x1="240" y1="44" x2="276" y2="44" stroke="#1e293b" stroke-width="2" />
+                  <polygon points="264,44 256,40 256,48" fill="#c81e1e" />
+                  <text x="256" y="34" text-anchor="middle" font-size="11" font-style="italic" font-weight="700" fill="#c81e1e">I</text>
+                  <rect x="276" y="33" width="56" height="22" rx="3" fill="#fef2f2" stroke="#c81e1e" stroke-width="1.8" />
+                  <text x="304" y="48" text-anchor="middle" font-size="11.5" font-weight="700" fill="#c81e1e">R_eq</text>
+                  <line x1="332" y1="44" x2="365" y2="44" stroke="#1e293b" stroke-width="2" />
+                  <text x="304" y="75" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">V</text>
+                </svg>
+              </div>
+              <div style="padding-left:10px; line-height:1.7;">
+                <em>V</em> = <em>V</em><sub>1</sub> + <em>V</em><sub>2</sub><br/>
+                <em>IR</em><sub>eq</sub> = <em>IR</em><sub>1</sub> + <em>IR</em><sub>2</sub><br/>
+                &rArr; <strong><em>R</em><sub>eq</sub> = <em>R</em><sub>1</sub> + <em>R</em><sub>2</sub></strong>
+              </div>
+            </li>
+            <li>
+              <div data-zh="一般而言，若 <em>n</em> 个电阻串联连接：">In general, if <em>n</em> resistors are connected in series:</div>
+              <div class="math-box"><span class="math-var">R</span><sub>eq</sub> = <span class="blank-wrap"><input class="blank" data-id="24b2" data-ans="R1 + R2 + ... + Rn|R1+R2+...+Rn|R1 + R2 + … + Rn|R1+R2+…+Rn|R₁ + R₂ + … + Rₙ" style="width:175px;" placeholder="R₁ + R₂ + … + Rₙ" /><span class="teacher-ans">R₁ + R₂ + … + Rₙ</span></span></div>
+            </li>
+            <li data-zh="<em>R</em><sub>eq</sub> 总是 {{24b3}} 于串联组合中任意单个电阻的阻值。"><em>R</em><sub>eq</sub> is always <span class="blank-wrap"><input class="blank" data-id="24b3" data-ans="larger|greater" style="width:85px;" /><span class="teacher-ans">larger</span></span> than the resistance of any single resistor in the series combination.</li>
+            <li data-zh="将电阻串联的效果，相当于把多段电阻丝首尾相连以构成 {{24b4}} 的长度。">The effect of connecting resistors in series is the same as joining pieces of resistance wire to make a <span class="blank-wrap"><input class="blank" data-id="24b4" data-ans="longer" style="width:85px;" /><span class="teacher-ans">longer</span></span> length.</li>
+            <li data-zh="若其中一个电阻的阻值 <em>R</em> 远大于其余电阻，则 <em>R</em><sub>eq</sub> &approx; <em>R</em>。">If one resistor has a resistance <em>R</em> much larger than the others, <em>R</em><sub>eq</sub> &approx; <em>R</em>.</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 9</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc9-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="如图所示，三个电阻 X、Y 和 Z 串联接于一 12 V 电池两端。">Three resistors X, Y and Z are connected in series to a battery as shown.</div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 360 95" style="max-width:340px;">
+                <rect x="45" y="24" width="270" height="54" rx="6" fill="none" stroke="#1e293b" stroke-width="2" />
+                <rect x="35" y="40" width="20" height="22" fill="#ffffff" />
+                <line x1="31" y1="46" x2="59" y2="46" stroke="#0f172a" stroke-width="2.2" />
+                <line x1="38" y1="55" x2="52" y2="55" stroke="#0f172a" stroke-width="4.2" />
+                <text x="16" y="56" font-size="11.5" font-weight="700" fill="#0f3d7a">12 V</text>
+                <rect x="85" y="13" width="54" height="22" rx="3" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.8" />
+                <text x="112" y="28" text-anchor="middle" font-size="11" font-weight="700">X 1Ω</text>
+                <rect x="162" y="13" width="54" height="22" rx="3" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.8" />
+                <text x="189" y="28" text-anchor="middle" font-size="11" font-weight="700">Y 9Ω</text>
+                <rect x="239" y="13" width="56" height="22" rx="3" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.8" />
+                <text x="267" y="28" text-anchor="middle" font-size="11" font-weight="700">Z 14Ω</text>
+              </svg>
+            </div>
+            <div data-zh="(a) 求流过各电阻的电流。<br/>(b) 求每个电阻两端的电势差。<br/>(c) 比较比值 <em>R</em><sub>X</sub> : <em>R</em><sub>Y</sub> : <em>R</em><sub>Z</sub> 与 <em>V</em><sub>X</sub> : <em>V</em><sub>Y</sub> : <em>V</em><sub>Z</sub>。">
+              (a) Find the current flowing through the resistors.<br/>
+              (b) Find the potential difference across each resistor.<br/>
+              (c) Compare the ratios <em>R</em><sub>X</sub> : <em>R</em><sub>Y</sub> : <em>R</em><sub>Z</sub> and <em>V</em><sub>X</sub> : <em>V</em><sub>Y</sub> : <em>V</em><sub>Z</sub>.
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) <em>R</em><sub>eq</sub> = 1 + 9 + 14 = {{2qc9a1}} Ω<br/>流过各电阻的电流 = 12 / 24 = {{2qc9a2}} A">
+                (a) <em>R</em><sub>eq</sub> = 1 + 9 + 14 = <span class="blank-wrap"><input class="blank" data-id="2qc9a1" data-ans="24|24 ohm" style="width:60px;" /><span class="teacher-ans">24</span></span> &Omega;<br/>
+                Current flowing through the resistors = 12 / 24 = <span class="blank-wrap"><input class="blank" data-id="2qc9a2" data-ans="0.5|0.5 A" style="width:60px;" /><span class="teacher-ans">0.5</span></span> A
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 代入 <em>V</em> = <em>IR</em>：<br/>X 两端电势差 = 0.5 × 1 = {{2qc9b1}} V<br/>Y 两端电势差 = 0.5 × 9 = {{2qc9b2}} V<br/>Z 两端电势差 = 0.5 × 14 = {{2qc9b3}} V">
+                (b) Apply <em>V</em> = <em>IR</em>.<br/>
+                P.d. across X = 0.5 &times; 1 = <span class="blank-wrap"><input class="blank" data-id="2qc9b1" data-ans="0.5|0.5 V" style="width:60px;" /><span class="teacher-ans">0.5</span></span> V<br/>
+                P.d. across Y = 0.5 &times; 9 = <span class="blank-wrap"><input class="blank" data-id="2qc9b2" data-ans="4.5|4.5 V" style="width:60px;" /><span class="teacher-ans">4.5</span></span> V<br/>
+                P.d. across Z = 0.5 &times; 14 = <span class="blank-wrap"><input class="blank" data-id="2qc9b3" data-ans="7|7 V" style="width:60px;" /><span class="teacher-ans">7</span></span> V
+              </div>
+              <div style="margin-top:6px;" data-zh="(c) <em>R</em><sub>X</sub> : <em>R</em><sub>Y</sub> : <em>R</em><sub>Z</sub> = {{2qc9c1}}<br/><em>V</em><sub>X</sub> : <em>V</em><sub>Y</sub> : <em>V</em><sub>Z</sub> = 0.5 : 4.5 : 7 = {{2qc9c2}}<br/>&there4; 这两个比值 {{2qc9c3}}。">
+                (c) <em>R</em><sub>X</sub> : <em>R</em><sub>Y</sub> : <em>R</em><sub>Z</sub> = <span class="blank-wrap"><input class="blank" data-id="2qc9c1" data-ans="1:9:14|1 : 9 : 14" style="width:95px;" /><span class="teacher-ans">1 : 9 : 14</span></span><br/>
+                <em>V</em><sub>X</sub> : <em>V</em><sub>Y</sub> : <em>V</em><sub>Z</sub> = 0.5 : 4.5 : 7 = <span class="blank-wrap"><input class="blank" data-id="2qc9c2" data-ans="1:9:14|1 : 9 : 14" style="width:95px;" /><span class="teacher-ans">1 : 9 : 14</span></span><br/>
+                &there4; The two ratios are <span class="blank-wrap"><input class="blank" data-id="2qc9c3" data-ans="equal|the same|same" style="width:90px;" /><span class="teacher-ans">equal</span></span>.
+              </div>
+              <div id="c2-qc9-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) R_eq = 1 + 9 + 14 = 24 Ω，I = 12 / 24 = 0.5 A。(b) V_X = 0.5 V，V_Y = 4.5 V，V_Z = 7 V。(c) 两个比值均为 1 : 9 : 14，彼此相等。">
+                (a) R_eq = 24 &Omega;, I = 12 / 24 = 0.5 A. (b) V_X = 0.5 V, V_Y = 4.5 V, V_Z = 7 V. (c) Both ratios are 1 : 9 : 14, so they are equal.
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="6">
+            <li data-zh="对于串联连接的电阻，阻值 {{24b6a}} 的电阻会分得较大比例的总 {{24b6b}}。">For resistors connected in series, the resistor with a <span class="blank-wrap"><input class="blank" data-id="24b6a" data-ans="higher|larger|greater" style="width:85px;" /><span class="teacher-ans">higher</span></span> resistance takes up a greater proportion of the total <span class="blank-wrap"><input class="blank" data-id="24b6b" data-ans="potential difference|voltage|p.d." style="width:155px;" /><span class="teacher-ans">potential difference</span></span>.</li>
+          </ol>
+        </div>
+
+        <!-- 2.4 Part C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="并联电阻" data-i18n-mode="inline">Resistors in parallel</h3></div>
+          <ol class="ws-list">
+            <li>
+              <div data-zh="对于两个并联连接的电阻：">For two resistors connected in parallel:</div>
+              <div class="diagram-card" style="margin:6px 0;">
+                <svg viewBox="0 0 380 100" style="max-width:360px;">
+                  <!-- Left: R1, R2 in parallel -->
+                  <line x1="15" y1="50" x2="55" y2="50" stroke="#1e293b" stroke-width="2" />
+                  <polygon points="40,50 32,46 32,54" fill="#c81e1e" />
+                  <text x="33" y="40" text-anchor="middle" font-size="11" font-style="italic" font-weight="700" fill="#c81e1e">I</text>
+                  <path d="M 55 24 L 55 76 M 155 24 L 155 76" fill="none" stroke="#1e293b" stroke-width="2" />
+                  <line x1="55" y1="24" x2="82" y2="24" stroke="#1e293b" stroke-width="2" />
+                  <rect x="82" y="13" width="46" height="22" rx="3" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.8" />
+                  <text x="105" y="28" text-anchor="middle" font-size="11.5" font-weight="700">R₁</text>
+                  <text x="68" y="18" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563eb">I₁</text>
+                  <line x1="128" y1="24" x2="155" y2="24" stroke="#1e293b" stroke-width="2" />
+                  <line x1="55" y1="76" x2="82" y2="76" stroke="#1e293b" stroke-width="2" />
+                  <rect x="82" y="65" width="46" height="22" rx="3" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.8" />
+                  <text x="105" y="80" text-anchor="middle" font-size="11.5" font-weight="700">R₂</text>
+                  <text x="68" y="70" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d">I₂</text>
+                  <line x1="128" y1="76" x2="155" y2="76" stroke="#1e293b" stroke-width="2" />
+                  <line x1="155" y1="50" x2="190" y2="50" stroke="#1e293b" stroke-width="2" />
+                  <!-- Equivalence arrow -->
+                  <text x="215" y="55" text-anchor="middle" font-size="16" font-weight="800" fill="#64748b">⇔</text>
+                  <!-- Right: Req -->
+                  <line x1="240" y1="50" x2="276" y2="50" stroke="#1e293b" stroke-width="2" />
+                  <polygon points="264,50 256,46 256,54" fill="#c81e1e" />
+                  <text x="256" y="40" text-anchor="middle" font-size="11" font-style="italic" font-weight="700" fill="#c81e1e">I</text>
+                  <rect x="276" y="39" width="56" height="22" rx="3" fill="#fef2f2" stroke="#c81e1e" stroke-width="1.8" />
+                  <text x="304" y="54" text-anchor="middle" font-size="11.5" font-weight="700" fill="#c81e1e">R_eq</text>
+                  <line x1="332" y1="50" x2="365" y2="50" stroke="#1e293b" stroke-width="2" />
+                </svg>
+              </div>
+              <div style="padding-left:10px; line-height:1.9;">
+                <em>I</em> = <em>I</em><sub>1</sub> + <em>I</em><sub>2</sub><br/>
+                <span class="frac"><span class="num"><span class="math-var">V</span></span><span class="den"><span class="math-var">R</span><sub>eq</sub></span></span> = <span class="frac"><span class="num"><span class="math-var">V</span></span><span class="den"><span class="math-var">R</span><sub>1</sub></span></span> + <span class="frac"><span class="num"><span class="math-var">V</span></span><span class="den"><span class="math-var">R</span><sub>2</sub></span></span>
+              </div>
+              <div class="math-box">
+                <span class="frac"><span class="num">1</span><span class="den"><span class="math-var">R</span><sub>eq</sub></span></span> = <span class="blank-wrap"><input class="blank" data-id="24c1a" data-ans="1/R1 + 1/R2|1/R1+1/R2|1/R₁ + 1/R₂" style="width:125px;" placeholder="1/R₁ + 1/R₂" /><span class="teacher-ans">1/R₁ + 1/R₂</span></span>
+                &nbsp; <span data-zh="或" data-i18n-mode="inline">or</span> &nbsp;
+                <span class="math-var">R</span><sub>eq</sub> = <span class="blank-wrap"><input class="blank" data-id="24c1b" data-ans="R1R2/(R1+R2)|R1*R2/(R1+R2)|(R1R2)/(R1+R2)|R1R2 / (R1 + R2)" style="width:140px;" placeholder="R₁R₂ / (R₁ + R₂)" /><span class="teacher-ans">R₁R₂ / (R₁ + R₂)</span></span>
+              </div>
+            </li>
+            <li>
+              <div data-zh="一般而言，若 <em>n</em> 个电阻并联连接：">In general, if <em>n</em> resistors are connected in parallel:</div>
+              <div class="math-box">
+                <span class="frac"><span class="num">1</span><span class="den"><span class="math-var">R</span><sub>eq</sub></span></span> = <span class="blank-wrap"><input class="blank" data-id="24c2" data-ans="1/R1 + 1/R2 + ... + 1/Rn|1/R1+1/R2+...+1/Rn|1/R1 + 1/R2 + … + 1/Rn|1/R₁ + 1/R₂ + … + 1/Rₙ" style="width:205px;" placeholder="1/R₁ + 1/R₂ + … + 1/Rₙ" /><span class="teacher-ans">1/R₁ + 1/R₂ + … + 1/Rₙ</span></span>
+              </div>
+            </li>
+            <li data-zh="<em>R</em><sub>eq</sub> 总是 {{24c3}} 于并联组合中任意单个电阻的阻值。"><em>R</em><sub>eq</sub> is always <span class="blank-wrap"><input class="blank" data-id="24c3" data-ans="smaller|less" style="width:85px;" /><span class="teacher-ans">smaller</span></span> than the resistance of any single resistor in the parallel combination.</li>
+            <li data-zh="将电阻并联的效果，相当于把多段电阻丝并排放置，使导线变得 {{24c4}}。">The effect of connecting resistors in parallel is the same as putting pieces of resistance wire side by side to make the wire <span class="blank-wrap"><input class="blank" data-id="24c4" data-ans="wider|thicker" style="width:85px;" /><span class="teacher-ans">wider</span></span>.</li>
+            <li data-zh="若其中一个电阻的阻值 <em>R</em> 远小于其余电阻，则 <em>R</em><sub>eq</sub> &approx; <em>R</em>。">If one resistor has a resistance <em>R</em> much smaller than the others, <em>R</em><sub>eq</sub> &approx; <em>R</em>.</li>
+            <li>
+              <div data-zh="若 <em>n</em> 个阻值均为 <em>R</em> 的相同电阻并联连接：">If <em>n</em> identical resistors <em>R</em> are connected in parallel,</div>
+              <div class="math-box"><span class="math-var">R</span><sub>eq</sub> = <span class="frac"><span class="num"><span class="math-var">R</span></span><span class="den"><span class="math-var">n</span></span></span></div>
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 10</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc10-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="如图所示，三个电阻 X (1 Ω)、Y (6 Ω) 和 Z (12 Ω) 并联接于一 12 V 电池两端。">Three resistors X (1 &Omega;), Y (6 &Omega;) and Z (12 &Omega;) are connected in parallel to a 12-V battery as shown.</div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 340 135" style="max-width:320px;">
+                <path d="M 55 56 L 55 20 L 285 20 L 285 112 L 55 112 L 55 76" fill="none" stroke="#1e293b" stroke-width="2" />
+                <path d="M 110 20 L 110 112 M 285 66 L 110 66" fill="none" stroke="#1e293b" stroke-width="2" />
+                <line x1="41" y1="56" x2="69" y2="56" stroke="#0f172a" stroke-width="2.2" />
+                <line x1="48" y1="66" x2="62" y2="66" stroke="#0f172a" stroke-width="4.2" />
+                <text x="18" y="68" font-size="11.5" font-weight="700" fill="#0f3d7a">12 V</text>
+                <rect x="160" y="9" width="74" height="22" rx="3" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.8" />
+                <text x="197" y="24" text-anchor="middle" font-size="11" font-weight="700">X (1 Ω)</text>
+                <rect x="160" y="55" width="74" height="22" rx="3" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.8" />
+                <text x="197" y="70" text-anchor="middle" font-size="11" font-weight="700">Y (6 Ω)</text>
+                <rect x="160" y="101" width="74" height="22" rx="3" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.8" />
+                <text x="197" y="116" text-anchor="middle" font-size="11" font-weight="700">Z (12 Ω)</text>
+              </svg>
+            </div>
+            <div data-zh="(a) 求三个电阻的等效电阻，并由此求干路中的总电流。<br/>(b) 求流过每个电阻的电流。<br/>(c) 将 <em>R</em><sub>X</sub>、<em>R</em><sub>Y</sub> 和 <em>R</em><sub>Z</sub> 按升序排列；再将 <em>I</em><sub>X</sub>、<em>I</em><sub>Y</sub> 和 <em>I</em><sub>Z</sub> 按升序排列。">
+              (a) Find the equivalent resistance of the resistors. Hence find the total current in the main circuit.<br/>
+              (b) Find the current flowing through each resistor.<br/>
+              (c) Arrange <em>R</em><sub>X</sub>, <em>R</em><sub>Y</sub> and <em>R</em><sub>Z</sub> in ascending order. Then arrange <em>I</em><sub>X</sub>, <em>I</em><sub>Y</sub> and <em>I</em><sub>Z</sub> in ascending order.
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 1 / <em>R</em><sub>eq</sub> = 1/1 + 1/6 + 1/12 = 5/4 &rArr; <em>R</em><sub>eq</sub> = {{2qc10a1}} Ω<br/>总电流 <em>I</em> = <em>V</em> / <em>R</em><sub>eq</sub> = 12 / 0.8 = {{2qc10a2}} A">
+                (a) 1 / <em>R</em><sub>eq</sub> = 1/1 + 1/6 + 1/12 = 5/4 &rArr; <em>R</em><sub>eq</sub> = <span class="blank-wrap"><input class="blank" data-id="2qc10a1" data-ans="0.8|0.8 ohm" style="width:60px;" /><span class="teacher-ans">0.8</span></span> &Omega;<br/>
+                Total current <em>I</em> = <em>V</em> / <em>R</em><sub>eq</sub> = 12 / 0.8 = <span class="blank-wrap"><input class="blank" data-id="2qc10a2" data-ans="15|15 A" style="width:60px;" /><span class="teacher-ans">15</span></span> A
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 代入 <em>I</em> = <em>V</em> / <em>R</em>：<br/>通过 X 的电流 = 12 / 1 = {{2qc10b1}} A<br/>通过 Y 的电流 = 12 / 6 = {{2qc10b2}} A<br/>通过 Z 的电流 = 12 / 12 = {{2qc10b3}} A">
+                (b) Apply <em>I</em> = <em>V</em> / <em>R</em>.<br/>
+                Current through X = 12 / 1 = <span class="blank-wrap"><input class="blank" data-id="2qc10b1" data-ans="12|12 A" style="width:60px;" /><span class="teacher-ans">12</span></span> A<br/>
+                Current through Y = 12 / 6 = <span class="blank-wrap"><input class="blank" data-id="2qc10b2" data-ans="2|2 A" style="width:60px;" /><span class="teacher-ans">2</span></span> A<br/>
+                Current through Z = 12 / 12 = <span class="blank-wrap"><input class="blank" data-id="2qc10b3" data-ans="1|1 A" style="width:60px;" /><span class="teacher-ans">1</span></span> A
+              </div>
+              <div style="margin-top:6px;" data-zh="(c) 电阻升序：{{2qc10c1}}；电流升序：{{2qc10c2}}">
+                (c) Ascending resistance: <span class="blank-wrap"><input class="blank" data-id="2qc10c1" data-ans="RX < RY < RZ|R_X < R_Y < R_Z|Rx < Ry < Rz|X < Y < Z" style="width:125px;" placeholder="R_X < R_Y < R_Z" /><span class="teacher-ans">R_X &lt; R_Y &lt; R_Z</span></span>; &nbsp;
+                Ascending current: <span class="blank-wrap"><input class="blank" data-id="2qc10c2" data-ans="IZ < IY < IX|I_Z < I_Y < I_X|Iz < Iy < Ix|Z < Y < X" style="width:125px;" placeholder="I_Z < I_Y < I_X" /><span class="teacher-ans">I_Z &lt; I_Y &lt; I_X</span></span>
+              </div>
+              <div id="c2-qc10-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 1/R_eq = 1 + 1/6 + 1/12 = 15/12 = 5/4 ⇒ R_eq = 0.8 Ω，I = 12 / 0.8 = 15 A。(b) I_X = 12 A，I_Y = 2 A，I_Z = 1 A。(c) R_X < R_Y < R_Z；I_Z < I_Y < I_X。">
+                (a) 1/R_eq = 1 + 1/6 + 1/12 = 5/4 ⇒ R_eq = 0.8 &Omega;; I = 12 / 0.8 = 15 A. (b) I_X = 12 A, I_Y = 2 A, I_Z = 1 A. (c) R_X &lt; R_Y &lt; R_Z and I_Z &lt; I_Y &lt; I_X.
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="7">
+            <li data-zh="在并联组合中，阻值 {{24c7a}} 的电阻会分得较大比例的总 {{24c7b}}。">In parallel combination, the resistor with a <span class="blank-wrap"><input class="blank" data-id="24c7a" data-ans="lower|smaller" style="width:85px;" /><span class="teacher-ans">lower</span></span> resistance takes up a greater proportion of the total <span class="blank-wrap"><input class="blank" data-id="24c7b" data-ans="current" style="width:90px;" /><span class="teacher-ans">current</span></span>.</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 11</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc11-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="如图所示，四个电阻 A、B、C 和 D 组成网络接在一 <strong>9 V</strong> 电池两端。">Four resistors A, B, C and D are connected in a network to a <strong>9-V</strong> battery as shown.</div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 420 150" style="max-width:400px;">
+                <path d="M 45 55 L 45 25 L 115 25" fill="none" stroke="#1e293b" stroke-width="2.2" />
+                <path d="M 45 85 L 45 125 L 375 125 L 375 55 L 325 55" fill="none" stroke="#1e293b" stroke-width="2.2" />
+                <line x1="30" y1="55" x2="60" y2="55" stroke="#0f172a" stroke-width="2.5" />
+                <line x1="37" y1="68" x2="53" y2="68" stroke="#0f172a" stroke-width="5" />
+                <text x="16" y="74" font-size="12" font-weight="700" fill="#0f3d7a">9 V</text>
+                <path d="M 115 25 L 115 88 L 165 88" fill="none" stroke="#1e293b" stroke-width="2.2" />
+                <path d="M 115 25 L 135 25" fill="none" stroke="#1e293b" stroke-width="2.2" />
+                <rect x="135" y="13" width="52" height="24" rx="4" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.8" />
+                <text x="161" y="29" text-anchor="middle" font-size="11.5" font-weight="700">A 1Ω</text>
+                <line x1="187" y1="25" x2="205" y2="25" stroke="#1e293b" stroke-width="2.2" />
+                <rect x="205" y="13" width="52" height="24" rx="4" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.8" />
+                <text x="231" y="29" text-anchor="middle" font-size="11.5" font-weight="700">B 2Ω</text>
+                <path d="M 257 25 L 275 25 L 275 88 L 225 88" fill="none" stroke="#1e293b" stroke-width="2.2" />
+                <rect x="165" y="76" width="60" height="24" rx="4" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.8" />
+                <text x="195" y="92" text-anchor="middle" font-size="11.5" font-weight="700">C 6Ω</text>
+                <line x1="275" y1="55" x2="295" y2="55" stroke="#1e293b" stroke-width="2.2" />
+                <rect x="295" y="43" width="52" height="24" rx="4" fill="#fef2f2" stroke="#c81e1e" stroke-width="1.8" />
+                <text x="321" y="59" text-anchor="middle" font-size="11.5" font-weight="700" fill="#c81e1e">D 4Ω</text>
+                <line x1="347" y1="55" x2="375" y2="55" stroke="#1e293b" stroke-width="2.2" />
+              </svg>
+            </div>
+            <div data-zh="(a) 该电阻网络的总电阻是多少？<br/>(b) 求 C 两端的电势差。<br/>(c) 求通过 A 的电流。<br/>(d) 若在 C 两端并联一个电阻 E，通过 D 的电流将如何变化？">
+              (a) What is the total resistance of the network?<br/>
+              (b) Find the potential difference across C.<br/>
+              (c) Find the current through A.<br/>
+              (d) If a resistor E is connected in parallel to C, how will the current through D change?
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 设 <em>R</em><sub>eq</sub> 为 A、B 和 C 的等效电阻：1 / <em>R</em><sub>eq</sub> = 1/(1 + 2) + 1/6 = 1/2 &rArr; <em>R</em><sub>eq</sub> = {{2qc11a1}} Ω<br/>全网络总电阻 = 2 + 4 = {{2qc11a2}} Ω">
+                (a) Let <em>R</em><sub>eq</sub> be the equivalent resistance of A, B and C: 1 / <em>R</em><sub>eq</sub> = 1/(1 + 2) + 1/6 = 1/2 &rArr; <em>R</em><sub>eq</sub> = <span class="blank-wrap"><input class="blank" data-id="2qc11a1" data-ans="2|2 ohm" style="width:55px;" /><span class="teacher-ans">2</span></span> &Omega;<br/>
+                Total resistance of the network = 2 + 4 = <span class="blank-wrap"><input class="blank" data-id="2qc11a2" data-ans="6|6 ohm" style="width:55px;" /><span class="teacher-ans">6</span></span> &Omega;
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 通过 D 的电流 = 电池输出总电流 = 9 / 6 = {{2qc11b1}} A<br/>C 两端电势差 = A、B、C 组合两端的电势差 = <em>IR</em> = 1.5 × 2 = {{2qc11b2}} V">
+                (b) Current through D = current drawn from the battery = 9 / 6 = <span class="blank-wrap"><input class="blank" data-id="2qc11b1" data-ans="1.5|1.5 A" style="width:60px;" /><span class="teacher-ans">1.5</span></span> A<br/>
+                P.d. across C = p.d. across the combination of A, B and C = <em>IR</em> = 1.5 &times; 2 = <span class="blank-wrap"><input class="blank" data-id="2qc11b2" data-ans="3|3 V" style="width:55px;" /><span class="teacher-ans">3</span></span> V
+              </div>
+              <div style="margin-top:6px;" data-zh="(c) 通过 A 的电流 = 3 / (1 + 2) = {{2qc11c}} A">
+                (c) Current through A = 3 / (1 + 2) = <span class="blank-wrap"><input class="blank" data-id="2qc11c" data-ans="1|1 A" style="width:55px;" /><span class="teacher-ans">1</span></span> A
+              </div>
+              <div style="margin-top:6px;" data-zh="(d) 电阻 E 并联接在 C 两端<br/>&rArr; A、B、C、E 的等效电阻 {{2qc11d0}} A、B、C 原来的等效电阻<br/>&rArr; 全网络的总电阻 {{2qc11d1}}<br/>&rArr; 通过 D 的电流 {{2qc11d2}}">
+                (d) Resistor E is connected in parallel to C<br/>
+                &rArr; equivalent resistance of A, B, C and E <span class="blank-wrap"><select class="blank-select" data-id="2qc11d0" data-ans="<"><option value="">--</option><option>&lt;</option><option>&gt;</option><option>=</option></select><span class="teacher-ans">&lt;</span></span> equivalent resistance of A, B and C<br/>
+                &rArr; total resistance of the network <span class="blank-wrap"><select class="blank-select" data-id="2qc11d1" data-ans="decreases"><option value="">--</option><option>increases</option><option>decreases</option></select><span class="teacher-ans">decreases</span></span><br/>
+                &rArr; current through D <span class="blank-wrap"><select class="blank-select" data-id="2qc11d2" data-ans="increases"><option value="">--</option><option>increases</option><option>decreases</option></select><span class="teacher-ans">increases</span></span>
+              </div>
+              <div id="c2-qc11-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：R_ABC = (1+2) ∥ 6 = 2 Ω ⇒ R总 = 2 + 4 = 6 Ω ⇒ I_D = 9/6 = 1.5 A ⇒ V_C = 1.5 × 2 = 3 V ⇒ I_A = 3/(1+2) = 1 A。(d) 并联 E 使等效电阻变小 (<)，总电阻减小，故通过 D 的总电流增大。">
+                R_ABC = (1+2) &parallel; 6 = 3 &parallel; 6 = 2 &Omega; ⇒ R_total = 2 + 4 = 6 &Omega; ⇒ I_D = 9 / 6 = 1.5 A ⇒ V_C = 1.5 &times; 2 = 3 V ⇒ I_A = 3 / (1+2) = 1 A. (d) Adding E in parallel lowers R_eq (&lt;) ⇒ total R decreases ⇒ current through D increases.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.5 ELECTRICAL POWER                                 -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-5">
+        <div class="sec-banner"><span class="sec-num">2.5</span><h2 class="sec-name" data-zh="电功率" data-i18n-mode="inline">Electrical power</h2></div>
+
+        <!-- 2.5 Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="功率的定义" data-i18n-mode="inline">Definition of power</h3></div>
+          <ol class="ws-list">
+            <li>
+              <div data-zh="功率是 {{25a1}} 从一种形式转化为其他形式的速率。">
+                Power is the rate at which <span class="blank-wrap"><input class="blank" data-id="25a1" data-ans="energy" style="width:90px;" /><span class="teacher-ans">energy</span></span> is converted from one form to other forms.
+              </div>
+              <div class="math-box"><span class="math-var">P</span> = <span class="frac"><span class="num"><span class="math-var">E</span></span><span class="den"><span class="math-var">t</span></span></span></div>
+            </li>
+            <li data-zh="单位：{{25a2a}} (W)<br/>根据上述公式，1 W = 1 J / 1 s = {{25a2b}}">
+              Unit: <span class="blank-wrap"><input class="blank" data-id="25a2a" data-ans="watts|watt" style="width:80px;" /><span class="teacher-ans">watts</span></span> (W)<br/>
+              According to the above formula, 1 W = <span class="frac"><span class="num">1 J</span><span class="den">1 s</span></span> = <span class="blank-wrap"><input class="blank" data-id="25a2b" data-ans="J s-1|J s^-1|J/s|1 J s-1|1 J/s" style="width:80px;" /><span class="teacher-ans">J s⁻¹</span></span>
+            </li>
+            <li>
+              <div data-zh="由 <em>I</em> = <em>Q</em> / <em>t</em> 及 <em>V</em> = <em>E</em> / <em>Q</em>，电源供给或负载消耗的电功率为：">
+                By <span class="math-var">I</span> = <span class="frac"><span class="num"><span class="math-var">Q</span></span><span class="den"><span class="math-var">t</span></span></span> and <span class="math-var">V</span> = <span class="frac"><span class="num"><span class="math-var">E</span></span><span class="den"><span class="math-var">Q</span></span></span>, the electrical power by an electric source or consumed by a load is given by:
+              </div>
+              <div class="math-box">
+                <span class="math-var">P</span> = <span class="math-var">VI</span> = <span class="math-var">I</span><sup>2</sup><span class="math-var">R</span> = <span class="frac"><span class="num"><span class="math-var">V</span><sup>2</sup></span><span class="den"><span class="math-var">R</span></span></span>
+              </div>
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 12</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc12-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="如图所示，电阻 A (6 Ω)、B (2 Ω) 和 C (4 Ω) 连接在一 <strong>9 V</strong> 电池两端。">Resistors A (6 &Omega;), B (2 &Omega;) and C (4 &Omega;) are connected to a <strong>9-V</strong> battery as shown.</div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 360 120" style="max-width:340px;">
+                <path d="M 55 48 L 55 24 L 300 24 L 300 92 L 55 92 L 55 68" fill="none" stroke="#1e293b" stroke-width="2" />
+                <path d="M 110 24 L 110 92" fill="none" stroke="#1e293b" stroke-width="2" />
+                <line x1="41" y1="48" x2="69" y2="48" stroke="#0f172a" stroke-width="2.2" />
+                <line x1="48" y1="58" x2="62" y2="58" stroke="#0f172a" stroke-width="4.2" />
+                <text x="18" y="60" font-size="11.5" font-weight="700" fill="#0f3d7a">9 V</text>
+                <!-- Top branch: B (2Ω) and C (4Ω) in series -->
+                <rect x="135" y="13" width="58" height="22" rx="3" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.8" />
+                <text x="164" y="28" text-anchor="middle" font-size="11" font-weight="700">B 2Ω</text>
+                <rect x="216" y="13" width="58" height="22" rx="3" fill="#eff6ff" stroke="#0f3d7a" stroke-width="1.8" />
+                <text x="245" y="28" text-anchor="middle" font-size="11" font-weight="700">C 4Ω</text>
+                <!-- Bottom branch: A (6Ω) -->
+                <rect x="172" y="81" width="64" height="22" rx="3" fill="#fef2f2" stroke="#c81e1e" stroke-width="1.8" />
+                <text x="204" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#c81e1e">A 6Ω</text>
+              </svg>
+            </div>
+            <div data-zh="(a) 求所有电阻的总功率。<br/>(b) 求电阻 B 的功率。">
+              (a) Find the total power of all the resistors.<br/>
+              (b) Find the power of B.
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 设 <em>R</em><sub>eq</sub> 为所有电阻的等效电阻：1 / <em>R</em><sub>eq</sub> = 1/6 + 1/(2 + 4) = 1/3 &rArr; <em>R</em><sub>eq</sub> = {{2qc12a1}} Ω<br/>总功率 <em>P</em> = <em>V</em>² / <em>R</em><sub>eq</sub> = 9² / 3 = {{2qc12a2}} W">
+                (a) Let <em>R</em><sub>eq</sub> be the equivalent resistance of all the resistors: 1 / <em>R</em><sub>eq</sub> = 1/6 + 1/(2 + 4) = 1/3 &rArr; <em>R</em><sub>eq</sub> = <span class="blank-wrap"><input class="blank" data-id="2qc12a1" data-ans="3|3 ohm" style="width:55px;" /><span class="teacher-ans">3</span></span> &Omega;<br/>
+                Total power <em>P</em> = <em>V</em><sup>2</sup> / <em>R</em><sub>eq</sub> = 9<sup>2</sup> / 3 = <span class="blank-wrap"><input class="blank" data-id="2qc12a2" data-ans="27|27 W" style="width:60px;" /><span class="teacher-ans">27</span></span> W
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 通过 B 和 C 的电流 <em>I</em> = 9 / (2 + 4) = {{2qc12b1}} A<br/>B 的功率 = <em>I</em>²<em>R</em> = 1.5² × 2 = {{2qc12b2}} W">
+                (b) Current <em>I</em> through B and C = 9 / (2 + 4) = <span class="blank-wrap"><input class="blank" data-id="2qc12b1" data-ans="1.5|1.5 A" style="width:60px;" /><span class="teacher-ans">1.5</span></span> A<br/>
+                Power of B = <em>I</em><sup>2</sup><em>R</em> = 1.5<sup>2</sup> &times; 2 = <span class="blank-wrap"><input class="blank" data-id="2qc12b2" data-ans="4.5|4.5 W" style="width:65px;" /><span class="teacher-ans">4.5</span></span> W
+              </div>
+              <div id="c2-qc12-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) R_eq = (2+4) ∥ 6 = 3 Ω ⇒ P总 = 9² / 3 = 27 W。(b) B、C 支路电流 I = 9 / (2+4) = 1.5 A ⇒ P_B = I²R_B = 1.5² × 2 = 4.5 W。">
+                (a) R_eq = (2+4) &parallel; 6 = 3 &Omega; ⇒ P_total = 9² / 3 = 27 W. (b) I = 9 / (2+4) = 1.5 A ⇒ P_B = I²R_B = 1.5² &times; 2 = 4.5 W.
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="4">
+            <li>
+              <div data-zh="灯泡的 {{25a4a}} 是灯泡在额定电压下工作时消耗的功率。">
+                The <span class="blank-wrap"><input class="blank" data-id="25a4a" data-ans="rated value|power rating" style="width:120px;" /><span class="teacher-ans">rated value</span></span> of a light bulb is the power consumed by the bulb when the bulb works at the rated voltage.
+              </div>
+              <table class="ws-table" style="margin-top:8px;">
+                <tbody>
+                  <tr>
+                    <td data-zh="<strong>‘220 V, 60 W’</strong>（电压额定值：220 V；功率额定值：60 W）"><strong>‘220 V, 60 W’</strong><br/><span style="font-size:12px; color:var(--muted);">voltage rating &nbsp;&middot;&nbsp; power rating</span></td>
+                    <td data-zh="若灯泡在另一 {{25a4b}} 下工作，其实际消耗的功率将会不同。">If the bulb works at another <span class="blank-wrap"><input class="blank" data-id="25a4b" data-ans="voltage" style="width:90px;" /><span class="teacher-ans">voltage</span></span>, its actual power consumed will be different.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </li>
+          </ol>
+        </div>
+
+        <!-- 2.5 Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="电流的热效应" data-i18n-mode="inline">Heating effect of current</h3></div>
+          <ol class="ws-list">
+            <li data-zh="电流通过导体时，导体必定会 {{25b1}}。">A conductor will always be <span class="blank-wrap"><input class="blank" data-id="25b1" data-ans="heated up|heated" style="width:100px;" /><span class="teacher-ans">heated up</span></span> when current passes through it.</li>
+            <li data-zh="这种热效应可用于加热电器，例如暖风机和电热水壶。">This heating effect can be used in electrical appliances for heating, such as space heaters and electric kettles.</li>
+            <li data-zh="若负载耗散的功率过高，它会过热烧毁，届时电路会变成 {{25b3}}。">If the power dissipated by a load is too high, it will become too hot and burn out. The circuit will then become <span class="blank-wrap"><input class="blank" data-id="25b3" data-ans="open|an open circuit|open circuit" style="width:90px;" /><span class="teacher-ans">open</span></span>.</li>
+          </ol>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="ch1_electrostatics.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一章：第 1 章" data-i18n-mode="inline">← Prev: Chapter 1</a>
+        <span data-zh="牛津 HKDSE 物理 · 第四册 第 2 章" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book 4 Chapter 2</span>
+        <a href="ch3_circuits_in_practice.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="下一章：第 3 章 →" data-i18n-mode="inline">Next: Chapter 3 →</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+  <script>
+    (function () {
+      const convG = document.getElementById('svg-conv-flow');
+      const elecG = document.getElementById('svg-elec-flow');
+      const btns = {
+        both: document.getElementById('btn-flow-both'),
+        conv: document.getElementById('btn-flow-conv'),
+        elec: document.getElementById('btn-flow-elec')
+      };
+      function setFlow(m) {
+        convG.style.display = (m === 'both' || m === 'conv') ? 'inline' : 'none';
+        elecG.style.display = (m === 'both' || m === 'elec') ? 'inline' : 'none';
+        Object.entries(btns).forEach(([k, b]) => b.classList.toggle('btn-primary', k === m));
+      }
+      btns.both.addEventListener('click', () => setFlow('both'));
+      btns.conv.addEventListener('click', () => setFlow('conv'));
+      btns.elec.addEventListener('click', () => setFlow('elec'));
+    })();
+  </script>
+</body>
+</html>

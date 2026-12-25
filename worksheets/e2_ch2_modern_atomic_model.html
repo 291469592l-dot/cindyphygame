@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E2 Ch 2 Towards the Modern Atomic Model · HKDSE Book E2 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body data-chapter="e2ch2">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="e2_ch1_particle_nature_light.html">E2 Ch 1</a>
+        <a class="nav-link active" href="e2_ch2_modern_atomic_model.html">E2 Ch 2</a>
+        <a class="nav-link" href="e2_ch3_nano_scale.html">E2 Ch 3</a>
+        <a class="nav-link" href="index.html#booke1" style="opacity:0.85;">🌌 E1</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 选修 E2 原子世界课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book E2 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 2 课 · 迈向现代原子模型" data-i18n-mode="inline">Chapter 2 · Towards the Modern Atomic Model</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s2-1" data-zh="2.1 卢瑟福原子模型与散射实验" data-i18n-mode="inline">2.1 Rutherford’s model and scattering experiment</a>
+        <a href="#s2-2" data-zh="2.2 原子光谱与玻尔原子模型" data-i18n-mode="inline">2.2 Atomic spectra and Bohr’s model</a>
+        <a href="#s2-3" data-zh="2.3 是粒子还是波？" data-i18n-mode="inline">2.3 Particles or waves?</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.1 RUTHERFORD'S MODEL AND SCATTERING EXPERIMENT     -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-1">
+        <div class="sec-banner"><span class="sec-num">2.1</span><h2 class="sec-name" data-zh="卢瑟福原子模型与散射实验" data-i18n-mode="inline">Rutherford’s model and scattering experiment</h2></div>
+
+        <!-- Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="盖革—马斯登实验" data-i18n-mode="inline">Geiger-Marsden experiment</h3></div>
+          <ol class="ws-list">
+            <li data-zh="盖革—马斯登散射实验的目的，是研究金箔在真空中散射 {{e2c2_21a1}} 粒子的情况。">The Geiger-Marsden experiment was designed to study the scattering of <span class="blank-wrap"><input class="blank" data-id="e2c2_21a1" data-ans="α|alpha|a" style="width:65px;" /><span class="teacher-ans">&alpha;</span></span> particles by thin gold foil in a vacuum.</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0 14px;">
+            <svg viewBox="0 0 560 225" style="max-width:540px;">
+              <defs>
+                <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                </marker>
+                <marker id="arrOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706" />
+                </marker>
+              </defs>
+              <!-- Vacuum chamber outline -->
+              <rect x="14" y="14" width="532" height="196" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6" stroke-dasharray="6 4" />
+              <text x="28" y="34" font-size="10.5" font-weight="700" fill="#64748b">Evacuated chamber (vacuum)</text>
+
+              <!-- Lead block / radium source -->
+              <rect x="38" y="88" width="66" height="48" rx="5" fill="#475569" stroke="#1e293b" stroke-width="1.8" />
+              <rect x="66" y="106" width="38" height="12" fill="#f8fafc" />
+              <circle cx="62" cy="112" r="7" fill="#ef4444" stroke="#991b1b" stroke-width="1.4" />
+              <text x="71" y="152" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">radium source</text>
+
+              <!-- Circular fluorescent screen (open at left for beam entry) -->
+              <path d="M 218 50 A 90 90 0 1 1 218 174" fill="none" stroke="#16a34a" stroke-width="6" stroke-linecap="round" />
+              <path d="M 218 50 A 90 90 0 1 1 218 174" fill="none" stroke="#86efac" stroke-width="2" stroke-linecap="round" />
+
+              <!-- Gold foil at centre of circular screen (cx=282, cy=112) -->
+              <rect x="279" y="80" width="6" height="64" rx="2" fill="#eab308" stroke="#a16207" stroke-width="1.5" />
+              <text x="282" y="160" text-anchor="middle" font-size="11" font-weight="700" fill="#a16207">gold foil</text>
+
+              <!-- Incident alpha beam -->
+              <line x1="70" y1="112" x2="275" y2="112" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arrRed)" />
+              <text x="166" y="102" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">&alpha; particles</text>
+
+              <!-- Straight-through beam (nearly all) -->
+              <line x1="286" y1="112" x2="368" y2="112" stroke="#dc2626" stroke-width="2.8" marker-end="url(#arrRed)" />
+              <circle cx="372" cy="112" r="4.5" fill="#22c55e" stroke="#15803d" stroke-width="1.2" />
+
+              <!-- Deflected beams (very small number) -->
+              <line x1="285" y1="110" x2="345" y2="54" stroke="#d97706" stroke-width="1.8" stroke-dasharray="4 2" marker-end="url(#arrOrange)" />
+              <line x1="285" y1="114" x2="352" y2="162" stroke="#d97706" stroke-width="1.8" stroke-dasharray="4 2" marker-end="url(#arrOrange)" />
+
+              <!-- Bounced back beam (a few) -->
+              <line x1="278" y1="110" x2="226" y2="62" stroke="#d97706" stroke-width="1.6" stroke-dasharray="3 3" marker-end="url(#arrOrange)" />
+
+              <!-- Movable microscope / detector -->
+              <g transform="translate(360,34) rotate(-42)">
+                <rect x="0" y="0" width="38" height="14" rx="3" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.4" />
+                <rect x="38" y="3" width="12" height="8" rx="1" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.2" />
+              </g>
+              <text x="434" y="38" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">detector</text>
+              <text x="462" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d">fluorescent screen</text>
+              <text x="462" y="122" text-anchor="middle" font-size="10" fill="#475569">glows when bombarded</text>
+              <text x="462" y="135" text-anchor="middle" font-size="10" fill="#475569">by &alpha; particles</text>
+              <line x1="396" y1="116" x2="377" y2="114" stroke="#15803d" stroke-width="1.2" />
+            </svg>
+            <div class="diagram-caption" data-zh="盖革—马斯登 α 粒子散射实验装置（真空室内）" data-i18n-mode="inline">Geiger-Marsden &alpha;-particle scattering apparatus (in vacuum)</div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="盖革—马斯登散射实验的结果如下：<br/>(a) 绝大部分的 &alpha; 粒子 {{e2c2_21a2a}} 金箔。<br/>(b) 有极少量 &alpha; 粒子在穿过金箔后 {{e2c2_21a2b}}。<br/>(c) 个别 &alpha; 粒子 {{e2c2_21a2c}}。">The results of the experiment were as follows:<br/>(a) Nearly all the &alpha; particles <span class="blank-wrap"><input class="blank" data-id="e2c2_21a2a" data-ans="passed straight through|pass straight through|直接穿过|直接穿過" style="width:170px;" /><span class="teacher-ans">passed straight through</span></span> the foil.<br/>(b) A very small number of the &alpha; particles were <span class="blank-wrap"><input class="blank" data-id="e2c2_21a2b" data-ans="deflected|偏转|偏轉" style="width:100px;" /><span class="teacher-ans">deflected</span></span>.<br/>(c) A few &alpha; particles <span class="blank-wrap"><input class="blank" data-id="e2c2_21a2c" data-ans="bounced back|bounce back|反弹回去|反彈回去|反弹" style="width:120px;" /><span class="teacher-ans">bounced back</span></span>.</li>
+            <li data-zh="为了解释实验结果，卢瑟福提出以下原子模型：<br/>(a) 原子的所有 {{e2c2_21a3a1}} 电荷和大部分 {{e2c2_21a3a2}} 都集中在一个细小核心内，这个核心称为 {{e2c2_21a3a3}}。原子核带 {{e2c2_21a3a4}} 电。<br/>(b) {{e2c2_21a3b2}} 和 {{e2c2_21a3b3}} 之间的 {{e2c2_21a3b1}} 力，使电子沿圆形路径围绕原子核转动。<br/>(c) 原子的其余部分是一无所有的 {{e2c2_21a3c}}。">In order to explain the experimental results, Rutherford proposed an atomic model as follows:<br/>(a) All the <span class="blank-wrap"><input class="blank" data-id="e2c2_21a3a1" data-ans="positive|正" style="width:85px;" /><span class="teacher-ans">positive</span></span> charge of the atom and most of the <span class="blank-wrap"><input class="blank" data-id="e2c2_21a3a2" data-ans="mass|质量|質量" style="width:75px;" /><span class="teacher-ans">mass</span></span> are concentrated in a tiny core called the <span class="blank-wrap"><input class="blank" data-id="e2c2_21a3a3" data-ans="nucleus|原子核" style="width:90px;" /><span class="teacher-ans">nucleus</span></span>. This makes the nucleus electrically <span class="blank-wrap"><input class="blank" data-id="e2c2_21a3a4" data-ans="positive|正" style="width:85px;" /><span class="teacher-ans">positive</span></span>.<br/>(b) The <span class="blank-wrap"><input class="blank" data-id="e2c2_21a3b1" data-ans="electric|electrostatic|电|電|电力" style="width:85px;" /><span class="teacher-ans">electric</span></span> force between an <span class="blank-wrap"><input class="blank" data-id="e2c2_21a3b2" data-ans="electron|电子|電子" style="width:85px;" /><span class="teacher-ans">electron</span></span> and the <span class="blank-wrap"><input class="blank" data-id="e2c2_21a3b3" data-ans="nucleus|原子核" style="width:85px;" /><span class="teacher-ans">nucleus</span></span> keeps the electron orbiting the nucleus along a circular path.<br/>(c) The rest of the atom is largely <span class="blank-wrap"><input class="blank" data-id="e2c2_21a3c" data-ans="empty space|空间|空間" style="width:115px;" /><span class="teacher-ans">empty space</span></span>.</li>
+            <li data-zh="卢瑟福的原子模型解释了盖革—马斯登散射实验的结果：<br/>(a) 绝大部分 &alpha; 粒子都直接穿过金原子内的 {{e2c2_21a4a}}。<br/>(b) 个别恰好靠近 {{e2c2_21a4b1}} 的 &alpha; 粒子，会被强大电力 {{e2c2_21a4b2}}，所以会偏转，甚至反弹回去。">The experimental results are explained as follows:<br/>(a) Most of the &alpha; particles pass straight through the <span class="blank-wrap"><input class="blank" data-id="e2c2_21a4a" data-ans="empty space|空间|空間" style="width:115px;" /><span class="teacher-ans">empty space</span></span> of the gold atoms.<br/>(b) A few &alpha; particles come close to a <span class="blank-wrap"><input class="blank" data-id="e2c2_21a4b1" data-ans="nucleus|gold nucleus|原子核|金原子核" style="width:90px;" /><span class="teacher-ans">nucleus</span></span> and are <span class="blank-wrap"><input class="blank" data-id="e2c2_21a4b2" data-ans="repelled|排斥" style="width:90px;" /><span class="teacher-ans">repelled</span></span> by the strong electric force. As a result, they are deflected or bounced back.</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0 14px;">
+            <svg viewBox="0 0 540 195" style="max-width:520px;">
+              <defs>
+                <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                </marker>
+              </defs>
+              <!-- Gold atoms (3 circular shells) -->
+              <circle cx="290" cy="52" r="42" fill="#fef9c3" fill-opacity="0.45" stroke="#ca8a04" stroke-width="1.2" stroke-dasharray="4 3" />
+              <circle cx="290" cy="142" r="42" fill="#fef9c3" fill-opacity="0.45" stroke="#ca8a04" stroke-width="1.2" stroke-dasharray="4 3" />
+              <circle cx="372" cy="97" r="42" fill="#fef9c3" fill-opacity="0.45" stroke="#ca8a04" stroke-width="1.2" stroke-dasharray="4 3" />
+              <!-- Tiny positive gold nuclei -->
+              <circle cx="290" cy="52" r="6" fill="#f59e0b" stroke="#92400e" stroke-width="1.4" />
+              <text x="290" y="55" text-anchor="middle" font-size="9" font-weight="800" fill="#78350f">+</text>
+              <circle cx="290" cy="142" r="6" fill="#f59e0b" stroke="#92400e" stroke-width="1.4" />
+              <text x="290" y="145" text-anchor="middle" font-size="9" font-weight="800" fill="#78350f">+</text>
+              <circle cx="372" cy="97" r="6" fill="#f59e0b" stroke="#92400e" stroke-width="1.4" />
+              <text x="372" y="100" text-anchor="middle" font-size="9" font-weight="800" fill="#78350f">+</text>
+
+              <!-- Alpha trajectories -->
+              <!-- Straight through empty space -->
+              <path d="M 45 24 L 490 24" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#arrA)" />
+              <path d="M 45 97 L 315 97 Q 345 97 364 115 L 445 178" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#arrA)" />
+              <path d="M 45 174 L 490 174" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#arrA)" />
+              <!-- Close pass deflected -->
+              <path d="M 45 64 L 250 64 Q 285 64 316 80 L 455 112" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#arrA)" />
+              <!-- Head-on bounced back -->
+              <path d="M 45 142 L 260 142 C 276 142 276 132 252 126 L 118 112" fill="none" stroke="#b91c1c" stroke-width="2.2" marker-end="url(#arrA)" />
+
+              <!-- Labels -->
+              <text x="86" y="18" font-size="11" font-weight="700" fill="#dc2626">&alpha; particles</text>
+              <text x="452" y="54" text-anchor="middle" font-size="11" font-weight="700" fill="#a16207">gold atom</text>
+              <line x1="418" y1="54" x2="404" y2="66" stroke="#a16207" stroke-width="1.2" />
+              <text x="466" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">gold nucleus</text>
+              <line x1="422" y1="95" x2="381" y2="97" stroke="#92400e" stroke-width="1.2" />
+              <text x="168" y="128" text-anchor="middle" font-size="10" font-weight="700" fill="#b91c1c">bounced back</text>
+            </svg>
+            <div class="diagram-caption" data-zh="α 粒子穿过金箔原子的散射路径：大部分穿过原子内空间，靠近原子核者被排斥偏转或反弹。" data-i18n-mode="inline">&alpha;-particle trajectories through gold atoms: most pass through empty space; those near a nucleus are repelled.</div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 1</span>
+              <button class="btn btn-sm no-print" data-toggle="e2c2-qc1-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="一个 &alpha; 粒子经过一个金原子核附近。在某一刻，&alpha; 粒子位于图中的 P 点，并沿虚线方向移动。实线显示粒子随后的移动路径。图中没有显示金原子核的位置。<br/>(a) 金原子核和 &alpha; 粒子之间有电力作用，这道力是吸力还是斥力？<br/>(b) 金原子核位于 A 区还是 B 区内？试简单解释。<br/>(c) &alpha; 粒子向着金原子核移动时，动能会怎样改变？">An &alpha; particle comes close to a gold nucleus. At a certain moment, the &alpha; particle is at P and is moving in the direction along the dotted line. The solid line shows its trajectory afterwards. The position of the gold nucleus is not shown in the figure.<br/>(a) Is the electric force between the gold nucleus and the &alpha; particle attractive or repulsive?<br/>(b) Is the gold nucleus in regions A or B? Explain your answer.<br/>(c) How does the KE of the &alpha; particle change when it approaches the gold nucleus?</div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 380 165" style="max-width:350px;">
+                <defs>
+                  <marker id="arrQC1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+                  </marker>
+                </defs>
+                <!-- Shaded region hints -->
+                <rect x="18" y="12" width="344" height="140" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+                <!-- Dotted straight line dividing Region A (upper-left) and Region B (lower-right) -->
+                <line x1="35" y1="128" x2="345" y2="48" stroke="#64748b" stroke-width="1.8" stroke-dasharray="6 5" />
+                <!-- Curved solid trajectory bending into Region A -->
+                <path d="M 92 113 Q 192 86 248 22" fill="none" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arrQC1)" />
+                <!-- Alpha particle at P -->
+                <circle cx="92" cy="113" r="6" fill="#dc2626" stroke="#991b1b" stroke-width="1.5" />
+                <text x="92" y="132" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f172a">P</text>
+                <text x="56" y="99" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">&alpha; particle</text>
+                <!-- Region A and Region B labels -->
+                <text x="115" y="46" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0f3d7a">region A</text>
+                <text x="276" y="122" text-anchor="middle" font-size="12.5" font-weight="800" fill="#b45309">region B</text>
+              </svg>
+              <div class="diagram-caption" data-zh="快测 1：α 粒子在 P 点沿虚线运动，随后沿实线向 A 区偏转。" data-i18n-mode="inline">Quick Check 1: &alpha; particle at P bends along the solid trajectory into region A.</div>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) {{e2c2_qc1_a}}<br/>(b) 从路径可以推断，排斥 &alpha; 粒子的电力指向 {{e2c2_qc1_b1}} 区。因此，金原子核应该位于 {{e2c2_qc1_b2}} 区。<br/>(c) &alpha; 粒子向着金原子核移动时，部分动能会转换为它和金原子核之间的电势能，所以动能会 {{e2c2_qc1_c1}}。粒子最接近金原子核时，动能达到 {{e2c2_qc1_c2}}。">
+                (a) <span class="blank-wrap"><select class="blank-select" data-id="e2c2_qc1_a" data-ans="Repulsive|repulsive|斥力|排斥力"><option value="">--</option><option value="Attractive">Attractive</option><option value="Repulsive">Repulsive</option></select><span class="teacher-ans">Repulsive</span></span><br/>
+                (b) From the path, it can be inferred that the repulsive electric force acting on the &alpha; particle points towards region <span class="blank-wrap"><input class="blank" data-id="e2c2_qc1_b1" data-ans="A|a" style="width:55px;" /><span class="teacher-ans">A</span></span>. Therefore, the gold nucleus should be in region <span class="blank-wrap"><input class="blank" data-id="e2c2_qc1_b2" data-ans="B|b" style="width:55px;" /><span class="teacher-ans">B</span></span>.<br/>
+                (c) When it approaches the gold nucleus, its KE <span class="blank-wrap"><input class="blank" data-id="e2c2_qc1_c1" data-ans="decreases|decrease|减少|減少|减小|減小" style="width:95px;" /><span class="teacher-ans">decreases</span></span> because part of the KE is converted into the electric potential energy between it and the nucleus. Its KE is at a <span class="blank-wrap"><input class="blank" data-id="e2c2_qc1_c2" data-ans="minimum|最低|低|最小值" style="width:95px;" /><span class="teacher-ans">minimum</span></span> when it is closest to the gold nucleus.
+              </div>
+              <div id="e2c2-qc1-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 斥力（α 粒子和金原子核均带正电）；(b) 轨迹向 A 区弯曲，表示斥力指向 A 区，故金原子核在 B 区；(c) 靠近原子核时克服斥力做功，动能减少并转化为电势能，最接近时动能最低。">
+                Model Steps: (a) Repulsive (both &alpha; particle and gold nucleus are positively charged). (b) Trajectory bends into region A &rArr; repulsive force points towards A &rArr; gold nucleus is in region B. (c) KE decreases (converted to electric PE) and reaches a minimum at closest approach.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="卢瑟福模型的局限" data-i18n-mode="inline">Limitations of Rutherford’s model</h3></div>
+          <ol class="ws-list">
+            <li data-zh="根据电磁学理论，任何电荷加速时都会放出电磁波。在卢瑟福模型中，{{e2c2_21b1}} 绕原子核转动时有向心加速度，因此预期电子会不断放出电磁波（图 a）。">According to the theory of electromagnetism, any accelerating charge emits EM waves. Since the <span class="blank-wrap"><input class="blank" data-id="e2c2_21b1" data-ans="electrons|electron|电子|電子" style="width:95px;" /><span class="teacher-ans">electrons</span></span> in Rutherford’s model had a centripetal acceleration, they were expected to emit EM waves continuously (Fig a).</li>
+            <li data-zh="这会导致以下两个预测，而这两个预测都与实际观察不一致。<br/>(a) <strong>所有原子都不稳定。</strong>电磁波带有能量，电子绕核运动时不断放出电磁波，所以应渐渐 {{e2c2_21b2a1}} 能量，并以螺旋轨迹逐渐移近 {{e2c2_21b2a2}}，最终撞上原子核，原子因而坍塌（图 b）。但这预测与现实不符，原子都是稳定的，不会坍塌。<br/>(b) <strong>原子中的电子会放出电磁波，频率可以是连续范围内的任何数值。</strong>电磁学理论指出，电子所放出电磁波的频率相等于电子绕核的频率。在卢瑟福模型中，电子绕核的频率并无任何限制，所以电子所放出电磁波的频率可以是 {{e2c2_21b2b1}} 内的任何数值。不过，实验显示气体原子只会放出某些 {{e2c2_21b2b2}} 频率的电磁波。">This leads to the following two predictions, which are inconsistent with actual observations.<br/>(a) <strong>All atoms were expected to be unstable.</strong><br/>Since EM waves carry energy, an orbiting electron continuously emitting EM waves would <span class="blank-wrap"><input class="blank" data-id="e2c2_21b2a1" data-ans="lose|失去|损失|損失" style="width:75px;" /><span class="teacher-ans">lose</span></span> its energy and spiral inwards. The electron would soon crash into the <span class="blank-wrap"><input class="blank" data-id="e2c2_21b2a2" data-ans="nucleus|原子核" style="width:90px;" /><span class="teacher-ans">nucleus</span></span> and the atom would collapse (Fig b). However, this prediction does not happen. Atoms are stable and do not collapse.<br/>(b) <strong>The electrons in atoms were expected to emit EM waves with a continuous range of frequency.</strong><br/>The theory of electromagnetism says that the frequency of the emitted EM wave is equal to the orbital frequency of the electron. In Rutherford’s model, the orbital frequency of an electron could take any value. Therefore, the waves emitted were expected to have a <span class="blank-wrap"><input class="blank" data-id="e2c2_21b2b1" data-ans="continuous range|continuous|连续范围|連續範圍" style="width:140px;" /><span class="teacher-ans">continuous range</span></span> of frequency. However, experiments show that atoms of a gas emit EM waves of certain <span class="blank-wrap"><input class="blank" data-id="e2c2_21b2b2" data-ans="discrete|分立|不连续|不連續" style="width:90px;" /><span class="teacher-ans">discrete</span></span> frequencies only.</li>
+          </ol>
+
+          <div class="diagram-row" style="margin:10px 0 14px;">
+            <div class="diagram-card">
+              <svg viewBox="0 0 260 175" style="max-width:250px;">
+                <defs>
+                  <marker id="arrEM" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c" />
+                  </marker>
+                </defs>
+                <!-- Circular orbit -->
+                <circle cx="115" cy="92" r="52" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 4" />
+                <!-- Nucleus -->
+                <circle cx="115" cy="92" r="11" fill="#f59e0b" stroke="#92400e" stroke-width="1.8" />
+                <text x="115" y="96" text-anchor="middle" font-size="12" font-weight="800" fill="#78350f">+</text>
+                <text x="115" y="122" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400e">nucleus</text>
+                <!-- Electron -->
+                <circle cx="156" cy="60" r="6.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.4" />
+                <text x="156" y="63.5" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">&minus;</text>
+                <text x="154" y="45" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">electron</text>
+                <!-- Emitted wavy EM wave -->
+                <path d="M 166 64 Q 175 56 184 64 T 202 64 T 220 64 T 238 64" fill="none" stroke="#ea580c" stroke-width="2" marker-end="url(#arrEM)" />
+                <text x="206" y="84" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ea580c">EM wave</text>
+                <text x="130" y="166" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f172a">Fig a</text>
+              </svg>
+              <div class="diagram-caption" data-zh="图 a：加速绕核运动的电子预期不断放出电磁波" data-i18n-mode="inline">Fig a: Accelerating electron expected to emit EM waves continuously</div>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 260 175" style="max-width:250px;">
+                <defs>
+                  <marker id="arrSp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                  </marker>
+                </defs>
+                <!-- Inward spiral path -->
+                <path d="M 192 88 C 192 42 152 24 118 28 C 76 34 62 72 72 106 C 82 138 124 148 152 130 C 174 114 176 80 156 62 C 138 48 110 54 102 74 C 96 90 108 106 124 102 C 134 99 135 88 128 86" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#arrSp)" />
+                <!-- Nucleus -->
+                <circle cx="122" cy="88" r="10" fill="#f59e0b" stroke="#92400e" stroke-width="1.8" />
+                <text x="122" y="92" text-anchor="middle" font-size="11" font-weight="800" fill="#78350f">+</text>
+                <text x="122" y="122" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400e">nucleus</text>
+                <!-- Starting electron -->
+                <circle cx="192" cy="88" r="6.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.4" />
+                <text x="192" y="91.5" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">&minus;</text>
+                <text x="220" y="92" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">electron</text>
+                <text x="130" y="166" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f172a">Fig b</text>
+              </svg>
+              <div class="diagram-caption" data-zh="图 b：电子预期失去能量并呈螺旋状撞向原子核（原子坍塌）" data-i18n-mode="inline">Fig b: Electron expected to spiral inwards and crash into the nucleus</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="散射实验的重要性" data-i18n-mode="inline">Importance of scattering experiments</h3></div>
+          <ol class="ws-list">
+            <li data-zh="散射实验是一种重要工具，可以用来研究原子和原子核的 {{e2c2_21c1}}，以及搜寻一些还没有发现的 {{e2c2_21c2}}。">The scattering experiment is an important tool for finding the <span class="blank-wrap"><input class="blank" data-id="e2c2_21c1" data-ans="structure|structures|结构|結構" style="width:95px;" /><span class="teacher-ans">structure</span></span> of atoms and nuclei, as well as for searching for <span class="blank-wrap"><input class="blank" data-id="e2c2_21c2" data-ans="new particles|新粒子" style="width:120px;" /><span class="teacher-ans">new particles</span></span>.</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.2 ATOMIC SPECTRA AND BOHR'S MODEL                  -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-2">
+        <div class="sec-banner"><span class="sec-num">2.2</span><h2 class="sec-name" data-zh="原子光谱与玻尔原子模型" data-i18n-mode="inline">Atomic spectra and Bohr’s model</h2></div>
+
+        <!-- Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="线状光谱" data-i18n-mode="inline">Line spectrum</h3></div>
+          <ol class="ws-list">
+            <li data-zh="低密度气体（例如气体放电管中的气体）发出的光经过光栅后会形成 {{e2c2_22a1_1}}，这光谱由 {{e2c2_22a1_2}} 的亮线组成，每条亮线对应一个 {{e2c2_22a1_3}}。由于形成这些光谱的光由光源发射出来，因此这些光谱称为 {{e2c2_22a1_4}} 光谱，光谱中的亮线就称为发射谱线。">When the light emitted by a low-density gas (e.g. in a discharge tube) passes through a grating, a <span class="blank-wrap"><input class="blank" data-id="e2c2_22a1_1" data-ans="spectrum|光谱|光譜" style="width:95px;" /><span class="teacher-ans">spectrum</span></span> containing <span class="blank-wrap"><input class="blank" data-id="e2c2_22a1_2" data-ans="discrete|分立" style="width:85px;" /><span class="teacher-ans">discrete</span></span> bright lines can be observed. Each line corresponds to a certain <span class="blank-wrap"><input class="blank" data-id="e2c2_22a1_3" data-ans="frequency|频率|頻率" style="width:95px;" /><span class="teacher-ans">frequency</span></span>. Since the spectrum is formed by the light emitted by the source, it is an <span class="blank-wrap"><input class="blank" data-id="e2c2_22a1_4" data-ans="emission|发射|發射" style="width:90px;" /><span class="teacher-ans">emission</span></span> spectrum. The bright lines are called emission lines.</li>
+            <li data-zh="钨丝灯（和燃烧的蜡烛）会放出光，这些光的频率是连续不断的。这些光经过光栅后，会形成 {{e2c2_22a2}} 光谱。">A filament lamp (and also a burning candle) emits light of continuous frequencies and produces a <span class="blank-wrap"><input class="blank" data-id="e2c2_22a2" data-ans="continuous|连续|連續" style="width:105px;" /><span class="teacher-ans">continuous</span></span> spectrum through a grating.</li>
+            <li data-zh="不同光源的发射光谱：">Spectra of light emitted by different sources:</li>
+          </ol>
+
+          <table class="ws-table" style="margin:8px 0 14px;">
+            <thead>
+              <tr>
+                <th style="width:30%;" data-zh="光源" data-i18n-mode="inline">Light source</th>
+                <th data-zh="光谱" data-i18n-mode="inline">Spectrum</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-zh="钨丝灯" data-i18n-mode="inline">filament lamp</td>
+                <td>
+                  <svg viewBox="0 0 360 34" style="width:100%; max-width:340px; height:auto; display:block; margin:0 auto;">
+                    <defs>
+                      <linearGradient id="contSpec1" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#4c1d95" />
+                        <stop offset="16%" stop-color="#2563eb" />
+                        <stop offset="36%" stop-color="#06b6d4" />
+                        <stop offset="54%" stop-color="#22c55e" />
+                        <stop offset="72%" stop-color="#eab308" />
+                        <stop offset="86%" stop-color="#f97316" />
+                        <stop offset="100%" stop-color="#dc2626" />
+                      </linearGradient>
+                    </defs>
+                    <rect x="4" y="4" width="352" height="26" rx="3" fill="url(#contSpec1)" stroke="#334155" stroke-width="1" />
+                  </svg>
+                </td>
+              </tr>
+              <tr>
+                <td data-zh="发光的氢气" data-i18n-mode="inline">glowing hydrogen gas</td>
+                <td>
+                  <svg viewBox="0 0 360 34" style="width:100%; max-width:340px; height:auto; display:block; margin:0 auto;">
+                    <rect x="4" y="4" width="352" height="26" rx="3" fill="#090d16" stroke="#334155" stroke-width="1" />
+                    <!-- Balmer lines: 410 nm (violet), 434 nm (indigo), 486 nm (cyan), 656 nm (red) -->
+                    <line x1="42" y1="4" x2="42" y2="30" stroke="#a855f7" stroke-width="3" />
+                    <line x1="74" y1="4" x2="74" y2="30" stroke="#3b82f6" stroke-width="3.2" />
+                    <line x1="138" y1="4" x2="138" y2="30" stroke="#22d3ee" stroke-width="3.5" />
+                    <line x1="308" y1="4" x2="308" y2="30" stroke="#ef4444" stroke-width="4" />
+                  </svg>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <ol class="ws-list" start="4">
+            <li data-zh="透过低密度气体观察钨丝灯，而气体的温度远低于灯丝，便会在连续光谱中观察到多条 {{e2c2_22a4_1}} 线。这些暗线显示某些频率的光被气体 {{e2c2_22a4_2}} 了，所以这种光谱称为 {{e2c2_22a4_3}} 光谱，这些暗线称为吸收谱线。">When a filament lamp is viewed through a low-density gas much colder than the filament, a continuous spectrum with a number of <span class="blank-wrap"><input class="blank" data-id="e2c2_22a4_1" data-ans="dark|暗" style="width:70px;" /><span class="teacher-ans">dark</span></span> lines on it is observed. The dark lines suggest that light of certain frequencies are <span class="blank-wrap"><input class="blank" data-id="e2c2_22a4_2" data-ans="absorbed|吸收" style="width:90px;" /><span class="teacher-ans">absorbed</span></span> by the gas. This kind of spectrum is called the <span class="blank-wrap"><input class="blank" data-id="e2c2_22a4_3" data-ans="absorption|吸收" style="width:100px;" /><span class="teacher-ans">absorption</span></span> spectrum. The dark lines are called absorption lines.</li>
+            <li data-zh="比较同一种元素的发射光谱和吸收光谱，会发现发射谱线和吸收谱线的频率 {{e2c2_22a5_1}}（相同／不同）。由于这些光谱都由分立的线组成，所以又称为 {{e2c2_22a5_2}} 光谱。">For the same element, the bright lines in the emission spectrum have frequencies <span class="blank-wrap"><select class="blank-select" data-id="e2c2_22a5_1" data-ans="the same as|same|相同"><option value="">--</option><option value="the same as">the same as</option><option value="different from">different from</option></select><span class="teacher-ans">the same as</span></span> those of the dark lines in the absorption spectrum. Since the spectra consist of discrete lines, they are called <span class="blank-wrap"><input class="blank" data-id="e2c2_22a5_2" data-ans="line|线状|線狀" style="width:75px;" /><span class="teacher-ans">line</span></span> spectra.</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0 14px;">
+            <svg viewBox="0 0 560 250" style="max-width:540px;">
+              <defs>
+                <linearGradient id="contSpec2" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#dc2626" />
+                  <stop offset="20%" stop-color="#f97316" />
+                  <stop offset="38%" stop-color="#eab308" />
+                  <stop offset="56%" stop-color="#22c55e" />
+                  <stop offset="76%" stop-color="#06b6d4" />
+                  <stop offset="90%" stop-color="#3b82f6" />
+                  <stop offset="100%" stop-color="#7c3aed" />
+                </linearGradient>
+              </defs>
+
+              <!-- Row 1: Filament lamp -> Continuous spectrum -->
+              <circle cx="36" cy="40" r="14" fill="#fef08a" stroke="#ca8a04" stroke-width="1.8" />
+              <text x="36" y="44" text-anchor="middle" font-size="11" font-weight="800" fill="#854d0e">💡</text>
+              <text x="36" y="67" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">filament lamp</text>
+              <line x1="56" y1="40" x2="178" y2="40" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="4 3" />
+              <!-- Spectrum bar 1 -->
+              <rect x="184" y="28" width="180" height="24" rx="2" fill="url(#contSpec2)" stroke="#334155" stroke-width="1" />
+              <text x="274" y="21" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f3d7a">continuous spectrum</text>
+              <!-- Intensity vs f graph 1 -->
+              <line x1="392" y1="54" x2="540" y2="54" stroke="#334155" stroke-width="1.3" />
+              <line x1="392" y1="54" x2="392" y2="20" stroke="#334155" stroke-width="1.3" />
+              <path d="M 396 52 Q 446 22 496 34 T 536 52" fill="none" stroke="#0f3d7a" stroke-width="2" />
+              <text x="386" y="34" text-anchor="end" font-size="8.5" fill="#475569">I</text>
+              <text x="546" y="57" font-size="9.5" font-style="italic" font-weight="700" fill="#334155">f</text>
+
+              <!-- Row 2: Filament lamp + cool gas -> Absorption spectrum -->
+              <circle cx="36" cy="122" r="14" fill="#fef08a" stroke="#ca8a04" stroke-width="1.8" />
+              <text x="36" y="126" text-anchor="middle" font-size="11" font-weight="800" fill="#854d0e">💡</text>
+              <text x="36" y="149" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">filament lamp</text>
+              <line x1="54" y1="122" x2="86" y2="122" stroke="#94a3b8" stroke-width="1.8" />
+              <ellipse cx="118" cy="122" rx="28" ry="18" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6" />
+              <text x="118" y="125" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1d4ed8">cool gas</text>
+              <line x1="150" y1="122" x2="178" y2="122" stroke="#94a3b8" stroke-width="1.8" />
+              <!-- Spectrum bar 2 (dark lines at x=214, 294, 332, 348) -->
+              <rect x="184" y="110" width="180" height="24" rx="2" fill="url(#contSpec2)" stroke="#334155" stroke-width="1" />
+              <line x1="214" y1="110" x2="214" y2="134" stroke="#090d16" stroke-width="3" />
+              <line x1="294" y1="110" x2="294" y2="134" stroke="#090d16" stroke-width="3" />
+              <line x1="332" y1="110" x2="332" y2="134" stroke="#090d16" stroke-width="2.6" />
+              <line x1="348" y1="110" x2="348" y2="134" stroke="#090d16" stroke-width="2.4" />
+              <text x="274" y="103" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">absorption spectrum</text>
+              <!-- Intensity vs f graph 2 (dips) -->
+              <line x1="392" y1="136" x2="540" y2="136" stroke="#334155" stroke-width="1.3" />
+              <line x1="392" y1="136" x2="392" y2="102" stroke="#334155" stroke-width="1.3" />
+              <path d="M 396 134 Q 408 118 416 116 L 418 134 L 420 115 Q 452 104 476 112 L 478 134 L 480 113 Q 496 116 505 119 L 507 134 L 509 121 L 518 124 L 520 134 L 522 126 Q 530 130 536 134" fill="none" stroke="#1d4ed8" stroke-width="1.8" />
+              <text x="386" y="116" text-anchor="end" font-size="8.5" fill="#475569">I</text>
+              <text x="546" y="139" font-size="9.5" font-style="italic" font-weight="700" fill="#334155">f</text>
+
+              <!-- Row 3: Hot gas -> Emission spectrum -->
+              <ellipse cx="118" cy="204" rx="28" ry="18" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6" />
+              <text x="118" y="207" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b91c1c">hot gas</text>
+              <line x1="150" y1="204" x2="178" y2="204" stroke="#94a3b8" stroke-width="1.8" />
+              <!-- Spectrum bar 3 (bright lines at exact same x=214, 294, 332, 348) -->
+              <rect x="184" y="192" width="180" height="24" rx="2" fill="#090d16" stroke="#334155" stroke-width="1" />
+              <line x1="214" y1="192" x2="214" y2="216" stroke="#ef4444" stroke-width="3" />
+              <line x1="294" y1="192" x2="294" y2="216" stroke="#22d3ee" stroke-width="3" />
+              <line x1="332" y1="192" x2="332" y2="216" stroke="#3b82f6" stroke-width="2.6" />
+              <line x1="348" y1="192" x2="348" y2="216" stroke="#a855f7" stroke-width="2.4" />
+              <text x="274" y="185" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b91c1c">emission spectrum</text>
+              <!-- Intensity vs f graph 3 (sharp peaks at exact same f) -->
+              <line x1="392" y1="218" x2="540" y2="218" stroke="#334155" stroke-width="1.3" />
+              <line x1="392" y1="218" x2="392" y2="184" stroke="#334155" stroke-width="1.3" />
+              <path d="M 396 218 L 416 218 L 418 190 L 420 218 L 476 218 L 478 192 L 480 218 L 505 218 L 507 196 L 509 218 L 518 218 L 520 200 L 522 218 L 536 218" fill="none" stroke="#dc2626" stroke-width="1.8" />
+              <text x="386" y="198" text-anchor="end" font-size="8.5" fill="#475569">I</text>
+              <text x="546" y="221" font-size="9.5" font-style="italic" font-weight="700" fill="#334155">f</text>
+
+              <!-- Vertical dashed alignment guides between absorption & emission -->
+              <line x1="214" y1="136" x2="214" y2="190" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" />
+              <line x1="294" y1="136" x2="294" y2="190" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" />
+              <line x1="332" y1="136" x2="332" y2="190" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" />
+              <line x1="348" y1="136" x2="348" y2="190" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" />
+              <text x="274" y="241" text-anchor="middle" font-size="10" font-weight="700" fill="#475569">Same discrete frequencies for the same element (increasing frequency f &rarr;)</text>
+            </svg>
+            <div class="diagram-caption" data-zh="连续光谱、吸收光谱与发射光谱及其强度—频率线图对照（同一元素的吸收暗线与发射亮线频率完全相同）。" data-i18n-mode="inline">Continuous, absorption, and emission spectra with intensity–frequency graphs: dark absorption lines and bright emission lines occur at the exact same frequencies.</div>
+          </div>
+
+          <ol class="ws-list" start="6">
+            <li data-zh="每种元素的光谱都是独一无二的。研究未知样本的光谱，就可以测定样本中含有哪些 {{e2c2_22a6_1}}。例如，太阳的大气层从阳光中吸收特定频率的光，形成 {{e2c2_22a6_2}} 谱线。根据这些谱线，便可找出太阳大气层的成分。">Different elements have their own characteristic spectral lines. By studying the spectra of an unknown sample, we can determine what <span class="blank-wrap"><input class="blank" data-id="e2c2_22a6_1" data-ans="elements|element|元素" style="width:90px;" /><span class="teacher-ans">elements</span></span> the sample contains. For example, the Sun’s atmosphere absorbs light of certain frequencies from sunlight, forming <span class="blank-wrap"><input class="blank" data-id="e2c2_22a6_2" data-ans="absorption|吸收" style="width:100px;" /><span class="teacher-ans">absorption</span></span> lines. The composition of the atmosphere can be found based on these lines.</li>
+            <li data-zh="根据光子能量 <em>E</em> = <em>hf</em>，低密度气体的线状光谱显示，原子所发射和吸收的能量，只能是某些特定、{{e2c2_22a7_1}} 的值。这结果成为有力的证据，证明原子的能量 {{e2c2_22a7_2}}（会／不会）连续变化，只会从一级跳到另一级。换言之，原子具有分立的 {{e2c2_22a7_3}}。">By photon energy <em>E</em> = <em>hf</em>, the line spectra of a low-density gas show that the gas atoms can emit and absorb energy of certain <span class="blank-wrap"><input class="blank" data-id="e2c2_22a7_1" data-ans="discrete|分立" style="width:85px;" /><span class="teacher-ans">discrete</span></span> values only. This gives evidence to the suggestion that the energy of an atom <span class="blank-wrap"><select class="blank-select" data-id="e2c2_22a7_2" data-ans="cannot|不会|不會|不能"><option value="">--</option><option value="can">can</option><option value="cannot">cannot</option></select><span class="teacher-ans">cannot</span></span> change continuously but jumps from one level to another. That is, an atom has discrete <span class="blank-wrap"><input class="blank" data-id="e2c2_22a7_3" data-ans="energy levels|energy level|能级|能級" style="width:115px;" /><span class="teacher-ans">energy levels</span></span>.</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 2</span>
+              <button class="btn btn-sm no-print" data-toggle="e2c2-qc2-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="下图展示了元素 X 和样本 A、B、C 的线状光谱。哪个样本含有元素 X？">The figure below shows the line spectra of element X and three samples A, B and C. Which sample(s) contain element X?</div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 500 170" style="max-width:480px;">
+                <!-- Element X: lines at x=145, 225, 335, 435 -->
+                <text x="102" y="31" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f3d7a">element X</text>
+                <rect x="112" y="14" width="370" height="24" rx="2" fill="#090d16" />
+                <line x1="145" y1="14" x2="145" y2="38" stroke="#a855f7" stroke-width="3.2" />
+                <line x1="225" y1="14" x2="225" y2="38" stroke="#22d3ee" stroke-width="3.2" />
+                <line x1="335" y1="14" x2="335" y2="38" stroke="#facc15" stroke-width="3.2" />
+                <line x1="435" y1="14" x2="435" y2="38" stroke="#ef4444" stroke-width="3.2" />
+
+                <!-- Sample A: missing 225 (has 145, 265, 335, 435) -->
+                <text x="102" y="71" text-anchor="end" font-size="11.5" font-weight="700" fill="#334155">sample A</text>
+                <rect x="112" y="54" width="370" height="24" rx="2" fill="#090d16" />
+                <line x1="145" y1="54" x2="145" y2="78" stroke="#a855f7" stroke-width="3.2" />
+                <line x1="265" y1="54" x2="265" y2="78" stroke="#22c55e" stroke-width="3.2" />
+                <line x1="335" y1="54" x2="335" y2="78" stroke="#facc15" stroke-width="3.2" />
+                <line x1="435" y1="54" x2="435" y2="78" stroke="#ef4444" stroke-width="3.2" />
+
+                <!-- Sample B: missing 145 & 435 (has 185, 225, 335, 395) -->
+                <text x="102" y="111" text-anchor="end" font-size="11.5" font-weight="700" fill="#334155">sample B</text>
+                <rect x="112" y="94" width="370" height="24" rx="2" fill="#090d16" />
+                <line x1="185" y1="94" x2="185" y2="118" stroke="#3b82f6" stroke-width="3.2" />
+                <line x1="225" y1="94" x2="225" y2="118" stroke="#22d3ee" stroke-width="3.2" />
+                <line x1="335" y1="94" x2="335" y2="118" stroke="#facc15" stroke-width="3.2" />
+                <line x1="395" y1="94" x2="395" y2="118" stroke="#f97316" stroke-width="3.2" />
+
+                <!-- Sample C: contains ALL 4 lines of X (145, 225, 335, 435) plus extra lines (185, 395) -->
+                <text x="102" y="151" text-anchor="end" font-size="11.5" font-weight="700" fill="#334155">sample C</text>
+                <rect x="112" y="134" width="370" height="24" rx="2" fill="#090d16" />
+                <line x1="145" y1="134" x2="145" y2="158" stroke="#a855f7" stroke-width="3.2" />
+                <line x1="185" y1="134" x2="185" y2="158" stroke="#3b82f6" stroke-width="3.2" />
+                <line x1="225" y1="134" x2="225" y2="158" stroke="#22d3ee" stroke-width="3.2" />
+                <line x1="335" y1="134" x2="335" y2="158" stroke="#facc15" stroke-width="3.2" />
+                <line x1="395" y1="134" x2="395" y2="158" stroke="#f97316" stroke-width="3.2" />
+                <line x1="435" y1="134" x2="435" y2="158" stroke="#ef4444" stroke-width="3.2" />
+              </svg>
+              <div class="diagram-caption" data-zh="比较各样本光谱是否包含元素 X 的全部特征谱线。" data-i18n-mode="inline">Check which sample spectrum contains all characteristic spectral lines of element X.</div>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="含有元素 X 的样本：{{e2c2_qc2_a}}">Sample(s) containing element X: <span class="blank-wrap"><input class="blank" data-id="e2c2_qc2_a" data-ans="C|Sample C|样本C|樣本C" style="width:90px;" /><span class="teacher-ans">C</span></span></div>
+              <div id="e2c2-qc2-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：只有样本 C 包含元素 X 的全部 4 条特征谱线（其余额外谱线来自样本 C 中的其他元素）；样本 A 和 B 均缺少元素 X 的部分谱线。">
+                Model Steps: Only sample C contains all 4 characteristic spectral lines of element X (its extra lines belong to other elements in the mixture). Samples A and B are each missing at least one line of X.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="玻尔的氢原子模型" data-i18n-mode="inline">Bohr’s model of the hydrogen atom</h3></div>
+          <ol class="ws-list">
+            <li data-zh="为了克服卢瑟福模型的局限，玻尔提出了一个氢原子模型，称为玻尔模型。他在建立模型时提出了几个公设，部分公设只是假设为真的想法，而不是基于已确立的理论。<br/>(a) <strong>经典物理学的观点</strong><br/>公设 1：氢原子中的电子围绕原子核作圆周运动，原子核与电子之间的电力为电子提供 {{e2c2_22b1a}} 力。<br/>(b) <strong>量子物理学的观点</strong><br/>公设 2：电子只能在某些特定的分立 {{e2c2_22b1b1}} 上运行，每条轨道对应一个能级和一个 {{e2c2_22b1b2}} <em>n</em>，其中 <em>n</em> 是整数。<br/>公设 3：只要电子保持在同一轨道上，即使它不断加速，也不会放出辐射。因此，在轨道上的电子总能量 {{e2c2_22b1b3}}。<br/>公设 4：电子吸收或释放 {{e2c2_22b1b4}}，便可从一条轨道跳跃至另一条轨道。其中一种能量增减的方式是吸收或发射一个 {{e2c2_22b1b5}}。<br/>公设 5：电子的 {{e2c2_22b1b6}} 动量 <em>L</em> 是量子化的，为 {{e2c2_22b1b7}} 的整数倍。<em>L</em> 的量值定义为 <em>r</em> &times; <em>p</em>，其中 <em>p</em> 是电子的线动量。<div class='math-box'><em>L</em> = <em>r</em> &times; <em>p</em> = <em>r</em> &times; <em>m</em><sub>e</sub><em>v</em> = <em>m</em><sub>e</sub><em>vr</em></div>在量子数为 <em>n</em> 的轨道上运行的电子，它的角动量的量值为：<div class='math-box'><em>m</em><sub>e</sub><em>v</em><sub><em>n</em></sub><em>r</em><sub><em>n</em></sub> = {{e2c2_22b1b8}}</div>">
+              To overcome the limitations of Rutherford’s model, Niels Bohr proposed his atomic model, known as Bohr’s model, of the hydrogen atom. He proposed several postulates for his model. Some of them are just ideas assumed to be true and are not based on well-established theory.<br/>
+              (a) <strong>Classical aspect</strong><br/>
+              Postulate 1: The electron in a hydrogen atom moves around the nucleus in a circular orbit. The <span class="blank-wrap"><input class="blank" data-id="e2c2_22b1a" data-ans="centripetal|向心" style="width:100px;" /><span class="teacher-ans">centripetal</span></span> force is provided by the electric force acting on the electron by the nucleus.<br/>
+              (b) <strong>Quantum aspects</strong><br/>
+              Postulate 2: The electron can only occupy certain discrete <span class="blank-wrap"><input class="blank" data-id="e2c2_22b1b1" data-ans="orbits|orbit|轨道|軌道" style="width:85px;" /><span class="teacher-ans">orbits</span></span>, each corresponding to an energy level. Each orbit is specified by an integral number <em>n</em>, known as the <span class="blank-wrap"><input class="blank" data-id="e2c2_22b1b2" data-ans="quantum|量子数|量子數|量子" style="width:90px;" /><span class="teacher-ans">quantum</span></span> number.<br/>
+              Postulate 3: When the electron stays in the orbit, it does not radiate and its total energy <span class="blank-wrap"><input class="blank" data-id="e2c2_22b1b3" data-ans="remains unchanged|remains constant|保持不变|保持不變|不变" style="width:155px;" /><span class="teacher-ans">remains unchanged</span></span>.<br/>
+              Postulate 4: The electron can jump from one orbit to another by gaining or losing <span class="blank-wrap"><input class="blank" data-id="e2c2_22b1b4" data-ans="energy|能量" style="width:85px;" /><span class="teacher-ans">energy</span></span>. This can be done by absorbing or emitting a <span class="blank-wrap"><input class="blank" data-id="e2c2_22b1b5" data-ans="photon|光子" style="width:85px;" /><span class="teacher-ans">photon</span></span>.<br/>
+              Postulate 5: The <span class="blank-wrap"><input class="blank" data-id="e2c2_22b1b6" data-ans="angular|角" style="width:85px;" /><span class="teacher-ans">angular</span></span> momentum <em>L</em> of the electron is quantized in integral multiples of <span class="blank-wrap"><input class="blank" data-id="e2c2_22b1b7" data-ans="h/2π|h/(2π)|h/2pi|h/(2pi)" style="width:80px;" /><span class="teacher-ans">h / 2&pi;</span></span>. The magnitude of <em>L</em> of the electron is defined to be the product <em>r</em> &times; <em>p</em> where <em>p</em> is the linear momentum of the electron.<br/>
+              <div class="math-box"><em>L</em> = <em>r</em> &times; <em>p</em> = <em>r</em> &times; <em>m</em><sub>e</sub><em>v</em> = <em>m</em><sub>e</sub><em>vr</em></div><br/>
+              For an electron in the orbit of quantum number <em>n</em>,<br/>
+              <div class="math-box"><em>m</em><sub>e</sub><em>v</em><sub><em>n</em></sub><em>r</em><sub><em>n</em></sub> = <span class="blank-wrap"><input class="blank" data-id="e2c2_22b1b8" data-ans="nh/2π|nh/(2π)|nh/2pi|nh/(2pi)" style="width:85px;" /><span class="teacher-ans">nh / 2&pi;</span></span></div>
+            </li>
+            <li data-zh="氢原子第 <em>n</em> 条轨道的半径 <em>r</em><sub><em>n</em></sub> 为：<div class='math-box'><em>r</em><sub><em>n</em></sub> = {{e2c2_22b2}}</div>其中 <em>r</em><sub>1</sub> 是最内层轨道（即 <em>n</em> = 1）的半径，相等于 5.29 &times; 10<sup>&minus;11</sup> m。">
+              The radius <em>r</em><sub><em>n</em></sub> of the <em>n</em>th orbit is given by<br/>
+              <div class="math-box"><em>r</em><sub><em>n</em></sub> = <span class="blank-wrap"><input class="blank" data-id="e2c2_22b2" data-ans="n^2r_1|n²r₁|n2r1|n^2r1|n²r1" style="width:80px;" /><span class="teacher-ans">n&sup2;r&#x2081;</span></span></div><br/>
+              where <em>r</em><sub>1</sub> is the radius of the innermost orbit (<em>n</em> = 1) and is equal to 5.29 &times; 10<sup>&minus;11</sup> m.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 3</span>
+              <button class="btn btn-sm no-print" data-toggle="e2c2-qc3-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="根据玻尔的氢原子模型，电子最内层轨道的半径为 5.29 &times; 10<sup>&minus;11</sup> m。<br/>(a) 求量子数 <em>n</em> = 3 对应的电子轨道半径。<br/>(b) 如果电子移动到较小量子数 <em>n</em> 的轨道，它的速率会有甚么变化？">According to Bohr’s model, the radius of the innermost orbit of the electron in a hydrogen atom is 5.29 &times; 10<sup>&minus;11</sup> m.<br/>(a) Find the radius of the electron’s orbit corresponding to quantum number <em>n</em> = 3.<br/>(b) If the electron moves to an orbit corresponding to a smaller <em>n</em>, how will its speed change?</div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 根据 <em>r</em><sub><em>n</em></sub> = <em>n</em><sup>2</sup><em>r</em><sub>1</sub>，<em>r</em><sub>3</sub> = 3<sup>2</sup> &times; (5.29 &times; 10<sup>&minus;11</sup>) = {{e2c2_qc3_a}} m<br/>(b) 根据 <em>m</em><sub>e</sub><em>v</em><sub><em>n</em></sub><em>r</em><sub><em>n</em></sub> = <em>nh</em> / (2&pi;) 及 <em>r</em><sub><em>n</em></sub> = <em>n</em><sup>2</sup><em>r</em><sub>1</sub>，<em>v</em><sub><em>n</em></sub> = {{e2c2_qc3_b1}}<br/>如果 <em>n</em> 减小，速率 <em>v</em><sub><em>n</em></sub> 就会 {{e2c2_qc3_b2}}。">
+                (a) By <em>r</em><sub><em>n</em></sub> = <em>n</em><sup>2</sup><em>r</em><sub>1</sub>,<br/>
+                <em>r</em><sub>3</sub> = 3<sup>2</sup> &times; (5.29 &times; 10<sup>&minus;11</sup>) = <span class="blank-wrap"><input class="blank" data-id="e2c2_qc3_a" data-ans="4.76e-10|4.76*10^-10|4.76×10^-10|4.76×10⁻¹⁰" style="width:120px;" /><span class="teacher-ans">4.76 &times; 10&#x207B;&#x00B9;&#x2070;</span></span> m<br/>
+                (b) By <em>m</em><sub>e</sub><em>v</em><sub><em>n</em></sub><em>r</em><sub><em>n</em></sub> = <span class="frac"><span class="num"><em>nh</em></span><span class="den">2&pi;</span></span> and <em>r</em><sub><em>n</em></sub> = <em>n</em><sup>2</sup><em>r</em><sub>1</sub>,<br/>
+                <em>v</em><sub><em>n</em></sub> = <span class="blank-wrap"><input class="blank" data-id="e2c2_qc3_b1" data-ans="h/(2πm_er_1n)|h/(2πmer1n)|h/(2pim_er_1n)|h/(2pimer1n)|h/(2πnm_er_1)|h/(2πnmer1)" style="width:140px;" /><span class="teacher-ans">h / (2&pi;m&#x2091;r&#x2081;n)</span></span><br/>
+                If <em>n</em> becomes smaller, the speed <em>v</em><sub><em>n</em></sub> will become <span class="blank-wrap"><input class="blank" data-id="e2c2_qc3_b2" data-ans="higher|larger|greater|faster|上升|较高|增大" style="width:90px;" /><span class="teacher-ans">higher</span></span>.
+              </div>
+              <div id="e2c2-qc3-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) r₃ = 3² × (5.29 × 10⁻¹¹) = 4.76 × 10⁻¹⁰ m；(b) 将 r_n = n²r₁ 代入 m_e v_n r_n = nh/(2π)，得 v_n = h / (2π m_e r₁ n) ∝ 1/n，故 n 减小时速率 v_n 上升。">
+                Model Steps: (a) <em>r</em><sub>3</sub> = 3<sup>2</sup> &times; (5.29 &times; 10<sup>&minus;11</sup>) = 4.76 &times; 10<sup>&minus;10</sup> m. (b) Substituting <em>r</em><sub><em>n</em></sub> = <em>n</em><sup>2</sup><em>r</em><sub>1</sub> into <em>m</em><sub>e</sub><em>v</em><sub><em>n</em></sub><em>r</em><sub><em>n</em></sub> = <em>nh</em>/(2&pi;) gives <em>v</em><sub><em>n</em></sub> = <em>h</em> / (2&pi;<em>m</em><sub>e</sub><em>r</em><sub>1</sub><em>n</em>) &prop; 1/<em>n</em>, so <em>v</em><sub><em>n</em></sub> becomes higher when <em>n</em> is smaller.
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="3">
+            <li data-zh="在玻尔的氢原子模型中，电子在第 <em>n</em> 条轨道上的总能量（动能 + 电势能）由下式表示：<div class='math-box'><em>E</em><sub><em>n</em></sub> = {{e2c2_22b3_1}} = {{e2c2_22b3_2}} eV</div>其中 <em>E</em><sub>1</sub> = &minus;13.6 eV 是电子在 <em>n</em> = 1 的轨道上的总能量。">
+              In Bohr’s model of the hydrogen atom, the total energy <em>E</em><sub><em>n</em></sub> (KE + electric PE) possessed by the electron at the <em>n</em>th orbit is given by<br/>
+              <div class="math-box"><em>E</em><sub><em>n</em></sub> = <span class="blank-wrap"><input class="blank" data-id="e2c2_22b3_1" data-ans="E_1/n^2|E1/n^2|E1/n2|E₁/n²" style="width:80px;" /><span class="teacher-ans">E&#x2081; / n&sup2;</span></span> = <span class="blank-wrap"><input class="blank" data-id="e2c2_22b3_2" data-ans="-13.6/n^2|-13.6/n2|−13.6/n²" style="width:95px;" /><span class="teacher-ans">&minus;13.6 / n&sup2;</span></span> eV</div><br/>
+              where <em>E</em><sub>1</sub> = &minus;13.6 eV is the total energy possessed by the electron when it is in the <em>n</em> = 1 orbit.
+            </li>
+            <li data-zh="电子的能量是量子化的。这些分立的能量值形成氢原子的 {{e2c2_22b4}}。">The electron energy is quantized. These discrete energy values form the <span class="blank-wrap"><input class="blank" data-id="e2c2_22b4" data-ans="energy levels|能级|能級" style="width:115px;" /><span class="teacher-ans">energy levels</span></span> of the hydrogen atom.</li>
+            <li data-zh="能量的 {{e2c2_22b5_1}} 号表示电子受原子核束缚，必须作功才可令电子脱离原子，到达无穷远处。当 <em>n</em> = &infin;，电子的总能量为 {{e2c2_22b5_2}} (<em>E</em><sub>&infin;</sub> = 0)。">The <span class="blank-wrap"><input class="blank" data-id="e2c2_22b5_1" data-ans="negative|负|負" style="width:90px;" /><span class="teacher-ans">negative</span></span> sign of energy means that the electron is bound to the atom and work has to be done to remove the electron from the atom to infinity. When <em>n</em> = &infin;, the total energy of the electron is <span class="blank-wrap"><input class="blank" data-id="e2c2_22b5_2" data-ans="zero|0|零" style="width:70px;" /><span class="teacher-ans">zero</span></span> (<em>E</em><sub>&infin;</sub> = 0).</li>
+            <li data-zh="能级愈低（<em>n</em> 愈小），电子的能量愈 {{e2c2_22b6_1}}（负值愈大）。这表示电子须 {{e2c2_22b6_2}} 能量，才可从较低的能级跳往较高的能级。">The energy is <span class="blank-wrap"><input class="blank" data-id="e2c2_22b6_1" data-ans="lower|低|较低|較低" style="width:75px;" /><span class="teacher-ans">lower</span></span> (more negative) for lower energy level (smaller <em>n</em>). This means that an electron must <span class="blank-wrap"><input class="blank" data-id="e2c2_22b6_2" data-ans="absorb|吸收" style="width:85px;" /><span class="teacher-ans">absorb</span></span> energy to jump from a lower level to a higher level.</li>
+            <li data-zh="当电子在 <em>n</em> = 1 的轨道上，它具有最低的能量值（即 <em>E</em><sub>1</sub>），原子就处于 {{e2c2_22b7_1}}；当电子在较高的能级 (<em>n</em> &gt; 1)，原子就处于 {{e2c2_22b7_2}}。">When the electron is in an orbit with <em>n</em> = 1, it has the lowest permitted energy (i.e. <em>E</em><sub>1</sub>). The atom is said to be in its <span class="blank-wrap"><input class="blank" data-id="e2c2_22b7_1" data-ans="ground state|基态|基態|基" style="width:110px;" /><span class="teacher-ans">ground state</span></span>. When the electron is at a higher energy level (<em>n</em> &gt; 1), the atom is said to be in an <span class="blank-wrap"><input class="blank" data-id="e2c2_22b7_2" data-ans="excited state|受激态|受激態|激发态|激發態|受激" style="width:115px;" /><span class="teacher-ans">excited state</span></span>.</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0 14px;">
+            <svg viewBox="0 0 560 220" style="max-width:540px;">
+              <!-- Concentric discrete orbits (centred at cx=115, cy=110) -->
+              <circle cx="115" cy="110" r="96" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" />
+              <circle cx="115" cy="110" r="70" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" />
+              <circle cx="115" cy="110" r="46" fill="none" stroke="#2563eb" stroke-width="1.6" />
+              <circle cx="115" cy="110" r="24" fill="none" stroke="#0f3d7a" stroke-width="1.8" />
+              <!-- Nucleus -->
+              <circle cx="115" cy="110" r="8" fill="#f59e0b" stroke="#92400e" stroke-width="1.5" />
+              <text x="115" y="113.5" text-anchor="middle" font-size="10" font-weight="800" fill="#78350f">+</text>
+              <text x="58" y="198" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400e">nucleus</text>
+              <line x1="72" y1="186" x2="110" y2="117" stroke="#92400e" stroke-width="1" stroke-dasharray="2 2" />
+
+              <!-- Dots on orbits + connector lines to callout table -->
+              <circle cx="139" cy="110" r="4" fill="#0f3d7a" />
+              <line x1="143" y1="110" x2="232" y2="32" stroke="#0f3d7a" stroke-width="1.1" />
+              <text x="238" y="25" font-size="10.5" font-weight="800" fill="#0f3d7a">Ground state (n = 1)</text>
+              <text x="238" y="39" font-size="9.5" fill="#334155">r₁, L = h/(2&pi;), E₁ = &minus;13.6 eV</text>
+
+              <circle cx="161" cy="110" r="4" fill="#2563eb" />
+              <line x1="165" y1="110" x2="232" y2="82" stroke="#2563eb" stroke-width="1.1" />
+              <text x="238" y="75" font-size="10.5" font-weight="800" fill="#1d4ed8">1st excited state (n = 2)</text>
+              <text x="238" y="89" font-size="9.5" fill="#334155">r₂ = 4r₁, L = 2h/(2&pi;) = h/&pi;, E₂ = &minus;13.6/2&sup2; = &minus;3.40 eV</text>
+
+              <circle cx="185" cy="110" r="4" fill="#475569" />
+              <line x1="189" y1="110" x2="232" y2="132" stroke="#475569" stroke-width="1.1" />
+              <text x="238" y="125" font-size="10.5" font-weight="800" fill="#334155">2nd excited state (n = 3)</text>
+              <text x="238" y="139" font-size="9.5" fill="#334155">r₃ = 9r₁, L = 3h/(2&pi;), E₃ = &minus;13.6/3&sup2; = &minus;1.51 eV</text>
+
+              <circle cx="211" cy="110" r="4" fill="#64748b" />
+              <line x1="215" y1="110" x2="232" y2="182" stroke="#64748b" stroke-width="1.1" />
+              <text x="238" y="175" font-size="10.5" font-weight="800" fill="#475569">3rd excited state (n = 4)</text>
+              <text x="238" y="189" font-size="9.5" fill="#334155">r₄ = 16r₁, L = 4h/(2&pi;) = 2h/&pi;, E₄ = &minus;13.6/4&sup2; = &minus;0.85 eV</text>
+            </svg>
+            <div class="diagram-caption" data-zh="氢原子中电子的分立轨道：半径 r_n = n²r₁，角动量 L = nh/(2π)，能级 E_n = −13.6/n² eV（不按比例）。" data-i18n-mode="inline">Discrete electron orbits of the hydrogen atom (not to scale): <em>r</em><sub><em>n</em></sub> = <em>n</em><sup>2</sup><em>r</em><sub>1</sub>, <em>L</em> = <em>nh</em>/(2&pi;), <em>E</em><sub><em>n</em></sub> = &minus;13.6/<em>n</em><sup>2</sup> eV.</div>
+          </div>
+
+          <ol class="ws-list" start="8">
+            <li data-zh="电子可以从一个能级跳跃至另一个能级，这过程称为 {{e2c2_22b8_1}}。在能级图中，可在两个能级之间绘画 {{e2c2_22b8_2}} 来表示电子跃迁。">An <span class="blank-wrap"><input class="blank" data-id="e2c2_22b8_1" data-ans="electron transition|transition|电子跃迁|電子躍遷|跃迁" style="width:140px;" /><span class="teacher-ans">electron transition</span></span> is the movement of an electron from one energy level to another. It is represented by an <span class="blank-wrap"><input class="blank" data-id="e2c2_22b8_2" data-ans="arrow|箭号|箭號|箭头|箭頭" style="width:80px;" /><span class="teacher-ans">arrow</span></span> between two energy levels in an energy-level diagram.</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0 14px;">
+            <svg viewBox="0 0 560 245" style="max-width:540px;">
+              <defs>
+                <marker id="arrUpBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+                </marker>
+                <marker id="arrUpRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                </marker>
+                <marker id="arrDnVio" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed" />
+                </marker>
+                <marker id="arrDnGrn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a" />
+                </marker>
+                <marker id="arrDnOrg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c" />
+                </marker>
+              </defs>
+              <!-- Axis label -->
+              <text x="16" y="18" font-size="10.5" font-weight="800" fill="#0f3d7a">Energy / eV</text>
+              <text x="515" y="18" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0f3d7a">State</text>
+
+              <!-- Energy level lines (y: n=inf 34, n=4 56, n=3 78, n=2 118, n=1 215) -->
+              <line x1="78" y1="34" x2="466" y2="34" stroke="#64748b" stroke-width="1.8" stroke-dasharray="5 3" />
+              <text x="70" y="38" text-anchor="end" font-size="10.5" font-weight="700" fill="#334155">0</text>
+              <text x="476" y="38" font-size="10.5" font-weight="700" fill="#334155">n = &infin;</text>
+
+              <line x1="78" y1="56" x2="466" y2="56" stroke="#0f172a" stroke-width="1.6" />
+              <text x="70" y="60" text-anchor="end" font-size="10.5" font-weight="700" fill="#334155">&minus;0.85</text>
+              <text x="476" y="60" font-size="10.5" font-weight="700" fill="#334155">n = 4</text>
+
+              <line x1="78" y1="80" x2="466" y2="80" stroke="#0f172a" stroke-width="1.6" />
+              <text x="70" y="84" text-anchor="end" font-size="10.5" font-weight="700" fill="#334155">&minus;1.51</text>
+              <text x="476" y="84" font-size="10.5" font-weight="700" fill="#334155">n = 3</text>
+
+              <line x1="78" y1="120" x2="466" y2="120" stroke="#0f172a" stroke-width="1.8" />
+              <text x="70" y="124" text-anchor="end" font-size="10.5" font-weight="700" fill="#334155">&minus;3.40</text>
+              <text x="476" y="124" font-size="10.5" font-weight="700" fill="#334155">n = 2</text>
+
+              <line x1="78" y1="215" x2="466" y2="215" stroke="#0f3d7a" stroke-width="2.4" />
+              <text x="70" y="219" text-anchor="end" font-size="10.5" font-weight="800" fill="#0f3d7a">&minus;13.6</text>
+              <text x="476" y="219" font-size="10.5" font-weight="800" fill="#0f3d7a">n = 1</text>
+
+              <!-- Excitation arrow n=1 -> n=4 -->
+              <line x1="120" y1="214" x2="120" y2="60" stroke="#2563eb" stroke-width="2.3" marker-end="url(#arrUpBlue)" />
+              <text x="130" y="162" font-size="10" font-weight="700" fill="#1d4ed8">excitation</text>
+              <text x="130" y="175" font-size="9" fill="#475569">(n = 1 &rarr; n = 4)</text>
+
+              <!-- Ionization arrow n=1 -> n=inf -->
+              <line x1="218" y1="214" x2="218" y2="38" stroke="#dc2626" stroke-width="2.3" marker-end="url(#arrUpRed)" />
+              <text x="226" y="152" font-size="10" font-weight="700" fill="#b91c1c">ionization</text>
+              <text x="226" y="165" font-size="9" fill="#475569">(13.6 eV)</text>
+
+              <!-- Emission series: Lyman (UV), Balmer (Visible), Paschen (IR) -->
+              <line x1="305" y1="120" x2="305" y2="211" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#arrDnVio)" />
+              <line x1="322" y1="80" x2="322" y2="211" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#arrDnVio)" />
+              <text x="314" y="232" text-anchor="middle" font-size="9.5" font-weight="700" fill="#6d28d9">Lyman (UV)</text>
+
+              <line x1="372" y1="80" x2="372" y2="116" stroke="#16a34a" stroke-width="1.8" marker-end="url(#arrDnGrn)" />
+              <line x1="390" y1="56" x2="390" y2="116" stroke="#16a34a" stroke-width="1.8" marker-end="url(#arrDnGrn)" />
+              <text x="382" y="138" text-anchor="middle" font-size="9.5" font-weight="700" fill="#15803d">Balmer</text>
+              <text x="382" y="149" text-anchor="middle" font-size="8.8" fill="#15803d">(Visible)</text>
+
+              <line x1="438" y1="56" x2="438" y2="76" stroke="#ea580c" stroke-width="1.8" marker-end="url(#arrDnOrg)" />
+              <text x="438" y="96" text-anchor="middle" font-size="9.5" font-weight="700" fill="#c2410c">Paschen</text>
+              <text x="438" y="107" text-anchor="middle" font-size="8.8" fill="#c2410c">(IR)</text>
+            </svg>
+            <div class="diagram-caption" data-zh="氢原子能级图（E_n = −13.6/n² eV）：显示激发、电离及莱曼（紫外）/ 巴尔末（可见光）/ 帕邢（红外）向下跃迁。" data-i18n-mode="inline">Hydrogen atom energy-level diagram (<em>E</em><sub><em>n</em></sub> = &minus;13.6/<em>n</em><sup>2</sup> eV): excitation, ionization, and Lyman / Balmer / Paschen emission transitions.</div>
+          </div>
+
+          <ol class="ws-list" start="9">
+            <li data-zh="{{e2c2_22b9}} 能是电子由基态跃迁至某受激态（即 1 &rarr; <em>n</em>）所吸收的适量能量。<div class='math-box'>激发能 = <em>E</em><sub><em>n</em></sub> &minus; <em>E</em><sub>1</sub></div>">
+              The <span class="blank-wrap"><input class="blank" data-id="e2c2_22b9" data-ans="excitation|激发|激發" style="width:95px;" /><span class="teacher-ans">excitation</span></span> energy is the exact amount of energy absorbed to raise an electron from the ground state to a certain excited state (i.e. 1 &rarr; <em>n</em>).<br/>
+              <div class="math-box">Excitation energy = <em>E</em><sub><em>n</em></sub> &minus; <em>E</em><sub>1</sub></div>
+            </li>
+            <li data-zh="普遍来说，当电子从较低的能级 <em>E</em><sub><em>b</em></sub> 跃迁至较高的能级 <em>E</em><sub><em>a</em></sub>，便会 {{e2c2_22b10}} 能量。<div class='math-box'>吸收的能量 = <em>E</em><sub><em>a</em></sub> &minus; <em>E</em><sub><em>b</em></sub></div>">
+              In general, when an electron jumps from a lower energy level <em>E</em><sub><em>b</em></sub> to a higher energy level <em>E</em><sub><em>a</em></sub>, it <span class="blank-wrap"><input class="blank" data-id="e2c2_22b10" data-ans="absorbs|absorb|吸收" style="width:85px;" /><span class="teacher-ans">absorbs</span></span> energy.<br/>
+              <div class="math-box">Energy absorbed = <em>E</em><sub><em>a</em></sub> &minus; <em>E</em><sub><em>b</em></sub></div>
+            </li>
+            <li data-zh="处于受激态的电子是不稳定的。它可能直接下跌回基态，又或者先跃迁至中间的一些能态，然后才下跌回基态。电子每次向下跃迁时，能量都会以单一 {{e2c2_22b11}} 的形式释放出来。">An electron in an excited state is unstable. It will drop either directly to the ground state, or via some intermediate states before reaching the ground state. The energy will be released as a <span class="blank-wrap"><input class="blank" data-id="e2c2_22b11" data-ans="photon|光子" style="width:80px;" /><span class="teacher-ans">photon</span></span> in each transition.</li>
+            <li data-zh="当电子从较高能级 <em>E</em><sub><em>a</em></sub> 下跌至较低能级 <em>E</em><sub><em>b</em></sub>，便会 {{e2c2_22b12}} 能量。<div class='math-box'>释放的能量 = <em>E</em><sub><em>a</em></sub> &minus; <em>E</em><sub><em>b</em></sub></div>">
+              When the electron at a higher energy level <em>E</em><sub><em>a</em></sub> drops to a lower energy level <em>E</em><sub><em>b</em></sub>, it <span class="blank-wrap"><input class="blank" data-id="e2c2_22b12" data-ans="releases|release|释放|釋放" style="width:85px;" /><span class="teacher-ans">releases</span></span> energy.<br/>
+              <div class="math-box">Energy released = <em>E</em><sub><em>a</em></sub> &minus; <em>E</em><sub><em>b</em></sub></div>
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button class="btn btn-sm no-print" data-toggle="e2c2-qc4-sol" data-zh="👁️ 查看示范步骤与 (d) 参考图" data-i18n-mode="inline">👁️ Show Model Steps &amp; (d) Diagram</button>
+            </div>
+            <div data-zh="考虑玻尔的氢原子模型。电子的基态能量为 &minus;13.6 eV。<br/>(a) 求电子从基态跃迁至第二受激态 (<em>n</em> = 3) 所需的激发能。<br/>(b) 求电子从第二受激态跃迁至第三受激态 (<em>n</em> = 4) 所需的能量。<br/>(c) 处于第二受激态的电子能否吸收能量为 0.700 eV 的光子？试解释。<br/>(d) 电子从第三受激态返回第一受激态。绘图表示所有可能发生的跃迁。">Consider Bohr’s model of the hydrogen atom. The ground state energy of the electron is &minus;13.6 eV.<br/>(a) Find the excitation energy required to raise the electron from the ground state to the second excited state (<em>n</em> = 3).<br/>(b) Find the energy required for the electron to jump from the second excited state to the third excited state (<em>n</em> = 4).<br/>(c) Can the electron in the second excited state absorb a photon of energy 0.700 eV? Explain.<br/>(d) The electron returns from the third excited state to the first excited state. Draw a diagram to show all the possible transitions.</div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 激发能 = <em>E</em><sub>3</sub> &minus; <em>E</em><sub>1</sub> = (&minus;13.6 / 3<sup>2</sup>) &minus; (&minus;13.6) = {{e2c2_qc4_a}} eV<br/>(b) 所需的能量 = <em>E</em><sub>4</sub> &minus; <em>E</em><sub>3</sub> = (&minus;13.6 / 4<sup>2</sup>) &minus; (&minus;13.6 / 3<sup>2</sup>) = {{e2c2_qc4_b}} eV<br/>(c) 电子要跃迁至较高能级，光子的能量必须与两个能级的能量差 {{e2c2_qc4_c1}} 相同。电子 {{e2c2_qc4_c2}} 吸收这光子。<br/>(d) 在下方画板画出所有可能发生的向下跃迁（从 <em>n</em> = 4 到 <em>n</em> = 2）：">
+                (a) Excitation energy = <em>E</em><sub>3</sub> &minus; <em>E</em><sub>1</sub> = <span class="frac"><span class="num">&minus;13.6</span><span class="den">3<sup>2</sup></span></span> &minus; (&minus;13.6) = <span class="blank-wrap"><input class="blank" data-id="e2c2_qc4_a" data-ans="12.1|12.09|12.1 eV" style="width:75px;" /><span class="teacher-ans">12.1</span></span> eV<br/>
+                (b) Energy required = <em>E</em><sub>4</sub> &minus; <em>E</em><sub>3</sub> = <span class="frac"><span class="num">&minus;13.6</span><span class="den">4<sup>2</sup></span></span> &minus; <span class="frac"><span class="num">&minus;13.6</span><span class="den">3<sup>2</sup></span></span> = <span class="blank-wrap"><input class="blank" data-id="e2c2_qc4_b" data-ans="0.661|0.66|0.661 eV" style="width:75px;" /><span class="teacher-ans">0.661</span></span> eV<br/>
+                (c) To raise an electron to a higher energy state, the energy of the photon must be <span class="blank-wrap"><input class="blank" data-id="e2c2_qc4_c1" data-ans="exactly|完全|刚好|剛好" style="width:85px;" /><span class="teacher-ans">exactly</span></span> the same as the energy difference between the two states. The electron <span class="blank-wrap"><select class="blank-select" data-id="e2c2_qc4_c2" data-ans="cannot|不能|不可以"><option value="">--</option><option value="can">can</option><option value="cannot">cannot</option></select><span class="teacher-ans">cannot</span></span> absorb the photon.<br/>
+                (d) Sketch all possible transitions from <em>n</em> = 4 to <em>n</em> = 2 on the canvas below:
+              </div>
+
+              <div class="canvas-shell">
+                <div class="canvas-bar no-print">
+                  <span data-zh="✏️ 在下方画板绘制 <em>n</em> = 4 返回 <em>n</em> = 2 的所有可能跃迁（画出各能级横线与向下箭头）" data-i18n-mode="inline">✏️ Draw energy levels (n = 1 to 4) and all downward transition arrows from n = 4 to n = 2</span>
+                  <div class="pen-group">
+                    <button type="button" class="pen-dot active" data-color="#0f172a" style="background:#0f172a;" title="Black"></button>
+                    <button type="button" class="pen-dot" data-color="#dc2626" style="background:#dc2626;" title="Red"></button>
+                    <button type="button" class="pen-dot" data-color="#2563eb" style="background:#2563eb;" title="Blue"></button>
+                    <button type="button" class="btn btn-sm btn-canvas-clear" data-zh="清除" data-i18n-mode="inline">Clear</button>
+                  </div>
+                </div>
+                <canvas class="draw-pad" width="760" height="190"></canvas>
+              </div>
+
+              <div id="e2c2-qc4-sol" class="model-sol teacher-reveal hidden">
+                <div data-zh="示范步骤：(a) E₃ − E₁ = (−1.511) − (−13.6) = 12.1 eV；(b) E₄ − E₃ = (−0.85) − (−1.511) = 0.661 eV；(c) 0.700 eV 与任意两能级差均不相等，故电子不能吸收该光子；(d) 从 n = 4 返回 n = 2 共有 3 条可能跃迁：直接 4 → 2，以及分步 4 → 3 再 3 → 2（见下图）。">
+                  Model Steps: (a) <em>E</em><sub>3</sub> &minus; <em>E</em><sub>1</sub> = 12.1 eV; (b) <em>E</em><sub>4</sub> &minus; <em>E</em><sub>3</sub> = 0.661 eV; (c) 0.700 eV does not match any energy level difference from <em>n</em> = 3, so the electron cannot absorb it; (d) 3 possible transitions from <em>n</em> = 4 to <em>n</em> = 2: direct 4 &rarr; 2, and step-by-step 4 &rarr; 3 then 3 &rarr; 2 (shown below).
+                </div>
+                <div class="diagram-card" style="margin-top:8px;">
+                  <svg viewBox="0 0 380 175" style="max-width:350px;">
+                    <defs>
+                      <marker id="arrQC4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                      </marker>
+                    </defs>
+                    <text x="16" y="16" font-size="10" font-weight="800" fill="#0f3d7a">Energy</text>
+                    <line x1="78" y1="28" x2="312" y2="28" stroke="#0f172a" stroke-width="1.6" />
+                    <text x="70" y="32" text-anchor="end" font-size="10" font-weight="700" fill="#334155">&minus;0.85 eV</text>
+                    <text x="322" y="32" font-size="10" font-weight="700" fill="#334155">n = 4</text>
+
+                    <line x1="78" y1="64" x2="312" y2="64" stroke="#0f172a" stroke-width="1.6" />
+                    <text x="70" y="68" text-anchor="end" font-size="10" font-weight="700" fill="#334155">&minus;1.51 eV</text>
+                    <text x="322" y="68" font-size="10" font-weight="700" fill="#334155">n = 3</text>
+
+                    <line x1="78" y1="112" x2="312" y2="112" stroke="#0f172a" stroke-width="1.8" />
+                    <text x="70" y="116" text-anchor="end" font-size="10" font-weight="700" fill="#334155">&minus;3.40 eV</text>
+                    <text x="322" y="116" font-size="10" font-weight="700" fill="#334155">n = 2</text>
+
+                    <line x1="78" y1="158" x2="312" y2="158" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" />
+                    <text x="70" y="162" text-anchor="end" font-size="10" font-weight="700" fill="#64748b">&minus;13.6 eV</text>
+                    <text x="322" y="162" font-size="10" font-weight="700" fill="#64748b">n = 1</text>
+
+                    <!-- Possible transitions from n=4 to n=2 -->
+                    <line x1="145" y1="29" x2="145" y2="108" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arrQC4)" />
+                    <text x="135" y="76" text-anchor="end" font-size="9.5" font-weight="700" fill="#dc2626">4 &rarr; 2</text>
+
+                    <line x1="238" y1="29" x2="238" y2="60" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arrQC4)" />
+                    <text x="248" y="49" font-size="9.5" font-weight="700" fill="#dc2626">4 &rarr; 3</text>
+
+                    <line x1="238" y1="65" x2="238" y2="108" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arrQC4)" />
+                    <text x="248" y="92" font-size="9.5" font-weight="700" fill="#dc2626">3 &rarr; 2</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="13">
+            <li data-zh="如果原子中的电子获得足够能量，就能完全脱离原子，成为自由电子。我们称这些能量使原子 {{e2c2_22b13_1}}。使处于基态的原子电离所需的 {{e2c2_22b13_2}} 能量称为 {{e2c2_22b13_3}} 能。<div class='math-box'>电离能 = <em>E</em><sub>&infin;</sub> &minus; <em>E</em><sub>1</sub></div>">
+              If an electron in an atom gains enough energy, it can escape from the atom and becomes a free electron. The atom is said to be <span class="blank-wrap"><input class="blank" data-id="e2c2_22b13_1" data-ans="ionized|ionised|电离|電離" style="width:85px;" /><span class="teacher-ans">ionized</span></span>. The <span class="blank-wrap"><input class="blank" data-id="e2c2_22b13_2" data-ans="minimum|least|最低|最小" style="width:85px;" /><span class="teacher-ans">minimum</span></span> energy required for an atom in its ground state to be ionized is called the <span class="blank-wrap"><input class="blank" data-id="e2c2_22b13_3" data-ans="ionization|ionisation|电离|電離" style="width:95px;" /><span class="teacher-ans">ionization</span></span> energy.<br/>
+              <div class="math-box">Ionization energy = <em>E</em><sub>&infin;</sub> &minus; <em>E</em><sub>1</sub></div>
+            </li>
+            <li data-zh="如果原子处于能态 <em>n</em>，使原子电离所需的 {{e2c2_22b14}} 能量为：<div class='math-box'><em>E</em> = <em>E</em><sub>&infin;</sub> &minus; <em>E</em><sub><em>n</em></sub></div>">
+              If an atom is in state <em>n</em>, the <span class="blank-wrap"><input class="blank" data-id="e2c2_22b14" data-ans="minimum|least|最低|最小" style="width:85px;" /><span class="teacher-ans">minimum</span></span> energy required to ionize it is<br/>
+              <div class="math-box"><em>E</em> = <em>E</em><sub>&infin;</sub> &minus; <em>E</em><sub><em>n</em></sub></div>
+            </li>
+            <li data-zh="若使某原子电离所需的能量是 <em>E</em>，则该原子可以吸收任何能量 {{e2c2_22b15_1}} <em>E</em> 的光子，多余的能量会成为电子和原子核的 {{e2c2_22b15_2}}。">
+              If the energy needed to ionize an atom is <em>E</em>, the atom can absorb any photon with energy <span class="blank-wrap"><select class="blank-select" data-id="e2c2_22b15_1" data-ans="≥|>="><option value="">--</option><option value="=">=</option><option value="≥">&ge;</option><option value="≤">&le;</option></select><span class="teacher-ans">&ge;</span></span> <em>E</em>. The extra energy will become the <span class="blank-wrap"><input class="blank" data-id="e2c2_22b15_2" data-ans="KE|kinetic energy|动能|動能" style="width:80px;" /><span class="teacher-ans">KE</span></span> of the electron and the nucleus.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 5</span>
+              <button class="btn btn-sm no-print" data-toggle="e2c2-qc5-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="考虑玻尔的氢原子模型。原子的基态能量为 &minus;13.6 eV。<br/>(a) 求氢原子的电离能。<br/>(b) 要电离处于第二受激态 (<em>n</em> = 3) 的氢原子，所需的最低能量是多少？<br/>(c) 处于第二受激态的氢原子可以吸收能量为 2 eV 的光子吗？试解释。">Consider Bohr’s model of the hydrogen atom. The ground state energy of the atom is &minus;13.6 eV.<br/>(a) Find the ionization energy of a hydrogen atom.<br/>(b) Find the minimum energy required to ionize a hydrogen atom in the second excited state (<em>n</em> = 3).<br/>(c) Can a hydrogen atom in the second excited state absorb a photon of energy 2 eV? Explain.</div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 电离能 = <em>E</em><sub>&infin;</sub> &minus; <em>E</em><sub>1</sub> = 0 &minus; (&minus;13.6) = {{e2c2_qc5_a}} eV<br/>(b) 最低能量 = <em>E</em><sub>&infin;</sub> &minus; <em>E</em><sub>3</sub> = 0 &minus; (&minus;13.6 / 3<sup>2</sup>) = {{e2c2_qc5_b}} eV<br/>(c) 由于光子的能量 {{e2c2_qc5_c1}} 于 1.51 eV，氢原子 {{e2c2_qc5_c2}} 吸收这光子并发生电离。">
+                (a) Ionization energy = <em>E</em><sub>&infin;</sub> &minus; <em>E</em><sub>1</sub> = 0 &minus; (&minus;13.6) = <span class="blank-wrap"><input class="blank" data-id="e2c2_qc5_a" data-ans="13.6|13.6 eV" style="width:75px;" /><span class="teacher-ans">13.6</span></span> eV<br/>
+                (b) Minimum energy = <em>E</em><sub>&infin;</sub> &minus; <em>E</em><sub>3</sub> = 0 &minus; <span class="frac"><span class="num">&minus;13.6</span><span class="den">3<sup>2</sup></span></span> = <span class="blank-wrap"><input class="blank" data-id="e2c2_qc5_b" data-ans="1.51|1.51 eV" style="width:75px;" /><span class="teacher-ans">1.51</span></span> eV<br/>
+                (c) Since the photon energy is <span class="blank-wrap"><input class="blank" data-id="e2c2_qc5_c1" data-ans="higher|greater|larger|高|大" style="width:80px;" /><span class="teacher-ans">higher</span></span> than 1.51 eV, the atom <span class="blank-wrap"><select class="blank-select" data-id="e2c2_qc5_c2" data-ans="can|可以|能"><option value="">--</option><option value="can">can</option><option value="cannot">cannot</option></select><span class="teacher-ans">can</span></span> absorb the photon and become ionized.
+              </div>
+              <div id="e2c2-qc5-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) E_∞ − E₁ = 0 − (−13.6) = 13.6 eV；(b) E_∞ − E₃ = 0 − (−13.6/3²) = 1.51 eV；(c) 光子能量 2 eV &gt; 1.51 eV，可以吸收并使原子电离，多余的 0.49 eV 成为自由电子与原子核的动能。">
+                Model Steps: (a) <em>E</em><sub>&infin;</sub> &minus; <em>E</em><sub>1</sub> = 13.6 eV. (b) <em>E</em><sub>&infin;</sub> &minus; <em>E</em><sub>3</sub> = 0 &minus; (&minus;13.6/9) = 1.51 eV. (c) Since 2 eV &gt; 1.51 eV, the atom can absorb the photon and become ionized (the extra 0.49 eV becomes KE).
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="解释氢的光谱" data-i18n-mode="inline">Explaining spectra of hydrogen</h3></div>
+          <ol class="ws-list">
+            <li data-zh="利用玻尔的原子模型和爱因斯坦的光子模型，可解释氢的发射谱线。当电子由较高能级 <em>E</em><sub><em>a</em></sub> 跌至较低能级 <em>E</em><sub><em>b</em></sub>，能量会以单一 {{e2c2_22c1_1}} 释放出来。由于每粒光子具有能量 <em>hf</em>，且 <em>c</em> = <em>f&lambda;</em>，可得出：<div class='math-box'><em>hf</em> = {{e2c2_22c1_2}} = {{e2c2_22c1_3}} &emsp; (1)</div>">
+              The emission lines of hydrogen can be explained by Bohr’s atomic model and Einstein’s photon model. When an electron at a higher energy level <em>E</em><sub><em>a</em></sub> drops to a lower energy level <em>E</em><sub><em>b</em></sub>, it releases energy as a single <span class="blank-wrap"><input class="blank" data-id="e2c2_22c1_1" data-ans="photon|光子" style="width:85px;" /><span class="teacher-ans">photon</span></span>.<br/>
+              Since a photon carries an energy <em>hf</em> and <em>c</em> = <em>f&lambda;</em>,<br/>
+              <div class="math-box"><em>hf</em> = <span class="blank-wrap"><input class="blank" data-id="e2c2_22c1_2" data-ans="hc/λ|hc/lambda" style="width:75px;" /><span class="teacher-ans">hc / &lambda;</span></span> = <span class="blank-wrap"><input class="blank" data-id="e2c2_22c1_3" data-ans="E_a-E_b|Ea-Eb|E_a - E_b|Ea - Eb|E_a−E_b|Ea−Eb" style="width:90px;" /><span class="teacher-ans">E&#x2090; &minus; E&#x2095;</span></span> &emsp; (1)</div>
+            </li>
+            <li data-zh="由于能级是量子化的，原子发射出的光子，频率和波长都只能是某些分立的值。因此，在发射光谱中观察到的，是对应这些光子波长的 {{e2c2_22c2_1}} 亮线。这些波长可以表达如下：<div class='math-box'><em>&lambda;</em> = {{e2c2_22c2_2}} &emsp; (2)</div>">
+              As the energy levels are quantized, the frequencies and wavelengths of the photons emitted can be some discrete values only. Therefore, <span class="blank-wrap"><input class="blank" data-id="e2c2_22c2_1" data-ans="discrete|分立" style="width:85px;" /><span class="teacher-ans">discrete</span></span> bright lines corresponding to these wavelengths are observed in the emission spectrum. These wavelengths can be further expressed as follows:<br/>
+              <div class="math-box"><em>&lambda;</em> = <span class="blank-wrap"><input class="blank" data-id="e2c2_22c2_2" data-ans="hc/(E_a-E_b)|hc/(Ea-Eb)|hc/(E_a - E_b)|hc/(Ea - Eb)" style="width:125px;" /><span class="teacher-ans">hc / (E&#x2090; &minus; E&#x2095;)</span></span> &emsp; (2)</div>
+            </li>
+            <li data-zh="应用方程 (1) 和 (2) 时，eV 要转换为 {{e2c2_22c3}}。">In applying equations (1) and (2), eV should be converted to <span class="blank-wrap"><input class="blank" data-id="e2c2_22c3" data-ans="J|joules|joule|焦耳|焦" style="width:65px;" /><span class="teacher-ans">J</span></span>.</li>
+            <li data-zh="以下解释了氢的吸收光谱如何产生：<br/>当连续频率的光通过氢气，大多数光子不会受任何影响，会直接穿过气体。不过，如某单一光子的能量刚好 {{e2c2_22c4_1}} 较低能级 <em>E</em><sub><em>b</em></sub> 和较高能级 <em>E</em><sub><em>a</em></sub> 之间的能量差，即 <em>E</em><sub><em>a</em></sub> &minus; <em>E</em><sub><em>b</em></sub>，这个光子就可能被吸收，令一个电子从 <em>E</em><sub><em>b</em></sub> 跃迁至 <em>E</em><sub><em>a</em></sub>。<br/>接着，该电子会跌至一个较低的能级，并向 {{e2c2_22c4_2}} 一个方向发射出光子。<br/>频率与能量差 (<em>E</em><sub><em>a</em></sub> &minus; <em>E</em><sub><em>b</em></sub>) 相对应的光，部分会被电子吸收，因此沿原来方向的强度会较其他频率的光 {{e2c2_22c4_3}} 得多，于是连续光谱上会出现一条 {{e2c2_22c4_4}} 线。">
+              The spectral lines in the absorption spectrum of hydrogen can be explained as follows:<br/>
+              When light of continuous frequency is sent through some hydrogen gas, most photons can pass straight through the gas. However, a photon may be absorbed to raise an electron from a lower energy level <em>E</em><sub><em>b</em></sub> to a higher energy level <em>E</em><sub><em>a</em></sub> if that single photon has the <span class="blank-wrap"><input class="blank" data-id="e2c2_22c4_1" data-ans="exact|相等于|相等於|等于|等於|刚好相等" style="width:85px;" /><span class="teacher-ans">exact</span></span> amount of energy equal to <em>E</em><sub><em>a</em></sub> &minus; <em>E</em><sub><em>b</em></sub>.<br/>
+              The electron will then drop to a lower energy level and re-emit a photon in a <span class="blank-wrap"><input class="blank" data-id="e2c2_22c4_2" data-ans="random|arbitrary|任意|随机|隨機" style="width:85px;" /><span class="teacher-ans">random</span></span> direction.<br/>
+              Light of frequency corresponding to the energy difference (<em>E</em><sub><em>a</em></sub> &minus; <em>E</em><sub><em>b</em></sub>) has a much <span class="blank-wrap"><input class="blank" data-id="e2c2_22c4_3" data-ans="lower|smaller|低|较低|較低" style="width:80px;" /><span class="teacher-ans">lower</span></span> intensity in the original direction. This results in a <span class="blank-wrap"><input class="blank" data-id="e2c2_22c4_4" data-ans="dark|暗" style="width:70px;" /><span class="teacher-ans">dark</span></span> line in the background continuous spectrum.
+            </li>
+            <li data-zh="方程 (1) 和 (2) 也能用于计算吸收谱线的频率和波长。">Equations (1) and (2) also work in finding the frequencies and wavelengths of the absorption lines.</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 6</span>
+              <button class="btn btn-sm no-print" data-toggle="e2c2-qc6-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="某氢原子吸收一个光子后，由基态被激发至第四受激态 (<em>n</em> = 5)。氢原子的基态能量为 &minus;13.6 eV。<br/>(a) 求这光子的频率。<br/>(b) 接着，氢原子从第四受激态下跌至第一受激态 (<em>n</em> = 2)，求它所发射出的光的波长。">A hydrogen atom absorbs a photon and is excited from the ground state to the fourth excited state (<em>n</em> = 5). Its ground state energy is &minus;13.6 eV.<br/>(a) Find the frequency of the photon.<br/>(b) The atom then drops from the fourth excited state to the first excited state (<em>n</em> = 2). Find the wavelength of the light emitted.</div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 根据 <em>hf</em> = <em>E</em><sub><em>a</em></sub> &minus; <em>E</em><sub><em>b</em></sub>，(6.63 &times; 10<sup>&minus;34</sup>)<em>f</em> = [(&minus;13.6 / 5<sup>2</sup>) &minus; (&minus;13.6)] &times; (1.60 &times; 10<sup>&minus;19</sup>) &rArr; <em>f</em> = {{e2c2_qc6_a}} Hz<br/>(b) <em>&lambda;</em> = <em>hc</em> / (<em>E</em><sub>5</sub> &minus; <em>E</em><sub>2</sub>) = {{e2c2_qc6_b}} m">
+                (a) By <em>hf</em> = <em>E</em><sub><em>a</em></sub> &minus; <em>E</em><sub><em>b</em></sub>,<br/>
+                (6.63 &times; 10<sup>&minus;34</sup>)<em>f</em> = [<span class="frac"><span class="num">&minus;13.6</span><span class="den">5<sup>2</sup></span></span> &minus; (&minus;13.6)] &times; (1.60 &times; 10<sup>&minus;19</sup>) &rArr; <em>f</em> = <span class="blank-wrap"><input class="blank" data-id="e2c2_qc6_a" data-ans="3.15e15|3.15*10^15|3.15×10^15|3.15×10¹⁵" style="width:115px;" /><span class="teacher-ans">3.15 &times; 10&#x00B9;&#x2075;</span></span> Hz<br/>
+                (b) <em>&lambda;</em> = <span class="frac"><span class="num"><em>hc</em></span><span class="den"><em>E</em><sub>5</sub> &minus; <em>E</em><sub>2</sub></span></span> = <span class="blank-wrap"><input class="blank" data-id="e2c2_qc6_b" data-ans="4.35e-7|4.35*10^-7|4.35×10^-7|4.35×10⁻⁷|435 nm" style="width:115px;" /><span class="teacher-ans">4.35 &times; 10&#x207B;&#x2077;</span></span> m
+              </div>
+              <div id="e2c2-qc6-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) ΔE = (−13.6/25) − (−13.6) = 13.056 eV = 2.089 × 10⁻¹⁸ J ⇒ f = ΔE / h = (2.089 × 10⁻¹⁸) / (6.63 × 10⁻³⁴) = 3.15 × 10¹⁵ Hz；(b) ΔE = (−13.6/25) − (−13.6/4) = 2.856 eV = 4.570 × 10⁻¹⁹ J ⇒ λ = hc / ΔE = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) / (4.570 × 10⁻¹⁹) = 4.35 × 10⁻⁷ m。">
+                Model Steps: (a) &Delta;<em>E</em> = (&minus;13.6/25) &minus; (&minus;13.6) = 13.056 eV = 2.089 &times; 10<sup>&minus;18</sup> J &rArr; <em>f</em> = (2.089 &times; 10<sup>&minus;18</sup>)/(6.63 &times; 10<sup>&minus;34</sup>) = 3.15 &times; 10<sup>15</sup> Hz.<br/>
+                (b) &Delta;<em>E</em> = (&minus;13.6/25) &minus; (&minus;13.6/4) = 2.856 eV = 4.570 &times; 10<sup>&minus;19</sup> J &rArr; <em>&lambda;</em> = (6.63 &times; 10<sup>&minus;34</sup> &times; 3.00 &times; 10<sup>8</sup>)/(4.570 &times; 10<sup>&minus;19</sup>) = 4.35 &times; 10<sup>&minus;7</sup> m.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part D -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">D</span><h3 class="part-title" data-zh="粒子碰撞造成的跃迁" data-i18n-mode="inline">Transitions by collision</h3></div>
+          <ol class="ws-list">
+            <li data-zh="原子可以吸收光子来升至较高能级，也可以由它与其他粒子的碰撞引发。当原子与另一个粒子（例如原子以外的电子）碰撞时，粒子不会被吸收，只会将它的 {{e2c2_22d1_1}} 动能（相当于两个能级之间的 {{e2c2_22d1_2}}）转移到原子。">Besides absorbing a photon, an atom can also jump to a higher energy level when colliding with a particle (e.g. an electron outside the atom). The particle is not absorbed but only transfers <span class="blank-wrap"><input class="blank" data-id="e2c2_22d1_1" data-ans="some|part|部分" style="width:75px;" /><span class="teacher-ans">some</span></span> of its KE to the atom. The amount of KE transferred equals the <span class="blank-wrap"><input class="blank" data-id="e2c2_22d1_2" data-ans="difference|差异|差異|差|差值" style="width:95px;" /><span class="teacher-ans">difference</span></span> between two energy levels.</li>
+            <li data-zh="碰撞后粒子与原子的总动能比碰撞前小，因此两者的碰撞是 {{e2c2_22d2}} 的。">The total KE of the particle and the atom after the collision is smaller than that before, so the collision is <span class="blank-wrap"><input class="blank" data-id="e2c2_22d2" data-ans="inelastic|非弹性|非彈性" style="width:95px;" /><span class="teacher-ans">inelastic</span></span>.</li>
+            <li data-zh="如果粒子的动能小于让原子跳至较高能级所需的能量，则粒子不会把它的任何动能转移到原子。粒子和原子的总动能会 {{e2c2_22d3_1}}，因此碰撞是 {{e2c2_22d3_2}} 的。">If the KE of the particle is less than the amount needed to raise the atom to a higher energy level, the particle will not transfer any of its KE to the atom. The total KE of the particle and the atom will be <span class="blank-wrap"><input class="blank" data-id="e2c2_22d3_1" data-ans="conserved|守恒|守恆" style="width:95px;" /><span class="teacher-ans">conserved</span></span>. Therefore, the collision will be <span class="blank-wrap"><input class="blank" data-id="e2c2_22d3_2" data-ans="elastic|弹性|彈性" style="width:85px;" /><span class="teacher-ans">elastic</span></span>.</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 7</span>
+              <button class="btn btn-sm no-print" data-toggle="e2c2-qc7-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="下图展示氢原子的数个能级（不按比例绘成）。">The figure shows some energy levels of a hydrogen atom (not to scale).</div>
+
+            <div class="diagram-card" style="margin:8px 0 10px;">
+              <svg viewBox="0 0 360 148" style="max-width:330px;">
+                <text x="16" y="16" font-size="10" font-weight="800" fill="#0f3d7a">Energy</text>
+                <line x1="78" y1="28" x2="292" y2="28" stroke="#0f172a" stroke-width="1.6" />
+                <text x="70" y="32" text-anchor="end" font-size="10" font-weight="700" fill="#334155">&minus;0.85 eV</text>
+                <text x="302" y="32" font-size="10" font-weight="700" fill="#334155">n = 4</text>
+
+                <line x1="78" y1="58" x2="292" y2="58" stroke="#0f172a" stroke-width="1.6" />
+                <text x="70" y="62" text-anchor="end" font-size="10" font-weight="700" fill="#334155">&minus;1.51 eV</text>
+                <text x="302" y="62" font-size="10" font-weight="700" fill="#334155">n = 3</text>
+
+                <line x1="78" y1="92" x2="292" y2="92" stroke="#0f172a" stroke-width="1.6" />
+                <text x="70" y="96" text-anchor="end" font-size="10" font-weight="700" fill="#334155">&minus;3.40 eV</text>
+                <text x="302" y="96" font-size="10" font-weight="700" fill="#334155">n = 2</text>
+
+                <line x1="78" y1="132" x2="292" y2="132" stroke="#0f3d7a" stroke-width="2.2" />
+                <text x="70" y="136" text-anchor="end" font-size="10" font-weight="800" fill="#0f3d7a">&minus;13.6 eV</text>
+                <text x="302" y="136" font-size="10" font-weight="800" fill="#0f3d7a">n = 1</text>
+              </svg>
+            </div>
+
+            <div data-zh="(a) 下列哪个粒子可激发处于基态的氢原子？<br/><strong>A</strong> 能量为 3.4 eV 的光子 &emsp; <strong>B</strong> 能量为 12.09 eV 的光子 &emsp; <strong>C</strong> 能量为 13 eV 的光子<br/><strong>D</strong> 动能为 3.4 eV 的电子 &emsp; <strong>E</strong> 动能为 12.09 eV 的电子 &emsp; <strong>F</strong> 动能为 13 eV 的电子<br/>(b) 下列哪个粒子可使处于基态的氢原子电离？<br/><strong>A</strong> 能量为 13.6 eV 的光子 &emsp; <strong>B</strong> 能量为 15 eV 的光子 &emsp; <strong>C</strong> 动能为 13.6 eV 的电子 &emsp; <strong>D</strong> 动能为 15 eV 的电子">
+              (a) Which of the following particles can excite a hydrogen atom in the ground state?<br/>
+              <strong>A</strong> A photon of energy 3.4 eV &emsp; <strong>B</strong> A photon of energy 12.09 eV &emsp; <strong>C</strong> A photon of energy 13 eV<br/>
+              <strong>D</strong> An electron of kinetic energy 3.4 eV &emsp; <strong>E</strong> An electron of kinetic energy 12.09 eV &emsp; <strong>F</strong> An electron of kinetic energy 13 eV<br/>
+              (b) Which of the following particles can ionize a hydrogen atom in the ground state?<br/>
+              <strong>A</strong> A photon of energy 13.6 eV &emsp; <strong>B</strong> A photon of energy 15 eV &emsp; <strong>C</strong> An electron of kinetic energy 13.6 eV &emsp; <strong>D</strong> An electron of kinetic energy 15 eV
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 从 <em>n</em> = 1 到 <em>n</em> = 2，&Delta;<em>E</em> = &minus;3.40 &minus; (&minus;13.6) = {{e2c2_qc7_a1}} eV<br/>从 <em>n</em> = 1 到 <em>n</em> = 3，&Delta;<em>E</em> = &minus;1.51 &minus; (&minus;13.6) = {{e2c2_qc7_a2}} eV<br/>从 <em>n</em> = 1 到 <em>n</em> = 4，&Delta;<em>E</em> = &minus;0.85 &minus; (&minus;13.6) = {{e2c2_qc7_a3}} eV<br/>光子的能量必须刚好等于 &Delta;<em>E</em>，电子的动能则须 &ge; &Delta;<em>E</em>。<br/>{{e2c2_qc7_a4}} 可激发处于基态的氢原子。<br/>(b) &Delta;<em>E</em> = <em>E</em><sub>&infin;</sub> &minus; <em>E</em><sub>1</sub> = 0 &minus; (&minus;13.6) = {{e2c2_qc7_b1}} eV<br/>光子的能量和电子的动能都须 &ge; &Delta;<em>E</em>。<br/>{{e2c2_qc7_b2}} 可使处于基态的氢原子电离。">
+                (a) From <em>n</em> = 1 to <em>n</em> = 2, &Delta;<em>E</em> = &minus;3.40 &minus; (&minus;13.6) = <span class="blank-wrap"><input class="blank" data-id="e2c2_qc7_a1" data-ans="10.2|10.2 eV" style="width:70px;" /><span class="teacher-ans">10.2</span></span> eV<br/>
+                From <em>n</em> = 1 to <em>n</em> = 3, &Delta;<em>E</em> = &minus;1.51 &minus; (&minus;13.6) = <span class="blank-wrap"><input class="blank" data-id="e2c2_qc7_a2" data-ans="12.09|12.09 eV" style="width:70px;" /><span class="teacher-ans">12.09</span></span> eV<br/>
+                From <em>n</em> = 1 to <em>n</em> = 4, &Delta;<em>E</em> = &minus;0.85 &minus; (&minus;13.6) = <span class="blank-wrap"><input class="blank" data-id="e2c2_qc7_a3" data-ans="12.75|12.75 eV" style="width:70px;" /><span class="teacher-ans">12.75</span></span> eV<br/>
+                The photon must have energy exactly equal to &Delta;<em>E</em> and the electron must have KE &ge; &Delta;<em>E</em>.<br/>
+                <span class="blank-wrap"><input class="blank" data-id="e2c2_qc7_a4" data-ans="B, E, F|B,E,F|BEF|B、E、F" style="width:105px;" /><span class="teacher-ans">B, E, F</span></span> can excite the atom.<br/>
+                (b) &Delta;<em>E</em> = <em>E</em><sub>&infin;</sub> &minus; <em>E</em><sub>1</sub> = 0 &minus; (&minus;13.6) = <span class="blank-wrap"><input class="blank" data-id="e2c2_qc7_b1" data-ans="13.6|13.6 eV" style="width:70px;" /><span class="teacher-ans">13.6</span></span> eV<br/>
+                The energy of the photon and KE of the electron must be &ge; &Delta;<em>E</em>.<br/>
+                <span class="blank-wrap"><input class="blank" data-id="e2c2_qc7_b2" data-ans="A, B, C, D|A,B,C,D|ABCD|A、B、C、D" style="width:120px;" /><span class="teacher-ans">A, B, C, D</span></span> can ionize the atom.
+              </div>
+              <div id="e2c2-qc7-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 12.09 eV 恰好等于 E₃ − E₁，故光子 B 可激发原子；光子 A (3.4 eV) 和 C (13 eV) 均不匹配任何能级差。电子 D (3.4 eV &lt; 10.2 eV) 能量不足，而电子 E (12.09 eV) 和 F (13 eV) 动能均 ≥ 10.2 eV，可透过碰撞转移部分动能激发原子，故为 B, E, F。(b) 电离能为 13.6 eV，能量 ≥ 13.6 eV 的光子和电子均可电离氢原子，故 A, B, C, D 全部可行。">
+                Model Steps: (a) Photon B (12.09 eV = <em>E</em><sub>3</sub> &minus; <em>E</em><sub>1</sub>) matches an exact transition; photons A and C do not. Electrons E and F both have KE &ge; 10.2 eV and can transfer part of their KE by collision &rArr; B, E, F. (b) Any photon or electron with energy &ge; 13.6 eV can ionize ground-state H &rArr; A, B, C, D.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part E -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">E</span><h3 class="part-title" data-zh="玻尔模型的局限" data-i18n-mode="inline">Limitations of Bohr’s model</h3></div>
+          <ol class="ws-list">
+            <li data-zh="玻尔模型有不少局限，它未能解释下列几个项目：<br/>(a) 有 {{e2c2_22e1a}} 于一个电子的原子所产生的光谱；<br/>(b) 光谱线的精细结构；<br/>(c) 各光谱线的相对 {{e2c2_22e1c}}；<br/>(d) 电子的角动量等于 <em>h</em> / (2&pi;) 的整数倍的原因。">
+              Bohr’s model has limitations. It fails to explain:<br/>
+              (a) the spectrum of an atom having <span class="blank-wrap"><input class="blank" data-id="e2c2_22e1a" data-ans="more|多" style="width:70px;" /><span class="teacher-ans">more</span></span> than one electron;<br/>
+              (b) the fine structure of the spectral lines;<br/>
+              (c) the relative <span class="blank-wrap"><input class="blank" data-id="e2c2_22e1c" data-ans="brightness|intensity|亮度" style="width:100px;" /><span class="teacher-ans">brightness</span></span> of the spectral lines;<br/>
+              (d) the reason why the angular momentum of the electron is equal to integral multiples of <span class="frac"><span class="num"><em>h</em></span><span class="den">2&pi;</span></span>.
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.3 PARTICLES OR WAVES?                              -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-3">
+        <div class="sec-banner"><span class="sec-num">2.3</span><h2 class="sec-name" data-zh="是粒子还是波？" data-i18n-mode="inline">Particles or waves?</h2></div>
+
+        <!-- Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="德布罗意波长" data-i18n-mode="inline">De Broglie wavelength</h3></div>
+          <ol class="ws-list">
+            <li data-zh="爱因斯坦提出光子具有线动量 <em>p</em>，量值为：<div class='math-box'><em>p</em> = {{e2c2_23a1}}</div>其中 <em>&lambda;</em> 是光子的波长。">
+              Einstein assigned to each photon a linear momentum <em>p</em> whose magnitude is<br/>
+              <div class="math-box"><em>p</em> = <span class="blank-wrap"><input class="blank" data-id="e2c2_23a1" data-ans="h/λ|h/lambda" style="width:75px;" /><span class="teacher-ans">h / &lambda;</span></span></div><br/>
+              where <em>&lambda;</em> is the wavelength of the photon.
+            </li>
+            <li data-zh="德布罗意提出波粒二象性也适用于物质粒子，这些粒子的波长称为 {{e2c2_23a2_1}}，可以用下式计算：<div class='math-box'><em>&lambda;</em> = {{e2c2_23a2_2}} = {{e2c2_23a2_3}}</div>其中 <em>p</em> 是粒子的动量，<em>m</em> 是粒子的质量，<em>v</em> 是粒子的速率。">
+              De Broglie suggested that material particles also exhibit wave-particle duality. The wavelength, called the <span class="blank-wrap"><input class="blank" data-id="e2c2_23a2_1" data-ans="de Broglie wavelength|德布罗意波长|德布羅意波長" style="width:165px;" /><span class="teacher-ans">de Broglie wavelength</span></span>, is given by<br/>
+              <div class="math-box"><em>&lambda;</em> = <span class="blank-wrap"><input class="blank" data-id="e2c2_23a2_2" data-ans="h/p" style="width:70px;" /><span class="teacher-ans">h / p</span></span> = <span class="blank-wrap"><input class="blank" data-id="e2c2_23a2_3" data-ans="h/(mv)|h/mv" style="width:75px;" /><span class="teacher-ans">h / (mv)</span></span></div><br/>
+              where <em>p</em> is the momentum, <em>m</em> is the mass and <em>v</em> is the speed of the particle.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 8 (Checkpoint 8)</span>
+              <button class="btn btn-sm no-print" data-toggle="e2c2-qc8-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="求以下光子的动量。<br/>(a) 波长 500 nm 的光子<br/>(b) 频率为 5 &times; 10<sup>14</sup> Hz 的光子">Find the momentum of the following photon.<br/>(a) A photon of wavelength 500 nm<br/>(b) A photon of frequency 5 &times; 10<sup>14</sup> Hz</div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) <em>p</em> = <em>h</em> / <em>&lambda;</em> = (6.63 &times; 10<sup>&minus;34</sup>) / (500 &times; 10<sup>&minus;9</sup>) = {{e2c2_qc8_a}} kg m s<sup>&minus;1</sup><br/>(b) 根据 <em>p</em> = <em>h</em> / <em>&lambda;</em> 和 <em>c</em> = <em>f&lambda;</em>，<em>p</em> = {{e2c2_qc8_b1}} = {{e2c2_qc8_b2}} kg m s<sup>&minus;1</sup>">
+                (a) <em>p</em> = <span class="frac"><span class="num"><em>h</em></span><span class="den"><em>&lambda;</em></span></span> = <span class="frac"><span class="num">6.63 &times; 10<sup>&minus;34</sup></span><span class="den">500 &times; 10<sup>&minus;9</sup></span></span> = <span class="blank-wrap"><input class="blank" data-id="e2c2_qc8_a" data-ans="1.33e-27|1.33*10^-27|1.33×10^-27|1.33×10⁻²⁷" style="width:120px;" /><span class="teacher-ans">1.33 &times; 10&#x207B;&sup2;&#x2077;</span></span> kg m s<sup>&minus;1</sup><br/>
+                (b) By <em>p</em> = <span class="frac"><span class="num"><em>h</em></span><span class="den"><em>&lambda;</em></span></span> and <em>c</em> = <em>f&lambda;</em>,<br/>
+                <em>p</em> = <span class="blank-wrap"><input class="blank" data-id="e2c2_qc8_b1" data-ans="hf/c" style="width:75px;" /><span class="teacher-ans">hf / c</span></span> = <span class="blank-wrap"><input class="blank" data-id="e2c2_qc8_b2" data-ans="1.11e-27|1.11*10^-27|1.11×10^-27|1.11×10⁻²⁷" style="width:120px;" /><span class="teacher-ans">1.11 &times; 10&#x207B;&sup2;&#x2077;</span></span> kg m s<sup>&minus;1</sup>
+              </div>
+              <div id="e2c2-qc8-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) p = (6.63 × 10⁻³⁴) / (500 × 10⁻⁹) = 1.33 × 10⁻²⁷ kg m s⁻¹；(b) p = hf / c = (6.63 × 10⁻³⁴ × 5 × 10¹⁴) / (3.00 × 10⁸) = 1.11 × 10⁻²⁷ kg m s⁻¹。">
+                Model Steps: (a) <em>p</em> = (6.63 &times; 10<sup>&minus;34</sup>)/(500 &times; 10<sup>&minus;9</sup>) = 1.33 &times; 10<sup>&minus;27</sup> kg m s<sup>&minus;1</sup>. (b) <em>p</em> = <em>hf</em>/<em>c</em> = (6.63 &times; 10<sup>&minus;34</sup> &times; 5 &times; 10<sup>14</sup>)/(3.00 &times; 10<sup>8</sup>) = 1.11 &times; 10<sup>&minus;27</sup> kg m s<sup>&minus;1</sup>.
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 9 (Checkpoint 9)</span>
+              <button class="btn btn-sm no-print" data-toggle="e2c2-qc9-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="计算以下物体的德布罗意波长。<br/>(a) 质量为 145 g、速率为 162 km h<sup>&minus;1</sup> 的棒球<br/>(b) 质量为 9.11 &times; 10<sup>&minus;31</sup> kg、动能为 3.6 &times; 10<sup>&minus;15</sup> J 的电子">Find the de Broglie wavelength of the following objects.<br/>(a) A baseball of mass 145 g moving at 162 km h<sup>&minus;1</sup><br/>(b) An electron of mass 9.11 &times; 10<sup>&minus;31</sup> kg with kinetic energy 3.6 &times; 10<sup>&minus;15</sup> J</div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) <em>&lambda;</em> = <em>h</em> / (<em>mv</em>) = (6.63 &times; 10<sup>&minus;34</sup>) / [0.145 &times; (162 / 3.6)] = {{e2c2_qc9_a}} m<br/>(b) KE = &frac12;<em>mv</em><sup>2</sup> = <em>p</em><sup>2</sup> / (2<em>m</em>) &rArr; <em>p</em> = &radic;(2<em>m</em> &middot; KE) = {{e2c2_qc9_b1}} kg m s<sup>&minus;1</sup><br/><em>&lambda;</em> = <em>h</em> / <em>p</em> = {{e2c2_qc9_b2}} m">
+                (a) <em>&lambda;</em> = <span class="frac"><span class="num"><em>h</em></span><span class="den"><em>mv</em></span></span> = <span class="frac"><span class="num">6.63 &times; 10<sup>&minus;34</sup></span><span class="den">0.145 &times; (162 / 3.6)</span></span> = <span class="blank-wrap"><input class="blank" data-id="e2c2_qc9_a" data-ans="1.02e-34|1.02*10^-34|1.02×10^-34|1.02×10⁻³⁴" style="width:120px;" /><span class="teacher-ans">1.02 &times; 10&#x207B;&sup3;&#x2074;</span></span> m<br/>
+                (b) KE = <span class="frac"><span class="num">1</span><span class="den">2</span></span><em>mv</em><sup>2</sup> = <span class="frac"><span class="num"><em>p</em><sup>2</sup></span><span class="den">2<em>m</em></span></span> &rArr; <em>p</em> = &radic;(2<em>m</em> &middot; KE) = <span class="blank-wrap"><input class="blank" data-id="e2c2_qc9_b1" data-ans="8.10e-23|8.10*10^-23|8.10×10^-23|8.10×10⁻²³|8.1e-23" style="width:120px;" /><span class="teacher-ans">8.10 &times; 10&#x207B;&sup2;&sup3;</span></span> kg m s<sup>&minus;1</sup><br/>
+                <em>&lambda;</em> = <span class="frac"><span class="num"><em>h</em></span><span class="den"><em>p</em></span></span> = <span class="blank-wrap"><input class="blank" data-id="e2c2_qc9_b2" data-ans="8.19e-12|8.19*10^-12|8.19×10^-12|8.19×10⁻¹²" style="width:120px;" /><span class="teacher-ans">8.19 &times; 10&#x207B;&#x00B9;&sup2;</span></span> m
+              </div>
+              <div id="e2c2-qc9-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) v = 162/3.6 = 45 m s⁻¹，m = 0.145 kg ⇒ λ = (6.63 × 10⁻³⁴) / (0.145 × 45) = 1.02 × 10⁻³⁴ m（远小于宏观尺度，故日常物体不显波动性）；(b) p = √(2 × 9.11 × 10⁻³¹ × 3.6 × 10⁻¹⁵) = 8.10 × 10⁻²³ kg m s⁻¹ ⇒ λ = (6.63 × 10⁻³⁴) / (8.10 × 10⁻²³) = 8.19 × 10⁻¹² m。">
+                Model Steps: (a) <em>v</em> = 162/3.6 = 45 m s<sup>&minus;1</sup>, <em>m</em> = 0.145 kg &rArr; <em>&lambda;</em> = (6.63 &times; 10<sup>&minus;34</sup>)/(0.145 &times; 45) = 1.02 &times; 10<sup>&minus;34</sup> m. (b) <em>p</em> = &radic;(2 &times; 9.11 &times; 10<sup>&minus;31</sup> &times; 3.6 &times; 10<sup>&minus;15</sup>) = 8.10 &times; 10<sup>&minus;23</sup> kg m s<sup>&minus;1</sup> &rArr; <em>&lambda;</em> = (6.63 &times; 10<sup>&minus;34</sup>)/(8.10 &times; 10<sup>&minus;23</sup>) = 8.19 &times; 10<sup>&minus;12</sup> m.
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="3">
+            <li data-zh="德布罗意利用物质粒子具有波粒二象性的假设，提出氢原子中的电子会表现得像一列 {{e2c2_23a3_1}}，电子轨道的长度必须是电子德布罗意波长的整数倍。<div class='math-box'><em>n&lambda;</em><sub><em>n</em></sub> = {{e2c2_23a3_2}} &emsp; (<em>n</em> = 1, 2, 3 &hellip;)</div><div class='math-box'><em>n</em> <span class='frac'><span class='num'><em>h</em></span><span class='den'><em>m</em><sub>e</sub><em>v</em><sub><em>n</em></sub></span></span> = 2&pi;<em>r</em><sub><em>n</em></sub></div><div class='math-box'><em>m</em><sub>e</sub><em>v</em><sub><em>n</em></sub><em>r</em><sub><em>n</em></sub> = {{e2c2_23a3_3}}</div>由此可见，电子的角动量是量子化的。">
+              By considering the electron as a wave, de Broglie proposed that the electron in the hydrogen atom behaves as a <span class="blank-wrap"><input class="blank" data-id="e2c2_23a3_1" data-ans="stationary wave|standing wave|stationary|standing|驻波|駐波|驻|駐" style="width:130px;" /><span class="teacher-ans">stationary wave</span></span>. The length of its orbit must be an integral multiple of its de Broglie wavelength:<br/>
+              <div class="math-box"><em>n&lambda;</em><sub><em>n</em></sub> = <span class="blank-wrap"><input class="blank" data-id="e2c2_23a3_2" data-ans="2πr_n|2πrn|2pir_n|2pirn" style="width:75px;" /><span class="teacher-ans">2&pi;r&#x2099;</span></span> &emsp; (<em>n</em> = 1, 2, 3 &hellip;)</div><br/>
+              <div class="math-box"><em>n</em> <span class="frac"><span class="num"><em>h</em></span><span class="den"><em>m</em><sub>e</sub><em>v</em><sub><em>n</em></sub></span></span> = 2&pi;<em>r</em><sub><em>n</em></sub></div><br/>
+              <div class="math-box"><em>m</em><sub>e</sub><em>v</em><sub><em>n</em></sub><em>r</em><sub><em>n</em></sub> = <span class="blank-wrap"><input class="blank" data-id="e2c2_23a3_3" data-ans="nh/2π|nh/(2π)|nh/2pi|nh/(2pi)" style="width:85px;" /><span class="teacher-ans">nh / 2&pi;</span></span></div><br/>
+              Therefore, the angular momentum of the electron is quantized.
+            </li>
+          </ol>
+
+          <div class="diagram-row" style="margin:10px 0 14px;">
+            <div class="diagram-card">
+              <svg viewBox="0 0 240 190" style="max-width:230px;">
+                <!-- Reference circular orbit r=56 around (120,90) -->
+                <circle cx="120" cy="90" r="56" fill="none" stroke="#cbd5e1" stroke-width="1.4" stroke-dasharray="4 3" />
+                <!-- Closed standing wave n=4 (4 full wavelengths around circumference) -->
+                <path d="M 176 90 C 188 106, 178 122, 160 130 C 146 136, 134 128, 120 146 C 106 164, 92 152, 80 130 C 70 112, 78 102, 64 90 C 50 78, 62 60, 80 50 C 96 42, 108 50, 120 34 C 132 18, 148 30, 160 50 C 170 68, 164 78, 176 90 Z" fill="none" stroke="#16a34a" stroke-width="2.4" />
+                <circle cx="120" cy="90" r="7" fill="#f59e0b" stroke="#92400e" stroke-width="1.4" />
+                <text x="120" y="93.5" text-anchor="middle" font-size="9.5" font-weight="800" fill="#78350f">+</text>
+                <text x="120" y="178" text-anchor="middle" font-size="11" font-weight="800" fill="#15803d">Allowed: 2&pi;r = n&lambda; (n = 4)</text>
+              </svg>
+              <div class="diagram-caption" data-zh="允许轨道：周长恰好为德布罗意波长的整数倍，形成稳定驻波。" data-i18n-mode="inline">Allowed orbit: circumference is an integral multiple of &lambda; (stable stationary wave).</div>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 240 190" style="max-width:230px;">
+                <circle cx="120" cy="90" r="56" fill="none" stroke="#cbd5e1" stroke-width="1.4" stroke-dasharray="4 3" />
+                <!-- Non-closing wave (destructive interference) -->
+                <path d="M 176 90 C 188 108, 174 128, 152 138 C 132 146, 118 134, 102 146 C 84 158, 68 138, 66 116 C 64 96, 76 84, 62 66 C 48 48, 72 34, 96 36 C 118 38, 126 52, 146 42 C 166 32, 184 54, 178 76 C 174 90, 162 98, 168 112" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="5 2" />
+                <circle cx="120" cy="90" r="7" fill="#f59e0b" stroke="#92400e" stroke-width="1.4" />
+                <text x="120" y="93.5" text-anchor="middle" font-size="9.5" font-weight="800" fill="#78350f">+</text>
+                <text x="120" y="178" text-anchor="middle" font-size="11" font-weight="800" fill="#b91c1c">Forbidden: 2&pi;r &ne; n&lambda;</text>
+              </svg>
+              <div class="diagram-caption" data-zh="禁止轨道：波无法首尾相接，发生相消干涉而不能稳定存在。" data-i18n-mode="inline">Forbidden orbit: wave does not close on itself (destructive interference).</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="物质波动本质的证据" data-i18n-mode="inline">Evidence of the wave nature of matter</h3></div>
+          <ol class="ws-list">
+            <li data-zh="物质的波动本质可以经实验来验证。<br/>(a) 当电子束射向薄金属箔，会产生由光暗环纹组成的 {{e2c2_23b1a}} 图形。<br/>(b) 电子束射向足够狭窄的双缝时，可得出 {{e2c2_23b1b}} 图形。">
+              The wave nature of matter can be verified by experiments.<br/>
+              (a) When a beam of electrons is directed at a thin metal foil, a <span class="blank-wrap"><input class="blank" data-id="e2c2_23b1a" data-ans="diffraction|衍射" style="width:105px;" /><span class="teacher-ans">diffraction</span></span> pattern consisting of bright and dark rings is formed.<br/>
+              (b) When a beam of electrons is directed onto a double slit with a sufficiently small slit width, an <span class="blank-wrap"><input class="blank" data-id="e2c2_23b1b" data-ans="interference|干涉" style="width:110px;" /><span class="teacher-ans">interference</span></span> pattern is obtained.
+            </li>
+          </ol>
+
+          <div class="diagram-row" style="margin:10px 0 14px;">
+            <div class="diagram-card">
+              <svg viewBox="0 0 280 175" style="max-width:270px;">
+                <!-- Electron diffraction tube outline -->
+                <path d="M 18 68 L 122 68 C 145 36, 175 24, 200 24 C 240 24, 260 54, 260 88 C 260 122, 240 152, 200 152 C 175 152, 145 140, 122 108 L 18 108 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.8" />
+                <!-- Electron gun -->
+                <rect x="26" y="78" width="22" height="20" rx="2" fill="#475569" />
+                <text x="37" y="122" text-anchor="middle" font-size="9" font-weight="700" fill="#334155">electron gun</text>
+                <!-- Anode & thin metal/graphite foil -->
+                <rect x="114" y="72" width="5" height="32" fill="#0f3d7a" />
+                <text x="112" y="56" text-anchor="middle" font-size="9" font-weight="700" fill="#0f3d7a">thin foil</text>
+                <!-- Electron beam & diffracted cone -->
+                <line x1="48" y1="88" x2="114" y2="88" stroke="#2563eb" stroke-width="2.4" />
+                <line x1="119" y1="88" x2="215" y2="88" stroke="#2563eb" stroke-width="1.8" />
+                <line x1="119" y1="88" x2="205" y2="56" stroke="#3b82f6" stroke-width="1.4" stroke-dasharray="4 2" />
+                <line x1="119" y1="88" x2="205" y2="120" stroke="#3b82f6" stroke-width="1.4" stroke-dasharray="4 2" />
+                <!-- Concentric diffraction rings on screen -->
+                <circle cx="215" cy="88" r="34" fill="#090d16" stroke="#15803d" stroke-width="1.8" />
+                <circle cx="215" cy="88" r="24" fill="none" stroke="#4ade80" stroke-width="3" opacity="0.85" />
+                <circle cx="215" cy="88" r="13" fill="none" stroke="#4ade80" stroke-width="3.2" opacity="0.95" />
+                <circle cx="215" cy="88" r="3.5" fill="#bbf7d0" />
+                <text x="215" y="166" text-anchor="middle" font-size="10" font-weight="700" fill="#15803d">Diffraction rings (screen)</text>
+              </svg>
+              <div class="diagram-caption" data-zh="(a) 电子衍射管：电子束穿过薄金属箔，在荧光屏上形成明暗同心衍射环。" data-i18n-mode="inline">(a) Electron diffraction tube: bright and dark concentric rings on the screen.</div>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 280 175" style="max-width:270px;">
+                <defs>
+                  <marker id="arrEl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+                  </marker>
+                </defs>
+                <!-- Electron beam -->
+                <line x1="22" y1="68" x2="84" y2="68" stroke="#2563eb" stroke-width="2" marker-end="url(#arrEl)" />
+                <line x1="22" y1="88" x2="84" y2="88" stroke="#2563eb" stroke-width="2" marker-end="url(#arrEl)" />
+                <line x1="22" y1="108" x2="84" y2="108" stroke="#2563eb" stroke-width="2" marker-end="url(#arrEl)" />
+                <text x="50" y="52" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1d4ed8">electron beam</text>
+                <!-- Double slit barrier -->
+                <rect x="92" y="26" width="8" height="44" fill="#334155" />
+                <rect x="92" y="79" width="8" height="18" fill="#334155" />
+                <rect x="92" y="106" width="8" height="44" fill="#334155" />
+                <text x="96" y="164" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">double slit</text>
+                <!-- Wavefronts spreading -->
+                <path d="M 106 58 A 20 20 0 0 1 106 90" fill="none" stroke="#60a5fa" stroke-width="1.2" />
+                <path d="M 114 44 A 34 34 0 0 1 114 104" fill="none" stroke="#60a5fa" stroke-width="1.2" />
+                <path d="M 106 86 A 20 20 0 0 1 106 118" fill="none" stroke="#60a5fa" stroke-width="1.2" />
+                <path d="M 114 72 A 34 34 0 0 1 114 132" fill="none" stroke="#60a5fa" stroke-width="1.2" />
+                <!-- Detector screen with interference fringes -->
+                <rect x="196" y="26" width="52" height="124" rx="3" fill="#090d16" stroke="#334155" stroke-width="1.4" />
+                <rect x="200" y="34" width="44" height="7" fill="#38bdf8" opacity="0.45" />
+                <rect x="200" y="52" width="44" height="9" fill="#38bdf8" opacity="0.72" />
+                <rect x="200" y="71" width="44" height="10" fill="#38bdf8" opacity="0.92" />
+                <rect x="200" y="83" width="44" height="10" fill="#7dd3fc" opacity="1" />
+                <rect x="200" y="95" width="44" height="10" fill="#38bdf8" opacity="0.92" />
+                <rect x="200" y="115" width="44" height="9" fill="#38bdf8" opacity="0.72" />
+                <rect x="200" y="135" width="44" height="7" fill="#38bdf8" opacity="0.45" />
+                <text x="222" y="164" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0284c7">interference fringes</text>
+              </svg>
+              <div class="diagram-caption" data-zh="(b) 电子双缝实验：电子束穿过狭窄双缝，在探测器屏上形成明暗相间的干涉条纹。" data-i18n-mode="inline">(b) Electron double-slit experiment: alternating bright and dark interference fringes.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="e2_ch1_particle_nature_light.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一课：第 1 课" data-i18n-mode="inline">← Prev: Chapter 1</a>
+        <span data-zh="牛津 HKDSE 物理 · 选修 E2 第 2 课" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book E2 Chapter 2</span>
+        <a href="e2_ch3_nano_scale.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="下一课：第 3 课 →" data-i18n-mode="inline">Next: Chapter 3 →</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

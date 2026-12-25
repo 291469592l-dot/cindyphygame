@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E1 Ch 3 Stars and the Universe · HKDSE Book E1 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body data-chapter="e1ch3">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="e1_ch1_intro_astronomy.html">E1 Ch 1</a>
+        <a class="nav-link" href="e1_ch2_celestial_motions.html">E1 Ch 2</a>
+        <a class="nav-link active" href="e1_ch3_stars_universe.html">E1 Ch 3</a>
+        <a class="nav-link" href="index.html#book5" style="opacity:0.85;">☢️ Book 5</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 选修 E1 天文学和航天科学课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book E1 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 3 课 · 恒星和宇宙" data-i18n-mode="inline">Chapter 3 · Stars and the Universe</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s3-1" data-zh="3.1 测量恒星的距离" data-i18n-mode="inline">3.1 Measuring distances of stars</a>
+        <a href="#s3-2" data-zh="3.2 恒星的亮度" data-i18n-mode="inline">3.2 Brightness of stars</a>
+        <a href="#s3-3" data-zh="3.3 恒星光谱与赫罗图" data-i18n-mode="inline">3.3 Stellar Spectrum and H-R diagram</a>
+        <a href="#s3-4" data-zh="3.4 天文学中的多普勒效应" data-i18n-mode="inline">3.4 The Doppler effect in astronomy</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.1 MEASURING DISTANCES OF STARS                     -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-1">
+        <div class="sec-banner"><span class="sec-num">3.1</span><h2 class="sec-name" data-zh="测量恒星的距离" data-i18n-mode="inline">Measuring distances of stars</h2></div>
+
+        <!-- Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="角度测量" data-i18n-mode="inline">Angular measurement</h3></div>
+          <ol class="ws-list">
+            <li data-zh="当物体占据较大的视角时，看起来会较 {{e1c3_31a1}}。">When an object occupies a larger angle of view, it appears <span class="blank-wrap"><input class="blank" data-id="e1c3_31a1" data-ans="bigger|larger|大|较大" style="width:90px;" /><span class="teacher-ans">bigger</span></span>.</li>
+            <li data-zh="角可用 {{e1c3_31a2}} (&deg;) 来量度，较小的角可以用 {{e1c3_31a3}}（可写成 ′）或 {{e1c3_31a4}}（可写成 ″）量度。<br/><strong>1&deg; = 60′ = 3600″</strong>">The units of angles include the <span class="blank-wrap"><input class="blank" data-id="e1c3_31a2" data-ans="degree|degrees|度" style="width:85px;" /><span class="teacher-ans">degree</span></span> (&deg;). Smaller angles are measured in <span class="blank-wrap"><input class="blank" data-id="e1c3_31a3" data-ans="minutes|minute|角分" style="width:85px;" /><span class="teacher-ans">minutes</span></span> of arc (arcmin or ′) or <span class="blank-wrap"><input class="blank" data-id="e1c3_31a4" data-ans="seconds|second|角秒" style="width:85px;" /><span class="teacher-ans">seconds</span></span> of arc (arcsec or ″).<br/><strong>1&deg; = 60′ = 3600″</strong></li>
+            <li data-zh="{{e1c3_31a5}} (rad) 是另一个用来量度角的单位。<br/><strong>360&deg; = 2&pi; (rad)</strong>"><span class="blank-wrap"><input class="blank" data-id="e1c3_31a5" data-ans="Radian|radian|radians|弧度" style="width:90px;" /><span class="teacher-ans">Radian</span></span> (rad) is another unit for measuring angles.<br/><strong>360&deg; = 2&pi; (rad)</strong></li>
+            <li data-zh="角大小（或角直径）用于描述天空中个别物体眼见的 {{e1c3_31a6}}；而角距离则用于描述天空中两个物体之间眼见的 {{e1c3_31a7}}。">The angular size (or angular diameter) describes the <span class="blank-wrap"><input class="blank" data-id="e1c3_31a6" data-ans="apparent size|size|大小|眼见大小|视大小" style="width:125px;" /><span class="teacher-ans">apparent size</span></span> of a single object in the sky; while the angular distance describes the <span class="blank-wrap"><input class="blank" data-id="e1c3_31a7" data-ans="apparent distance|distance|距离|眼见距离|视距离" style="width:140px;" /><span class="teacher-ans">apparent distance</span></span> between two objects in the sky.</li>
+          </ol>
+        </div>
+
+        <!-- Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="视差法" data-i18n-mode="inline">Parallax method</h3></div>
+          <ol class="ws-list">
+            <li data-zh="当 {{e1c3_31b3}} 改变，{{e1c3_31b2}} 处物体相对于远处背景的位置看似有所变化，这现象称为 {{e1c3_31b1}}。"><span class="blank-wrap"><input class="blank" data-id="e1c3_31b1" data-ans="Parallax|parallax|视差|視差" style="width:95px;" /><span class="teacher-ans">Parallax</span></span> is an apparent change in the position of a <span class="blank-wrap"><input class="blank" data-id="e1c3_31b2" data-ans="near|nearby|近" style="width:75px;" /><span class="teacher-ans">near</span></span> object against the distant background due to a change in <span class="blank-wrap"><input class="blank" data-id="e1c3_31b3" data-ans="viewpoints|viewpoint|观察点|觀察點" style="width:105px;" /><span class="teacher-ans">viewpoints</span></span>.</li>
+            <li data-zh="我们可使用视差法来测量邻近恒星与地球的距离。<br/>在一整年内多个晚上拍摄恒星的照片，找出它相对于背景恒星移动的最大角距离。恒星出现最大角距离的两幅照片的拍摄时间大约相隔 {{e1c3_31b4}} 个月，拍摄位置相距 {{e1c3_31b5}} AU。<br/>如果恒星的最大角距离是 2<em>p</em>，恒星视差角（或简称为 {{e1c3_31b6}}）<em>p</em> 与恒星的 {{e1c3_31b7}} <em>d</em> 的关系是：<div class='math-box'><span class='frac'><span class='num'>1 AU</span><span class='den'><em>d</em></span></span> = tan <em>p</em></div>">We can measure the distance of a nearby star by the method of parallax as follows:<br/>Take photos of the star on many nights throughout the year and find its maximum angular shift against the background stars. The two photos of the maximum shift should be <span class="blank-wrap"><input class="blank" data-id="e1c3_31b4" data-ans="6|six|六" style="width:55px;" /><span class="teacher-ans">6</span></span> months apart and are taken at two positions <span class="blank-wrap"><input class="blank" data-id="e1c3_31b5" data-ans="2|two|两|兩" style="width:55px;" /><span class="teacher-ans">2</span></span> AU apart.<br/>For a star with maximum angular shift of 2<em>p</em>, its angle of stellar parallax, or simply <span class="blank-wrap"><input class="blank" data-id="e1c3_31b6" data-ans="parallax|视差|視差" style="width:95px;" /><span class="teacher-ans">parallax</span></span>, <em>p</em> is related to the <span class="blank-wrap"><input class="blank" data-id="e1c3_31b7" data-ans="distance|距离|距離" style="width:95px;" /><span class="teacher-ans">distance</span></span> <em>d</em> of the star by:<br/><div class="math-box"><span class="frac"><span class="num">1 AU</span><span class="den"><em>d</em></span></span> = tan <em>p</em></div></li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0 14px;">
+            <svg viewBox="0 0 560 215" style="max-width:540px;">
+              <!-- Distant background stars -->
+              <rect x="470" y="12" width="76" height="190" rx="8" fill="#0f172a" />
+              <text x="508" y="29" text-anchor="middle" font-size="10.5" font-weight="700" fill="#cbd5e1">Distant stars</text>
+              <circle cx="490" cy="48" r="1.8" fill="#f8fafc" />
+              <circle cx="524" cy="68" r="1.5" fill="#f8fafc" />
+              <circle cx="496" cy="115" r="1.6" fill="#f8fafc" />
+              <circle cx="530" cy="148" r="1.8" fill="#f8fafc" />
+              <circle cx="492" cy="182" r="1.6" fill="#f8fafc" />
+              <!-- Apparent shifted positions -->
+              <circle cx="508" cy="57" r="5" fill="none" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="2 2" />
+              <circle cx="508" cy="159" r="5" fill="none" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="2 2" />
+              <text x="526" y="61" font-size="9.5" fill="#fbbf24">Jan</text>
+              <text x="526" y="163" font-size="9.5" fill="#fbbf24">Jul</text>
+
+              <!-- Earth orbit ellipse -->
+              <ellipse cx="78" cy="108" rx="22" ry="64" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" />
+              <!-- Sun -->
+              <circle cx="78" cy="108" r="13" fill="#f59e0b" stroke="#b45309" stroke-width="1.8" />
+              <text x="50" y="112" text-anchor="end" font-size="11.5" font-weight="700" fill="#b45309">Sun</text>
+              <!-- Earth positions -->
+              <circle cx="78" cy="44" r="7.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.5" />
+              <text x="56" y="42" text-anchor="end" font-size="10.5" font-weight="700" fill="#1d4ed8">Earth (Jul)</text>
+              <circle cx="78" cy="172" r="7.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.5" />
+              <text x="56" y="176" text-anchor="end" font-size="10.5" font-weight="700" fill="#1d4ed8">Earth (Jan)</text>
+
+              <!-- 1 AU labels -->
+              <line x1="78" y1="52" x2="78" y2="95" stroke="#0f3d7a" stroke-width="1.6" />
+              <line x1="78" y1="121" x2="78" y2="164" stroke="#0f3d7a" stroke-width="1.6" />
+              <text x="90" y="79" font-size="10.5" font-weight="700" fill="#0f3d7a">1 AU</text>
+              <text x="90" y="146" font-size="10.5" font-weight="700" fill="#0f3d7a">1 AU</text>
+
+              <!-- Center distance line d -->
+              <line x1="91" y1="108" x2="318" y2="108" stroke="#334155" stroke-width="1.4" stroke-dasharray="5 4" />
+              <text x="200" y="101" text-anchor="middle" font-size="12" font-style="italic" font-weight="700" fill="#0f172a">d</text>
+
+              <!-- Lines of sight from Earth to nearby star and background -->
+              <line x1="78" y1="44" x2="508" y2="159" stroke="#2563eb" stroke-width="1.8" />
+              <line x1="78" y1="172" x2="508" y2="57" stroke="#0284c7" stroke-width="1.8" />
+
+              <!-- Nearby star -->
+              <polygon points="318,98 321,105 328,105 322,110 324,117 318,113 312,117 314,110 308,105 315,105" fill="#dc2626" stroke="#991b1b" stroke-width="1" />
+              <text x="318" y="88" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b91c1c">Nearby star</text>
+
+              <!-- Angles p and 2p -->
+              <path d="M 278 108 A 40 40 0 0 1 280 98" fill="none" stroke="#dc2626" stroke-width="1.8" />
+              <text x="266" y="102" font-size="11.5" font-style="italic" font-weight="800" fill="#dc2626">p</text>
+              <path d="M 358 97 A 42 42 0 0 1 358 119" fill="none" stroke="#d97706" stroke-width="1.8" />
+              <text x="366" y="112" font-size="11.5" font-weight="800" fill="#b45309">2p</text>
+            </svg>
+            <div class="diagram-caption" data-zh="视差法测量邻近恒星距离：相隔 6 个月（基线 2 AU）测得最大角位移 2p，tan p = 1 AU / d。" data-i18n-mode="inline">Parallax geometry: two observations 6 months apart (baseline = 2 AU) yield maximum angular shift 2<em>p</em>; tan <em>p</em> = 1 AU / <em>d</em>.</div>
+          </div>
+
+          <ol class="ws-list" start="3">
+            <li data-zh="恒星的视差是 {{e1c3_31b9}} 角秒时，恒星与地球的距离就定义为一 {{e1c3_31b8}} (pc)。<br/><div class='math-box'><span class='frac'><span class='num'>1 AU</span><span class='den'>1 pc</span></span> = tan 1″ &approx; 1″ = <span class='frac'><span class='num'>1</span><span class='den'>3600</span></span> &times; <span class='frac'><span class='num'>&pi;</span><span class='den'>180</span></span> rad（小角近似值）</div><br/>1 pc = {{e1c3_31b10}} AU">One <span class="blank-wrap"><input class="blank" data-id="e1c3_31b8" data-ans="parsec|秒差距" style="width:90px;" /><span class="teacher-ans">parsec</span></span> (pc) is defined to be the distance to a star whose parallax is <span class="blank-wrap"><input class="blank" data-id="e1c3_31b9" data-ans="one|1|一" style="width:60px;" /><span class="teacher-ans">one</span></span> arcsec.<br/><div class="math-box"><span class="frac"><span class="num">1 AU</span><span class="den">1 pc</span></span> = tan 1″ &approx; 1″ = <span class="frac"><span class="num">1</span><span class="den">3600</span></span> &times; <span class="frac"><span class="num">&pi;</span><span class="den">180</span></span> rad &nbsp;<span style="font-family:var(--font-sans); font-size:13px; color:var(--muted);">(small angle approximation)</span></div><br/>1 pc = <span class="blank-wrap"><input class="blank" data-id="e1c3_31b10" data-ans="206 265|206265" style="width:95px;" /><span class="teacher-ans">206 265</span></span> AU</li>
+            <li data-zh="<em>d</em> 和 <em>p</em> 的关系可简化如下：<br/><div class='math-box'><em>d</em>（以秒差距为单位） = <span class='frac'><span class='num'>1</span><span class='den'><em>p</em>（以角秒为单位）</span></span></div>">The relation between <em>d</em> and <em>p</em> can be simplified as follows:<br/><div class="math-box"><em>d</em> (in parsecs) = <span class="frac"><span class="num">1</span><span class="den"><em>p</em> (in arcseconds)</span></span></div></li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 1</span>
+              <button class="btn btn-sm no-print" data-toggle="e1c3-qc1-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="以下两幅照片拍摄天空同一区域，显示一年内恒星 Q 相对背景恒星移动的最大角距离是 <strong>2.4 cm</strong>，而照片中每 cm 对应的实际角距离为 <strong>0.1″</strong>。试估算恒星 Q 和地球的距离，答案以 AU 为单位。">The following two photographs of the same region of the sky show that the maximum shift of star Q relative to background stars is <strong>2.4 cm</strong> over one year. Each cm corresponds to an angular shift of <strong>0.1″</strong> in the sky. Estimate the distance of star Q from the Earth. Express the answer in AU.</div>
+
+            <div class="diagram-row" style="margin:10px 0;">
+              <div class="diagram-card">
+                <svg viewBox="0 0 230 120" style="max-width:225px;">
+                  <rect x="6" y="6" width="218" height="108" rx="6" fill="#0f172a" />
+                  <text x="16" y="22" font-size="10" fill="#94a3b8">Photo 1 (6 months earlier)</text>
+                  <circle cx="42" cy="48" r="2.2" fill="#e2e8f0" />
+                  <circle cx="176" cy="42" r="2.5" fill="#e2e8f0" />
+                  <circle cx="195" cy="90" r="2" fill="#e2e8f0" />
+                  <circle cx="52" cy="92" r="2.4" fill="#e2e8f0" />
+                  <circle cx="115" cy="36" r="1.8" fill="#e2e8f0" />
+                  <circle cx="88" cy="68" r="5" fill="#fbbf24" stroke="#ffffff" stroke-width="1.2" />
+                  <text x="88" y="87" text-anchor="middle" font-size="11" font-weight="700" fill="#fde047">star Q</text>
+                </svg>
+              </div>
+              <div class="diagram-card">
+                <svg viewBox="0 0 230 120" style="max-width:225px;">
+                  <rect x="6" y="6" width="218" height="108" rx="6" fill="#0f172a" />
+                  <text x="16" y="22" font-size="10" fill="#94a3b8">Photo 2 (6 months later)</text>
+                  <circle cx="42" cy="48" r="2.2" fill="#e2e8f0" />
+                  <circle cx="176" cy="42" r="2.5" fill="#e2e8f0" />
+                  <circle cx="195" cy="90" r="2" fill="#e2e8f0" />
+                  <circle cx="52" cy="92" r="2.4" fill="#e2e8f0" />
+                  <circle cx="115" cy="36" r="1.8" fill="#e2e8f0" />
+                  <circle cx="88" cy="68" r="4.5" fill="none" stroke="#94a3b8" stroke-dasharray="2 2" />
+                  <line x1="93" y1="68" x2="141" y2="68" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3 2" />
+                  <text x="117" y="61" text-anchor="middle" font-size="10" font-weight="700" fill="#38bdf8">2.4 cm</text>
+                  <circle cx="146" cy="68" r="5" fill="#fbbf24" stroke="#ffffff" stroke-width="1.2" />
+                  <text x="146" y="87" text-anchor="middle" font-size="11" font-weight="700" fill="#fde047">star Q</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="视差 <em>p</em> = (2.4 &times; 0.1″) / 2 = {{e1c3_qc1_1}}″<br/>恒星 Q 和地球的距离 = 1 / <em>p</em> = 1 / 0.12 = {{e1c3_qc1_2}} pc = 8.33 &times; 206 265 = {{e1c3_qc1_3}} AU">
+                Stellar parallax <em>p</em> = <span class="frac"><span class="num">2.4 &times; 0.1″</span><span class="den">2</span></span> = <span class="blank-wrap"><input class="blank" data-id="e1c3_qc1_1" data-ans="0.12|0.12″|0.12&quot;" style="width:70px;" /><span class="teacher-ans">0.12</span></span>″<br/>
+                Distance of star Q from the Earth = <span class="frac"><span class="num">1</span><span class="den"><em>p</em></span></span> = <span class="frac"><span class="num">1</span><span class="den">0.12</span></span> = <span class="blank-wrap"><input class="blank" data-id="e1c3_qc1_2" data-ans="8.33|8.33 pc" style="width:70px;" /><span class="teacher-ans">8.33</span></span> pc = 8.33 &times; 206 265 = <span class="blank-wrap"><input class="blank" data-id="e1c3_qc1_3" data-ans="1.72×10^6|1.72*10^6|1.72e6|1.72×10⁶" style="width:110px;" /><span class="teacher-ans">1.72 &times; 10⁶</span></span> AU
+              </div>
+              <div id="e1c3-qc1-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：最大角位移 2p = 2.4 × 0.1″ = 0.24″ ⇒ p = 0.12″；d = 1 / 0.12 = 8.33 pc = 8.33 × 206 265 = 1.72 × 10⁶ AU。">
+                Model Steps: Max angular shift 2<em>p</em> = 2.4 &times; 0.1″ = 0.24″ &rArr; <em>p</em> = 0.12″. Distance <em>d</em> = 1 / 0.12 = 8.33 pc = 8.33 &times; 206 265 = 1.72 &times; 10⁶ AU.
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="5">
+            <li data-zh="视差法有两个主要限制。<br/>(a) 这方法很 {{e1c3_31b11}}，因为每次测量最少要花六个月时间。<br/>(b) 这方法不适用于 {{e1c3_31b12}} 的恒星，因为它们的视差太小，难以测量。">The method of parallax has two main limitations.<br/>(a) It is <span class="blank-wrap"><input class="blank" data-id="e1c3_31b11" data-ans="time|耗时|耗時" style="width:75px;" /><span class="teacher-ans">time</span></span>-consuming as each measurement takes at least six months.<br/>(b) It cannot be used on <span class="blank-wrap"><input class="blank" data-id="e1c3_31b12" data-ans="distant|far|遥远|遙遠" style="width:85px;" /><span class="teacher-ans">distant</span></span> stars as the parallaxes are too small to be measured.</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.2 BRIGHTNESS OF STARS                              -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-2">
+        <div class="sec-banner"><span class="sec-num">3.2</span><h2 class="sec-name" data-zh="恒星的亮度" data-i18n-mode="inline">Brightness of stars</h2></div>
+
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="星等" data-i18n-mode="inline">Stellar magnitude</h3></div>
+          <ol class="ws-list">
+            <li data-zh="天文学家以 {{e1c3_32a1}} 标度来量度和比较天体的亮度。">Astronomers measure and compare the brightness of celestial bodies in a <span class="blank-wrap"><input class="blank" data-id="e1c3_32a1" data-ans="magnitude|星等" style="width:105px;" /><span class="teacher-ans">magnitude</span></span> scale.</li>
+            <li data-zh="{{e1c3_32a2}} 星等 <em>m</em> 量度地球上观察者所观察到的天体亮度。">The <span class="blank-wrap"><input class="blank" data-id="e1c3_32a2" data-ans="apparent|视|視|视星等" style="width:95px;" /><span class="teacher-ans">apparent</span></span> magnitude <em>m</em> measures the brightness of celestial bodies as seen by an observer on Earth.</li>
+            <li data-zh="视星等可以是正数，也可以是负数。观察到的天体愈亮，视星等就愈 {{e1c3_32a3}}。例如天上最光亮的物体太阳，视星等是 &minus;26.8。">The apparent magnitude can be positive or negative. The brighter a celestial body appears, the <span class="blank-wrap"><input class="blank" data-id="e1c3_32a3" data-ans="smaller|lower|小|较小|較小" style="width:85px;" /><span class="teacher-ans">smaller</span></span> its apparent magnitude. For example, the apparent magnitude of the Sun (the brightest object in the sky) is &minus;26.8.</li>
+            <li data-zh="{{e1c3_32a4}} 星等 <em>M</em> 定义为天体在距离地球 10 pc 处所呈现的视星等。">The <span class="blank-wrap"><input class="blank" data-id="e1c3_32a4" data-ans="absolute|绝对|絕對" style="width:95px;" /><span class="teacher-ans">absolute</span></span> magnitude <em>M</em> of a celestial body is defined as the apparent magnitude of the body if it were located at a distance of 10 pc from the Earth.</li>
+            <li data-zh="天体愈亮，绝对星等愈 {{e1c3_32a5}}。">The more luminous a celestial body, the <span class="blank-wrap"><input class="blank" data-id="e1c3_32a5" data-ans="smaller|lower|小|较小|較小" style="width:85px;" /><span class="teacher-ans">smaller</span></span> its absolute magnitude.</li>
+            <li data-zh="{{e1c3_32a6}} 星等 <em>M</em> 只取决于天体辐射能量的功率，而 {{e1c3_32a7}} 星等 <em>m</em> 则取决于天体辐射能量的功率，以及它与地球的距离。">The <span class="blank-wrap"><input class="blank" data-id="e1c3_32a6" data-ans="absolute|绝对|絕對" style="width:95px;" /><span class="teacher-ans">absolute</span></span> magnitude <em>M</em> of a celestial body depends only on the power radiated by the body, while the <span class="blank-wrap"><input class="blank" data-id="e1c3_32a7" data-ans="apparent|视|視" style="width:95px;" /><span class="teacher-ans">apparent</span></span> magnitude <em>m</em> depends on both the power radiated and the distance of the body from the Earth.</li>
+            <li data-zh="(a) 如果 <em>m</em> &lt; <em>M</em>，天体看起来比它在 10 pc 的距离时亮，因此它与地球的距离 {{e1c3_32a8}} 于 10 pc。<br/>(b) 如果 <em>m</em> = <em>M</em>，天体距离地球 10 pc。<br/>(c) 如果 <em>m</em> &gt; <em>M</em>，天体看起来比它在 10 pc 的距离时暗，因此它与地球的距离 {{e1c3_32a9}} 于 10 pc。">(a) If <em>m</em> &lt; <em>M</em>, the celestial body looks brighter than when it were at 10 pc, so it is <span class="blank-wrap"><input class="blank" data-id="e1c3_32a8" data-ans="less|smaller|小|少" style="width:70px;" /><span class="teacher-ans">less</span></span> than 10 pc away from us.<br/>(b) If <em>m</em> = <em>M</em>, the celestial body is 10 pc away from us.<br/>(c) If <em>m</em> &gt; <em>M</em>, the celestial body looks fainter than when it were at 10 pc, so it is <span class="blank-wrap"><input class="blank" data-id="e1c3_32a9" data-ans="more|greater|larger|大|多" style="width:70px;" /><span class="teacher-ans">more</span></span> than 10 pc away from us.</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0 14px;">
+            <svg viewBox="0 0 540 112" style="max-width:520px;">
+              <defs>
+                <linearGradient id="magGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#fef08a" />
+                  <stop offset="45%" stop-color="#93c5fd" />
+                  <stop offset="100%" stop-color="#1e293b" />
+                </linearGradient>
+              </defs>
+              <rect x="24" y="42" width="492" height="16" rx="8" fill="url(#magGrad)" stroke="#475569" stroke-width="1.2" />
+              <text x="30" y="34" font-size="11" font-weight="700" fill="#b45309">&larr; Brighter (smaller / negative m)</text>
+              <text x="510" y="34" text-anchor="end" font-size="11" font-weight="700" fill="#334155">Fainter (larger / positive m) &rarr;</text>
+              <!-- Ticks -->
+              <line x1="52" y1="58" x2="52" y2="70" stroke="#0f172a" stroke-width="1.6" />
+              <text x="52" y="84" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">&minus;26.8</text>
+              <text x="52" y="98" text-anchor="middle" font-size="9.5" fill="#475569">Sun</text>
+
+              <line x1="162" y1="58" x2="162" y2="70" stroke="#0f172a" stroke-width="1.6" />
+              <text x="162" y="84" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">&minus;12.7</text>
+              <text x="162" y="98" text-anchor="middle" font-size="9.5" fill="#475569">Full Moon</text>
+
+              <line x1="274" y1="58" x2="274" y2="70" stroke="#0f172a" stroke-width="1.6" />
+              <text x="274" y="84" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">&minus;1.46</text>
+              <text x="274" y="98" text-anchor="middle" font-size="9.5" fill="#475569">Sirius</text>
+
+              <line x1="378" y1="58" x2="378" y2="70" stroke="#0f172a" stroke-width="1.6" />
+              <text x="378" y="84" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">+6</text>
+              <text x="378" y="98" text-anchor="middle" font-size="9.5" fill="#475569">Naked-eye limit</text>
+
+              <line x1="486" y1="58" x2="486" y2="70" stroke="#0f172a" stroke-width="1.6" />
+              <text x="486" y="84" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">+30</text>
+              <text x="486" y="98" text-anchor="middle" font-size="9.5" fill="#475569">Hubble limit</text>
+            </svg>
+            <div class="diagram-caption" data-zh="视星等标度：数值愈小（甚至为负数）代表看起来愈亮。" data-i18n-mode="inline">Apparent magnitude scale: smaller (or more negative) values correspond to brighter celestial objects.</div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 2</span>
+              <button class="btn btn-sm no-print" data-toggle="e1c3-qc2-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="恒星 X 和 Y 的视星等分别为 0 和 1.2，绝对星等分别为 1.4 和 0.8。判断以下各叙述是否正确。<br/>(a) 从地球观察，恒星 X 看起来比恒星 Y 光亮。<br/>(b) 如果两者与地球距离相同，恒星 X 看起来会比恒星 Y 光亮。<br/>(c) 恒星 X 比恒星 Y 较接近地球。">The apparent magnitudes of stars X and Y are 0 and 1.2 respectively, while their absolute magnitudes are 1.4 and 0.8 respectively. Are the following statements correct?<br/>(a) Star X looks brighter than star Y as observed from the Earth.<br/>(b) Star X looks brighter than star Y if they were at the same distance from the Earth.<br/>(c) Star X is closer to the Earth than star Y is.</div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) {{e1c3_qc2_a}}（<em>m</em><sub>X</sub> &lt; <em>m</em><sub>Y</sub>）<br/>(b) {{e1c3_qc2_b}}（<em>M</em><sub>X</sub> &gt; <em>M</em><sub>Y</sub>）<br/>(c) {{e1c3_qc2_c}}（<em>m</em><sub>X</sub> &lt; <em>M</em><sub>X</sub> &rArr; <em>d</em><sub>X</sub> {{e1c3_qc2_d1}} 10 pc，<em>m</em><sub>Y</sub> &gt; <em>M</em><sub>Y</sub> &rArr; <em>d</em><sub>Y</sub> {{e1c3_qc2_d2}} 10 pc）">
+                (a) <span class="blank-wrap"><select class="blank-select" data-id="e1c3_qc2_a" data-ans="Correct|correct|正确|正確"><option value="">--</option><option value="Correct">Correct</option><option value="Incorrect">Incorrect</option></select><span class="teacher-ans">Correct</span></span> (<em>m</em><sub>X</sub> &lt; <em>m</em><sub>Y</sub>)<br/>
+                (b) <span class="blank-wrap"><select class="blank-select" data-id="e1c3_qc2_b" data-ans="Incorrect|incorrect|不正确|不正確"><option value="">--</option><option value="Correct">Correct</option><option value="Incorrect">Incorrect</option></select><span class="teacher-ans">Incorrect</span></span> (<em>M</em><sub>X</sub> &gt; <em>M</em><sub>Y</sub>)<br/>
+                (c) <span class="blank-wrap"><select class="blank-select" data-id="e1c3_qc2_c" data-ans="Correct|correct|正确|正確"><option value="">--</option><option value="Correct">Correct</option><option value="Incorrect">Incorrect</option></select><span class="teacher-ans">Correct</span></span> (<em>m</em><sub>X</sub> &lt; <em>M</em><sub>X</sub> &rArr; <em>d</em><sub>X</sub> <span class="blank-wrap"><select class="blank-select" data-id="e1c3_qc2_d1" data-ans="<"><option value="">--</option><option value="<">&lt;</option><option value="=">=</option><option value=">">&gt;</option></select><span class="teacher-ans">&lt;</span></span> 10 pc, <em>m</em><sub>Y</sub> &gt; <em>M</em><sub>Y</sub> &rArr; <em>d</em><sub>Y</sub> <span class="blank-wrap"><select class="blank-select" data-id="e1c3_qc2_d2" data-ans=">"><option value="">--</option><option value="<">&lt;</option><option value="=">=</option><option value=">">&gt;</option></select><span class="teacher-ans">&gt;</span></span> 10 pc)
+              </div>
+              <div id="e1c3-qc2-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 正确，因 m_X (0) &lt; m_Y (1.2)；(b) 不正确，因 M_X (1.4) &gt; M_Y (0.8)，Y 实际更亮；(c) 正确，因 d_X &lt; 10 pc &lt; d_Y。">
+                Model Steps: (a) Correct (<em>m</em><sub>X</sub> = 0 &lt; <em>m</em><sub>Y</sub> = 1.2). (b) Incorrect (<em>M</em><sub>X</sub> = 1.4 &gt; <em>M</em><sub>Y</sub> = 0.8, so Y is more luminous). (c) Correct (<em>d</em><sub>X</sub> &lt; 10 pc while <em>d</em><sub>Y</sub> &gt; 10 pc).
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.3 STELLAR SPECTRUM AND H-R DIAGRAM                 -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-3">
+        <div class="sec-banner"><span class="sec-num">3.3</span><h2 class="sec-name" data-zh="恒星光谱与赫罗图" data-i18n-mode="inline">Stellar Spectrum and H-R diagram</h2></div>
+
+        <!-- Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="恒星光谱" data-i18n-mode="inline">Stellar spectrum</h3></div>
+          <ol class="ws-list">
+            <li data-zh="恒星的特性与 {{e1c3_33a1}} 相似，黑体是电磁辐射的完美吸收体和发射体，黑体发出的辐射称为黑体辐射。">A star behaves like a <span class="blank-wrap"><input class="blank" data-id="e1c3_33a1" data-ans="blackbody|black body|黑体|黑體" style="width:105px;" /><span class="teacher-ans">blackbody</span></span>, which is a perfect absorber and emitter of electromagnetic radiation. The radiation emitted by a blackbody is called blackbody radiation.</li>
+            <li data-zh="黑体辐射曲线显示处于某个温度的黑体所放出各种波长辐射的相对强度。<br/>(a) 曲线是 {{e1c3_33a2}} 的，显示黑体发出的辐射形成连续光谱。<br/>(b) 曲线会在特定波长 <em>&lambda;</em><sub>max</sub> 达到峰值。该波长的辐射强度最高。">A blackbody radiation curve shows the relative intensity of different wavelengths of radiation emitted by a blackbody at a certain temperature.<br/>(a) The curve is <span class="blank-wrap"><input class="blank" data-id="e1c3_33a2" data-ans="continuous|连续|連續" style="width:105px;" /><span class="teacher-ans">continuous</span></span>. This shows that a blackbody emits a continuous spectrum of radiation.<br/>(b) The curve has a peak at a specific wavelength <em>&lambda;</em><sub>max</sub>. Radiation of this wavelength has the highest intensity.</li>
+          </ol>
+
+          <div class="diagram-row" style="margin:10px 0 14px;">
+            <!-- Single blackbody curve -->
+            <div class="diagram-card">
+              <svg viewBox="0 0 280 185" style="max-width:275px;">
+                <defs>
+                  <linearGradient id="visBand1" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.28" />
+                    <stop offset="25%" stop-color="#2563eb" stop-opacity="0.28" />
+                    <stop offset="50%" stop-color="#16a34a" stop-opacity="0.28" />
+                    <stop offset="75%" stop-color="#eab308" stop-opacity="0.28" />
+                    <stop offset="100%" stop-color="#dc2626" stop-opacity="0.28" />
+                  </linearGradient>
+                </defs>
+                <!-- Visible band 400-700 nm (x=40 is 0nm, 240 is 2000nm => 0.1px/nm => 400nm=80, 700nm=110) -->
+                <rect x="80" y="22" width="30" height="128" fill="url(#visBand1)" />
+                <text x="95" y="18" text-anchor="middle" font-size="8.5" font-weight="700" fill="#64748b">Visible</text>
+                <!-- Axes -->
+                <line x1="40" y1="150" x2="254" y2="150" stroke="#0f172a" stroke-width="1.6" />
+                <line x1="40" y1="150" x2="40" y2="18" stroke="#0f172a" stroke-width="1.6" />
+                <text x="14" y="84" text-anchor="middle" font-size="10" font-weight="700" fill="#334155" transform="rotate(-90 14 84)">relative intensity</text>
+                <text x="245" y="176" text-anchor="end" font-size="10.5" font-weight="700" fill="#334155">&lambda; / nm</text>
+                <!-- Ticks -->
+                <text x="40" y="164" text-anchor="middle" font-size="9.5" fill="#475569">0</text>
+                <text x="90" y="164" text-anchor="middle" font-size="9.5" fill="#475569">500</text>
+                <text x="140" y="164" text-anchor="middle" font-size="9.5" fill="#475569">1000</text>
+                <text x="190" y="164" text-anchor="middle" font-size="9.5" fill="#475569">1500</text>
+                <text x="240" y="164" text-anchor="middle" font-size="9.5" fill="#475569">2000</text>
+                <!-- Smooth blackbody curve peaking near 550 nm (x=95, y=42) -->
+                <path d="M 48 150 C 60 149, 72 98, 95 42 C 118 42, 145 102, 185 128 C 210 140, 232 144, 248 146" fill="none" stroke="#0f3d7a" stroke-width="2.4" />
+                <!-- Peak dashed line -->
+                <line x1="95" y1="42" x2="95" y2="150" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="3 3" />
+                <circle cx="95" cy="42" r="3.2" fill="#dc2626" />
+                <text x="108" y="39" font-size="10.5" font-weight="700" fill="#dc2626">&lambda;max</text>
+              </svg>
+              <div class="diagram-caption" data-zh="单一温度的黑体辐射连续曲线与峰值波长 λmax" data-i18n-mode="inline">Single blackbody radiation curve with peak wavelength <em>&lambda;</em><sub>max</sub></div>
+            </div>
+
+            <!-- Multi-temperature blackbody curves -->
+            <div class="diagram-card">
+              <svg viewBox="0 0 280 185" style="max-width:275px;">
+                <rect x="92" y="22" width="39" height="128" fill="url(#visBand1)" />
+                <!-- Axes: x=40 (0 nm) to 235 (1500 nm) => 0.13 px/nm; 400nm=92, 700nm=131 -->
+                <line x1="40" y1="150" x2="254" y2="150" stroke="#0f172a" stroke-width="1.6" />
+                <line x1="40" y1="150" x2="40" y2="18" stroke="#0f172a" stroke-width="1.6" />
+                <text x="14" y="84" text-anchor="middle" font-size="10" font-weight="700" fill="#334155" transform="rotate(-90 14 84)">relative intensity</text>
+                <text x="248" y="176" text-anchor="end" font-size="10.5" font-weight="700" fill="#334155">&lambda; / nm</text>
+                <text x="105" y="164" text-anchor="middle" font-size="9.5" fill="#475569">500</text>
+                <text x="170" y="164" text-anchor="middle" font-size="9.5" fill="#475569">1000</text>
+                <text x="235" y="164" text-anchor="middle" font-size="9.5" fill="#475569">1500</text>
+                <!-- 10 000 K (peak ~290 nm => x=78, y=24) -->
+                <path d="M 46 150 C 55 140, 66 24, 78 24 C 95 24, 128 84, 175 114 C 208 131, 232 138, 248 141" fill="none" stroke="#2563eb" stroke-width="2.2" />
+                <circle cx="78" cy="24" r="2.8" fill="#2563eb" />
+                <text x="102" y="32" font-size="9.5" font-weight="700" fill="#2563eb">10 000 K</text>
+                <!-- 7500 K (peak ~386 nm => x=90, y=58) -->
+                <path d="M 52 150 C 64 146, 77 58, 90 58 C 110 58, 144 106, 188 128 C 214 139, 234 143, 248 145" fill="none" stroke="#0891b2" stroke-width="2.1" />
+                <circle cx="90" cy="58" r="2.6" fill="#0891b2" />
+                <text x="122" y="64" font-size="9.5" font-weight="700" fill="#0891b2">7500 K</text>
+                <!-- 6000 K (peak ~483 nm => x=103, y=92) -->
+                <path d="M 60 150 C 74 147, 89 92, 103 92 C 124 92, 158 122, 198 137 C 220 144, 236 146, 248 147" fill="none" stroke="#d97706" stroke-width="2.1" />
+                <circle cx="103" cy="92" r="2.6" fill="#d97706" />
+                <text x="142" y="96" font-size="9.5" font-weight="700" fill="#d97706">6000 K</text>
+                <!-- 4500 K (peak ~644 nm => x=124, y=122) -->
+                <path d="M 74 150 C 92 148, 109 122, 124 122 C 148 122, 182 138, 214 145 C 230 147, 240 148, 248 149" fill="none" stroke="#dc2626" stroke-width="2.1" />
+                <circle cx="124" cy="122" r="2.6" fill="#dc2626" />
+                <text x="166" y="124" font-size="9.5" font-weight="700" fill="#dc2626">4500 K</text>
+              </svg>
+              <div class="diagram-caption" data-zh="不同表面温度的黑体辐射曲线：温度愈高，所有波长辐射愈强且 λmax 愈短" data-i18n-mode="inline">Blackbody curves at different <em>T</em>: higher <em>T</em> radiates more at all &lambda; with shorter <em>&lambda;</em><sub>max</sub></div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="3">
+            <li data-zh="黑体发出辐射的强度只取决于其 {{e1c3_33a3}} 温度。上图显示不同表面温度下的黑体辐射曲线。注意，较热的黑体在 {{e1c3_33a4}} 波长上都会发出较多辐射。">The intensity of radiation emitted by a blackbody depends only on its <span class="blank-wrap"><input class="blank" data-id="e1c3_33a3" data-ans="surface|表面" style="width:85px;" /><span class="teacher-ans">surface</span></span> temperature. The figure above shows blackbody radiation curves at different surface temperatures. Note that a hotter blackbody emits more radiation at <span class="blank-wrap"><input class="blank" data-id="e1c3_33a4" data-ans="all|every|所有|任何" style="width:65px;" /><span class="teacher-ans">all</span></span> wavelengths than a colder one.</li>
+            <li data-zh="不同表面温度 <em>T</em> 的黑体辐射曲线，有不同的峰值波长 <em>&lambda;</em><sub>max</sub>。<br/><strong><em>T</em> &uarr; &rArr; <em>&lambda;</em><sub>max</sub> {{e1c3_33a5}}</strong>">Curves at different surface temperatures <em>T</em> have different peak wavelengths <em>&lambda;</em><sub>max</sub>.<br/><strong><em>T</em> &uarr; &rArr; <em>&lambda;</em><sub>max</sub> <span class="blank-wrap"><select class="blank-select" data-id="e1c3_33a5" data-ans="↓|decreases|decrease|减小"><option value="">--</option><option value="↑">&uarr;</option><option value="↓">&darr;</option></select><span class="teacher-ans">&darr;</span></span></strong></li>
+            <li data-zh="恒星发出可见光的相对强度决定了恒星的 {{e1c3_33a6}}。较 {{e1c3_33a7}} 的恒星看起来会偏红，较 {{e1c3_33a8}} 的恒星看起来会偏蓝。我们可根据观察到的恒星颜色来估计它的 {{e1c3_33a9}}。">The relative intensity of radiation within the visible range determines the <span class="blank-wrap"><input class="blank" data-id="e1c3_33a6" data-ans="colour|color|颜色|顏色" style="width:85px;" /><span class="teacher-ans">colour</span></span> of the star. A <span class="blank-wrap"><input class="blank" data-id="e1c3_33a7" data-ans="cooler|colder|cool|冷|较冷|較冷" style="width:80px;" /><span class="teacher-ans">cooler</span></span> star appears redder and a <span class="blank-wrap"><input class="blank" data-id="e1c3_33a8" data-ans="hotter|hot|热|熱|较热|較熱" style="width:80px;" /><span class="teacher-ans">hotter</span></span> star appears bluer. We can estimate the <span class="blank-wrap"><input class="blank" data-id="e1c3_33a9" data-ans="surface temperature|temperature|表面温度|表面溫度" style="width:150px;" /><span class="teacher-ans">surface temperature</span></span> of a star from its colour observed.</li>
+            <li data-zh="斯特藩定律描述黑体在每单位表面面积辐射的总功率 <em>J</em>（单位是 W m<sup>&minus;2</sup>）与黑体表面温度 <em>T</em>（单位是 {{e1c3_33a10}}）的关系。<br/><div class='math-box'><em>J</em> = {{e1c3_33a11}}</div><br/>其中 <em>&sigma;</em> = 5.67 &times; 10<sup>&minus;8</sup> W m<sup>&minus;2</sup> K<sup>&minus;4</sup> 是斯特藩常数。">The Stefan’s law describes the relation between the total power radiated per unit surface area of the blackbody <em>J</em> (in W m<sup>&minus;2</sup>) and the surface temperature <em>T</em> (in <span class="blank-wrap"><input class="blank" data-id="e1c3_33a10" data-ans="K|kelvin|开尔文" style="width:55px;" /><span class="teacher-ans">K</span></span>).<br/><div class="math-box"><em>J</em> = <span class="blank-wrap"><input class="blank" data-id="e1c3_33a11" data-ans="σT^4|σT⁴|sigma T^4|sigmaT^4" style="width:85px;" /><span class="teacher-ans">&sigma;<em>T</em><sup>4</sup></span></span></div><br/>where <em>&sigma;</em> = 5.67 &times; 10<sup>&minus;8</sup> W m<sup>&minus;2</sup> K<sup>&minus;4</sup> is called the Stefan constant.</li>
+            <li data-zh="如果恒星的半径是 <em>R</em>，表面温度是 <em>T</em>，它的光度 <em>L</em>（即恒星辐射的总功率）可写成：<br/><div class='math-box'><em>J</em> = <span class='frac'><span class='num'><em>L</em></span><span class='den'>4&pi;<em>R</em><sup>2</sup></span></span> = <em>&sigma;T</em><sup>4</sup> &nbsp;&rArr;&nbsp; <em>L</em> = {{e1c3_33a12}}</div><br/>光度的单位是 {{e1c3_33a13}}。如两个恒星与地球的距离相同，光度较高的恒星会显得较亮。">For a star of radius <em>R</em> and surface temperature <em>T</em>, its luminosity <em>L</em> (i.e. the total power radiated by the star) can be given as:<br/><div class="math-box"><em>J</em> = <span class="frac"><span class="num"><em>L</em></span><span class="den">4&pi;<em>R</em><sup>2</sup></span></span> = <em>&sigma;T</em><sup>4</sup> &nbsp;&rArr;&nbsp; <em>L</em> = <span class="blank-wrap"><input class="blank" data-id="e1c3_33a12" data-ans="4πR^2σT^4|4πR²σT⁴|4piR^2sigmaT^4|4πR2σT4" style="width:120px;" /><span class="teacher-ans">4&pi;<em>R</em><sup>2</sup>&sigma;<em>T</em><sup>4</sup></span></span></div><br/>The unit of luminosity is <span class="blank-wrap"><input class="blank" data-id="e1c3_33a13" data-ans="W|watt|瓦特|瓦" style="width:55px;" /><span class="teacher-ans">W</span></span>. If two stars are at the same distance from us, the one with a higher <em>L</em> appears brighter.</li>
+            <li data-zh="恒星的光度 <em>L</em> 取决于它的 {{e1c3_33a14}} <em>T</em> 和 {{e1c3_33a15}} <em>R</em>。">The luminosity <em>L</em> of a star depends on both its <span class="blank-wrap"><input class="blank" data-id="e1c3_33a14" data-ans="surface temperature|temperature|表面温度|表面溫度" style="width:150px;" /><span class="teacher-ans">surface temperature</span></span> <em>T</em> and its <span class="blank-wrap"><input class="blank" data-id="e1c3_33a15" data-ans="radius|半径|半徑" style="width:80px;" /><span class="teacher-ans">radius</span></span> <em>R</em>.</li>
+            <li data-zh="视亮度 <em>b</em> 描述从地球观察到的恒星亮度，大小取决于恒星的光度 <em>L</em>，以及恒星与地球的距离 <em>d</em>。视亮度相同的恒星有相同的视星等。<br/><div class='math-box'><em>b</em> = {{e1c3_33a16}}</div>">The apparent brightness <em>b</em> measures the brightness of a star as seen from the Earth. It depends on the luminosity <em>L</em> of the star and the distance <em>d</em> between the star and the Earth. Two stars with the same apparent brightness have the same apparent magnitude.<br/><div class="math-box"><em>b</em> = <span class="blank-wrap"><input class="blank" data-id="e1c3_33a16" data-ans="L/(4πd^2)|L/4πd^2|L/(4πd²)|L/4πd²|L/(4pid^2)" style="width:115px;" /><span class="teacher-ans"><em>L</em> / (4&pi;<em>d</em><sup>2</sup>)</span></span></div></li>
+          </ol>
+
+          <!-- Inverse-square law SVG -->
+          <div class="diagram-card" style="margin:10px 0 14px;">
+            <svg viewBox="0 0 500 170" style="max-width:480px;">
+              <!-- Star at left -->
+              <circle cx="52" cy="88" r="14" fill="#fbbf24" stroke="#b45309" stroke-width="2" />
+              <text x="52" y="118" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">Star (L)</text>
+              <!-- Cone rays -->
+              <line x1="65" y1="84" x2="430" y2="22" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="5 3" />
+              <line x1="65" y1="92" x2="430" y2="152" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="5 3" />
+              <!-- Shell at d -->
+              <path d="M 210 56 Q 224 88 210 120" fill="none" stroke="#2563eb" stroke-width="3" />
+              <rect x="202" y="74" width="22" height="28" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" />
+              <text x="213" y="92" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">A</text>
+              <text x="213" y="140" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f3d7a">Distance d</text>
+              <text x="213" y="155" text-anchor="middle" font-size="10" fill="#475569">b = L / (4&pi;d&sup2;)</text>
+              <!-- Shell at 2d -->
+              <path d="M 380 28 Q 406 88 380 148" fill="none" stroke="#0284c7" stroke-width="3" />
+              <rect x="372" y="60" width="40" height="56" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5" />
+              <line x1="392" y1="60" x2="392" y2="116" stroke="#0284c7" stroke-width="1" stroke-dasharray="2 2" />
+              <line x1="372" y1="88" x2="412" y2="88" stroke="#0284c7" stroke-width="1" stroke-dasharray="2 2" />
+              <text x="392" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#0369a1">4A</text>
+              <text x="392" y="155" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0369a1">Distance 2d &rarr; b/4</text>
+            </svg>
+            <div class="diagram-caption" data-zh="视亮度平方反比定律：距离增至 2 倍，辐射面积增至 4 倍，视亮度 b = L / (4πd²) 减为 1/4。" data-i18n-mode="inline">Inverse-square law for apparent brightness: doubling <em>d</em> spreads luminosity <em>L</em> over 4&times; area, so <em>b</em> = <em>L</em> / (4&pi;<em>d</em><sup>2</sup>) drops to 1/4.</div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 3</span>
+              <button class="btn btn-sm no-print" data-toggle="e1c3-qc3-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="大角星的光度是 <strong>8.08 &times; 10<sup>28</sup> W</strong>，半径是 <strong>1.79 &times; 10<sup>10</sup> m</strong>。求大角星的表面温度 <em>T</em>。">The luminosity and radius of Arcturus are <strong>8.08 &times; 10<sup>28</sup> W</strong> and <strong>1.79 &times; 10<sup>10</sup> m</strong> respectively. Find the surface temperature <em>T</em> of Arcturus.</div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="根据 <em>L</em> = 4&pi;<em>R</em><sup>2</sup>&sigma;<em>T</em><sup>4</sup>，<br/>8.08 &times; 10<sup>28</sup> = 4&pi;(1.79 &times; 10<sup>10</sup>)<sup>2</sup>(5.67 &times; 10<sup>&minus;8</sup>)<em>T</em><sup>4</sup><br/><em>T</em> = {{e1c3_qc3_1}} K">
+                By <em>L</em> = 4&pi;<em>R</em><sup>2</sup>&sigma;<em>T</em><sup>4</sup>,<br/>
+                8.08 &times; 10<sup>28</sup> = 4&pi;(1.79 &times; 10<sup>10</sup>)<sup>2</sup>(5.67 &times; 10<sup>&minus;8</sup>)<em>T</em><sup>4</sup><br/>
+                <em>T</em> = <span class="blank-wrap"><input class="blank" data-id="e1c3_qc3_1" data-ans="4340|4340 K|4337" style="width:80px;" /><span class="teacher-ans">4340</span></span> K
+              </div>
+              <div id="e1c3-qc3-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：T⁴ = (8.08 × 10²⁸) / [4π(1.79 × 10¹⁰)²(5.67 × 10⁻⁸)] = 3.539 × 10¹⁴ ⇒ T = 4340 K。">
+                Model Steps: <em>T</em><sup>4</sup> = (8.08 &times; 10<sup>28</sup>) / [4&pi;(1.79 &times; 10<sup>10</sup>)<sup>2</sup>(5.67 &times; 10<sup>&minus;8</sup>)] = 3.539 &times; 10<sup>14</sup> &rArr; <em>T</em> = 4340 K.
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button class="btn btn-sm no-print" data-toggle="e1c3-qc4-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="老人星是夜空中第二光亮的星，光度是太阳的 <strong>15 000</strong> 倍，直径是太阳的 <strong>65</strong> 倍。已知太阳的表面温度是 <strong>5800 K</strong>，求老人星的表面温度。">Canopus is the second brightest star in the night sky. It is <strong>15 000</strong> times more luminous than the Sun and its diameter is <strong>65</strong> times that of the Sun. Given that the surface temperature of the Sun is <strong>5800 K</strong>, find the surface temperature of Canopus.</div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="根据 <em>L</em> = 4&pi;<em>R</em><sup>2</sup>&sigma;<em>T</em><sup>4</sup>，<br/><span class='frac'><span class='num'><em>L</em><sub>C</sub></span><span class='den'><em>L</em><sub>S</sub></span></span> = <span class='frac'><span class='num'><em>R</em><sub>C</sub><sup>2</sup></span><span class='den'><em>R</em><sub>S</sub><sup>2</sup></span></span> &middot; <span class='frac'><span class='num'><em>T</em><sub>C</sub><sup>4</sup></span><span class='den'><em>T</em><sub>S</sub><sup>4</sup></span></span> &nbsp;&rArr;&nbsp; 15 000 = 65<sup>2</sup> &times; (<em>T</em><sub>C</sub> / 5800)<sup>4</sup><br/><em>T</em><sub>C</sub> = {{e1c3_qc4_1}} K">
+                By <em>L</em> = 4&pi;<em>R</em><sup>2</sup>&sigma;<em>T</em><sup>4</sup>,<br/>
+                <span class="frac"><span class="num"><em>L</em><sub>C</sub></span><span class="den"><em>L</em><sub>S</sub></span></span> = <span class="frac"><span class="num"><em>R</em><sub>C</sub><sup>2</sup></span><span class="den"><em>R</em><sub>S</sub><sup>2</sup></span></span> &middot; <span class="frac"><span class="num"><em>T</em><sub>C</sub><sup>4</sup></span><span class="den"><em>T</em><sub>S</sub><sup>4</sup></span></span> &nbsp;&rArr;&nbsp; 15 000 = 65<sup>2</sup> &times; <span class="frac"><span class="num"><em>T</em><sub>C</sub><sup>4</sup></span><span class="den">5800<sup>4</sup></span></span><br/>
+                <em>T</em><sub>C</sub> = <span class="blank-wrap"><input class="blank" data-id="e1c3_qc4_1" data-ans="7960|7960 K|7962" style="width:80px;" /><span class="teacher-ans">7960</span></span> K
+              </div>
+              <div id="e1c3-qc4-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：T_C = 5800 × (15 000 / 65²)^(1/4) = 5800 × 1.3727 = 7960 K。">
+                Model Steps: <em>T</em><sub>C</sub> = 5800 &times; (15 000 / 65<sup>2</sup>)<sup>1/4</sup> = 5800 &times; 1.3727 = 7960 K.
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 5</span>
+              <button class="btn btn-sm no-print" data-toggle="e1c3-qc5-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="恒星 X 和 Y 的视星等相同，表面温度亦相同，X 的视差是 Y 的两倍，如果 X 的半径是 <em>R</em>，Y 的半径是多少？">Star X and star Y have the same apparent magnitude and the same surface temperature. The parallax of X is twice that of Y. If the radius of X is <em>R</em>, what is the radius of Y?</div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="由于 <em>d</em> = 1/<em>p</em>，<em>p</em><sub>X</sub> = 2<em>p</em><sub>Y</sub> &rArr; <em>d</em><sub>Y</sub> = {{e1c3_qc5_1}}<br/>由于 X 和 Y 的视星等相同，它们的视亮度 <em>b</em> 也相同，此外，它们的表面温度 <em>T</em> 也相同。<br/>根据 <em>b</em> = <em>L</em> / (4&pi;<em>d</em><sup>2</sup>) 和 <em>L</em> = 4&pi;<em>R</em><sup>2</sup>&sigma;<em>T</em><sup>4</sup>，得 <em>R</em><sub>Y</sub><sup>2</sup> / <em>d</em><sub>Y</sub><sup>2</sup> = <em>R</em><sub>X</sub><sup>2</sup> / <em>d</em><sub>X</sub><sup>2</sup> &rArr; <em>R</em><sub>Y</sub> = (<em>d</em><sub>Y</sub> / <em>d</em><sub>X</sub>)<em>R</em><sub>X</sub> = {{e1c3_qc5_2}}">
+                As <em>d</em> = <span class="frac"><span class="num">1</span><span class="den"><em>p</em></span></span>, <em>p</em><sub>X</sub> = 2<em>p</em><sub>Y</sub> &rArr; <em>d</em><sub>Y</sub> = <span class="blank-wrap"><input class="blank" data-id="e1c3_qc5_1" data-ans="2d_X|2dX|2 d_X|2d_x" style="width:70px;" /><span class="teacher-ans">2<em>d</em><sub>X</sub></span></span><br/>
+                As X and Y have the same apparent magnitude, they have the same apparent brightness <em>b</em>. Also, they have the same surface temperature <em>T</em>.<br/>
+                By <em>b</em> = <span class="frac"><span class="num"><em>L</em></span><span class="den">4&pi;<em>d</em><sup>2</sup></span></span> and <em>L</em> = 4&pi;<em>R</em><sup>2</sup>&sigma;<em>T</em><sup>4</sup>, <span class="frac"><span class="num"><em>R</em><sub>Y</sub><sup>2</sup></span><span class="den"><em>d</em><sub>Y</sub><sup>2</sup></span></span> = <span class="frac"><span class="num"><em>R</em><sub>X</sub><sup>2</sup></span><span class="den"><em>d</em><sub>X</sub><sup>2</sup></span></span> &rArr; <em>R</em><sub>Y</sub> = <span class="frac"><span class="num"><em>d</em><sub>Y</sub></span><span class="den"><em>d</em><sub>X</sub></span></span><em>R</em><sub>X</sub> = <span class="blank-wrap"><input class="blank" data-id="e1c3_qc5_2" data-ans="2R|2 R" style="width:65px;" /><span class="teacher-ans">2<em>R</em></span></span>
+              </div>
+              <div id="e1c3-qc5-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：p_X = 2p_Y ⇒ d_Y = 2d_X；b = (R²σT⁴)/d²，因 b 与 T 相同，故 R ∝ d ⇒ R_Y = 2R_X = 2R。">
+                Model Steps: <em>p</em><sub>X</sub> = 2<em>p</em><sub>Y</sub> &rArr; <em>d</em><sub>Y</sub> = 2<em>d</em><sub>X</sub>. Since <em>b</em> = <em>R</em><sup>2</sup>&sigma;<em>T</em><sup>4</sup> / <em>d</em><sup>2</sup> and both <em>b</em> and <em>T</em> are identical, <em>R</em> &prop; <em>d</em> &rArr; <em>R</em><sub>Y</sub> = 2<em>R</em><sub>X</sub> = 2<em>R</em>.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="恒星的光谱线" data-i18n-mode="inline">Spectral lines of stars</h3></div>
+          <ol class="ws-list">
+            <li data-zh="恒星会放射连续频率的辐射，但它表面的气体会 {{e1c3_33b1}} 某些波长的辐射，星光通过棱镜或光栅后会形成连续光谱，光谱上在对应这些波长的位置会出现暗线，这些暗线称为 {{e1c3_33b2}} 谱线，这种光谱则称为 {{e1c3_33b3}} 光谱。">A star emits radiation of continuous frequency, but radiation of certain wavelengths is <span class="blank-wrap"><input class="blank" data-id="e1c3_33b1" data-ans="absorbed|吸收" style="width:95px;" /><span class="teacher-ans">absorbed</span></span> by the gas at the outer surface of the star. When starlight is examined using a prism or a grating, a continuous spectrum with dark lines corresponding to these wavelengths is formed. The dark lines are called <span class="blank-wrap"><input class="blank" data-id="e1c3_33b2" data-ans="absorption|吸收" style="width:100px;" /><span class="teacher-ans">absorption</span></span> lines. This kind of spectrum is called an <span class="blank-wrap"><input class="blank" data-id="e1c3_33b3" data-ans="absorption|吸收" style="width:100px;" /><span class="teacher-ans">absorption</span></span> spectrum.</li>
+            <li data-zh="吸收光谱揭示许多恒星的资料：<br/>(a) 每种元素都有各自独特的一组光谱线。因此，只要检视星光的光谱，我们便可知道恒星外围的气体中含有哪些 {{e1c3_33b4}}。<br/>(b) 吸收光谱在不同温度下呈不同面貌，我们可以据此推断出恒星的 {{e1c3_33b5}}。">The absorption spectrum of a star tells us a lot of information.<br/>(a) Each element has its own characteristic pattern of spectral lines. Therefore, by examining the spectrum, we can find what <span class="blank-wrap"><input class="blank" data-id="e1c3_33b4" data-ans="elements|element|元素" style="width:95px;" /><span class="teacher-ans">elements</span></span> exist in the gas at the star’s outer surface.<br/>(b) The absorption spectrum looks different at different temperatures. Therefore, the <span class="blank-wrap"><input class="blank" data-id="e1c3_33b5" data-ans="surface temperature|temperature|表面温度|表面溫度" style="width:150px;" /><span class="teacher-ans">surface temperature</span></span> of a star can be deduced.</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 500 92" style="max-width:485px;">
+              <defs>
+                <linearGradient id="absRainbow" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#6d28d9" />
+                  <stop offset="18%" stop-color="#2563eb" />
+                  <stop offset="38%" stop-color="#06b6d4" />
+                  <stop offset="56%" stop-color="#22c55e" />
+                  <stop offset="72%" stop-color="#eab308" />
+                  <stop offset="86%" stop-color="#f97316" />
+                  <stop offset="100%" stop-color="#dc2626" />
+                </linearGradient>
+              </defs>
+              <rect x="28" y="22" width="444" height="38" rx="4" fill="url(#absRainbow)" stroke="#0f172a" stroke-width="1.4" />
+              <!-- Dark absorption lines -->
+              <line x1="68" y1="22" x2="68" y2="60" stroke="#0f172a" stroke-width="3" />
+              <line x1="108" y1="22" x2="108" y2="60" stroke="#0f172a" stroke-width="2.5" />
+              <line x1="186" y1="22" x2="186" y2="60" stroke="#0f172a" stroke-width="3.5" />
+              <line x1="252" y1="22" x2="252" y2="60" stroke="#0f172a" stroke-width="2" />
+              <line x1="336" y1="22" x2="336" y2="60" stroke="#0f172a" stroke-width="2.5" />
+              <line x1="342" y1="22" x2="342" y2="60" stroke="#0f172a" stroke-width="2.5" />
+              <line x1="426" y1="22" x2="426" y2="60" stroke="#0f172a" stroke-width="3.5" />
+              <text x="28" y="76" font-size="10" fill="#475569">400 nm (Violet / Blue)</text>
+              <text x="250" y="76" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">Dark absorption lines</text>
+              <text x="472" y="76" text-anchor="end" font-size="10" fill="#475569">700 nm (Red)</text>
+            </svg>
+            <div class="diagram-caption" data-zh="恒星吸收光谱：连续光谱背景上出现代表外层气体吸收特定波长的暗线。" data-i18n-mode="inline">Stellar absorption spectrum: dark absorption lines superimposed on a continuous spectrum.</div>
+          </div>
+        </div>
+
+        <!-- Part C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="恒星的光谱型" data-i18n-mode="inline">Spectral classes of stars</h3></div>
+          <ol class="ws-list">
+            <li data-zh="恒星可依据表面温度分为七大 {{e1c3_33c1}}。">Stars can be classified into seven major <span class="blank-wrap"><input class="blank" data-id="e1c3_33c1" data-ans="spectral|光谱型|光譜型|光谱" style="width:90px;" /><span class="teacher-ans">spectral</span></span> classes according to their surface temperatures:</li>
+          </ol>
+
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th data-zh="光谱型" data-i18n-mode="inline">Class</th>
+                <th data-zh="表面温度 / K" data-i18n-mode="inline">Surface temperature / K</th>
+                <th data-zh="颜色" data-i18n-mode="inline">Perceived colour</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>O</strong></td>
+                <td>25 000&ndash;50 000</td>
+                <td data-zh="蓝" data-i18n-mode="inline"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#3b82f6;vertical-align:middle;margin-right:6px;"></span>blue</td>
+              </tr>
+              <tr>
+                <td><strong>B</strong></td>
+                <td>10 000&ndash;25 000</td>
+                <td data-zh="蓝白" data-i18n-mode="inline"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#93c5fd;vertical-align:middle;margin-right:6px;"></span>bluish-white</td>
+              </tr>
+              <tr>
+                <td><strong>A</strong></td>
+                <td>7400&ndash;10 000</td>
+                <td data-zh="白" data-i18n-mode="inline"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#f8fafc;border:1px solid #94a3b8;vertical-align:middle;margin-right:6px;"></span>white</td>
+              </tr>
+              <tr>
+                <td><strong>F</strong></td>
+                <td>6000&ndash;7400</td>
+                <td data-zh="黄白" data-i18n-mode="inline"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#fef9c3;border:1px solid #ca8a04;vertical-align:middle;margin-right:6px;"></span>yellowish-white</td>
+              </tr>
+              <tr>
+                <td><strong>G</strong></td>
+                <td>5000&ndash;6000</td>
+                <td data-zh="黄" data-i18n-mode="inline"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#facc15;vertical-align:middle;margin-right:6px;"></span>yellow</td>
+              </tr>
+              <tr>
+                <td><strong>K</strong></td>
+                <td>3500&ndash;5000</td>
+                <td data-zh="橙" data-i18n-mode="inline"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#fb923c;vertical-align:middle;margin-right:6px;"></span>orange</td>
+              </tr>
+              <tr>
+                <td><strong>M</strong></td>
+                <td>&lt; 3500</td>
+                <td data-zh="红" data-i18n-mode="inline"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#ef4444;vertical-align:middle;margin-right:6px;"></span>red</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="以下句子有助记忆光谱型符号的次序：<br/><strong>O</strong>h, <strong>B</strong>e <strong>A</strong> <strong>F</strong>ine <strong>G</strong>irl/Guy, <strong>K</strong>iss <strong>M</strong>e.">The order of the class symbols can be memorized this way:<br/><strong>O</strong>h, <strong>B</strong>e <strong>A</strong> <strong>F</strong>ine <strong>G</strong>irl/Guy, <strong>K</strong>iss <strong>M</strong>e.</li>
+            <li data-zh="太阳是 {{e1c3_33c2}} 型恒星。">The Sun is a <span class="blank-wrap"><input class="blank" data-id="e1c3_33c2" data-ans="G|g" style="width:50px;" /><span class="teacher-ans">G</span></span> star.</li>
+          </ol>
+        </div>
+
+        <!-- Part D -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">D</span><h3 class="part-title" data-zh="赫兹普龙—罗素图" data-i18n-mode="inline">Hertzsprung-Russell diagram</h3></div>
+          <ol class="ws-list">
+            <li data-zh="赫兹普龙—罗素图，简称赫罗图，是恒星的 {{e1c3_33d1}} 对 {{e1c3_33d2}} 的关系图，纵轴可以是光度 <em>L</em>、绝对星等 <em>M</em> 或恒星相对于太阳的光度，横轴可以是表面温度 <em>T</em> 或光谱型。">The Hertzsprung-Russell diagram (H-R diagram) plots stars’ <span class="blank-wrap"><input class="blank" data-id="e1c3_33d1" data-ans="luminosities|luminosity|光度" style="width:115px;" /><span class="teacher-ans">luminosities</span></span> against their <span class="blank-wrap"><input class="blank" data-id="e1c3_33d2" data-ans="surface temperatures|surface temperature|表面温度|表面溫度" style="width:155px;" /><span class="teacher-ans">surface temperatures</span></span>. The vertical axis can be luminosity <em>L</em>, absolute magnitude <em>M</em> or luminosity relative to that of the Sun. The horizontal axis can be surface temperature <em>T</em> or spectral class.</li>
+            <li data-zh="恒星在赫罗图上形成几个群组，分别是 {{e1c3_33d3}}、{{e1c3_33d4}} 和 {{e1c3_33d5}}。">Stars form groups in the H-R diagram: <span class="blank-wrap"><input class="blank" data-id="e1c3_33d3" data-ans="main sequence|主序|主序星" style="width:125px;" /><span class="teacher-ans">main sequence</span></span>, <span class="blank-wrap"><input class="blank" data-id="e1c3_33d4" data-ans="giant / red giant|red giant|giant|giants|red giants|巨星|红巨星|巨星／红巨星|巨星/红巨星" style="width:135px;" /><span class="teacher-ans">giant / red giant</span></span> and <span class="blank-wrap"><input class="blank" data-id="e1c3_33d5" data-ans="white dwarf|white dwarfs|白矮星" style="width:115px;" /><span class="teacher-ans">white dwarf</span></span>.</li>
+          </ol>
+
+          <!-- Full H-R Diagram SVG -->
+          <div class="diagram-card" style="margin:10px 0 12px;">
+            <svg viewBox="0 0 540 275" style="max-width:520px;">
+              <!-- Background frame -->
+              <rect x="74" y="28" width="424" height="202" rx="4" fill="#f8fafc" stroke="#334155" stroke-width="1.6" />
+              <!-- Vertical axis labels -->
+              <text x="20" y="130" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a" transform="rotate(-90 20 130)">Luminosity L / L_Sun</text>
+              <text x="66" y="46" text-anchor="end" font-size="9.5" fill="#475569">10⁶</text>
+              <text x="66" y="88" text-anchor="end" font-size="9.5" fill="#475569">10³</text>
+              <text x="66" y="132" text-anchor="end" font-size="9.5" fill="#475569">1</text>
+              <text x="66" y="176" text-anchor="end" font-size="9.5" fill="#475569">10⁻²</text>
+              <text x="66" y="220" text-anchor="end" font-size="9.5" fill="#475569">10⁻⁴</text>
+              <!-- Spectral class top axis -->
+              <text x="108" y="20" text-anchor="middle" font-size="11" font-weight="800" fill="#2563eb">O</text>
+              <text x="166" y="20" text-anchor="middle" font-size="11" font-weight="800" fill="#3b82f6">B</text>
+              <text x="224" y="20" text-anchor="middle" font-size="11" font-weight="800" fill="#64748b">A</text>
+              <text x="282" y="20" text-anchor="middle" font-size="11" font-weight="800" fill="#a16207">F</text>
+              <text x="340" y="20" text-anchor="middle" font-size="11" font-weight="800" fill="#ca8a04">G</text>
+              <text x="398" y="20" text-anchor="middle" font-size="11" font-weight="800" fill="#ea580c">K</text>
+              <text x="456" y="20" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">M</text>
+              <!-- Bottom temperature axis (DECREASING to the right) -->
+              <text x="108" y="245" text-anchor="middle" font-size="9.5" fill="#475569">30 000</text>
+              <text x="224" y="245" text-anchor="middle" font-size="9.5" fill="#475569">10 000</text>
+              <text x="340" y="245" text-anchor="middle" font-size="9.5" fill="#475569">6000</text>
+              <text x="456" y="245" text-anchor="middle" font-size="9.5" fill="#475569">3000</text>
+              <text x="286" y="264" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">&larr; Surface temperature T / K (increases to the left)</text>
+
+              <!-- Supergiants band -->
+              <ellipse cx="348" cy="54" rx="120" ry="16" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6" fill-opacity="0.7" />
+              <text x="348" y="58" text-anchor="middle" font-size="11" font-weight="800" fill="#9a3412">Supergiants</text>
+
+              <!-- Giants / Red Giants band -->
+              <ellipse cx="408" cy="100" rx="68" ry="20" fill="#fecaca" stroke="#dc2626" stroke-width="1.6" fill-opacity="0.75" />
+              <text x="408" y="104" text-anchor="middle" font-size="11" font-weight="800" fill="#991b1b">Giants / Red giants</text>
+
+              <!-- Main sequence diagonal band -->
+              <path d="M 96 42 C 165 76, 260 112, 345 142 C 402 162, 444 186, 476 214 L 462 224 C 428 196, 384 174, 328 154 C 242 124, 152 88, 86 54 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" fill-opacity="0.78" />
+              <text x="234" y="114" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1e3a8a" transform="rotate(21 234 114)">Main sequence (~90% of stars)</text>
+
+              <!-- Sun marker -->
+              <circle cx="340" cy="132" r="5.5" fill="#facc15" stroke="#a16207" stroke-width="1.8" />
+              <text x="328" y="124" text-anchor="end" font-size="10.5" font-weight="800" fill="#854d0e">Sun (G)</text>
+
+              <!-- White dwarfs band -->
+              <ellipse cx="212" cy="198" rx="66" ry="15" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6" fill-opacity="0.8" />
+              <text x="212" y="202" text-anchor="middle" font-size="11" font-weight="800" fill="#075985">White dwarfs</text>
+            </svg>
+            <div class="diagram-caption" data-zh="赫罗图 (H-R 图)：纵轴为光度 L（向上增大），横轴为表面温度 T（向左增大、向右减小），展示主序星、红巨星、超巨星与白矮星群组。" data-i18n-mode="inline">Hertzsprung-Russell (H-R) diagram: luminosity <em>L</em> vs surface temperature <em>T</em> (increasing to the left), showing main sequence, giants, supergiants and white dwarfs.</div>
+          </div>
+
+          <!-- 3-column comparison table matching Oxford worksheet -->
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th data-zh="主序" data-i18n-mode="inline">Main sequence</th>
+                <th data-zh="巨星／红巨星" data-i18n-mode="inline">Giant / red giant</th>
+                <th data-zh="白矮星" data-i18n-mode="inline">White dwarf</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <svg viewBox="0 0 110 72" style="max-width:105px; margin:0 auto; display:block;">
+                    <line x1="18" y1="60" x2="98" y2="60" stroke="#334155" stroke-width="1.4" />
+                    <line x1="18" y1="60" x2="18" y2="8" stroke="#334155" stroke-width="1.4" />
+                    <text x="10" y="16" font-size="9.5" font-style="italic" font-weight="700" fill="#0f172a">L</text>
+                    <text x="95" y="70" font-size="9.5" font-style="italic" font-weight="700" fill="#0f172a">T</text>
+                    <path d="M 28 16 Q 55 34 88 54" fill="none" stroke="#2563eb" stroke-width="7" stroke-linecap="round" opacity="0.65" />
+                  </svg>
+                </td>
+                <td>
+                  <svg viewBox="0 0 110 72" style="max-width:105px; margin:0 auto; display:block;">
+                    <line x1="18" y1="60" x2="98" y2="60" stroke="#334155" stroke-width="1.4" />
+                    <line x1="18" y1="60" x2="18" y2="8" stroke="#334155" stroke-width="1.4" />
+                    <text x="10" y="16" font-size="9.5" font-style="italic" font-weight="700" fill="#0f172a">L</text>
+                    <text x="95" y="70" font-size="9.5" font-style="italic" font-weight="700" fill="#0f172a">T</text>
+                    <ellipse cx="78" cy="22" rx="16" ry="8" fill="#ef4444" opacity="0.65" />
+                  </svg>
+                </td>
+                <td>
+                  <svg viewBox="0 0 110 72" style="max-width:105px; margin:0 auto; display:block;">
+                    <line x1="18" y1="60" x2="98" y2="60" stroke="#334155" stroke-width="1.4" />
+                    <line x1="18" y1="60" x2="18" y2="8" stroke="#334155" stroke-width="1.4" />
+                    <text x="10" y="16" font-size="9.5" font-style="italic" font-weight="700" fill="#0f172a">L</text>
+                    <text x="95" y="70" font-size="9.5" font-style="italic" font-weight="700" fill="#0f172a">T</text>
+                    <ellipse cx="44" cy="49" rx="16" ry="7" fill="#0284c7" opacity="0.65" />
+                  </svg>
+                </td>
+              </tr>
+              <tr>
+                <td style="text-align:left; vertical-align:top;" data-zh="&bull; 一般来说，表面温度愈高，光度也愈高<br/>&bull; 可以有不同的半径、光度、表面温度和颜色<br/>&bull; 约 90% 恒星属于这群组">&bull; in general, stars with higher surface temperatures are more luminous<br/>&bull; various luminosities, surface temperatures, radii and colours<br/>&bull; about 90% of stars belong to this group</td>
+                <td style="text-align:left; vertical-align:top;" data-zh="&bull; 光度高<br/>&bull; 表面温度低<br/>&bull; 半径长<br/>&bull; 通常呈红色<br/>&bull; 较大的称为超巨星">&bull; high luminosity<br/>&bull; low surface temperature<br/>&bull; large radius<br/>&bull; usually red<br/>&bull; larger stars are called supergiants</td>
+                <td style="text-align:left; vertical-align:top;" data-zh="&bull; 光度低<br/>&bull; 表面温度高<br/>&bull; 半径短<br/>&bull; 通常呈蓝白色<br/>&bull; 通常和地球大小相若">&bull; low luminosity<br/>&bull; high surface temperature<br/>&bull; small radius<br/>&bull; usually bluish-white<br/>&bull; usually about the size of the Earth</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <ol class="ws-list" start="3">
+            <li data-zh="太阳是 {{e1c3_33d6}} 星。">The Sun is a <span class="blank-wrap"><input class="blank" data-id="e1c3_33d6" data-ans="main sequence|主序" style="width:125px;" /><span class="teacher-ans">main sequence</span></span> star.</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 6</span>
+              <button class="btn btn-sm no-print" data-toggle="e1c3-qc6-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="以下赫罗图显示四颗恒星 W、X、Y 和 Z 的位置。哪个恒星最大？试简单解释。">The positions of four stars W, X, Y and Z are shown in the H-R diagram. Which star is the largest? Explain briefly.</div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 320 185" style="max-width:305px;">
+                <line x1="48" y1="154" x2="290" y2="154" stroke="#0f172a" stroke-width="1.8" />
+                <line x1="48" y1="154" x2="48" y2="18" stroke="#0f172a" stroke-width="1.8" />
+                <text x="20" y="88" text-anchor="middle" font-size="11.5" font-style="italic" font-weight="700" fill="#0f172a" transform="rotate(-90 20 88)">Luminosity L &uarr;</text>
+                <text x="170" y="176" text-anchor="middle" font-size="11" font-style="italic" font-weight="700" fill="#0f172a">&larr; Surface temperature T</text>
+                <!-- Dashed alignment rectangle -->
+                <line x1="115" y1="54" x2="235" y2="54" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3" />
+                <line x1="115" y1="116" x2="235" y2="116" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3" />
+                <line x1="115" y1="54" x2="115" y2="154" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3" />
+                <line x1="235" y1="54" x2="235" y2="154" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3" />
+                <!-- Stars W, X, Y, Z -->
+                <circle cx="115" cy="54" r="5" fill="#2563eb" />
+                <text x="104" y="47" text-anchor="end" font-size="12.5" font-weight="800" fill="#1e3a8a">W</text>
+                <circle cx="235" cy="54" r="5" fill="#dc2626" />
+                <text x="246" y="47" font-size="12.5" font-weight="800" fill="#991b1b">X</text>
+                <circle cx="115" cy="116" r="5" fill="#0284c7" />
+                <text x="104" y="114" text-anchor="end" font-size="12.5" font-weight="800" fill="#075985">Y</text>
+                <circle cx="235" cy="116" r="5" fill="#d97706" />
+                <text x="246" y="114" font-size="12.5" font-weight="800" fill="#92400e">Z</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="根据 <em>L</em> = 4&pi;<em>R</em><sup>2</sup>&sigma;<em>T</em><sup>4</sup>，如果 <em>T</em> 相同，<em>L</em> 较高的恒星 <em>R</em> 会较 {{e1c3_qc6_1}}。<br/><em>R</em><sub>W</sub> &gt; <em>R</em><sub>Y</sub> 和 {{e1c3_qc6_2}}<br/>此外，如果 <em>L</em> 相同，{{e1c3_qc6_3}}。<br/>因此 {{e1c3_qc6_4}}，恒星 {{e1c3_qc6_5}} 最大。">
+                By <em>L</em> = 4&pi;<em>R</em><sup>2</sup>&sigma;<em>T</em><sup>4</sup>, for two stars of the same <em>T</em>, the one with a higher <em>L</em> has a <span class="blank-wrap"><input class="blank" data-id="e1c3_qc6_1" data-ans="larger|bigger|greater|大|较大|較大" style="width:80px;" /><span class="teacher-ans">larger</span></span> <em>R</em>.<br/>
+                <em>R</em><sub>W</sub> &gt; <em>R</em><sub>Y</sub> and <span class="blank-wrap"><input class="blank" data-id="e1c3_qc6_2" data-ans="R_X > R_Z|RX > RZ|R_X>R_Z|RX>RZ" style="width:90px;" /><span class="teacher-ans"><em>R</em><sub>X</sub> &gt; <em>R</em><sub>Z</sub></span></span><br/>
+                Also, for two stars of the same <em>L</em>, <span class="blank-wrap"><input class="blank" data-id="e1c3_qc6_3" data-ans="the one with a lower T has a larger R|lower T has a larger R|T较低的恒星R会较大|T 较低的恒星 R 会较大" style="width:240px;" /><span class="teacher-ans">the one with a lower <em>T</em> has a larger <em>R</em></span></span>.<br/>
+                Hence <span class="blank-wrap"><input class="blank" data-id="e1c3_qc6_4" data-ans="R_X > R_W|RX > RW|R_X>R_W|RX>RW" style="width:90px;" /><span class="teacher-ans"><em>R</em><sub>X</sub> &gt; <em>R</em><sub>W</sub></span></span>, so star <span class="blank-wrap"><input class="blank" data-id="e1c3_qc6_5" data-ans="X|x" style="width:45px;" /><span class="teacher-ans">X</span></span> is the largest.
+              </div>
+              <div id="e1c3-qc6-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：由 L = 4πR²σT⁴：同 T 时 L 愈高则 R 愈大（R_W > R_Y 及 R_X > R_Z）；同 L 时 T 愈低则 R 愈大（R_X > R_W）。故 X 最大（位于赫罗图右上角）。">
+                Model Steps: By <em>L</em> = 4&pi;<em>R</em><sup>2</sup>&sigma;<em>T</em><sup>4</sup>, same <em>T</em> &rArr; higher <em>L</em> gives larger <em>R</em> (<em>R</em><sub>W</sub> &gt; <em>R</em><sub>Y</sub>, <em>R</em><sub>X</sub> &gt; <em>R</em><sub>Z</sub>); same <em>L</em> &rArr; lower <em>T</em> gives larger <em>R</em> (<em>R</em><sub>X</sub> &gt; <em>R</em><sub>W</sub>). Thus <strong>X</strong> is the largest (top-right of H-R diagram).
+              </div>
+            </div>
+          </div>
+
+          <!-- Student Sketch Pad 1: H-R Diagram Regions & Constant-Radius Lines -->
+          <div class="canvas-shell no-print">
+            <div class="canvas-bar">
+              <span data-zh="✏️ 绘图区：在赫罗图上草绘主序带、红巨星、超巨星、白矮星区域及等半径线（右上角半径最大）" data-i18n-mode="inline">✏️ Sketch Pad: Draw an H-R diagram (<em>L</em> vs <em>T</em>) with Main Sequence, Giants, White Dwarfs &amp; constant-radius lines</span>
+              <div class="pen-group">
+                <button type="button" class="pen-dot active" data-color="#0f172a" style="background:#0f172a;" title="Black"></button>
+                <button type="button" class="pen-dot" data-color="#2563eb" style="background:#2563eb;" title="Blue"></button>
+                <button type="button" class="pen-dot" data-color="#dc2626" style="background:#dc2626;" title="Red"></button>
+                <button type="button" class="pen-dot" data-color="#16a34a" style="background:#16a34a;" title="Green"></button>
+                <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+              </div>
+            </div>
+            <canvas class="draw-pad" width="800" height="195"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.4 THE DOPPLER EFFECT IN ASTRONOMY                  -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-4">
+        <div class="sec-banner"><span class="sec-num">3.4</span><h2 class="sec-name" data-zh="天文学中的多普勒效应" data-i18n-mode="inline">The Doppler effect in astronomy</h2></div>
+
+        <!-- Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="声音的多普勒效应" data-i18n-mode="inline">The Doppler effect of sound</h3></div>
+          <ol class="ws-list">
+            <li data-zh="假设一辆静止的消防车发出恒定频率的警笛声。声波均匀地向外传播（图 a），你听到的声音频率在任何地方都是 {{e1c3_34a1}} 的。">When a stationary fire truck gives out a siren sound of a constant frequency, the sound waves spread outwards evenly and the frequency of the sound you hear is <span class="blank-wrap"><input class="blank" data-id="e1c3_34a1" data-ans="the same|same|相同" style="width:90px;" /><span class="teacher-ans">the same</span></span> everywhere (Fig a).</li>
+            <li data-zh="如果消防车向前行驶，前面的声波会被「压缩」，后面的声波会被「拉伸」（图 b），因此，消防车移近你时，你会听到较高的音调，即波长较 {{e1c3_34a2}} 和频率较 {{e1c3_34a3}}；而消防车移离你时，你会听到较低的音调，即波长较 {{e1c3_34a4}} 和频率较 {{e1c3_34a5}}。">When the fire truck is moving forwards, the waves in front of it are ‘compressed’ and the waves behind are ‘stretched’ (Fig b). As the truck is approaching, you hear a higher pitch, i.e. a <span class="blank-wrap"><input class="blank" data-id="e1c3_34a2" data-ans="shorter|短|较短|較短" style="width:80px;" /><span class="teacher-ans">shorter</span></span> wavelength and a <span class="blank-wrap"><input class="blank" data-id="e1c3_34a3" data-ans="higher|高|较高|較高" style="width:80px;" /><span class="teacher-ans">higher</span></span> frequency. As the truck is leaving, you hear a lower pitch, i.e. a <span class="blank-wrap"><input class="blank" data-id="e1c3_34a4" data-ans="longer|长|長|较长|較長" style="width:80px;" /><span class="teacher-ans">longer</span></span> wavelength and a <span class="blank-wrap"><input class="blank" data-id="e1c3_34a5" data-ans="lower|低|较低|較低" style="width:80px;" /><span class="teacher-ans">lower</span></span> frequency.</li>
+          </ol>
+
+          <div class="diagram-row" style="margin:10px 0 12px;">
+            <div class="diagram-card">
+              <svg viewBox="0 0 240 135" style="max-width:235px;">
+                <circle cx="120" cy="64" r="16" fill="none" stroke="#2563eb" stroke-width="1.5" />
+                <circle cx="120" cy="64" r="32" fill="none" stroke="#2563eb" stroke-width="1.5" />
+                <circle cx="120" cy="64" r="48" fill="none" stroke="#2563eb" stroke-width="1.5" />
+                <circle cx="120" cy="64" r="6" fill="#dc2626" />
+                <text x="120" y="126" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Fig a: Stationary source</text>
+              </svg>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 240 135" style="max-width:235px;">
+                <circle cx="144" cy="64" r="14" fill="none" stroke="#2563eb" stroke-width="1.5" />
+                <circle cx="128" cy="64" r="29" fill="none" stroke="#2563eb" stroke-width="1.5" />
+                <circle cx="112" cy="64" r="45" fill="none" stroke="#2563eb" stroke-width="1.5" />
+                <circle cx="152" cy="64" r="6" fill="#dc2626" />
+                <!-- Motion arrow -->
+                <line x1="158" y1="64" x2="188" y2="64" stroke="#dc2626" stroke-width="2" />
+                <polygon points="188,60 196,64 188,68" fill="#dc2626" />
+                <text x="50" y="24" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b45309">Stretched (&lambda;&uarr;, f&darr;)</text>
+                <text x="192" y="24" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1d4ed8">Compressed (&lambda;&darr;, f&uarr;)</text>
+                <text x="120" y="126" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Fig b: Moving source &rarr;</text>
+              </svg>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="3">
+            <li data-zh="这现象称为 {{e1c3_34a6}} 效应。">This phenomenon is called the <span class="blank-wrap"><input class="blank" data-id="e1c3_34a6" data-ans="Doppler|doppler|多普勒" style="width:95px;" /><span class="teacher-ans">Doppler</span></span> effect.</li>
+          </ol>
+        </div>
+
+        <!-- Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="光的多普勒效应" data-i18n-mode="inline">The Doppler effect of light</h3></div>
+          <ol class="ws-list">
+            <li data-zh="光波也会出现多普勒效应。<br/>(a) 当恒星移近我们，星光的所有波长都显得较 {{e1c3_34b1}}，可见光会移向光谱 {{e1c3_34b2}} 色那端，这种颜色改变的现象称为 {{e1c3_34b3}} 移。<br/>(b) 当恒星移离我们，星光的所有波长都显得较 {{e1c3_34b4}}，可见光会移向光谱 {{e1c3_34b5}} 色那端，这现象称为 {{e1c3_34b6}} 移。">Light waves also exhibit the Doppler effect.<br/>(a) When a star is approaching us, the wavelengths of the light observed become <span class="blank-wrap"><input class="blank" data-id="e1c3_34b1" data-ans="shorter|短|较短|較短" style="width:80px;" /><span class="teacher-ans">shorter</span></span>. Visible light shifts towards the <span class="blank-wrap"><input class="blank" data-id="e1c3_34b2" data-ans="blue|蓝|藍" style="width:65px;" /><span class="teacher-ans">blue</span></span> end of the spectrum, i.e. <span class="blank-wrap"><input class="blank" data-id="e1c3_34b3" data-ans="blue|蓝|藍" style="width:65px;" /><span class="teacher-ans">blue</span></span> shift occurs.<br/>(b) When a star is receding from us, the wavelengths of light observed become <span class="blank-wrap"><input class="blank" data-id="e1c3_34b4" data-ans="longer|长|長|较长|較長" style="width:80px;" /><span class="teacher-ans">longer</span></span>. Visible light shifts towards the <span class="blank-wrap"><input class="blank" data-id="e1c3_34b5" data-ans="red|红|紅" style="width:65px;" /><span class="teacher-ans">red</span></span> end of the spectrum, i.e. <span class="blank-wrap"><input class="blank" data-id="e1c3_34b6" data-ans="red|红|紅" style="width:65px;" /><span class="teacher-ans">red</span></span> shift occurs.</li>
+          </ol>
+
+          <!-- Doppler red-shift & blue-shift spectral lines + radial velocity geometry SVG -->
+          <div class="diagram-row" style="margin:10px 0 12px;">
+            <div class="diagram-card">
+              <svg viewBox="0 0 280 155" style="max-width:275px;">
+                <defs>
+                  <linearGradient id="dopSpec" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#6d28d9" />
+                    <stop offset="22%" stop-color="#2563eb" />
+                    <stop offset="48%" stop-color="#22c55e" />
+                    <stop offset="72%" stop-color="#eab308" />
+                    <stop offset="100%" stop-color="#dc2626" />
+                  </linearGradient>
+                </defs>
+                <!-- Laboratory (stationary) -->
+                <text x="10" y="18" font-size="9.5" font-weight="700" fill="#0f172a">Laboratory (unshifted &lambda;₀)</text>
+                <rect x="10" y="24" width="260" height="22" rx="3" fill="url(#dopSpec)" stroke="#0f172a" stroke-width="1" />
+                <line x1="80" y1="24" x2="80" y2="46" stroke="#0f172a" stroke-width="2.6" />
+                <line x1="145" y1="24" x2="145" y2="46" stroke="#0f172a" stroke-width="2.6" />
+                <line x1="215" y1="24" x2="215" y2="46" stroke="#0f172a" stroke-width="2.6" />
+
+                <!-- Approaching (blue shift) -->
+                <text x="10" y="68" font-size="9.5" font-weight="700" fill="#1d4ed8">Approaching: Blue shift (&lambda; &lt; &lambda;₀) &larr;</text>
+                <rect x="10" y="74" width="260" height="22" rx="3" fill="url(#dopSpec)" stroke="#0f172a" stroke-width="1" />
+                <line x1="62" y1="74" x2="62" y2="96" stroke="#0f172a" stroke-width="2.6" />
+                <line x1="127" y1="74" x2="127" y2="96" stroke="#0f172a" stroke-width="2.6" />
+                <line x1="197" y1="74" x2="197" y2="96" stroke="#0f172a" stroke-width="2.6" />
+
+                <!-- Receding (red shift) -->
+                <text x="10" y="118" font-size="9.5" font-weight="700" fill="#b91c1c">Receding: Red shift (&lambda; &gt; &lambda;₀) &rarr;</text>
+                <rect x="10" y="124" width="260" height="22" rx="3" fill="url(#dopSpec)" stroke="#0f172a" stroke-width="1" />
+                <line x1="98" y1="124" x2="98" y2="146" stroke="#0f172a" stroke-width="2.6" />
+                <line x1="163" y1="124" x2="163" y2="146" stroke="#0f172a" stroke-width="2.6" />
+                <line x1="233" y1="124" x2="233" y2="146" stroke="#0f172a" stroke-width="2.6" />
+              </svg>
+              <div class="diagram-caption" data-zh="多普勒蓝移（移近）与红移（移离）吸收谱线对比" data-i18n-mode="inline">Doppler blue-shift (approaching) vs red-shift (receding) spectral lines</div>
+            </div>
+
+            <div class="diagram-card">
+              <svg viewBox="0 0 280 155" style="max-width:275px;">
+                <!-- Earth -->
+                <circle cx="38" cy="112" r="14" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.6" />
+                <text x="38" y="142" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e3a8a">Earth</text>
+                <!-- Line of sight -->
+                <line x1="52" y1="112" x2="255" y2="112" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3" />
+                <!-- Star -->
+                <circle cx="152" cy="112" r="7" fill="#f59e0b" stroke="#b45309" stroke-width="1.5" />
+                <text x="148" y="135" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">Star</text>
+                <!-- Radial velocity v_r -->
+                <line x1="159" y1="112" x2="232" y2="112" stroke="#dc2626" stroke-width="2.4" />
+                <polygon points="232,107 242,112 232,117" fill="#dc2626" />
+                <text x="206" y="130" text-anchor="middle" font-size="10" font-weight="700" fill="#dc2626">radial velocity v_r</text>
+                <!-- Transverse velocity -->
+                <line x1="152" y1="105" x2="152" y2="42" stroke="#0284c7" stroke-width="2.2" />
+                <polygon points="147,42 152,32 157,42" fill="#0284c7" />
+                <text x="144" y="54" text-anchor="end" font-size="10" font-weight="700" fill="#0369a1">transverse</text>
+                <text x="144" y="66" text-anchor="end" font-size="10" font-weight="700" fill="#0369a1">velocity</text>
+                <!-- Resultant v -->
+                <line x1="157" y1="107" x2="229" y2="42" stroke="#0f172a" stroke-width="2.4" />
+                <polygon points="224,39 235,36 231,47" fill="#0f172a" />
+                <text x="202" y="62" font-size="12" font-style="italic" font-weight="800" fill="#0f172a">v</text>
+                <!-- Dashed rectangle -->
+                <line x1="152" y1="36" x2="235" y2="36" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3" />
+                <line x1="235" y1="36" x2="235" y2="112" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3" />
+              </svg>
+              <div class="diagram-caption" data-zh="恒星速度分解：仅沿视线方向的径向速度 v_r 产生多普勒频移" data-i18n-mode="inline">Only the radial velocity component <em>v</em><sub>r</sub> along the line of sight produces the Doppler shift</div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="假设一颗恒星发出波长为 <em>&lambda;</em><sub>0</sub> 的辐射，并以速度 <em>v</em> 远离地球。因为出现多普勒效应，所以在地球上观察到的波长会变为 <em>&lambda;</em>。波长的偏移 &Delta;<em>&lambda;</em> (= <em>&lambda;</em> &minus; <em>&lambda;</em><sub>0</sub>) 可用以下方程求得：<br/><div class='math-box'><span class='frac'><span class='num'>&Delta;<em>&lambda;</em></span><span class='den'><em>&lambda;</em><sub>0</sub></span></span> &approx; <span class='frac'><span class='num'><em>v</em><sub>r</sub></span><span class='den'><em>c</em></span></span> &nbsp;(|<em>v</em><sub>r</sub>| &Lt; <em>c</em>)</div><br/>其中 <em>v</em><sub>r</sub> 是恒星的 {{e1c3_34b7}} 速度，<em>c</em> 是 {{e1c3_34b8}} 速。">Suppose a star is moving away from the Earth with velocity <em>v</em>. It emits radiation of wavelength <em>&lambda;</em><sub>0</sub>. The wavelength of the radiation measured on the Earth is <em>&lambda;</em> due to Doppler effect. The shift in wavelength &Delta;<em>&lambda;</em> (= <em>&lambda;</em> &minus; <em>&lambda;</em><sub>0</sub>) is given by:<br/><div class="math-box"><span class="frac"><span class="num">&Delta;<em>&lambda;</em></span><span class="den"><em>&lambda;</em><sub>0</sub></span></span> &approx; <span class="frac"><span class="num"><em>v</em><sub>r</sub></span><span class="den"><em>c</em></span></span> &nbsp;<span style="font-family:var(--font-sans); font-size:13px; color:var(--muted);">(for <em>v</em><sub>r</sub> &Lt; <em>c</em>)</span></div><br/>where <em>v</em><sub>r</sub> is the <span class="blank-wrap"><input class="blank" data-id="e1c3_34b7" data-ans="radial|径向|徑向" style="width:80px;" /><span class="teacher-ans">radial</span></span> velocity of the star, <em>c</em> is the speed of <span class="blank-wrap"><input class="blank" data-id="e1c3_34b8" data-ans="light|光" style="width:70px;" /><span class="teacher-ans">light</span></span>.</li>
+            <li data-zh="在这方程中，<br/>(a) 如果恒星移离地球，&Delta;<em>&lambda;</em> 和 <em>v</em><sub>r</sub> 都是 {{e1c3_34b9}} 值（红移）；<br/>(b) 如果恒星移近地球，&Delta;<em>&lambda;</em> 和 <em>v</em><sub>r</sub> 都是 {{e1c3_34b10}} 值（蓝移）。">In the above formula,<br/>(a) &Delta;<em>&lambda;</em> and <em>v</em><sub>r</sub> are <span class="blank-wrap"><input class="blank" data-id="e1c3_34b9" data-ans="positive|正" style="width:85px;" /><span class="teacher-ans">positive</span></span> if the star is receding from the Earth (red shift).<br/>(b) &Delta;<em>&lambda;</em> and <em>v</em><sub>r</sub> are <span class="blank-wrap"><input class="blank" data-id="e1c3_34b10" data-ans="negative|负|負" style="width:85px;" /><span class="teacher-ans">negative</span></span> if the star is approaching the Earth (blue shift).</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 7</span>
+              <button class="btn btn-sm no-print" data-toggle="e1c3-qc7-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="在地球观测，某恒星的一条吸收谱线的波长是 <strong>548.50 nm</strong>，根据实验室的量度结果，这谱线没有偏移时的波长是 <strong>548.64 nm</strong>。<br/>(a) 这恒星正移近还是移离地球？<br/>(b) 求这恒星的径向速度。">The wavelength of an absorption line from a star is measured to be <strong>548.50 nm</strong> on the Earth. According to laboratory measurements, the line has an unshifted wavelength of <strong>548.64 nm</strong>.<br/>(a) Is the star approaching or receding from the Earth?<br/>(b) Find the radial velocity of the star.</div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 由于 <em>&lambda;</em> {{e1c3_qc7_1}} <em>&lambda;</em><sub>0</sub>，这恒星正 {{e1c3_qc7_2}} 地球。<br/>(b) 根据 &Delta;<em>&lambda;</em> / <em>&lambda;</em><sub>0</sub> &approx; <em>v</em><sub>r</sub> / <em>c</em>，<br/><em>v</em><sub>r</sub> = [(548.50 &minus; 548.64) / 548.64] &times; 3.00 &times; 10<sup>8</sup> = {{e1c3_qc7_3}} m s<sup>&minus;1</sup><br/>恒星的径向速度是 {{e1c3_qc7_4}} m s<sup>&minus;1</sup>（指向地球）。">
+                (a) Since <em>&lambda;</em> <span class="blank-wrap"><select class="blank-select" data-id="e1c3_qc7_1" data-ans="<"><option value="">--</option><option value="<">&lt;</option><option value="=">=</option><option value=">">&gt;</option></select><span class="teacher-ans">&lt;</span></span> <em>&lambda;</em><sub>0</sub>, the star is <span class="blank-wrap"><input class="blank" data-id="e1c3_qc7_2" data-ans="approaching|移近|靠近" style="width:105px;" /><span class="teacher-ans">approaching</span></span> the Earth.<br/>
+                (b) By <span class="frac"><span class="num">&Delta;<em>&lambda;</em></span><span class="den"><em>&lambda;</em><sub>0</sub></span></span> &approx; <span class="frac"><span class="num"><em>v</em><sub>r</sub></span><span class="den"><em>c</em></span></span>,<br/>
+                <em>v</em><sub>r</sub> = <span class="frac"><span class="num">548.50 &minus; 548.64</span><span class="den">548.64</span></span> &times; 3.00 &times; 10<sup>8</sup> = <span class="blank-wrap"><input class="blank" data-id="e1c3_qc7_3" data-ans="-76 600|-76600|-7.66×10^4|-7.66*10^4|-7.66e4" style="width:105px;" /><span class="teacher-ans">&minus;76 600</span></span> m s<sup>&minus;1</sup><br/>
+                The radial velocity of the star is <span class="blank-wrap"><input class="blank" data-id="e1c3_qc7_4" data-ans="76 600|76600|7.66×10^4|7.66*10^4|7.66e4" style="width:95px;" /><span class="teacher-ans">76 600</span></span> m s<sup>&minus;1</sup> towards the Earth.
+              </div>
+              <div id="e1c3-qc7-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) λ = 548.50 nm &lt; λ₀ = 548.64 nm（蓝移），故恒星正移近地球。(b) v_r = (−0.14 / 548.64) × 3.00 × 10⁸ = −76 600 m s⁻¹，即 76 600 m s⁻¹ 指向地球。">
+                Model Steps: (a) <em>&lambda;</em> &lt; <em>&lambda;</em><sub>0</sub> (blue shift) &rArr; approaching the Earth. (b) <em>v</em><sub>r</sub> = (&minus;0.14 / 548.64) &times; 3.00 &times; 10<sup>8</sup> = &minus;76 600 m s<sup>&minus;1</sup> (i.e. 76 600 m s<sup>&minus;1</sup> towards the Earth).
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="多普勒效应的应用" data-i18n-mode="inline">Applications of the Doppler effect</h3></div>
+
+          <!-- Item 1: Exoplanets -->
+          <ol class="ws-list">
+            <li data-zh="<strong>寻找太阳系外行星</strong><br/>(a) 太阳系外行星不发光，难以直接观察到，但因为它会围绕恒星旋转，所以两个星体就会以相同 {{e1c3_34c2}} 围绕整个系统的 {{e1c3_34c1}} 运行。<br/>(b) 如果标绘线图展示径向速度 <em>v</em><sub>r</sub> 随时间 <em>t</em> 的变化，就会得出恒星的径向速度曲线。"><strong>In search of exoplanets</strong><br/>(a) Exoplanets are planets outside our solar system. It is difficult to observe them directly since they do not emit light. However, as an exoplanet orbits a star, both bodies move around the <span class="blank-wrap"><input class="blank" data-id="e1c3_34c1" data-ans="centre of mass|center of mass|质心|質心" style="width:125px;" /><span class="teacher-ans">centre of mass</span></span> of this system with the same <span class="blank-wrap"><input class="blank" data-id="e1c3_34c2" data-ans="period|周期|週期" style="width:80px;" /><span class="teacher-ans">period</span></span>.<br/>(b) By plotting the radial velocity <em>v</em><sub>r</sub> against time <em>t</em>, we obtain its radial velocity curve.</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 8</span>
+              <button class="btn btn-sm no-print" data-toggle="e1c3-qc8-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="天文学家观察到某恒星沿半径很小的圆周轨道运行，且附近没有其他恒星，估计有一颗行星围绕该恒星运行。其径向速度曲线如图所示。已知恒星的质量是 <strong>1.8 &times; 10<sup>29</sup> kg</strong>，求行星的轨道半径 <em>r</em> 和运行速率 <em>v</em>。">A star is observed to move in a circular orbit of very small radius without any other stars nearby. An exoplanet is expected to orbit it. Its radial velocity curve is as shown. The mass of the star is found to be <strong>1.8 &times; 10<sup>29</sup> kg</strong>. Find the orbital radius <em>r</em> and orbital speed <em>v</em> of the planet.</div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 340 135" style="max-width:320px;">
+                <!-- Axes -->
+                <line x1="48" y1="68" x2="312" y2="68" stroke="#0f172a" stroke-width="1.6" />
+                <line x1="48" y1="120" x2="48" y2="16" stroke="#0f172a" stroke-width="1.6" />
+                <text x="16" y="72" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a" transform="rotate(-90 16 72)">v_r / km s⁻¹</text>
+                <text x="314" y="84" text-anchor="end" font-size="10.5" font-weight="700" fill="#0f172a">t / day</text>
+                <text x="38" y="72" text-anchor="end" font-size="10" fill="#475569">0</text>
+                <!-- Sine curve: one full period from x=48 to x=228 (180px = 5.2 days) -->
+                <path d="M 48 68 C 72 22, 114 22, 138 68 C 162 114, 204 114, 228 68 C 252 22, 286 22, 304 58" fill="none" stroke="#2563eb" stroke-width="2.4" />
+                <line x1="228" y1="63" x2="228" y2="73" stroke="#dc2626" stroke-width="1.8" />
+                <text x="228" y="86" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">5.2</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="行星的角速率 <em>&omega;</em> = 2&pi; / <em>T</em> = 2&pi; / (5.2 &times; 24 &times; 3600) = {{e1c3_qc8_1}} rad s<sup>&minus;1</sup><br/>根据 <em>GMm</em> / <em>r</em><sup>2</sup> = <em>mr&omega;</em><sup>2</sup>，<br/><em>r</em> = (<em>GM</em> / <em>&omega;</em><sup>2</sup>)<sup>1/3</sup> = [(6.67 &times; 10<sup>&minus;11</sup> &times; 1.8 &times; 10<sup>29</sup>) / (1.40 &times; 10<sup>&minus;5</sup>)<sup>2</sup>]<sup>1/3</sup> = {{e1c3_qc8_2}} m<br/><em>v</em> = <em>r&omega;</em> = 3.94 &times; 10<sup>9</sup> &times; 1.40 &times; 10<sup>&minus;5</sup> = {{e1c3_qc8_3}} m s<sup>&minus;1</sup>">
+                Angular speed of the planet <em>&omega;</em> = <span class="frac"><span class="num">2&pi;</span><span class="den"><em>T</em></span></span> = <span class="frac"><span class="num">2&pi;</span><span class="den">5.2 &times; 24 &times; 3600</span></span> = <span class="blank-wrap"><input class="blank" data-id="e1c3_qc8_1" data-ans="1.40×10^-5|1.40*10^-5|1.40e-5|1.4×10^-5|1.4e-5|1.40×10⁻⁵" style="width:115px;" /><span class="teacher-ans">1.40 &times; 10<sup>&minus;5</sup></span></span> rad s<sup>&minus;1</sup><br/>
+                By <span class="frac"><span class="num"><em>GMm</em></span><span class="den"><em>r</em><sup>2</sup></span></span> = <em>mr&omega;</em><sup>2</sup>,<br/>
+                <em>r</em> = <span class="frac"><span class="num"><em>GM</em></span><span class="den"><em>&omega;</em><sup>2</sup></span></span><sup>1/3</sup> = <span class="blank-wrap"><input class="blank" data-id="e1c3_qc8_2" data-ans="3.94×10^9|3.94*10^9|3.94e9|3.94×10⁹" style="width:110px;" /><span class="teacher-ans">3.94 &times; 10<sup>9</sup></span></span> m<br/>
+                <em>v</em> = <em>r&omega;</em> = 3.94 &times; 10<sup>9</sup> &times; 1.40 &times; 10<sup>&minus;5</sup> = <span class="blank-wrap"><input class="blank" data-id="e1c3_qc8_3" data-ans="5.52×10^4|5.52*10^4|5.52e4|55200|5.52×10⁴" style="width:110px;" /><span class="teacher-ans">5.52 &times; 10<sup>4</sup></span></span> m s<sup>&minus;1</sup>
+              </div>
+              <div id="e1c3-qc8-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：T = 5.2 天 = 4.493 × 10⁵ s ⇒ ω = 2π/T = 1.40 × 10⁻⁵ rad s⁻¹；由 GMm/r² = mrω² 得 r = (6.67×10⁻¹¹ × 1.8×10²⁹ / (1.40×10⁻⁵)²)^(1/3) = 3.94 × 10⁹ m；v = rω = 5.52 × 10⁴ m s⁻¹。">
+                Model Steps: <em>T</em> = 5.2 days = 4.493 &times; 10<sup>5</sup> s &rArr; <em>&omega;</em> = 1.40 &times; 10<sup>&minus;5</sup> rad s<sup>&minus;1</sup>. From <em>GMm/r</em><sup>2</sup> = <em>mr&omega;</em><sup>2</sup>, <em>r</em> = [6.67&times;10<sup>&minus;11</sup> &times; 1.8&times;10<sup>29</sup> / (1.40&times;10<sup>&minus;5</sup>)<sup>2</sup>]<sup>1/3</sup> = 3.94 &times; 10<sup>9</sup> m, and <em>v</em> = <em>r&omega;</em> = 5.52 &times; 10<sup>4</sup> m s<sup>&minus;1</sup>.
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: Binary systems -->
+          <ol class="ws-list" start="2">
+            <li data-zh="<strong>寻找双星系统</strong><br/>{{e1c3_34c3}} 是指一个由两颗恒星组成的系统，这两颗恒星以相同 {{e1c3_34c4}} 围绕它们的质心运行。绘画 {{e1c3_34c5}} 曲线可以研究它们的运动。"><strong>In search of binary systems</strong><br/>A <span class="blank-wrap"><input class="blank" data-id="e1c3_34c3" data-ans="binary system|binary star system|双星系统|雙星系統" style="width:120px;" /><span class="teacher-ans">binary system</span></span> consists of two stars orbiting the centre of mass of the system with the same <span class="blank-wrap"><input class="blank" data-id="e1c3_34c4" data-ans="period|周期|週期" style="width:80px;" /><span class="teacher-ans">period</span></span>. The <span class="blank-wrap"><input class="blank" data-id="e1c3_34c5" data-ans="radial velocity|径向速度|徑向速度" style="width:120px;" /><span class="teacher-ans">radial velocity</span></span> curves can be plotted and used to study the motions of the stars.</li>
+          </ol>
+
+          <div class="diagram-row" style="margin:10px 0 12px;">
+            <div class="diagram-card">
+              <svg viewBox="0 0 250 140" style="max-width:240px;">
+                <!-- Orbits -->
+                <circle cx="120" cy="64" r="24" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4 3" />
+                <circle cx="120" cy="64" r="46" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3" />
+                <!-- Centre of mass -->
+                <line x1="115" y1="64" x2="125" y2="64" stroke="#0f172a" stroke-width="2" />
+                <line x1="120" y1="59" x2="120" y2="69" stroke="#0f172a" stroke-width="2" />
+                <text x="120" y="81" text-anchor="middle" font-size="9" font-weight="700" fill="#334155">centre of mass</text>
+                <!-- Star A (inner) & Star B (outer) -->
+                <circle cx="96" cy="64" r="7" fill="#2563eb" />
+                <text x="84" y="54" text-anchor="end" font-size="10" font-weight="700" fill="#1d4ed8">star A</text>
+                <circle cx="166" cy="64" r="5.5" fill="#dc2626" />
+                <text x="176" y="54" font-size="10" font-weight="700" fill="#b91c1c">star B</text>
+                <!-- Observer -->
+                <text x="120" y="132" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">&uarr; Observer (along orbital plane)</text>
+              </svg>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 260 140" style="max-width:250px;">
+                <line x1="34" y1="70" x2="246" y2="70" stroke="#0f172a" stroke-width="1.5" />
+                <line x1="34" y1="124" x2="34" y2="16" stroke="#0f172a" stroke-width="1.5" />
+                <text x="14" y="70" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a" transform="rotate(-90 14 70)">radial velocity</text>
+                <text x="242" y="84" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">time</text>
+                <text x="26" y="74" text-anchor="end" font-size="9.5" fill="#475569">0</text>
+                <!-- Star A (smaller amplitude) -->
+                <path d="M 34 70 C 56 44, 88 44, 110 70 C 132 96, 164 96, 186 70 C 208 44, 232 44, 244 62" fill="none" stroke="#2563eb" stroke-width="2" />
+                <text x="72" y="42" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1d4ed8">star A</text>
+                <!-- Star B (larger amplitude, opposite phase) -->
+                <path d="M 34 70 C 56 122, 88 122, 110 70 C 132 18, 164 18, 186 70 C 208 122, 232 122, 244 84" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="4 2" />
+                <text x="148" y="24" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b91c1c">star B</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 9</span>
+              <button class="btn btn-sm no-print" data-toggle="e1c3-qc9-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="天文学家研究由恒星 X 和 Y 组成的双星系统时，沿 X 的轨道平面观察，标绘出它的径向速度曲线如下。<br/>(a) 求 X 的运行速率和轨道周期。<br/>(b) 求 X 的轨道半径。<br/>(c) 天文学家根据 Y 的径向速度曲线，计算出 Y 的轨道半径是 X 的两倍。求 X 和 Y 之间的距离。">An astronomer studies a binary system of stars X and Y. He plots the radial velocity curve shown according to the observation on X along its orbital plane.<br/>(a) Find the orbital speed and period of X.<br/>(b) Find the orbital radius of X.<br/>(c) From the radial velocity curve of Y, its orbital radius is found to be twice that of X. Find the distance between X and Y.</div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 360 150" style="max-width:340px;">
+                <line x1="60" y1="76" x2="330" y2="76" stroke="#0f172a" stroke-width="1.6" />
+                <line x1="60" y1="136" x2="60" y2="16" stroke="#0f172a" stroke-width="1.6" />
+                <text x="16" y="76" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" transform="rotate(-90 16 76)">radial velocity / km s⁻¹</text>
+                <text x="330" y="92" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">time / day</text>
+                <!-- Dashed peak lines -->
+                <line x1="60" y1="30" x2="320" y2="30" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3" />
+                <line x1="60" y1="122" x2="320" y2="122" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3" />
+                <text x="54" y="34" text-anchor="end" font-size="10" font-weight="700" fill="#1d4ed8">250</text>
+                <text x="54" y="80" text-anchor="end" font-size="10" fill="#475569">0</text>
+                <text x="54" y="126" text-anchor="end" font-size="10" font-weight="700" fill="#1d4ed8">&minus;250</text>
+                <!-- Sinusoid: half-period 0.6 at x=165, full period 1.2 at x=270 -->
+                <path d="M 60 76 C 88 15, 137 15, 165 76 C 193 137, 242 137, 270 76 C 288 38, 308 26, 322 30" fill="none" stroke="#2563eb" stroke-width="2.4" />
+                <text x="165" y="92" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">0.6</text>
+                <text x="270" y="92" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">1.2</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 运行速率 <em>v</em> = {{e1c3_qc9_1}} km s<sup>&minus;1</sup>；轨道周期 <em>T</em> = {{e1c3_qc9_2}} 天<br/>(b) 角速率 <em>&omega;</em> = 2&pi; / <em>T</em> = 2&pi; / (1.2 &times; 24 &times; 3600) = {{e1c3_qc9_3}} rad s<sup>&minus;1</sup><br/>根据 <em>v</em> = <em>r&omega;</em>，轨道半径 <em>r</em> = <em>v</em> / <em>&omega;</em> = {{e1c3_qc9_4}} m<br/>(c) 距离 = <em>r</em><sub>X</sub> + <em>r</em><sub>Y</sub> = 4.13 &times; 10<sup>9</sup> + 2(4.13 &times; 10<sup>9</sup>) = {{e1c3_qc9_5}} m">
+                (a) Orbital speed <em>v</em> = <span class="blank-wrap"><input class="blank" data-id="e1c3_qc9_1" data-ans="250|250 km s^-1" style="width:70px;" /><span class="teacher-ans">250</span></span> km s<sup>&minus;1</sup>; &nbsp;Period <em>T</em> = <span class="blank-wrap"><input class="blank" data-id="e1c3_qc9_2" data-ans="1.2|1.2 days" style="width:65px;" /><span class="teacher-ans">1.2</span></span> days<br/>
+                (b) Angular speed <em>&omega;</em> = <span class="frac"><span class="num">2&pi;</span><span class="den"><em>T</em></span></span> = <span class="frac"><span class="num">2&pi;</span><span class="den">1.2 &times; 24 &times; 3600</span></span> = <span class="blank-wrap"><input class="blank" data-id="e1c3_qc9_3" data-ans="6.06×10^-5|6.06*10^-5|6.06e-5|6.06×10⁻⁵" style="width:115px;" /><span class="teacher-ans">6.06 &times; 10<sup>&minus;5</sup></span></span> rad s<sup>&minus;1</sup><br/>
+                By <em>v</em> = <em>r&omega;</em>, radius <em>r</em> = <span class="frac"><span class="num"><em>v</em></span><span class="den"><em>&omega;</em></span></span> = <span class="blank-wrap"><input class="blank" data-id="e1c3_qc9_4" data-ans="4.13×10^9|4.13*10^9|4.13e9|4.13×10⁹" style="width:110px;" /><span class="teacher-ans">4.13 &times; 10<sup>9</sup></span></span> m<br/>
+                (c) Distance = <em>r</em><sub>X</sub> + <em>r</em><sub>Y</sub> = 4.13 &times; 10<sup>9</sup> + 2(4.13 &times; 10<sup>9</sup>) = <span class="blank-wrap"><input class="blank" data-id="e1c3_qc9_5" data-ans="1.24×10^10|1.24*10^10|1.24e10|1.24×10¹⁰" style="width:115px;" /><span class="teacher-ans">1.24 &times; 10<sup>10</sup></span></span> m
+              </div>
+              <div id="e1c3-qc9-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 由曲线波幅得 v = 250 km s⁻¹，一完整周期 T = 1.2 天；(b) ω = 2π / (1.2×86400) = 6.06×10⁻⁵ rad s⁻¹，r_X = (250×10³) / (6.06×10⁻⁵) = 4.13×10⁹ m；(c) 间距 = r_X + 2r_X = 3 × 4.13×10⁹ = 1.24×10¹⁰ m。">
+                Model Steps: (a) Amplitude <em>v</em> = 250 km s<sup>&minus;1</sup>, period <em>T</em> = 1.2 days. (b) <em>&omega;</em> = 2&pi; / (1.2 &times; 86 400) = 6.06 &times; 10<sup>&minus;5</sup> rad s<sup>&minus;1</sup>; <em>r</em><sub>X</sub> = (250 &times; 10<sup>3</sup>) / (6.06 &times; 10<sup>&minus;5</sup>) = 4.13 &times; 10<sup>9</sup> m. (c) Distance = <em>r</em><sub>X</sub> + 2<em>r</em><sub>X</sub> = 1.24 &times; 10<sup>10</sup> m.
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3: Dark matter -->
+          <ol class="ws-list" start="3">
+            <li data-zh="<strong>为暗物质的存在提供证据</strong><br/>(a) 在星系中，所有恒星都围绕星系中心运行。多普勒效应可以用来找出恒星的径向速度，从而推断出它们的运行速率。把运行速率随恒星与星系中心距离的变化绘成线图，便会得出该星系的 {{e1c3_34c6}}。<br/>(b) 观察结果显示，较远的恒星以相同或较高的速率围绕星系中心运行。这个结果意味着星系中除了观测到的物质外，应该还有大量观测不到的物质分布在离星系中心很远的地方。这些物质称为 {{e1c3_34c7}}，正是暗物质的引力提供了向心力，使恒星保持以高速运行。"><strong>Provide evidence for the existence of dark matter</strong><br/>(a) All stars in a galaxy orbit the galactic centre. The Doppler effect can be used to measure the stars’ radial velocities, which in turn help deduce their orbital speeds. When their orbital speeds are plotted against their distances from the galactic centre, we obtain the <span class="blank-wrap"><input class="blank" data-id="e1c3_34c6" data-ans="rotation curve|旋转曲线|旋轉曲線" style="width:120px;" /><span class="teacher-ans">rotation curve</span></span> of the galaxy.<br/>(b) Observation shows that further stars revolve around the galactic centre at equal or increasing speeds. This suggests that there should be much more matter than we have observed at a large distance from the galactic centre. This missing matter is called <span class="blank-wrap"><input class="blank" data-id="e1c3_34c7" data-ans="dark matter|暗物质|暗物質" style="width:105px;" /><span class="teacher-ans">dark matter</span></span>. The gravitational pull of dark matter provides the centripetal force to keep the stars at high orbital speed.</li>
+          </ol>
+
+          <!-- Galaxy rotation curve SVG -->
+          <div class="diagram-card" style="margin:10px 0 14px;">
+            <svg viewBox="0 0 460 195" style="max-width:445px;">
+              <!-- Axes -->
+              <line x1="56" y1="158" x2="430" y2="158" stroke="#0f172a" stroke-width="1.7" />
+              <line x1="56" y1="158" x2="56" y2="20" stroke="#0f172a" stroke-width="1.7" />
+              <text x="18" y="90" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a" transform="rotate(-90 18 90)">orbital speed / km s⁻¹</text>
+              <text x="245" y="186" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">distance from galactic centre / kpc</text>
+              <!-- Y ticks -->
+              <text x="48" y="162" text-anchor="end" font-size="9.5" fill="#475569">0</text>
+              <text x="48" y="122" text-anchor="end" font-size="9.5" fill="#475569">100</text>
+              <text x="48" y="82" text-anchor="end" font-size="9.5" fill="#475569">200</text>
+              <text x="48" y="42" text-anchor="end" font-size="9.5" fill="#475569">300</text>
+              <!-- X ticks: 0 to 35 kpc => 10px per kpc from x=56 to 406 -->
+              <text x="106" y="172" text-anchor="middle" font-size="9.5" fill="#475569">5</text>
+              <text x="156" y="172" text-anchor="middle" font-size="9.5" fill="#475569">10</text>
+              <text x="206" y="172" text-anchor="middle" font-size="9.5" fill="#475569">15</text>
+              <text x="256" y="172" text-anchor="middle" font-size="9.5" fill="#475569">20</text>
+              <text x="306" y="172" text-anchor="middle" font-size="9.5" fill="#475569">25</text>
+              <text x="356" y="172" text-anchor="middle" font-size="9.5" fill="#475569">30</text>
+              <text x="406" y="172" text-anchor="middle" font-size="9.5" fill="#475569">35</text>
+              <!-- Observation curve (flat/rising) -->
+              <path d="M 56 158 C 72 110, 88 76, 118 76 C 175 74, 240 68, 320 62 C 365 59, 395 57, 412 56" fill="none" stroke="#dc2626" stroke-width="2.6" />
+              <text x="366" y="47" font-size="10.5" font-weight="800" fill="#dc2626">observation</text>
+              <!-- Prediction curve (Keplerian falloff) -->
+              <path d="M 56 158 C 72 110, 88 76, 118 76 C 160 88, 215 112, 290 128 C 345 137, 385 142, 412 144" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-dasharray="6 4" />
+              <text x="358" y="132" font-size="10.5" font-weight="800" fill="#2563eb">prediction</text>
+              <!-- Sun marker at ~8 kpc (x=136, y=75) -->
+              <circle cx="136" cy="75" r="4.5" fill="#facc15" stroke="#a16207" stroke-width="1.5" />
+              <text x="142" y="63" font-size="10" font-weight="800" fill="#854d0e">Sun (~8 kpc)</text>
+            </svg>
+            <div class="diagram-caption" data-zh="星系旋转曲线：外围恒星观测速率远高于仅考虑可见物质时的理论预测，为暗物质提供有力证据。" data-i18n-mode="inline">Galaxy rotation curve: observed outer-star speeds stay flat/rising instead of falling off, providing evidence for dark matter.</div>
+          </div>
+
+          <!-- Item 4: Expansion of the universe -->
+          <ol class="ws-list" start="4">
+            <li data-zh="<strong>为宇宙膨胀提供证据</strong><br/>(a) 非常遥远的星系，光谱都出现 {{e1c3_34c8}} 移，即这些星系正 {{e1c3_34c9}} 我们。<br/>(b) {{e1c3_34c10}} 把观察结果总结如下：<br/>与地球的距离 <em>d</em> 愈 {{e1c3_34c11}} 的星系，远离速度 <em>v</em> 愈高，即 <em>d</em> &uarr; &rArr; <em>v</em> &uarr;（<em>v</em> = <em>H</em><sub>0</sub><em>d</em>）。<br/>(c) 如果宇宙（或空间本身）正在 {{e1c3_34c12}}，就可解释哈勃定律。这情况和烘葡萄干面包相似。烘面团时，它会膨胀（面包变大），每粒葡萄干会「看见」所有其他葡萄干渐渐远离自己，原本相距较远的葡萄干会分开得较 {{e1c3_34c13}}。<br/>与葡萄干面包不同的是，宇宙既没有边界，也没有 {{e1c3_34c14}}。<br/>(d) 宇宙一直在膨胀。若追溯至过去某个时刻，宇宙间所有物体的距离都应极为接近。由那一刻开始，空间以高速膨胀，这膨胀就称为 {{e1c3_34c15}}。"><strong>Provide evidence for the expansion of the universe</strong><br/>(a) The spectra of very distant galaxies are <span class="blank-wrap"><input class="blank" data-id="e1c3_34c8" data-ans="red|红|紅" style="width:65px;" /><span class="teacher-ans">red</span></span>-shifted, i.e. they are <span class="blank-wrap"><input class="blank" data-id="e1c3_34c9" data-ans="receding from|moving away from|远离|遠離" style="width:120px;" /><span class="teacher-ans">receding from</span></span> our galaxy.<br/>(b) The <span class="blank-wrap"><input class="blank" data-id="e1c3_34c10" data-ans="Hubble's law|Hubble’s law|Hubble law|哈勃定律" style="width:115px;" /><span class="teacher-ans">Hubble’s law</span></span> summarizes the results from observation as follows:<br/>The <span class="blank-wrap"><input class="blank" data-id="e1c3_34c11" data-ans="greater|larger|bigger|大|较大|較大" style="width:80px;" /><span class="teacher-ans">greater</span></span> the distance <em>d</em> of a galaxy from us, the higher the receding velocity <em>v</em>, i.e. <em>d</em> &uarr; &rArr; <em>v</em> &uarr; (<em>v</em> = <em>H</em><sub>0</sub><em>d</em>).<br/>(c) Hubble’s law can be explained if the universe (or space itself) is <span class="blank-wrap"><input class="blank" data-id="e1c3_34c12" data-ans="expanding|膨胀|膨脹" style="width:100px;" /><span class="teacher-ans">expanding</span></span>. This is like the baking of bread: As the size of the bread increases, a raisin would ‘see’ that all the other raisins in the bread are moving away. Raisins originally further apart would move away from each other more <span class="blank-wrap"><input class="blank" data-id="e1c3_34c13" data-ans="rapidly|quickly|fast|faster|快|较快|較快" style="width:85px;" /><span class="teacher-ans">rapidly</span></span>.<br/>Unlike the bread, the universe has neither a boundary nor a <span class="blank-wrap"><input class="blank" data-id="e1c3_34c14" data-ans="centre|center|中心" style="width:80px;" /><span class="teacher-ans">centre</span></span>.<br/>(d) The universe is ever expanding. At a certain point back in time, everything in the universe would have been extremely close together. From that point in time onwards, space has expanded at a high speed. This expansion is known as the <span class="blank-wrap"><input class="blank" data-id="e1c3_34c15" data-ans="Big Bang|big bang|大爆炸" style="width:95px;" /><span class="teacher-ans">Big Bang</span></span>.</li>
+          </ol>
+
+          <!-- Hubble's Law + Raisin Bread Expansion SVG -->
+          <div class="diagram-row" style="margin:10px 0 12px;">
+            <div class="diagram-card">
+              <svg viewBox="0 0 265 170" style="max-width:255px;">
+                <line x1="42" y1="140" x2="246" y2="140" stroke="#0f172a" stroke-width="1.6" />
+                <line x1="42" y1="140" x2="42" y2="16" stroke="#0f172a" stroke-width="1.6" />
+                <text x="15" y="78" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" transform="rotate(-90 15 78)">Receding speed v</text>
+                <text x="148" y="160" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">Distance d</text>
+                <!-- Best-fit line v = H_0 d -->
+                <line x1="42" y1="140" x2="232" y2="28" stroke="#dc2626" stroke-width="2.2" />
+                <!-- Scattered galaxy dots -->
+                <circle cx="76" cy="122" r="3.2" fill="#2563eb" />
+                <circle cx="105" cy="98" r="3.2" fill="#2563eb" />
+                <circle cx="132" cy="89" r="3.2" fill="#2563eb" />
+                <circle cx="164" cy="65" r="3.2" fill="#2563eb" />
+                <circle cx="192" cy="54" r="3.2" fill="#2563eb" />
+                <circle cx="218" cy="34" r="3.2" fill="#2563eb" />
+                <text x="164" y="42" font-size="11" font-weight="800" fill="#dc2626">v = H₀ d</text>
+                <text x="164" y="56" font-size="9.5" fill="#475569">(slope = H₀)</text>
+              </svg>
+              <div class="diagram-caption" data-zh="哈勃定律图像：退行速度 v 与距离 d 成正比 (v = H₀d)" data-i18n-mode="inline">Hubble’s law graph: <em>v</em> &prop; <em>d</em> (<em>v</em> = <em>H</em><sub>0</sub><em>d</em>)</div>
+            </div>
+
+            <div class="diagram-card">
+              <svg viewBox="0 0 265 170" style="max-width:255px;">
+                <!-- Before baking -->
+                <ellipse cx="66" cy="88" rx="44" ry="30" fill="#fef3c7" stroke="#d97706" stroke-width="1.6" />
+                <circle cx="48" cy="88" r="4" fill="#dc2626" />
+                <circle cx="68" cy="88" r="4" fill="#334155" />
+                <circle cx="88" cy="88" r="4" fill="#334155" />
+                <text x="58" y="80" text-anchor="middle" font-size="8.5" font-weight="700" fill="#92400e">1</text>
+                <text x="78" y="80" text-anchor="middle" font-size="8.5" font-weight="700" fill="#92400e">1</text>
+                <text x="66" y="136" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">Before baking</text>
+                <!-- Arrow -->
+                <text x="122" y="92" text-anchor="middle" font-size="15" font-weight="800" fill="#0f3d7a">&rarr;</text>
+                <!-- After baking (expanded 2x) -->
+                <ellipse cx="196" cy="88" rx="62" ry="44" fill="#fde68a" stroke="#b45309" stroke-width="1.8" />
+                <circle cx="154" cy="88" r="4.5" fill="#dc2626" />
+                <circle cx="194" cy="88" r="4.5" fill="#334155" />
+                <circle cx="234" cy="88" r="4.5" fill="#334155" />
+                <text x="174" y="78" text-anchor="middle" font-size="9" font-weight="700" fill="#92400e">2</text>
+                <text x="214" y="78" text-anchor="middle" font-size="9" font-weight="700" fill="#92400e">2</text>
+                <text x="196" y="150" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">Expanded (space stretches)</text>
+              </svg>
+              <div class="diagram-caption" data-zh="葡萄干面包膨胀类比：原距愈远的葡萄干彼此远离愈快" data-i18n-mode="inline">Raisin-bread analogy: further raisins recede more rapidly as space expands</div>
+            </div>
+          </div>
+
+          <!-- Student Sketch Pad 2: Rotation Curve / Hubble's Law -->
+          <div class="canvas-shell no-print">
+            <div class="canvas-bar">
+              <span data-zh="✏️ 绘图区：草绘星系旋转曲线（预测 vs 观测）或哈勃定律 v–d 关系图" data-i18n-mode="inline">✏️ Sketch Pad: Sketch the galaxy rotation curve (predicted vs observed) or Hubble’s law <em>v</em>&ndash;<em>d</em> graph</span>
+              <div class="pen-group">
+                <button type="button" class="pen-dot active" data-color="#0f172a" style="background:#0f172a;" title="Black"></button>
+                <button type="button" class="pen-dot" data-color="#2563eb" style="background:#2563eb;" title="Blue"></button>
+                <button type="button" class="pen-dot" data-color="#dc2626" style="background:#dc2626;" title="Red"></button>
+                <button type="button" class="pen-dot" data-color="#16a34a" style="background:#16a34a;" title="Green"></button>
+                <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+              </div>
+            </div>
+            <canvas class="draw-pad" width="800" height="195"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="e1_ch2_celestial_motions.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一课：E1 第 2 课" data-i18n-mode="inline">← Prev: E1 Chapter 2</a>
+        <span data-zh="牛津 HKDSE 物理 · 选修 E1 第 3 课" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book E1 Chapter 3</span>
+        <a href="index.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="返回总览 →" data-i18n-mode="inline">Back to Hub →</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B5 Ch 3 Nuclear Energy · HKDSE Book 5 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+  <style>
+    .nuc {
+      display: inline-flex;
+      align-items: center;
+      vertical-align: middle;
+      font-family: var(--font-serif);
+      font-weight: 600;
+      margin: 0 1px;
+    }
+    .nuc-nums {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-end;
+      font-size: 0.72em;
+      line-height: 1.02;
+      margin-right: 1.5px;
+    }
+    .eq-line {
+      margin: 8px 0;
+      padding: 8px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3.5px solid var(--oxford);
+      border-radius: 6px;
+      font-family: var(--font-serif);
+      font-size: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .method-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 8px;
+    }
+    @media (max-width: 680px) {
+      .method-grid { grid-template-columns: 1fr; }
+    }
+    .method-card {
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--paper);
+    }
+    .ws-table td.left-cell {
+      text-align: left;
+      vertical-align: top;
+    }
+    .ws-table ul.cell-list {
+      margin: 0;
+      padding-left: 18px;
+    }
+    .ws-table ul.cell-list li {
+      margin-bottom: 6px;
+    }
+    .ws-table ul.cell-list li:last-child {
+      margin-bottom: 0;
+    }
+    .wide-svg svg {
+      max-width: 640px;
+    }
+  </style>
+</head>
+<body data-chapter="b5ch3">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="b5_ch1_radiation_radioactivity.html">B5 Ch 1</a>
+        <a class="nav-link" href="b5_ch2_atomic_decay.html">B5 Ch 2</a>
+        <a class="nav-link active" href="b5_ch3_nuclear_energy.html">B5 Ch 3</a>
+        <a class="nav-link" href="index.html#book4" style="opacity:0.85;">⚡ Book 4</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 第五册课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book 5 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 3 课 · 核能" data-i18n-mode="inline">Chapter 3 · Nuclear Energy</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s3-1" data-zh="3.1 核裂变与核聚变" data-i18n-mode="inline">3.1 Nuclear fission and fusion</a>
+        <a href="#s3-2" data-zh="3.2 质能关系" data-i18n-mode="inline">3.2 Mass–energy relationship</a>
+        <a href="#s3-3" data-zh="3.3 核能" data-i18n-mode="inline">3.3 Nuclear power</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.1 NUCLEAR FISSION AND FUSION                       -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-1">
+        <div class="sec-banner"><span class="sec-num">3.1</span><h2 class="sec-name" data-zh="核裂变与核聚变" data-i18n-mode="inline">Nuclear fission and fusion</h2></div>
+
+        <!-- PART A: NUCLEAR FISSION -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="核裂变" data-i18n-mode="inline">Nuclear fission</h3></div>
+          <ol class="ws-list">
+            <li data-zh="核 {{b5c3_31a1}} 反应中，一个原子核会分裂成数个较轻的原子核，过程中可能会放出中子。">
+              In nuclear <span class="blank-wrap"><input class="blank" data-id="b5c3_31a1" data-ans="fission|裂变|裂變" style="width:95px;" /><span class="teacher-ans">fission</span></span>, a nucleus splits into several lighter nuclei. Neutrons may be emitted during the process.
+            </li>
+            <li data-zh="如果一个很重的原子核（如铀-235）发生核裂变，会释放大量 {{b5c3_31a2}}，这些能量会转化成 {{b5c3_31a3}} 辐射和裂变产物的 {{b5c3_31a4}} 能。">
+              If a heavy nucleus (e.g. uranium-235) undergoes nuclear fission, a huge amount of <span class="blank-wrap"><input class="blank" data-id="b5c3_31a2" data-ans="energy|能量" style="width:90px;" /><span class="teacher-ans">energy</span></span> will be released. The energy is released in the form of <span class="blank-wrap"><input class="blank" data-id="b5c3_31a3" data-ans="EM|electromagnetic|电磁|電磁" style="width:75px;" /><span class="teacher-ans">EM</span></span> radiation and the <span class="blank-wrap"><input class="blank" data-id="b5c3_31a4" data-ans="kinetic|动|動|动能|動能" style="width:85px;" /><span class="teacher-ans">kinetic</span></span> energy of the fission products.
+            </li>
+            <li data-zh="核裂变可能自发地发生，或因原子核受 {{b5c3_31a5}} 撞击而引发，例如铀-235 原子核受 {{b5c3_31a6}} 速中子撞击时，就会发生核裂变。以下是一个可能出现的核反应：<br/><span class='nuc'><span class='nuc-nums'><span>235</span><span>92</span></span>U</span> + <span class='nuc'><span class='nuc-nums'><span>1</span><span>0</span></span>n</span> → <span class='nuc'><span class='nuc-nums'><span>144</span><span>56</span></span>Ba</span> + <span class='nuc'><span class='nuc-nums'><span>90</span><span>36</span></span>Kr</span> + 2 <span class='nuc'><span class='nuc-nums'><span>1</span><span>0</span></span>n</span> + 能量">
+              Nuclear fission can happen spontaneously or when a nucleus is bombarded by a <span class="blank-wrap"><input class="blank" data-id="b5c3_31a5" data-ans="neutron|中子" style="width:90px;" /><span class="teacher-ans">neutron</span></span>. For example, a uranium-235 nucleus can split in several ways when bombarded by a <span class="blank-wrap"><input class="blank" data-id="b5c3_31a6" data-ans="slow|低|慢" style="width:75px;" /><span class="teacher-ans">slow</span></span>-moving neutron. The following gives one possible reaction:
+              <div class="eq-line">
+                <span class="nuc"><span class="nuc-nums"><span>235</span><span>92</span></span>U</span> +
+                <span class="nuc"><span class="nuc-nums"><span>1</span><span>0</span></span>n</span> &rarr;
+                <span class="nuc"><span class="nuc-nums"><span>144</span><span>56</span></span>Ba</span> +
+                <span class="nuc"><span class="nuc-nums"><span>90</span><span>36</span></span>Kr</span> +
+                2 <span class="nuc"><span class="nuc-nums"><span>1</span><span>0</span></span>n</span> + energy
+              </div>
+            </li>
+          </ol>
+
+          <!-- Diagram 1: Single U-235 Nuclear Fission -->
+          <div class="diagram-card wide-svg" style="margin:10px 0;">
+            <svg viewBox="0 0 600 180" aria-label="Uranium-235 nuclear fission reaction diagram">
+              <defs>
+                <marker id="arr-b5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+                </marker>
+                <radialGradient id="grad-u" cx="35%" cy="35%" r="65%">
+                  <stop offset="0%" stop-color="#93c5fd" />
+                  <stop offset="100%" stop-color="#1d4ed8" />
+                </radialGradient>
+                <radialGradient id="grad-ba" cx="35%" cy="35%" r="65%">
+                  <stop offset="0%" stop-color="#fde68a" />
+                  <stop offset="100%" stop-color="#d97706" />
+                </radialGradient>
+                <radialGradient id="grad-kr" cx="35%" cy="35%" r="65%">
+                  <stop offset="0%" stop-color="#a7f3d0" />
+                  <stop offset="100%" stop-color="#059669" />
+                </radialGradient>
+              </defs>
+              <!-- Incoming slow-moving neutron -->
+              <circle cx="48" cy="90" r="9" fill="#475569" stroke="#0f172a" stroke-width="1.5" />
+              <text x="48" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">n</text>
+              <line x1="62" y1="90" x2="118" y2="90" stroke="#334155" stroke-width="2.2" marker-end="url(#arr-b5)" />
+              <text x="72" y="64" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">Slow-moving</text>
+              <text x="72" y="77" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">neutron</text>
+
+              <!-- U-235 nucleus -->
+              <circle cx="162" cy="90" r="34" fill="url(#grad-u)" stroke="#1e3a8a" stroke-width="2" />
+              <text x="162" y="87" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">U-235</text>
+              <text x="162" y="102" text-anchor="middle" font-size="10.5" fill="#e0f2fe">nucleus</text>
+
+              <!-- Unstable intermediate (U-236) -->
+              <line x1="205" y1="90" x2="245" y2="90" stroke="#334155" stroke-width="2.2" marker-end="url(#arr-b5)" />
+              <path d="M 278 60 C 296 60, 304 74, 314 74 C 324 74, 332 60, 350 60 C 370 60, 378 75, 378 90 C 378 105, 370 120, 350 120 C 332 120, 324 106, 314 106 C 304 106, 296 120, 278 120 C 258 120, 250 105, 250 90 C 250 75, 258 60, 278 60 Z" fill="#fef3c7" stroke="#b45309" stroke-width="2" stroke-dasharray="5 3" />
+              <text x="314" y="88" text-anchor="middle" font-size="11" font-weight="800" fill="#92400e">Unstable</text>
+              <text x="314" y="101" text-anchor="middle" font-size="10.5" fill="#92400e">nucleus</text>
+
+              <!-- Split arrow -->
+              <line x1="386" y1="90" x2="424" y2="90" stroke="#334155" stroke-width="2.2" marker-end="url(#arr-b5)" />
+
+              <!-- Daughter 1: Ba-144 -->
+              <line x1="432" y1="84" x2="472" y2="48" stroke="#d97706" stroke-width="2" marker-end="url(#arr-b5)" />
+              <circle cx="504" cy="40" r="24" fill="url(#grad-ba)" stroke="#92400e" stroke-width="1.8" />
+              <text x="504" y="38" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ffffff">Ba-144</text>
+              <text x="504" y="50" text-anchor="middle" font-size="9.5" fill="#fef3c7">nucleus</text>
+
+              <!-- Daughter 2: Kr-90 -->
+              <line x1="432" y1="96" x2="472" y2="132" stroke="#059669" stroke-width="2" marker-end="url(#arr-b5)" />
+              <circle cx="504" cy="140" r="21" fill="url(#grad-kr)" stroke="#065f46" stroke-width="1.8" />
+              <text x="504" y="138" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ffffff">Kr-90</text>
+              <text x="504" y="150" text-anchor="middle" font-size="9.5" fill="#d1fae5">nucleus</text>
+
+              <!-- Emitted neutrons -->
+              <line x1="434" y1="88" x2="532" y2="75" stroke="#475569" stroke-width="1.8" marker-end="url(#arr-b5)" />
+              <circle cx="548" cy="73" r="8" fill="#475569" stroke="#0f172a" stroke-width="1.4" />
+              <text x="548" y="76.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">n</text>
+              <text x="577" y="77" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">neutron</text>
+
+              <line x1="434" y1="93" x2="532" y2="106" stroke="#475569" stroke-width="1.8" marker-end="url(#arr-b5)" />
+              <circle cx="548" cy="108" r="8" fill="#475569" stroke="#0f172a" stroke-width="1.4" />
+              <text x="548" y="111.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">n</text>
+              <text x="577" y="112" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">neutron</text>
+
+              <!-- Energy starburst -->
+              <text x="454" y="170" text-anchor="middle" font-size="11" font-weight="800" fill="#c81e1e">+ EM radiation (γ) + Kinetic energy</text>
+            </svg>
+            <div class="diagram-caption" data-zh="铀-235 原子核受低速中子撞击后发生核裂变，分裂成两个较轻的原子核（如 Ba-144 与 Kr-90）并放出中子和大量能量。">A U-235 nucleus splits into two lighter daughter nuclei (e.g. Ba-144 and Kr-90) and neutrons when bombarded by a slow-moving neutron, releasing huge energy.</div>
+          </div>
+
+          <ol class="ws-list" start="4">
+            <li data-zh="核裂变放出的 {{b5c3_31a7}} 可能会令附近的原子核分裂，因而放出更多中子，再引发更多核裂变。如果这过程持续下去，就会产生 {{b5c3_31a8}}。">
+              The <span class="blank-wrap"><input class="blank" data-id="b5c3_31a7" data-ans="neutrons|neutron|中子" style="width:95px;" /><span class="teacher-ans">neutrons</span></span> emitted in a fission can continue splitting other nearby nuclei. When the emission of neutrons and the splitting of nuclei continue in this way, a <span class="blank-wrap"><input class="blank" data-id="b5c3_31a8" data-ans="chain reaction|链式反应|连锁反应|連鎖反應" style="width:130px;" /><span class="teacher-ans">chain reaction</span></span> occurs.
+            </li>
+          </ol>
+
+          <!-- Diagram 2: Chain Reaction -->
+          <div class="diagram-card wide-svg" style="margin:10px 0;">
+            <svg viewBox="0 0 600 225" aria-label="Nuclear fission chain reaction diagram">
+              <defs>
+                <marker id="arr-ch" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+                </marker>
+              </defs>
+              <!-- Gen 1 -->
+              <circle cx="32" cy="112" r="7" fill="#475569" stroke="#0f172a" stroke-width="1.3" />
+              <text x="32" y="115" text-anchor="middle" font-size="8.5" font-weight="700" fill="#fff">n</text>
+              <line x1="42" y1="112" x2="82" y2="112" stroke="#334155" stroke-width="2" marker-end="url(#arr-ch)" />
+              <text x="58" y="98" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">neutron</text>
+              <circle cx="112" cy="112" r="22" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.8" />
+              <text x="112" y="116" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">U-235</text>
+
+              <!-- Gen 1 fission products -->
+              <circle cx="145" cy="70" r="11" fill="#f59e0b" stroke="#92400e" stroke-width="1.4" />
+              <circle cx="145" cy="154" r="10" fill="#10b981" stroke="#065f46" stroke-width="1.4" />
+              <line x1="127" y1="96" x2="138" y2="82" stroke="#94a3b8" stroke-width="1.5" />
+              <line x1="127" y1="128" x2="138" y2="142" stroke="#94a3b8" stroke-width="1.5" />
+
+              <!-- 2 neutrons to Gen 2 -->
+              <line x1="134" y1="104" x2="236" y2="62" stroke="#334155" stroke-width="2" marker-end="url(#arr-ch)" />
+              <circle cx="186" cy="83" r="6.5" fill="#475569" stroke="#0f172a" stroke-width="1.2" />
+              <line x1="134" y1="120" x2="236" y2="162" stroke="#334155" stroke-width="2" marker-end="url(#arr-ch)" />
+              <circle cx="186" cy="141" r="6.5" fill="#475569" stroke="#0f172a" stroke-width="1.2" />
+
+              <!-- Gen 2 U-235 (top & bottom) -->
+              <circle cx="264" cy="56" r="20" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.8" />
+              <text x="264" y="60" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">U-235</text>
+              <circle cx="294" cy="24" r="9" fill="#f59e0b" stroke="#92400e" stroke-width="1.3" />
+              <circle cx="294" cy="88" r="8" fill="#10b981" stroke="#065f46" stroke-width="1.3" />
+
+              <circle cx="264" cy="168" r="20" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.8" />
+              <text x="264" y="172" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">U-235</text>
+              <circle cx="294" cy="136" r="9" fill="#f59e0b" stroke="#92400e" stroke-width="1.3" />
+              <circle cx="294" cy="200" r="8" fill="#10b981" stroke="#065f46" stroke-width="1.3" />
+
+              <!-- 4 neutrons to Gen 3 -->
+              <line x1="284" y1="50" x2="394" y2="30" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-ch)" />
+              <circle cx="340" cy="40" r="6" fill="#475569" />
+              <line x1="284" y1="62" x2="394" y2="84" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-ch)" />
+              <circle cx="340" cy="73" r="6" fill="#475569" />
+
+              <line x1="284" y1="162" x2="394" y2="140" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-ch)" />
+              <circle cx="340" cy="151" r="6" fill="#475569" />
+              <line x1="284" y1="174" x2="394" y2="194" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-ch)" />
+              <circle cx="340" cy="184" r="6" fill="#475569" />
+
+              <!-- Gen 3 U-235 (4 nuclei) -->
+              <circle cx="418" cy="28" r="16" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.6" />
+              <text x="418" y="31.5" text-anchor="middle" font-size="9" font-weight="800" fill="#fff">U-235</text>
+              <circle cx="418" cy="84" r="16" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.6" />
+              <text x="418" y="87.5" text-anchor="middle" font-size="9" font-weight="800" fill="#fff">U-235</text>
+              <circle cx="418" cy="140" r="16" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.6" />
+              <text x="418" y="143.5" text-anchor="middle" font-size="9" font-weight="800" fill="#fff">U-235</text>
+              <circle cx="418" cy="196" r="16" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.6" />
+              <text x="418" y="199.5" text-anchor="middle" font-size="9" font-weight="800" fill="#fff">U-235</text>
+
+              <!-- Further neutrons continuing -->
+              <line x1="436" y1="22" x2="488" y2="14" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr-ch)" />
+              <line x1="436" y1="34" x2="488" y2="44" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr-ch)" />
+              <line x1="436" y1="78" x2="488" y2="70" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr-ch)" />
+              <line x1="436" y1="90" x2="488" y2="100" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr-ch)" />
+              <line x1="436" y1="134" x2="488" y2="126" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr-ch)" />
+              <line x1="436" y1="146" x2="488" y2="156" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr-ch)" />
+              <line x1="436" y1="190" x2="488" y2="182" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr-ch)" />
+              <line x1="436" y1="202" x2="488" y2="212" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr-ch)" />
+
+              <text x="544" y="106" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f3d7a">Chain</text>
+              <text x="544" y="121" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f3d7a">reaction</text>
+              <text x="544" y="136" text-anchor="middle" font-size="10" fill="#475569">1 → 2 → 4 → ...</text>
+            </svg>
+            <div class="diagram-caption" data-zh="链式反应（连锁反应）示意图：每次核裂变放出的中子撞击附近其他铀-235 原子核，引发更多次核裂变。">Chain reaction: neutrons released from each fission strike nearby U-235 nuclei and trigger further fissions.</div>
+          </div>
+
+          <ol class="ws-list" start="5">
+            <li data-zh="核裂变中放出的中子也可能还没引发原子核裂变便 {{b5c3_31a9}}。不过，如果铀-235 原子核的数量足够 {{b5c3_31a10}}，便只有小部分中子逃逸，链式反应（连锁反应）便能维持下去。<br/>要维持链式反应，每次核裂变时放出的中子，平均至少 {{b5c3_31a11}} 个须引发其他原子核发生裂变。维持链式反应所需可裂变材料的最小质量称为 {{b5c3_31a12}}。">
+              The neutrons emitted in the fission may also <span class="blank-wrap"><input class="blank" data-id="b5c3_31a9" data-ans="escape|逃逸|逸出" style="width:85px;" /><span class="teacher-ans">escape</span></span> without splitting any nuclei. If the amount of uranium-235 nuclei is <span class="blank-wrap"><input class="blank" data-id="b5c3_31a10" data-ans="large|多|足够多|大" style="width:80px;" /><span class="teacher-ans">large</span></span> enough, only a small proportion of the neutrons will escape and the chain reaction can be sustained.<br/>
+              A chain reaction is sustained if at least <span class="blank-wrap"><input class="blank" data-id="b5c3_31a11" data-ans="one|1|一" style="width:65px;" /><span class="teacher-ans">one</span></span> neutron on average from each fission causes another fission. The minimum amount of fissile material required for a sustained chain reaction is called the <span class="blank-wrap"><input class="blank" data-id="b5c3_31a12" data-ans="critical mass|临界质量|臨界質量" style="width:125px;" /><span class="teacher-ans">critical mass</span></span>.
+            </li>
+          </ol>
+
+          <!-- Interactive Sketch Pad for Sub-critical vs Critical Mass / Chain Reaction -->
+          <div class="canvas-shell no-print">
+            <div class="canvas-bar">
+              <span data-zh="✏️ 绘图练习：试画出小于临界质量（中子逃逸）与达到临界质量（维持链式反应）的示意图" data-i18n-mode="inline">✏️ Sketch Pad: Draw a sub-critical sample (neutrons escape) vs. critical mass (sustained chain reaction)</span>
+              <div class="pen-group">
+                <button type="button" class="pen-dot active" data-color="#0f172a" style="background:#0f172a;" title="Black"></button>
+                <button type="button" class="pen-dot" data-color="#2563eb" style="background:#2563eb;" title="Blue"></button>
+                <button type="button" class="pen-dot" data-color="#c81e1e" style="background:#c81e1e;" title="Red"></button>
+                <button type="button" class="btn btn-sm btn-clear-canvas">Clear</button>
+              </div>
+            </div>
+            <canvas class="draw-pad" width="840" height="195"></canvas>
+          </div>
+
+          <!-- Quick Check 1 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 1</span>
+              <button class="btn btn-sm no-print" data-toggle="b5c3-qc1-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="<span class='nuc'><span class='nuc-nums'><span>235</span><span>92</span></span>U</span> 原子核受低速中子撞击后发生裂变，分裂成 <span class='nuc'><span class='nuc-nums'><span>143</span><span>56</span></span>Ba</span> 原子核和 <span class='nuc'><span class='nuc-nums'><span>90</span><span>36</span></span>Kr</span> 原子核，过程中放出 <em>x</em> 个中子。<br/><span class='nuc'><span class='nuc-nums'><span>235</span><span>92</span></span>U</span> + <span class='nuc'><span class='nuc-nums'><span>1</span><span>0</span></span>n</span> → <span class='nuc'><span class='nuc-nums'><span>143</span><span>56</span></span>Ba</span> + <span class='nuc'><span class='nuc-nums'><span>90</span><span>36</span></span>Kr</span> + <em>x</em> <span class='nuc'><span class='nuc-nums'><span>1</span><span>0</span></span>n</span><br/>(a) 求 <em>x</em>。<br/>(b) 如果有足够 U-235 燃料，这个核反应有可能产生链式反应（连锁反应）吗？试解释原因。">
+              A <span class="nuc"><span class="nuc-nums"><span>235</span><span>92</span></span>U</span> nucleus undergoes fission when it is bombarded by a slow-moving neutron. It splits into a <span class="nuc"><span class="nuc-nums"><span>143</span><span>56</span></span>Ba</span> nucleus and a <span class="nuc"><span class="nuc-nums"><span>90</span><span>36</span></span>Kr</span> nucleus. <em>x</em> neutrons are released in the fission.
+              <div class="eq-line">
+                <span class="nuc"><span class="nuc-nums"><span>235</span><span>92</span></span>U</span> +
+                <span class="nuc"><span class="nuc-nums"><span>1</span><span>0</span></span>n</span> &rarr;
+                <span class="nuc"><span class="nuc-nums"><span>143</span><span>56</span></span>Ba</span> +
+                <span class="nuc"><span class="nuc-nums"><span>90</span><span>36</span></span>Kr</span> +
+                <em>x</em> <span class="nuc"><span class="nuc-nums"><span>1</span><span>0</span></span>n</span>
+              </div>
+              (a) Find <em>x</em>.<br/>
+              (b) If there is enough U-235 fuel, is it possible for this reaction to trigger a chain reaction? Explain.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 考虑裂变前后的质量数。<br/>235 + 1 = 143 + 90 + <em>x</em> × 1 ⇒ <em>x</em> = {{b5c3_qc1_1}}">
+                (a) Consider the mass numbers before and after the fission.<br/>
+                235 + 1 = 143 + 90 + <em>x</em> &times; 1 &rArr; <em>x</em> = <span class="blank-wrap"><input class="blank" data-id="b5c3_qc1_1" data-ans="3" style="width:55px;" /><span class="teacher-ans">3</span></span>
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) {{b5c3_qc1_3}}（有／没有）可能，因为每次裂变都产生多于一个 {{b5c3_qc1_2}}，可引发更多裂变。">
+                (b) More than one <span class="blank-wrap"><input class="blank" data-id="b5c3_qc1_2" data-ans="neutron|中子" style="width:85px;" /><span class="teacher-ans">neutron</span></span> is produced in each fission, so it <span class="blank-wrap"><input class="blank" data-id="b5c3_qc1_3" data-ans="is|有|有可能" style="width:65px;" /><span class="teacher-ans">is</span></span> (is / is not) possible to trigger a chain reaction.
+              </div>
+              <div id="b5c3-qc1-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 质量数守恒：235 + 1 = 143 + 90 + x × 1 ⇒ x = 236 − 233 = 3（核电荷数亦守恒：92 + 0 = 56 + 36 + 3 × 0）。(b) 有可能，因为每次裂变产生 3 个中子（多于 1 个），在 U-235 燃料充足时可不断引发更多裂变。">
+                (a) Conservation of mass number: 235 + 1 = 143 + 90 + x × 1 ⇒ x = 3 (atomic number also balances: 92 + 0 = 56 + 36 + 0). (b) More than one neutron (3 neutrons) is produced in each fission, so it is possible to trigger a chain reaction when enough U-235 fuel is present.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART B: NUCLEAR FUSION -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="核聚变" data-i18n-mode="inline">Nuclear fusion</h3></div>
+          <ol class="ws-list">
+            <li data-zh="核 {{b5c3_31b1}} 时，两个原子核会结合为一个较重的原子核及其他粒子。">
+              Nuclear <span class="blank-wrap"><input class="blank" data-id="b5c3_31b1" data-ans="fusion|聚变|聚變" style="width:90px;" /><span class="teacher-ans">fusion</span></span> is a reaction in which two nuclei join together to form a heavier nucleus and other particles.
+            </li>
+            <li data-zh="如果两个很轻的原子核（如氢-2 和氢-3）发生聚变，会释放大量 {{b5c3_31b2}}，这些能量会转化成 {{b5c3_31b3}} 辐射和聚变产物的 {{b5c3_31b4}} 能。">
+              If two light nuclei (e.g. hydrogen-2 and hydrogen-3) fuse, a huge amount of <span class="blank-wrap"><input class="blank" data-id="b5c3_31b2" data-ans="energy|能量" style="width:90px;" /><span class="teacher-ans">energy</span></span> will be released in the form of <span class="blank-wrap"><input class="blank" data-id="b5c3_31b3" data-ans="EM|electromagnetic|电磁|電磁" style="width:75px;" /><span class="teacher-ans">EM</span></span> radiation as well as the <span class="blank-wrap"><input class="blank" data-id="b5c3_31b4" data-ans="kinetic|动|動|动能|動能" style="width:85px;" /><span class="teacher-ans">kinetic</span></span> energy of the fusion products.
+            </li>
+            <li data-zh="核聚变的例子：<br/><span class='nuc'><span class='nuc-nums'><span>2</span><span>1</span></span>H</span> + <span class='nuc'><span class='nuc-nums'><span>3</span><span>1</span></span>H</span> → <span class='nuc'><span class='nuc-nums'><span>4</span><span>2</span></span>He</span> + <span class='nuc'><span class='nuc-nums'><span>1</span><span>0</span></span>n</span> + 能量">
+              An example of nuclear fusion:
+              <div class="eq-line">
+                <span class="nuc"><span class="nuc-nums"><span>2</span><span>1</span></span>H</span> +
+                <span class="nuc"><span class="nuc-nums"><span>3</span><span>1</span></span>H</span> &rarr;
+                <span class="nuc"><span class="nuc-nums"><span>4</span><span>2</span></span>He</span> +
+                <span class="nuc"><span class="nuc-nums"><span>1</span><span>0</span></span>n</span> + energy
+              </div>
+            </li>
+          </ol>
+
+          <!-- Diagram 3: D-T Nuclear Fusion -->
+          <div class="diagram-card wide-svg" style="margin:10px 0;">
+            <svg viewBox="0 0 600 170" aria-label="Deuterium-tritium nuclear fusion diagram">
+              <defs>
+                <marker id="arr-fu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+                </marker>
+              </defs>
+              <!-- H-2 (Deuterium: 1p + 1n) -->
+              <g transform="translate(86,52)">
+                <circle cx="-8" cy="0" r="10" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5" />
+                <text x="-8" y="3.5" text-anchor="middle" font-size="9" font-weight="800" fill="#fff">p</text>
+                <circle cx="8" cy="0" r="10" fill="#64748b" stroke="#0f172a" stroke-width="1.5" />
+                <text x="8" y="3.5" text-anchor="middle" font-size="9" font-weight="800" fill="#fff">n</text>
+              </g>
+              <text x="86" y="25" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">H-2 nucleus</text>
+
+              <!-- H-3 (Tritium: 1p + 2n) -->
+              <g transform="translate(86,120)">
+                <circle cx="-9" cy="5" r="10" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5" />
+                <text x="-9" y="8.5" text-anchor="middle" font-size="9" font-weight="800" fill="#fff">p</text>
+                <circle cx="9" cy="5" r="10" fill="#64748b" stroke="#0f172a" stroke-width="1.5" />
+                <text x="9" y="8.5" text-anchor="middle" font-size="9" font-weight="800" fill="#fff">n</text>
+                <circle cx="0" cy="-9" r="10" fill="#64748b" stroke="#0f172a" stroke-width="1.5" />
+                <text x="0" y="-5.5" text-anchor="middle" font-size="9" font-weight="800" fill="#fff">n</text>
+              </g>
+              <text x="86" y="154" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">H-3 nucleus</text>
+
+              <!-- Converging arrows -->
+              <line x1="122" y1="56" x2="218" y2="80" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-fu)" />
+              <line x1="122" y1="116" x2="218" y2="92" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-fu)" />
+
+              <!-- High-T fusion zone -->
+              <circle cx="272" cy="86" r="42" fill="#fff7ed" stroke="#ea580c" stroke-width="2" stroke-dasharray="5 3" />
+              <text x="272" y="80" text-anchor="middle" font-size="11.5" font-weight="800" fill="#c2410c">Fusion</text>
+              <text x="272" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ea580c">~10⁷ °C</text>
+
+              <!-- Product arrows -->
+              <line x1="322" y1="78" x2="412" y2="54" stroke="#334155" stroke-width="2.2" marker-end="url(#arr-fu)" />
+              <line x1="322" y1="94" x2="412" y2="118" stroke="#334155" stroke-width="2.2" marker-end="url(#arr-fu)" />
+
+              <!-- He-4 nucleus (2p + 2n) -->
+              <g transform="translate(454,50)">
+                <circle cx="-9" cy="-8" r="10" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5" />
+                <text x="-9" y="-4.5" text-anchor="middle" font-size="9" font-weight="800" fill="#fff">p</text>
+                <circle cx="9" cy="-8" r="10" fill="#64748b" stroke="#0f172a" stroke-width="1.5" />
+                <text x="9" y="-4.5" text-anchor="middle" font-size="9" font-weight="800" fill="#fff">n</text>
+                <circle cx="-9" cy="9" r="10" fill="#64748b" stroke="#0f172a" stroke-width="1.5" />
+                <text x="-9" y="12.5" text-anchor="middle" font-size="9" font-weight="800" fill="#fff">n</text>
+                <circle cx="9" cy="9" r="10" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5" />
+                <text x="9" y="12.5" text-anchor="middle" font-size="9" font-weight="800" fill="#fff">p</text>
+              </g>
+              <text x="530" y="54" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">He-4 nucleus</text>
+
+              <!-- Neutron -->
+              <circle cx="442" cy="122" r="10" fill="#64748b" stroke="#0f172a" stroke-width="1.5" />
+              <text x="442" y="125.5" text-anchor="middle" font-size="9" font-weight="800" fill="#fff">n</text>
+              <text x="515" y="126" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">neutron</text>
+
+              <text x="455" y="158" text-anchor="middle" font-size="11" font-weight="800" fill="#c81e1e">+ Huge energy released</text>
+            </svg>
+            <div class="diagram-caption" data-zh="氢-2 与氢-3 在极高温下发生核聚变，结合成氦-4 原子核并放出一个中子和大量能量。">Deuterium (H-2) and tritium (H-3) fuse at very high temperature (~10⁷ °C) to form a He-4 nucleus, a neutron and huge energy.</div>
+          </div>
+
+          <ol class="ws-list" start="4">
+            <li data-zh="核聚变须在非常 {{b5c3_31b5}}（~10⁷ °C）的环境下发生。原子核带正电，因此它们需要具有极高 {{b5c3_31b6}}，才足以克服强大的静电排斥力，从而接近对方，发生聚变。">
+              A very <span class="blank-wrap"><input class="blank" data-id="b5c3_31b5" data-ans="high temperature|高温|高溫" style="width:130px;" /><span class="teacher-ans">high temperature</span></span> (~10<sup>7</sup> &deg;C) is needed for fusion to occur. The positively charged nuclei should possess very high <span class="blank-wrap"><input class="blank" data-id="b5c3_31b6" data-ans="kinetic energy|动能|動能" style="width:120px;" /><span class="teacher-ans">kinetic energy</span></span> to overcome the strong electrostatic repulsion between them and get very close to each other to fuse.
+            </li>
+            <li data-zh="在太阳的核心，氢原子核发生核 {{b5c3_31b7}}，释出的能量使太阳保持炽热。">
+              <span class="blank-wrap"><input class="blank" data-id="b5c3_31b7" data-ans="Fusion|fusion|聚变|聚變" style="width:90px;" /><span class="teacher-ans">Fusion</span></span> of hydrogen occurs in the core of the Sun, resulting in a release of energy that keeps the Sun hot.
+            </li>
+            <li data-zh="放射衰变、核裂变和核聚变的比较：">
+              Comparison between radioactive decay, nuclear fission and nuclear fusion:
+            </li>
+          </ol>
+
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th style="width:16%;"></th>
+                <th data-zh="放射衰变" data-i18n-mode="inline">Radioactive decay</th>
+                <th data-zh="核裂变" data-i18n-mode="inline">Nuclear fission</th>
+                <th data-zh="核聚变" data-i18n-mode="inline">Nuclear fusion</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th data-zh="本质" data-i18n-mode="inline">Nature</th>
+                <td data-zh="不稳定的原子核发出 {{b5c3_31b8}} 辐射，释放能量">
+                  an unstable nucleus releases energy through <span class="blank-wrap"><input class="blank" data-id="b5c3_31b8" data-ans="nuclear|核" style="width:75px;" /><span class="teacher-ans">nuclear</span></span> radiation
+                </td>
+                <td data-zh="原子核分裂成较 {{b5c3_31b9}} 的原子核">
+                  a nucleus splits into <span class="blank-wrap"><input class="blank" data-id="b5c3_31b9" data-ans="lighter|轻|輕" style="width:75px;" /><span class="teacher-ans">lighter</span></span> nuclei
+                </td>
+                <td data-zh="两个原子核结合成一个较 {{b5c3_31b10}} 的原子核">
+                  two nuclei join together to form a <span class="blank-wrap"><input class="blank" data-id="b5c3_31b10" data-ans="heavier|重" style="width:75px;" /><span class="teacher-ans">heavier</span></span> nucleus
+                </td>
+              </tr>
+              <tr>
+                <th data-zh="引发方法" data-i18n-mode="inline">Feasibility</th>
+                <td data-zh="自发（无须引发）">spontaneous (no trigger)</td>
+                <td data-zh="自发或中子撞击时发生">can happen spontaneously or when bombarded by a neutron</td>
+                <td data-zh="不会自发，在非常高的温度时发生">not spontaneous and takes place at a very high temperature</td>
+              </tr>
+              <tr>
+                <th data-zh="释放的能量" data-i18n-mode="inline">Energy released</th>
+                <td data-zh="低">low</td>
+                <td data-zh="高">high</td>
+                <td data-zh="高">high</td>
+              </tr>
+              <tr>
+                <th data-zh="例子" data-i18n-mode="inline">Example</th>
+                <td data-zh="<span class='nuc'><span class='nuc-nums'><span>212</span><span>84</span></span>Po</span> → <span class='nuc'><span class='nuc-nums'><span>208</span><span>82</span></span>Pb</span> + <span class='nuc'><span class='nuc-nums'><span>4</span><span>2</span></span>He</span><br/>释放能量：每个核子 0.007 pJ">
+                  <span class="nuc"><span class="nuc-nums"><span>212</span><span>84</span></span>Po</span> &rarr; <span class="nuc"><span class="nuc-nums"><span>208</span><span>82</span></span>Pb</span> + <span class="nuc"><span class="nuc-nums"><span>4</span><span>2</span></span>He</span><br/>
+                  0.007 pJ of energy is released per nucleon
+                </td>
+                <td data-zh="<span class='nuc'><span class='nuc-nums'><span>235</span><span>92</span></span>U</span> + <span class='nuc'><span class='nuc-nums'><span>1</span><span>0</span></span>n</span> → <span class='nuc'><span class='nuc-nums'><span>141</span><span>56</span></span>Ba</span> + <span class='nuc'><span class='nuc-nums'><span>92</span><span>36</span></span>Kr</span> + 3 <span class='nuc'><span class='nuc-nums'><span>1</span><span>0</span></span>n</span><br/>释放能量：每个核子 0.122 pJ">
+                  <span class="nuc"><span class="nuc-nums"><span>235</span><span>92</span></span>U</span> + <span class="nuc"><span class="nuc-nums"><span>1</span><span>0</span></span>n</span> &rarr; <span class="nuc"><span class="nuc-nums"><span>141</span><span>56</span></span>Ba</span> + <span class="nuc"><span class="nuc-nums"><span>92</span><span>36</span></span>Kr</span> + 3 <span class="nuc"><span class="nuc-nums"><span>1</span><span>0</span></span>n</span><br/>
+                  0.122 pJ of energy is released per nucleon
+                </td>
+                <td data-zh="<span class='nuc'><span class='nuc-nums'><span>2</span><span>1</span></span>H</span> + <span class='nuc'><span class='nuc-nums'><span>3</span><span>1</span></span>H</span> → <span class='nuc'><span class='nuc-nums'><span>4</span><span>2</span></span>He</span> + <span class='nuc'><span class='nuc-nums'><span>1</span><span>0</span></span>n</span><br/>释放能量：每个核子 0.564 pJ">
+                  <span class="nuc"><span class="nuc-nums"><span>2</span><span>1</span></span>H</span> + <span class="nuc"><span class="nuc-nums"><span>3</span><span>1</span></span>H</span> &rarr; <span class="nuc"><span class="nuc-nums"><span>4</span><span>2</span></span>He</span> + <span class="nuc"><span class="nuc-nums"><span>1</span><span>0</span></span>n</span><br/>
+                  0.564 pJ of energy is released per nucleon
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.2 MASS-ENERGY RELATIONSHIP                         -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-2">
+        <div class="sec-banner"><span class="sec-num">3.2</span><h2 class="sec-name" data-zh="质能关系" data-i18n-mode="inline">Mass–energy relationship</h2></div>
+
+        <!-- PART A: MASS AND ENERGY -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="质量与能量" data-i18n-mode="inline">Mass and energy</h3></div>
+          <ol class="ws-list">
+            <li data-zh="质量可以转化为能量，能量也可以转化为质量。如果质量 Δ<em>m</em> 转化为能量，所释放的能量 Δ<em>E</em> 可以质能关系（质量–能量关系）表示：<br/>Δ<em>E</em> = {{b5c3_32a1}}<br/>其中 <em>c</em> 是光速，即 3.00 × 10⁸ m s⁻¹。">
+              Mass can be converted into energy; energy can also be converted into mass. When mass &Delta;<em>m</em> is converted into energy, the amount of energy released &Delta;<em>E</em> is given by the mass–energy relationship:
+              <div class="math-box">
+                &Delta;<span class="math-var">E</span> = <span class="blank-wrap"><input class="blank" data-id="b5c3_32a1" data-ans="Δmc^2|Δmc²|mc^2|mc²|dmc^2|mc2|Δmc2" style="width:90px;" /><span class="teacher-ans">Δmc²</span></span>
+              </div>
+              <br/>where <em>c</em> is the speed of light, i.e. 3.00 &times; 10<sup>8</sup> m s<sup>&minus;1</sup>.
+            </li>
+          </ol>
+
+          <!-- Quick Check 2 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 2</span>
+              <button class="btn btn-sm no-print" data-toggle="b5c3-qc2-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="如果 1 g 物质完全转化为能量，所释放的能量是多少？">
+              Find the amount of energy released if 1 g of mass is completely converted into energy.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="Δ<em>E</em> = Δ<em>mc</em>² = {{b5c3_qc2_1}} × (3.00 × 10⁸)² = {{b5c3_qc2_2}} J">
+                &Delta;<em>E</em> = &Delta;<em>mc</em><sup>2</sup> = <span class="blank-wrap"><input class="blank" data-id="b5c3_qc2_1" data-ans="0.001|1e-3|1*10^-3|1×10^-3|1×10⁻³|1x10^-3" style="width:85px;" /><span class="teacher-ans">0.001</span></span> &times; (3.00 &times; 10<sup>8</sup>)<sup>2</sup> = <span class="blank-wrap"><input class="blank" data-id="b5c3_qc2_2" data-ans="9.00×10¹³|9.00*10^13|9.00x10^13|9*10^13|9x10^13|9.00e13|9e13|9.00×10^13" style="width:115px;" /><span class="teacher-ans">9.00 × 10¹³</span></span> J
+              </div>
+              <div id="b5c3-qc2-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：先把质量换算为国际单位 kg：Δm = 1 g = 0.001 kg。ΔE = Δmc² = 0.001 × (3.00 × 10⁸)² = 9.00 × 10¹³ J。">
+                Convert mass to SI units: Δm = 1 g = 0.001 kg. ΔE = Δmc² = 0.001 × (3.00 × 10⁸)² = 9.00 × 10¹³ J.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART B: UNITS OF ENERGY AND MASS IN THE ATOMIC SCALE -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="原子尺度下的能量和质量的单位" data-i18n-mode="inline">Units of energy and mass in the atomic scale</h3></div>
+          <ol class="ws-list">
+            <li data-zh="{{b5c3_32b1}} (eV) 是能量的单位，是电子在电势差为 1 V 的两点之间加速移动，过程中获得的动能。<br/>1 eV = <em>e</em> × 1 V = {{b5c3_32b2}} C × 1 V = {{b5c3_32b3}} J">
+              The <span class="blank-wrap"><input class="blank" data-id="b5c3_32b1" data-ans="electron-volt|electron volt|电子伏|電子伏|电子伏特|電子伏特" style="width:120px;" /><span class="teacher-ans">electron-volt</span></span> (eV) is a unit of energy, which is the kinetic energy gained by an electron when it is accelerated by 1 V.<br/>
+              1 eV = <em>e</em> &times; 1 V = <span class="blank-wrap"><input class="blank" data-id="b5c3_32b2" data-ans="1.60×10⁻¹⁹|1.60*10^-19|1.60x10^-19|1.6*10^-19|1.6x10^-19|1.60e-19|1.6e-19|1.60×10^-19" style="width:120px;" /><span class="teacher-ans">1.60 × 10⁻¹⁹</span></span> C &times; 1 V = <span class="blank-wrap"><input class="blank" data-id="b5c3_32b3" data-ans="1.60×10⁻¹⁹|1.60*10^-19|1.60x10^-19|1.6*10^-19|1.6x10^-19|1.60e-19|1.6e-19|1.60×10^-19" style="width:120px;" /><span class="teacher-ans">1.60 × 10⁻¹⁹</span></span> J
+            </li>
+            <li data-zh="{{b5c3_32b4}} (u) 是质量的单位，它的定义是：<br/>1 u = 1/12 × 一个 {{b5c3_32b5}} 的质量 = {{b5c3_32b6}} kg">
+              The <span class="blank-wrap"><input class="blank" data-id="b5c3_32b4" data-ans="atomic mass unit|原子质量单位|原子質量單位" style="width:140px;" /><span class="teacher-ans">atomic mass unit</span></span> (u) is a unit of mass, which is defined as:<br/>
+              1 u = <span class="frac"><span class="num">1</span><span class="den">12</span></span> &times; mass of a <span class="blank-wrap"><input class="blank" data-id="b5c3_32b5" data-ans="carbon-12 atom|carbon-12|C-12 atom|碳-12原子|碳-12 原子|碳12原子" style="width:135px;" /><span class="teacher-ans">carbon-12 atom</span></span><br/>
+              &nbsp;&nbsp;&nbsp;&nbsp;= <span class="blank-wrap"><input class="blank" data-id="b5c3_32b6" data-ans="1.661×10⁻²⁷|1.661*10^-27|1.661x10^-27|1.661e-27|1.661×10^-27|1.66×10⁻²⁷|1.66*10^-27|1.66e-27" style="width:125px;" /><span class="teacher-ans">1.661 × 10⁻²⁷</span></span> kg
+            </li>
+            <li data-zh="由于质量和能量对等，原子质量单位也常用作能量的单位。<br/>1 u 相当于 {{b5c3_32b7}} MeV。">
+              As mass and energy are equivalent, the atomic mass unit is often used as a unit of energy.<br/>
+              1 u is equivalent to <span class="blank-wrap"><input class="blank" data-id="b5c3_32b7" data-ans="931|931.5" style="width:70px;" /><span class="teacher-ans">931</span></span> MeV.
+            </li>
+            <li data-zh="下图总结了不同质量和能量单位之间的转换方法：">
+              The conversion between mass and energy in different units can be summarized as follows:
+            </li>
+          </ol>
+
+          <!-- Diagram 4: Mass-Energy Unit Conversion Chart -->
+          <div class="diagram-card wide-svg" style="margin:10px 0;">
+            <svg viewBox="0 0 560 205" aria-label="Conversion chart between u, kg, J and MeV">
+              <defs>
+                <marker id="arr-cv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f3d7a" />
+                </marker>
+              </defs>
+              <!-- Box: u (top-left) -->
+              <rect x="34" y="20" width="115" height="44" rx="10" fill="#eaf1fb" stroke="#0f3d7a" stroke-width="2.2" />
+              <text x="91.5" y="40" text-anchor="middle" font-size="14" font-weight="800" fill="#0f3d7a">Mass (u)</text>
+              <text x="91.5" y="55" text-anchor="middle" font-size="10.5" fill="#475569">atomic mass unit</text>
+
+              <!-- Box: kg (top-right) -->
+              <rect x="411" y="20" width="115" height="44" rx="10" fill="#eaf1fb" stroke="#0f3d7a" stroke-width="2.2" />
+              <text x="468.5" y="40" text-anchor="middle" font-size="14" font-weight="800" fill="#0f3d7a">Mass (kg)</text>
+              <text x="468.5" y="55" text-anchor="middle" font-size="10.5" fill="#475569">SI unit</text>
+
+              <!-- Box: MeV (bottom-left) -->
+              <rect x="34" y="142" width="115" height="44" rx="10" fill="#fef2f2" stroke="#c81e1e" stroke-width="2.2" />
+              <text x="91.5" y="162" text-anchor="middle" font-size="14" font-weight="800" fill="#c81e1e">Energy (MeV)</text>
+              <text x="91.5" y="177" text-anchor="middle" font-size="10.5" fill="#475569">1 MeV = 10⁶ eV</text>
+
+              <!-- Box: J (bottom-right) -->
+              <rect x="411" y="142" width="115" height="44" rx="10" fill="#fef2f2" stroke="#c81e1e" stroke-width="2.2" />
+              <text x="468.5" y="162" text-anchor="middle" font-size="14" font-weight="800" fill="#c81e1e">Energy (J)</text>
+              <text x="468.5" y="177" text-anchor="middle" font-size="10.5" fill="#475569">SI unit</text>
+
+              <!-- Top arrows: u <-> kg -->
+              <line x1="158" y1="34" x2="402" y2="34" stroke="#0f3d7a" stroke-width="2" marker-end="url(#arr-cv)" />
+              <text x="280" y="27" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">× 1.661 × 10⁻²⁷</text>
+              <line x1="402" y1="50" x2="158" y2="50" stroke="#0f3d7a" stroke-width="2" marker-end="url(#arr-cv)" />
+              <text x="280" y="66" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">÷ 1.661 × 10⁻²⁷</text>
+
+              <!-- Bottom arrows: MeV <-> J -->
+              <line x1="158" y1="156" x2="402" y2="156" stroke="#c81e1e" stroke-width="2" marker-end="url(#arr-cv)" />
+              <text x="280" y="149" text-anchor="middle" font-size="11.5" font-weight="700" fill="#c81e1e">× 1.60 × 10⁻¹³</text>
+              <line x1="402" y1="172" x2="158" y2="172" stroke="#c81e1e" stroke-width="2" marker-end="url(#arr-cv)" />
+              <text x="280" y="189" text-anchor="middle" font-size="11.5" font-weight="700" fill="#c81e1e">÷ 1.60 × 10⁻¹³</text>
+
+              <!-- Left arrows: u <-> MeV -->
+              <line x1="81" y1="70" x2="81" y2="134" stroke="#0f3d7a" stroke-width="2" marker-end="url(#arr-cv)" />
+              <text x="42" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">× 931</text>
+              <line x1="102" y1="134" x2="102" y2="70" stroke="#0f3d7a" stroke-width="2" marker-end="url(#arr-cv)" />
+              <text x="142" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">÷ 931</text>
+
+              <!-- Right arrows: kg <-> J -->
+              <line x1="458" y1="70" x2="458" y2="134" stroke="#0f3d7a" stroke-width="2" marker-end="url(#arr-cv)" />
+              <text x="420" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">× c²</text>
+              <line x1="479" y1="134" x2="479" y2="70" stroke="#0f3d7a" stroke-width="2" marker-end="url(#arr-cv)" />
+              <text x="518" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">÷ c²</text>
+
+              <!-- Center note -->
+              <rect x="200" y="87" width="160" height="32" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4" />
+              <text x="280" y="107" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">1 MeV = 1.60 × 10⁻¹³ J</text>
+            </svg>
+            <div class="diagram-caption" data-zh="质量（u、kg）与能量（MeV、J）之间的常用单位换算关系（其中 c = 3.00 × 10⁸ m s⁻¹，1 u ↔ 931 MeV）。">Unit conversions between mass (u, kg) and energy (MeV, J), where c = 3.00 × 10⁸ m s⁻¹ and 1 u ↔ 931 MeV.</div>
+          </div>
+
+          <!-- Quick Check 3 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 3</span>
+              <button class="btn btn-sm no-print" data-toggle="b5c3-qc3-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="(a) 以 u 表示 0.1 kg。<br/>(b) 求 (a) 部的质量等于多少能量，答案以 (i) J，(ii) MeV 表示。">
+              (a) Express 0.1 kg in u.<br/>
+              (b) Find the amount of energy that the mass in (a) is equivalent to. Give your answer in (i) J, (ii) MeV.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 0.1 kg = 0.1 / (1.661 × 10⁻²⁷) u = 6.0205 × 10²⁵ u ≈ {{b5c3_qc3_1}} u">
+                (a) 0.1 kg = <span class="frac"><span class="num">0.1</span><span class="den">1.661 &times; 10<sup>&minus;27</sup></span></span> u = 6.0205 &times; 10<sup>25</sup> u &approx; <span class="blank-wrap"><input class="blank" data-id="b5c3_qc3_1" data-ans="6.02×10²⁵|6.02*10^25|6.02x10^25|6.02e25|6.02×10^25|6.0205×10²⁵|6.0205*10^25|6.0205e25" style="width:115px;" /><span class="teacher-ans">6.02 × 10²⁵</span></span> u
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) (i) <em>E</em> = <em>mc</em>² = 0.1 × (3.00 × 10⁸)² = {{b5c3_qc3_2}} J">
+                (b) (i) <em>E</em> = <em>mc</em><sup>2</sup> = 0.1 &times; (3.00 &times; 10<sup>8</sup>)<sup>2</sup> = <span class="blank-wrap"><input class="blank" data-id="b5c3_qc3_2" data-ans="9.00×10¹⁵|9.00*10^15|9.00x10^15|9*10^15|9x10^15|9.00e15|9e15|9.00×10^15" style="width:115px;" /><span class="teacher-ans">9.00 × 10¹⁵</span></span> J
+              </div>
+              <div class="method-grid">
+                <div class="method-card" data-zh="(ii) <strong>方法 1：应用 1 u = 931 MeV。</strong><br/>根据 (a)，<br/><em>E</em> = 6.0205 × 10²⁵ × 931 MeV<br/>&nbsp;&nbsp;&nbsp;= {{b5c3_qc3_3}} MeV">
+                  (ii) <strong>Method 1: Apply 1 u = 931 MeV.</strong><br/>
+                  From (a),<br/>
+                  <em>E</em> = 6.0205 &times; 10<sup>25</sup> &times; 931 MeV<br/>
+                  &nbsp;&nbsp;&nbsp;= <span class="blank-wrap"><input class="blank" data-id="b5c3_qc3_3" data-ans="5.61×10²⁸|5.61*10^28|5.61x10^28|5.61e28|5.61×10^28|5.60×10²⁸|5.60*10^28|5.60e28" style="width:115px;" /><span class="teacher-ans">5.61 × 10²⁸</span></span> MeV
+                </div>
+                <div class="method-card" data-zh="<strong>方法 2：应用 1 eV = 1.60 × 10⁻¹⁹ J。</strong><br/>根据 (b)(i)，<br/><em>E</em> = (9.00 × 10¹⁵) / (1.60 × 10⁻¹⁹) eV = 5.63 × 10³⁴ eV<br/>&nbsp;&nbsp;&nbsp;= 5.63 × 10³⁴ × 10⁻⁶ MeV = {{b5c3_qc3_4}} MeV">
+                  <strong>Method 2: Apply 1 eV = 1.60 &times; 10<sup>&minus;19</sup> J.</strong><br/>
+                  From (b)(i),<br/>
+                  <em>E</em> = <span class="frac"><span class="num">9.00 &times; 10<sup>15</sup></span><span class="den">1.60 &times; 10<sup>&minus;19</sup></span></span> eV = 5.63 &times; 10<sup>34</sup> eV<br/>
+                  &nbsp;&nbsp;&nbsp;= 5.63 &times; 10<sup>34</sup> &times; 10<sup>&minus;6</sup> MeV = <span class="blank-wrap"><input class="blank" data-id="b5c3_qc3_4" data-ans="5.63×10²⁸|5.63*10^28|5.63x10^28|5.63e28|5.63×10^28|5.625×10²⁸|5.625*10^28|5.625e28" style="width:115px;" /><span class="teacher-ans">5.63 × 10²⁸</span></span> MeV
+                </div>
+              </div>
+              <div id="b5c3-qc3-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 0.1 / (1.661 × 10⁻²⁷) = 6.0205 × 10²⁵ u ≈ 6.02 × 10²⁵ u；(b)(i) E = 0.1 × (3.00 × 10⁸)² = 9.00 × 10¹⁵ J；(ii) 方法 1 得 5.61 × 10²⁸ MeV，方法 2 得 5.63 × 10²⁸ MeV（轻微差异来自换算常数取三位有效数字的舍入误差）。">
+                (a) 0.1 / (1.661 × 10⁻²⁷) = 6.0205 × 10²⁵ u ≈ 6.02 × 10²⁵ u. (b)(i) E = 0.1 × (3.00 × 10⁸)² = 9.00 × 10¹⁵ J. (ii) Method 1 gives 5.61 × 10²⁸ MeV; Method 2 gives 5.63 × 10²⁸ MeV (minor difference due to rounding of 3 s.f. constants).
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART C: ENERGY RELEASED IN NUCLEAR REACTIONS -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="核反应释放的能量" data-i18n-mode="inline">Energy released in nuclear reactions</h3></div>
+          <ol class="ws-list">
+            <li data-zh="要计算核反应中所释放的能量，可按以下步骤得出结果：<br/>(a) 找出核反应所涉及每种粒子的质量。<br/>(b) 计算反应前和反应后粒子的总 {{b5c3_32c1}}（质量亏损）。<br/>(c) 把质量差转换为能量。">
+              The amount of energy released in a nuclear reaction can be found as follows:<br/>
+              (a) Find out the mass of each particle involved in the reaction.<br/>
+              (b) Calculate the <span class="blank-wrap"><input class="blank" data-id="b5c3_32c1" data-ans="difference|质量差|質量差|质量亏损|質量虧損|差值" style="width:105px;" /><span class="teacher-ans">difference</span></span> in the total mass of the particles before and after the reaction.<br/>
+              (c) Convert the mass difference into energy.
+            </li>
+          </ol>
+
+          <!-- Quick Check 4 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button class="btn btn-sm no-print" data-toggle="b5c3-qc4-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="以下方程表示铀-235 的核裂变反应：<br/><span class='nuc'><span class='nuc-nums'><span>235</span><span>92</span></span>U</span> + <span class='nuc'><span class='nuc-nums'><span>1</span><span>0</span></span>n</span> → <span class='nuc'><span class='nuc-nums'><span>141</span><span>56</span></span>Ba</span> + <span class='nuc'><span class='nuc-nums'><span>92</span><span>36</span></span>Kr</span> + <em>k</em> <span class='nuc'><span class='nuc-nums'><span>1</span><span>0</span></span>n</span><br/>已知：<span class='nuc'><span class='nuc-nums'><span>235</span><span>92</span></span>U</span> 的质量 = 235.043 923 u；<span class='nuc'><span class='nuc-nums'><span>141</span><span>56</span></span>Ba</span> 的质量 = 140.914 403 u；<span class='nuc'><span class='nuc-nums'><span>92</span><span>36</span></span>Kr</span> 的质量 = 91.926 173 u；<span class='nuc'><span class='nuc-nums'><span>1</span><span>0</span></span>n</span> 的质量 = 1.008 665 u。<br/>(a) 求 <em>k</em>。<br/>(b) 求以上核反应所释放的能量，答案以 J 为单位。<br/>(c) 假设 1 g U-235 发生以上核反应，求所释放的总能量。">
+              The following equation shows a fission reaction of uranium-235:
+              <div class="eq-line">
+                <span class="nuc"><span class="nuc-nums"><span>235</span><span>92</span></span>U</span> +
+                <span class="nuc"><span class="nuc-nums"><span>1</span><span>0</span></span>n</span> &rarr;
+                <span class="nuc"><span class="nuc-nums"><span>141</span><span>56</span></span>Ba</span> +
+                <span class="nuc"><span class="nuc-nums"><span>92</span><span>36</span></span>Kr</span> +
+                <em>k</em> <span class="nuc"><span class="nuc-nums"><span>1</span><span>0</span></span>n</span>
+              </div>
+              Given: mass of <span class="nuc"><span class="nuc-nums"><span>235</span><span>92</span></span>U</span> = 235.043 923 u;&nbsp;
+              mass of <span class="nuc"><span class="nuc-nums"><span>141</span><span>56</span></span>Ba</span> = 140.914 403 u;&nbsp;
+              mass of <span class="nuc"><span class="nuc-nums"><span>92</span><span>36</span></span>Kr</span> = 91.926 173 u;&nbsp;
+              mass of <span class="nuc"><span class="nuc-nums"><span>1</span><span>0</span></span>n</span> = 1.008 665 u.<br/>
+              (a) Find <em>k</em>.<br/>
+              (b) Find the energy released. Give your answer in J.<br/>
+              (c) Suppose 1 g of U-235 undergoes this reaction. Find the total energy released.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 考虑反应前后的 {{b5c3_qc4_1}}。<br/>235 + 1 = 141 + 92 + <em>k</em> × 1 ⇒ <em>k</em> = {{b5c3_qc4_2}}">
+                (a) Consider the <span class="blank-wrap"><input class="blank" data-id="b5c3_qc4_1" data-ans="mass numbers|mass number|质量数|質量數" style="width:120px;" /><span class="teacher-ans">mass numbers</span></span> before and after the fission.<br/>
+                235 + 1 = 141 + 92 + <em>k</em> &times; 1 &rArr; <em>k</em> = <span class="blank-wrap"><input class="blank" data-id="b5c3_qc4_2" data-ans="3" style="width:55px;" /><span class="teacher-ans">3</span></span>
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 反应前的总质量 = 235.043 923 + 1.008 665 = {{b5c3_qc4_3}} u<br/>反应后的总质量 = 140.914 403 + 91.926 173 + 3 × 1.008 665 = {{b5c3_qc4_4}} u<br/>失去的质量（质量亏损）Δ<em>m</em> = 236.052 588 − 235.866 571 = {{b5c3_qc4_5}} u<br/>释放的能量 Δ<em>E</em> = Δ<em>mc</em>² = (0.186 017 × 1.661 × 10⁻²⁷) × (3.00 × 10⁸)² = {{b5c3_qc4_6}} J">
+                (b) Total mass before reaction = 235.043 923 + 1.008 665 = <span class="blank-wrap"><input class="blank" data-id="b5c3_qc4_3" data-ans="236.052 588|236.052588" style="width:115px;" /><span class="teacher-ans">236.052 588</span></span> u<br/>
+                Total mass after reaction = 140.914 403 + 91.926 173 + 3 &times; 1.008 665 = <span class="blank-wrap"><input class="blank" data-id="b5c3_qc4_4" data-ans="235.866 571|235.866571" style="width:115px;" /><span class="teacher-ans">235.866 571</span></span> u<br/>
+                Loss in mass &Delta;<em>m</em> = 236.052 588 &minus; 235.866 571 = <span class="blank-wrap"><input class="blank" data-id="b5c3_qc4_5" data-ans="0.186 017|0.186017" style="width:105px;" /><span class="teacher-ans">0.186 017</span></span> u<br/>
+                Energy released &Delta;<em>E</em> = &Delta;<em>mc</em><sup>2</sup> = (0.186 017 &times; 1.661 &times; 10<sup>&minus;27</sup>) &times; (3.00 &times; 10<sup>8</sup>)<sup>2</sup> = <span class="blank-wrap"><input class="blank" data-id="b5c3_qc4_6" data-ans="2.78×10⁻¹¹|2.78*10^-11|2.78x10^-11|2.78e-11|2.78×10^-11" style="width:115px;" /><span class="teacher-ans">2.78 × 10⁻¹¹</span></span> J
+              </div>
+              <div style="margin-top:6px;" data-zh="(c) U-235 原子的数目 = 0.001 / (235.043 923 × 1.661 × 10⁻²⁷) = {{b5c3_qc4_7}}<br/>释放的总能量 = 2.56 × 10²¹ × 2.78 × 10⁻¹¹ = {{b5c3_qc4_8}} J">
+                (c) Number of U-235 atoms = <span class="frac"><span class="num">0.001</span><span class="den">235.043 923 &times; 1.661 &times; 10<sup>&minus;27</sup></span></span> = <span class="blank-wrap"><input class="blank" data-id="b5c3_qc4_7" data-ans="2.56×10²¹|2.56*10^21|2.56x10^21|2.56e21|2.56×10^21" style="width:110px;" /><span class="teacher-ans">2.56 × 10²¹</span></span><br/>
+                Total energy = 2.56 &times; 10<sup>21</sup> &times; 2.78 &times; 10<sup>&minus;11</sup> = <span class="blank-wrap"><input class="blank" data-id="b5c3_qc4_8" data-ans="7.12×10¹⁰|7.12*10^10|7.12x10^10|7.12e10|7.12×10^10" style="width:110px;" /><span class="teacher-ans">7.12 × 10¹⁰</span></span> J
+              </div>
+              <div id="b5c3-qc4-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 235 + 1 = 141 + 92 + k × 1 ⇒ k = 3；(b) 反应前 = 236.052 588 u，反应后 = 235.866 571 u，Δm = 0.186 017 u；ΔE = (0.186 017 × 1.661 × 10⁻²⁷) × (3.00 × 10⁸)² = 2.78 × 10⁻¹¹ J（保留更多有效数字计算得 2.7807 × 10⁻¹¹ J）；(c) N = 0.001 / (235.043 923 × 1.661 × 10⁻²⁷) = 2.56 × 10²¹；总能量 = 2.56 × 10²¹ × 2.78 × 10⁻¹¹ = 7.12 × 10¹⁰ J。">
+                (a) 235 + 1 = 141 + 92 + k × 1 ⇒ k = 3. (b) Before = 236.052 588 u, After = 235.866 571 u, Δm = 0.186 017 u, ΔE = (0.186 017 × 1.661 × 10⁻²⁷) × (3.00 × 10⁸)² = 2.78 × 10⁻¹¹ J. (c) N = 0.001 / (235.043 923 × 1.661 × 10⁻²⁷) = 2.56 × 10²¹; Total energy = 2.56 × 10²¹ × 2.78 × 10⁻¹¹ = 7.12 × 10¹⁰ J.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.3 NUCLEAR POWER                                    -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-3">
+        <div class="sec-banner"><span class="sec-num">3.3</span><h2 class="sec-name" data-zh="核能" data-i18n-mode="inline">Nuclear power</h2></div>
+
+        <!-- PART A: CONTROLLED NUCLEAR FISSION -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="受控核裂变" data-i18n-mode="inline">Controlled nuclear fission</h3></div>
+          <ol class="ws-list">
+            <li data-zh="现时核电站利用受控核 {{b5c3_33a1}} 来发电，一般使用铀-235 作为燃料。核电站通常有几组核 {{b5c3_33a2}}，核裂变就在当中发生。">
+              Current nuclear power plants make use of controlled nuclear <span class="blank-wrap"><input class="blank" data-id="b5c3_33a1" data-ans="fission|裂变|裂變" style="width:90px;" /><span class="teacher-ans">fission</span></span> to generate electricity. Typically, uranium-235 is used as the fuel. A nuclear power plant usually contains several nuclear <span class="blank-wrap"><input class="blank" data-id="b5c3_33a2" data-ans="reactors|reactor|反应堆|反應堆" style="width:100px;" /><span class="teacher-ans">reactors</span></span> in which fission takes place.
+            </li>
+          </ol>
+
+          <!-- Diagram 5: Pressurized Water Nuclear Reactor (PWR) Schematic -->
+          <div class="diagram-card wide-svg" style="margin:10px 0;">
+            <svg viewBox="0 0 640 250" aria-label="Pressurized water nuclear reactor schematic">
+              <defs>
+                <marker id="arr-pwr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c" />
+                </marker>
+                <marker id="arr-cool" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8" />
+                </marker>
+              </defs>
+              <!-- Containment building -->
+              <path d="M 24 220 L 24 72 C 24 22, 344 22, 344 72 L 344 220 Z" fill="#f8fafc" stroke="#64748b" stroke-width="3" />
+              <text x="184" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">Containment Structure (Concrete Shield)</text>
+
+              <!-- Reactor Vessel -->
+              <rect x="46" y="76" width="122" height="126" rx="16" fill="#dbeafe" stroke="#0f3d7a" stroke-width="2.4" />
+              <text x="107" y="68" text-anchor="middle" font-size="11" font-weight="800" fill="#0f3d7a">Reactor Core</text>
+
+              <!-- Moderator background label -->
+              <text x="107" y="193" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e40af">Moderator (Water)</text>
+
+              <!-- Fuel Rods (orange/red vertical bars) -->
+              <rect x="64" y="106" width="12" height="72" rx="2" fill="#ea580c" stroke="#9a3412" stroke-width="1.4" />
+              <rect x="101" y="106" width="12" height="72" rx="2" fill="#ea580c" stroke="#9a3412" stroke-width="1.4" />
+              <rect x="138" y="106" width="12" height="72" rx="2" fill="#ea580c" stroke="#9a3412" stroke-width="1.4" />
+
+              <!-- Control Rods (dark gray descending from top) -->
+              <rect x="83" y="54" width="10" height="82" rx="2" fill="#334155" stroke="#0f172a" stroke-width="1.3" />
+              <rect x="120" y="54" width="10" height="82" rx="2" fill="#334155" stroke="#0f172a" stroke-width="1.3" />
+              <line x1="78" y1="54" x2="136" y2="54" stroke="#0f172a" stroke-width="2.6" />
+              <text x="107" y="49" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">Control rods (↑↓)</text>
+
+              <!-- Fuel rod callout -->
+              <text x="107" y="214" text-anchor="middle" font-size="10" font-weight="700" fill="#c2410c">Fuel rods (U-235)</text>
+
+              <!-- Steam Generator -->
+              <rect x="218" y="74" width="96" height="126" rx="14" fill="#fff7ed" stroke="#b45309" stroke-width="2.2" />
+              <text x="266" y="66" text-anchor="middle" font-size="11" font-weight="800" fill="#92400e">Steam Generator</text>
+
+              <!-- Primary Coolant Loop (hot out -> coil -> cold back) -->
+              <path d="M 168 106 L 236 106 C 254 106, 254 124, 236 124 L 254 124 C 272 124, 272 142, 254 142 L 236 142 C 254 142, 254 162, 236 162 L 236 174 L 168 174" fill="none" stroke="#dc2626" stroke-width="3.2" />
+              <line x1="176" y1="106" x2="206" y2="106" stroke="#b91c1c" stroke-width="2.5" marker-end="url(#arr-pwr)" />
+              <line x1="208" y1="174" x2="178" y2="174" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arr-cool)" />
+              <text x="193" y="99" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b91c1c">Hot coolant</text>
+              <text x="193" y="188" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1d4ed8">Coolant</text>
+
+              <!-- Secondary Steam Line to Turbine -->
+              <path d="M 294 74 L 294 52 L 424 52 L 424 88" fill="none" stroke="#ef4444" stroke-width="3" class="flow-dash" marker-end="url(#arr-pwr)" />
+              <text x="380" y="45" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b91c1c">High-pressure Steam</text>
+
+              <!-- Turbine -->
+              <polygon points="396,92 454,82 454,142 396,132" fill="#e0e7ff" stroke="#3730a3" stroke-width="2.2" />
+              <text x="425" y="116" text-anchor="middle" font-size="11" font-weight="800" fill="#312e81">Turbine</text>
+
+              <!-- Shaft to Generator -->
+              <line x1="454" y1="112" x2="492" y2="112" stroke="#334155" stroke-width="4" />
+              <rect x="492" y="88" width="94" height="48" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2.2" />
+              <text x="539" y="110" text-anchor="middle" font-size="11.5" font-weight="800" fill="#14532d">Generator</text>
+              <text x="539" y="125" text-anchor="middle" font-size="9.5" font-weight="700" fill="#15803d">⚡ Electricity</text>
+
+              <!-- Condenser -->
+              <rect x="388" y="170" width="96" height="44" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2" />
+              <text x="436" y="190" text-anchor="middle" font-size="11" font-weight="800" fill="#075985">Condenser</text>
+              <text x="436" y="204" text-anchor="middle" font-size="9.5" fill="#0369a1">Cooling water</text>
+
+              <!-- Exhaust steam to condenser & water return -->
+              <line x1="425" y1="138" x2="425" y2="167" stroke="#64748b" stroke-width="2.2" marker-end="url(#arr-cool)" />
+              <path d="M 388 192 L 314 192 L 314 166" fill="none" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-cool)" />
+              <text x="352" y="206" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1d4ed8">Water return</text>
+
+              <!-- Legend bar at bottom -->
+              <text x="320" y="241" text-anchor="middle" font-size="10.5" fill="#475569">Fuel rods: U-235 fission · Moderator: slows neutrons · Control rods: absorb excess neutrons · Coolant: transfers heat</text>
+            </svg>
+            <div class="diagram-caption" data-zh="压水式核反应堆发电示意图：燃料棒（铀-235）进行核裂变；减速剂减慢快中子；控制棒吸收多余中子以控制反应速率；冷却剂将热能带至蒸汽发生器推动汽轮机与发电机发电。">Pressurized water reactor (PWR) schematic: U-235 fuel rods undergo controlled fission; the moderator slows down neutrons; control rods absorb excess neutrons; coolant transfers thermal energy to the steam generator to drive the turbine and generator.</div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="核能的一些优点与缺点：">
+              Some advantages and disadvantages of using nuclear power:
+            </li>
+          </ol>
+
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th style="width:50%;" data-zh="优点" data-i18n-mode="inline">Advantages</th>
+                <th style="width:50%;" data-zh="缺点" data-i18n-mode="inline">Disadvantages</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="left-cell">
+                  <ul class="cell-list">
+                    <li data-zh="有助缓解能源短缺">can help relieve energy shortages</li>
+                    <li data-zh="温室气体排放率 {{b5c3_33a3}} 于化石燃料及许多其他能源">
+                      <span class="blank-wrap"><input class="blank" data-id="b5c3_33a3" data-ans="low|lower|低|较低|較低" style="width:70px;" /><span class="teacher-ans">low</span></span> greenhouse gas emission rate compared to fossil fuels and many other energy sources
+                    </li>
+                    <li data-zh="燃料成本 {{b5c3_33a4}} 于化石燃料">
+                      fuel costs are <span class="blank-wrap"><input class="blank" data-id="b5c3_33a4" data-ans="lower|low|低|较低|較低" style="width:75px;" /><span class="teacher-ans">lower</span></span> than fossil fuels
+                    </li>
+                  </ul>
+                </td>
+                <td class="left-cell">
+                  <ul class="cell-list">
+                    <li data-zh="产生的核废料具有 {{b5c3_33a5}}，部分 {{b5c3_33a6}} 很长">
+                      nuclear waste is <span class="blank-wrap"><input class="blank" data-id="b5c3_33a5" data-ans="radioactive|放射性" style="width:105px;" /><span class="teacher-ans">radioactive</span></span> and some have long <span class="blank-wrap"><input class="blank" data-id="b5c3_33a6" data-ans="half-lives|half lives|half-life|半衰期" style="width:95px;" /><span class="teacher-ans">half-lives</span></span>
+                    </li>
+                    <li data-zh="核废料需要经过特别的程序处理和储存">special handling and storage approaches for nuclear waste are needed</li>
+                    <li data-zh="核事故可能演变成灾难">nuclear accidents can be disastrous</li>
+                  </ul>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- PART B: CONTROLLED NUCLEAR FUSION -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="受控核聚变" data-i18n-mode="inline">Controlled nuclear fusion</h3></div>
+          <ol class="ws-list">
+            <li data-zh="产生核能的另一个方法是受控核 {{b5c3_33b1}}。然而，受控核聚变的技术尚在发展阶段，仍未能使用。">
+              Another way to generate nuclear power is to make use of controlled nuclear <span class="blank-wrap"><input class="blank" data-id="b5c3_33b1" data-ans="fusion|聚变|聚變" style="width:90px;" /><span class="teacher-ans">fusion</span></span>. However, it is not available yet as the technology required is still under development.
+            </li>
+            <li data-zh="受控核聚变的优点：<br/>(a) 受控核聚变的燃料是氢-2 和氢-3，两者的供应充足。<br/>(b) 主要聚变产物是氦-4，无毒且 {{b5c3_33b2}}。">
+              Advantages of controlled nuclear fusion:<br/>
+              (a) The supply of fuel, namely hydrogen-2 and hydrogen-3, is abundant.<br/>
+              (b) The major fusion product (helium) is non-toxic and <span class="blank-wrap"><input class="blank" data-id="b5c3_33b2" data-ans="non-radioactive|non radioactive|不具放射性|无放射性|無放射性|非放射性|没有放射性|沒有放射性" style="width:130px;" /><span class="teacher-ans">non-radioactive</span></span>.
+            </li>
+            <li data-zh="受控核聚变的难题：<br/>(a) 很难保持核聚变所需要的 {{b5c3_33b3}}（~10⁷ °C）。<br/>(b) 建造能够维持并承受如此高温的反应堆非常困难。">
+              Difficulties of controlled nuclear fusion:<br/>
+              (a) It is difficult to maintain the <span class="blank-wrap"><input class="blank" data-id="b5c3_33b3" data-ans="high temperature|高温|高溫" style="width:130px;" /><span class="teacher-ans">high temperature</span></span> (~10<sup>7</sup> &deg;C) required for fusion to occur.<br/>
+              (b) A fusion reactor which can withstand the high temperature is difficult to build.
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="b5_ch2_atomic_decay.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一课：第 2 课" data-i18n-mode="inline">← Prev: Chapter 2</a>
+        <span data-zh="牛津 HKDSE 物理 · 第五册 第 3 课" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book 5 Chapter 3</span>
+        <a href="index.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="返回总览 Hub →" data-i18n-mode="inline">Back to Hub →</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ch 7 Electromagnetic Induction · HKDSE Book 4 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body data-chapter="ch7">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="ch1_electrostatics.html">Ch 1</a>
+        <a class="nav-link" href="ch2_current_voltage_resistance.html">Ch 2</a>
+        <a class="nav-link" href="ch3_circuits_in_practice.html">Ch 3</a>
+        <a class="nav-link" href="ch4_domestic_electricity.html">Ch 4</a>
+        <a class="nav-link" href="ch5_magnetic_fields.html">Ch 5</a>
+        <a class="nav-link" href="ch6_magnetic_force.html">Ch 6</a>
+        <a class="nav-link active" href="ch7_electromagnetic_induction.html">Ch 7</a>
+        <a class="nav-link" href="ch8_transformers_transmission.html">Ch 8</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 第四册课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book 4 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 7 章 · 电磁感应" data-i18n-mode="inline">Chapter 7 · Electromagnetic Induction</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s7-1" data-zh="7.1 用磁场产生电流" data-i18n-mode="inline">7.1 Generation of current with a magnetic field</a>
+        <a href="#s7-2" data-zh="7.2 电磁感应的应用" data-i18n-mode="inline">7.2 Applications of electromagnetic induction</a>
+        <a href="#s7-3" data-zh="7.3 法拉第定律的定量处理 (延展)" data-i18n-mode="inline">7.3 Quantitative treatment of Faraday’s law (Ext)</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 7.1 GENERATION OF CURRENT WITH A MAGNETIC FIELD      -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s7-1">
+        <div class="sec-banner"><span class="sec-num">7.1</span><h2 class="sec-name" data-zh="用磁场产生电流" data-i18n-mode="inline">Generation of current with a magnetic field</h2></div>
+
+        <!-- 7.1 PART A (Items 1–4) -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="感应电动势与感应电流" data-i18n-mode="inline">Induced e.m.f. and current</h3></div>
+          <ol class="ws-list">
+            <li data-zh="在以下情况会产生 {{71a1}}：<br/>(a) 穿过线圈的 {{71a2}} 发生变化，或<br/>(b) 导体切割 {{71a3}}。">
+              An <span class="blank-wrap"><input class="blank" data-id="71a1" data-ans="induced e.m.f.|induced emf" style="width:125px;" /><span class="teacher-ans">induced e.m.f.</span></span> is developed when<br/>
+              (a) the <span class="blank-wrap"><input class="blank" data-id="71a2" data-ans="magnetic field|magnetic flux" style="width:125px;" /><span class="teacher-ans">magnetic field</span></span> through a coil varies, or<br/>
+              (b) a conductor cuts through <span class="blank-wrap"><input class="blank" data-id="71a3" data-ans="magnetic field lines|field lines" style="width:160px;" /><span class="teacher-ans">magnetic field lines</span></span>.
+            </li>
+            <li data-zh="如果导体连接在 {{71a5}} 电路中，导体两端的感应电动势就会驱动 {{71a4}}。">
+              The induced e.m.f. across a conductor drives an <span class="blank-wrap"><input class="blank" data-id="71a4" data-ans="induced current" style="width:125px;" /><span class="teacher-ans">induced current</span></span> if the conductor is connected to a <span class="blank-wrap"><input class="blank" data-id="71a5" data-ans="closed" style="width:75px;" /><span class="teacher-ans">closed</span></span> circuit.
+            </li>
+            <li data-zh="可以通过以下方法增大感应电动势的大小：<br/>(a) {{71a6}} 地移动导体或磁铁 (<em>v</em> &uarr;)，<br/>(b) 使用 {{71a7}} 的磁铁 (<em>B</em> &uarr;)，<br/>(c) 使用匝数 {{71a8}} 的线圈，以增加导体在磁场内的 {{71a9}} (<em>N</em> &uarr; 或 <em>L</em> &uarr;)。">
+              The magnitude of the induced e.m.f. can be increased by<br/>
+              (a) moving the conductor or the magnet <span class="blank-wrap"><input class="blank" data-id="71a6" data-ans="faster" style="width:75px;" /><span class="teacher-ans">faster</span></span> (<em>v</em> &uarr;),<br/>
+              (b) using a <span class="blank-wrap"><input class="blank" data-id="71a7" data-ans="stronger" style="width:85px;" /><span class="teacher-ans">stronger</span></span> magnet (<em>B</em> &uarr;),<br/>
+              (c) using a coil with <span class="blank-wrap"><input class="blank" data-id="71a8" data-ans="more" style="width:65px;" /><span class="teacher-ans">more</span></span> turns to increase the <span class="blank-wrap"><input class="blank" data-id="71a9" data-ans="length" style="width:75px;" /><span class="teacher-ans">length</span></span> of the conductor within the magnetic field (<em>N</em> &uarr; or <em>L</em> &uarr;).
+            </li>
+            <li data-zh="<strong>法拉第电磁感应定律</strong>指出：<br/>感应电动势的大小与穿过线圈的磁场的 {{71a10}}，或导体切割磁感线的 {{71a11}} 成正比。">
+              <strong>Faraday’s law of electromagnetic induction</strong> states that:<br/>
+              <span class="math-box" style="font-family:var(--font-sans); font-size:14.5px; display:block; margin:6px 0 2px;">
+                The magnitude of the induced e.m.f. is directly proportional to the <span class="blank-wrap"><input class="blank" data-id="71a10" data-ans="rate of change" style="width:125px;" /><span class="teacher-ans">rate of change</span></span> of the magnetic field passing through a coil, or the <span class="blank-wrap"><input class="blank" data-id="71a11" data-ans="rate" style="width:65px;" /><span class="teacher-ans">rate</span></span> at which a conductor cuts through the magnetic field lines.
+              </span>
+            </li>
+          </ol>
+        </div>
+
+        <!-- 7.1 PART B (Items 1–8 + QC 1, 2, 3) -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="感应电流与感应电动势的方向" data-i18n-mode="inline">Direction of induced current and e.m.f.</h3></div>
+          <ol class="ws-list">
+            <li data-zh="<strong>楞次定律</strong>指出：<br/>感应电流（或感应电动势）的方向总是 {{71b1}} 或 {{71b2}} 引起它的变化。">
+              <strong>Lenz’s law</strong> states that:<br/>
+              <span class="math-box" style="font-family:var(--font-sans); font-size:14.5px; display:block; margin:6px 0 2px;">
+                The induced current (or e.m.f.) is in a direction such that it <span class="blank-wrap"><input class="blank" data-id="71b1" data-ans="opposes" style="width:85px;" /><span class="teacher-ans">opposes</span></span> or <span class="blank-wrap"><input class="blank" data-id="71b2" data-ans="tends to oppose" style="width:130px;" /><span class="teacher-ans">tends to oppose</span></span> the change causing it.
+              </span>
+            </li>
+            <li data-zh="楞次定律是能量守恒定律的必然结果。线圈中感应出的电流会阻碍磁铁的运动，因此需要施加 {{71b3}} 以维持磁铁继续运动，而该外力所做的 {{71b4}} 转化为 {{71b5}} 能。">
+              Lenz’s law is a consequence of the conservation of energy. A current is induced in the coil to oppose the motion of the magnet. An <span class="blank-wrap"><input class="blank" data-id="71b3" data-ans="external force" style="width:120px;" /><span class="teacher-ans">external force</span></span> is needed to keep the magnet moving, and the <span class="blank-wrap"><input class="blank" data-id="71b4" data-ans="work" style="width:70px;" /><span class="teacher-ans">work</span></span> done by this external force is converted into <span class="blank-wrap"><input class="blank" data-id="71b5" data-ans="electrical" style="width:90px;" /><span class="teacher-ans">electrical</span></span> energy.
+            </li>
+            <li data-zh="如果电路是断开的，则 {{71b6}} 感应电流产生，也 {{71b7}} 阻碍力作用在磁铁上。">
+              If the circuit is open, there is <span class="blank-wrap"><input class="blank" data-id="71b6" data-ans="no" style="width:55px;" /><span class="teacher-ans">no</span></span> induced current. <span class="blank-wrap"><input class="blank" data-id="71b7" data-ans="no|No" style="width:55px;" /><span class="teacher-ans">No</span></span> opposing force acts on the magnet.
+            </li>
+            <li data-zh="当磁铁如图所示向线圈移动时，电流从线圈的 P 端流出，经电阻流回 Q 端。线圈的作用如同一个电池，其 {{71b8}} 端为正 (+) 极。换言之，P 端的电势比 Q 端 {{71b9}}。">
+              When a magnet moves towards a coil as shown, current flows from end P of the coil through the resistor and back to end Q. The coil acts like a battery with end <span class="blank-wrap"><input class="blank" data-id="71b8" data-ans="P" style="width:50px;" /><span class="teacher-ans">P</span></span> being the positive (+) terminal. In other words, end P is at a <span class="blank-wrap"><input class="blank" data-id="71b9" data-ans="higher" style="width:75px;" /><span class="teacher-ans">higher</span></span> potential than end Q.
+            </li>
+            <li data-zh="如果把电阻移走，电路变为开路。线圈中不会有电流流过，但线圈两端依然感应出 {{71b10}}，且 P 端的电势仍然比 Q 端 {{71b11}}。">
+              If the resistor is removed, the circuit is open. No current will flow in the coil, but an <span class="blank-wrap"><input class="blank" data-id="71b10" data-ans="e.m.f.|emf" style="width:70px;" /><span class="teacher-ans">e.m.f.</span></span> is still induced across it, and end P is still at a <span class="blank-wrap"><input class="blank" data-id="71b11" data-ans="higher" style="width:75px;" /><span class="teacher-ans">higher</span></span> potential than end Q.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 420 118" style="max-width:400px;">
+              <!-- Magnet moving right -->
+              <rect x="20" y="34" width="44" height="28" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" />
+              <rect x="64" y="34" width="44" height="28" fill="#fee2e2" stroke="#c81e1e" stroke-width="1.8" />
+              <text x="42" y="53" text-anchor="middle" font-size="13" font-weight="800" fill="#1d4ed8">S</text>
+              <text x="86" y="53" text-anchor="middle" font-size="13" font-weight="800" fill="#c81e1e">N</text>
+              <line x1="115" y1="48" x2="146" y2="48" stroke="#c81e1e" stroke-width="2.4" />
+              <polygon points="146,43 156,48 146,53" fill="#c81e1e" />
+              <!-- Coil cylinder & windings -->
+              <rect x="172" y="30" width="110" height="36" rx="5" fill="#f8fafc" stroke="#64748b" stroke-width="1.6" />
+              <path d="M 185 30 Q 192 48 185 66 M 203 30 Q 210 48 203 66 M 221 30 Q 228 48 221 66 M 239 30 Q 246 48 239 66 M 257 30 Q 264 48 257 66 M 272 30 Q 279 48 272 66" fill="none" stroke="#0f3d7a" stroke-width="2.2" />
+              <text x="176" y="24" font-size="12" font-weight="800" fill="#c81e1e">N (+)</text>
+              <text x="178" y="81" font-size="12" font-weight="800" fill="#0f3d7a">P</text>
+              <text x="275" y="81" font-size="12" font-weight="800" fill="#0f3d7a">Q</text>
+              <!-- External circuit with resistor -->
+              <polyline points="185,66 185,96 212,96" fill="none" stroke="#334155" stroke-width="1.8" />
+              <rect x="212" y="88" width="40" height="16" fill="#fef3c7" stroke="#b45309" stroke-width="1.8" />
+              <text x="232" y="100" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">R</text>
+              <polyline points="252,96 272,96 272,66" fill="none" stroke="#334155" stroke-width="1.8" />
+              <!-- Current arrow from P through R to Q -->
+              <polygon points="200,92 208,96 200,100" fill="#15803d" />
+              <text x="348" y="46" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">P (+) &rarr; R &rarr; Q (&minus;)</text>
+              <text x="348" y="64" text-anchor="middle" font-size="11" fill="#475569">V(P) &gt; V(Q)</text>
+            </svg>
+          </div>
+
+          <!-- QUICK CHECK 1 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 1</span>
+              <button class="btn btn-sm no-print" data-toggle="c7-qc1-sol" data-zh="👁️ 查看完整示范答案" data-i18n-mode="inline">👁️ Show Full Model Answer</button>
+            </div>
+            <div data-zh="在以下各情况中，利用楞次定律判断线圈中感应电流的方向（如有）：">In each case below, determine the direction of the induced current (if any) in the coil by using Lenz’s law.</div>
+
+            <div class="diagram-row" style="margin-top:10px;">
+              <div class="diagram-card">
+                <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;" data-zh="(a) 磁铁 N 极移向线圈" data-i18n-mode="inline">(a) The N-pole of a magnet moves towards a coil.</div>
+                <svg viewBox="0 0 280 90">
+                  <rect x="14" y="28" width="36" height="24" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6" />
+                  <rect x="50" y="28" width="36" height="24" fill="#fee2e2" stroke="#c81e1e" stroke-width="1.6" />
+                  <text x="32" y="45" text-anchor="middle" font-size="12" font-weight="800" fill="#1d4ed8">S</text>
+                  <text x="68" y="45" text-anchor="middle" font-size="12" font-weight="800" fill="#c81e1e">N</text>
+                  <line x1="92" y1="40" x2="118" y2="40" stroke="#c81e1e" stroke-width="2.2" />
+                  <polygon points="118,35 127,40 118,45" fill="#c81e1e" />
+                  <rect x="140" y="24" width="102" height="32" rx="4" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+                  <path d="M 152 24 Q 158 40 152 56 M 170 24 Q 176 40 170 56 M 188 24 Q 194 40 188 56 M 206 24 Q 212 40 206 56 M 224 24 Q 230 40 224 56" fill="none" stroke="#0f3d7a" stroke-width="2" />
+                  <polyline points="152,56 152,74 224,74 224,56" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 3" />
+                  <text x="142" y="72" font-size="11.5" font-weight="800" fill="#0f3d7a">P</text>
+                  <text x="230" y="72" font-size="11.5" font-weight="800" fill="#0f3d7a">Q</text>
+                  <text x="188" y="86" text-anchor="middle" font-size="10.5" fill="#475569">closed circuit</text>
+                </svg>
+              </div>
+              <div class="diagram-card">
+                <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;" data-zh="(b) 线圈远离磁铁 S 极" data-i18n-mode="inline">(b) A coil moves away from the south pole of a magnet.</div>
+                <svg viewBox="0 0 280 90">
+                  <rect x="14" y="28" width="36" height="24" fill="#fee2e2" stroke="#c81e1e" stroke-width="1.6" />
+                  <rect x="50" y="28" width="36" height="24" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6" />
+                  <text x="32" y="45" text-anchor="middle" font-size="12" font-weight="800" fill="#c81e1e">N</text>
+                  <text x="68" y="45" text-anchor="middle" font-size="12" font-weight="800" fill="#1d4ed8">S</text>
+                  <rect x="118" y="24" width="102" height="32" rx="4" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+                  <path d="M 130 24 Q 136 40 130 56 M 148 24 Q 154 40 148 56 M 166 24 Q 172 40 166 56 M 184 24 Q 190 40 184 56 M 202 24 Q 208 40 202 56" fill="none" stroke="#0f3d7a" stroke-width="2" />
+                  <line x1="226" y1="40" x2="254" y2="40" stroke="#2563eb" stroke-width="2.2" />
+                  <polygon points="254,35 263,40 254,45" fill="#2563eb" />
+                  <polyline points="130,56 130,74 202,74 202,56" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 3" />
+                  <text x="120" y="72" font-size="11.5" font-weight="800" fill="#0f3d7a">P</text>
+                  <text x="208" y="72" font-size="11.5" font-weight="800" fill="#0f3d7a">Q</text>
+                  <text x="166" y="86" text-anchor="middle" font-size="10.5" fill="#475569">closed circuit</text>
+                </svg>
+              </div>
+              <div class="diagram-card">
+                <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;" data-zh="(c) 线圈移出匀强磁场" data-i18n-mode="inline">(c) A coil moves out of a uniform magnetic field.</div>
+                <svg viewBox="0 0 280 90">
+                  <rect x="20" y="10" width="140" height="68" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4" stroke-dasharray="4 3" />
+                  <text x="45" y="32" font-size="13" fill="#2563eb">&times; &nbsp; &times; &nbsp; &times; &nbsp; &times;</text>
+                  <text x="45" y="54" font-size="13" fill="#2563eb">&times; &nbsp; &times; &nbsp; &times; &nbsp; &times;</text>
+                  <text x="45" y="72" font-size="13" fill="#2563eb">&times; &nbsp; &times; &nbsp; &times; &nbsp; &times;</text>
+                  <rect x="132" y="22" width="54" height="44" fill="none" stroke="#0f3d7a" stroke-width="2.4" />
+                  <line x1="194" y1="44" x2="228" y2="44" stroke="#c81e1e" stroke-width="2.2" />
+                  <polygon points="228,39 237,44 228,49" fill="#c81e1e" />
+                  <text x="246" y="48" font-size="12" font-style="italic" font-weight="700" fill="#c81e1e">v</text>
+                </svg>
+              </div>
+              <div class="diagram-card">
+                <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;" data-zh="(d) 线圈在匀强磁场内部移动" data-i18n-mode="inline">(d) A coil moves inside a uniform magnetic field.</div>
+                <svg viewBox="0 0 280 90">
+                  <rect x="20" y="10" width="240" height="68" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4" stroke-dasharray="4 3" />
+                  <text x="36" y="32" font-size="13" fill="#2563eb">&times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times;</text>
+                  <text x="36" y="54" font-size="13" fill="#2563eb">&times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times;</text>
+                  <text x="36" y="72" font-size="13" fill="#2563eb">&times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times;</text>
+                  <rect x="82" y="22" width="54" height="44" fill="none" stroke="#0f3d7a" stroke-width="2.4" />
+                  <line x1="144" y1="44" x2="178" y2="44" stroke="#c81e1e" stroke-width="2.2" />
+                  <polygon points="178,39 187,44 178,49" fill="#c81e1e" />
+                  <text x="196" y="48" font-size="12" font-style="italic" font-weight="700" fill="#c81e1e">v</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 根据楞次定律，感应电流使线圈面向磁铁的一端成为 {{7qc1a1}}，以 {{7qc1a2}} 靠近的磁铁。根据右手握拳定则，感应电流在线圈中从 {{7qc1a3}} 流向 {{7qc1a4}}。">
+                (a) By Lenz’s law, the induced current makes the end of the coil facing the magnet an <span class="blank-wrap"><input class="blank" data-id="7qc1a1" data-ans="N-pole|north pole" style="width:85px;" /><span class="teacher-ans">N-pole</span></span> to <span class="blank-wrap"><input class="blank" data-id="7qc1a2" data-ans="repel" style="width:70px;" /><span class="teacher-ans">repel</span></span> the approaching magnet. By the right-hand grip rule, the induced current flows from <span class="blank-wrap"><input class="blank" data-id="7qc1a3" data-ans="P" style="width:45px;" /><span class="teacher-ans">P</span></span> to <span class="blank-wrap"><input class="blank" data-id="7qc1a4" data-ans="Q" style="width:45px;" /><span class="teacher-ans">Q</span></span> through the coil.
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 根据楞次定律，感应电流使线圈面向磁铁的一端成为 {{7qc1b1}}，以 {{7qc1b2}} 磁铁。根据右手握拳定则，感应电流在线圈中从 {{7qc1b3}} 流向 {{7qc1b4}}。">
+                (b) By Lenz’s law, the induced current makes the end of the coil facing the magnet a <span class="blank-wrap"><input class="blank" data-id="7qc1b1" data-ans="N-pole|north pole" style="width:95px;" /><span class="teacher-ans">north pole</span></span> to <span class="blank-wrap"><input class="blank" data-id="7qc1b2" data-ans="attract" style="width:75px;" /><span class="teacher-ans">attract</span></span> the magnet. By the right-hand grip rule, the induced current flows from <span class="blank-wrap"><input class="blank" data-id="7qc1b3" data-ans="P" style="width:45px;" /><span class="teacher-ans">P</span></span> to <span class="blank-wrap"><input class="blank" data-id="7qc1b4" data-ans="Q" style="width:45px;" /><span class="teacher-ans">Q</span></span> through the coil.
+              </div>
+              <div style="margin-top:6px;" data-zh="(c) 线圈包围着 {{7qc1c1}} 指向 {{7qc1c2}} 纸面的磁感线。根据楞次定律，感应电流产生指向 {{7qc1c3}} 纸面的磁感线。根据右手握拳定则，感应电流在线圈中沿 {{7qc1c4}} 方向流动。">
+                (c) The coil encloses <span class="blank-wrap"><select class="blank-select" data-id="7qc1c1" data-ans="fewer and fewer"><option value="">--</option><option>more and more</option><option>fewer and fewer</option></select><span class="teacher-ans">fewer and fewer</span></span> magnetic field lines that point <span class="blank-wrap"><input class="blank" data-id="7qc1c2" data-ans="into" style="width:65px;" /><span class="teacher-ans">into</span></span> the page. By Lenz’s law, the induced current flows to produce magnetic field lines that point <span class="blank-wrap"><input class="blank" data-id="7qc1c3" data-ans="into" style="width:65px;" /><span class="teacher-ans">into</span></span> the page. By the right-hand grip rule, the induced current flows <span class="blank-wrap"><select class="blank-select" data-id="7qc1c4" data-ans="clockwise"><option value="">--</option><option>clockwise</option><option>anticlockwise</option></select><span class="teacher-ans">clockwise</span></span> in the coil.
+              </div>
+              <div style="margin-top:6px;" data-zh="(d) 线圈包围的磁感线数量 {{7qc1d1}}。因此，线圈中 {{7qc1d2}} 感应产生。">
+                (d) The amount of magnetic field lines enclosed by the coil <span class="blank-wrap"><input class="blank" data-id="7qc1d1" data-ans="does not change|remains unchanged" style="width:135px;" /><span class="teacher-ans">does not change</span></span>. Therefore, <span class="blank-wrap"><input class="blank" data-id="7qc1d2" data-ans="no current|zero current" style="width:100px;" /><span class="teacher-ans">no current</span></span> is induced in the coil.
+              </div>
+              <div id="c7-qc1-sol" class="model-sol teacher-reveal hidden" data-zh="完整示范答案 (b)：根据楞次定律，感应电流使线圈面向磁铁的一端成为北极 (N 极) 以吸引磁铁。根据右手握拳定则，感应电流在线圈中从 P 流向 Q。">
+                Model Answer (b): By Lenz’s law, the induced current makes the end of the coil facing the magnet a north pole to attract the magnet. By the right-hand grip rule, the induced current flows from P to Q through the coil.
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="6">
+            <li data-zh="对于切割磁感线的导体，可用<strong>弗莱明右手定则</strong>判断感应电流的方向：<br/>伸出 {{71b12}} 手的拇指和前两根手指使其互相垂直。<br/>• {{71b13}} 指向导体的运动方向 (<em>v</em>)。<br/>• {{71b14}} 指向磁场方向 (<em>B</em>)。<br/>• {{71b15}} 指向感应电流方向 (<em>I</em>)，它也指向导体电势 {{71b16}} 的一端。">
+              For a conductor cutting through magnetic field lines, the direction of the induced current can be found using <strong>Fleming’s right-hand rule</strong>:<br/>
+              <span class="math-box" style="font-family:var(--font-sans); font-size:14.5px; display:block; margin:6px 0 2px;">
+                Hold the thumb and the first two fingers of the <span class="blank-wrap"><input class="blank" data-id="71b12" data-ans="right" style="width:65px;" /><span class="teacher-ans">right</span></span> hand at right angles.<br/>
+                The <span class="blank-wrap"><input class="blank" data-id="71b13" data-ans="thumb" style="width:75px;" /><span class="teacher-ans">thumb</span></span> gives the direction of motion of the conductor (<em>v</em>).<br/>
+                The <span class="blank-wrap"><input class="blank" data-id="71b14" data-ans="first finger" style="width:100px;" /><span class="teacher-ans">first finger</span></span> gives the direction of the magnetic field (<em>B</em>).<br/>
+                The <span class="blank-wrap"><input class="blank" data-id="71b15" data-ans="second finger" style="width:115px;" /><span class="teacher-ans">second finger</span></span> gives the direction of the induced current (<em>I</em>). It also points to the end of the conductor with a <span class="blank-wrap"><input class="blank" data-id="71b16" data-ans="higher" style="width:75px;" /><span class="teacher-ans">higher</span></span> electric potential.
+              </span>
+            </li>
+          </ol>
+
+          <!-- QUICK CHECK 2 -->
+          <div class="quick-check">
+            <div class="qc-header"><span class="qc-badge">⚡ Quick Check 2</span></div>
+            <div data-zh="导体 PQ 如图所示连接到灵敏电流计，并置于穿入纸面的匀强磁场中，以恒定速率向左移动（假设导线可伸长）。<br/>(a) 判断 PQ 中感应电流的方向。<br/>(b) 判断 P 和 Q 哪一端的电势较高。">
+              Conductor PQ is connected to a galvanometer as shown. It is placed in a uniform magnetic field and is moved to the left at constant speed. Assume the conducting wires are extendable.<br/>
+              (a) Determine the direction of the current induced in PQ.<br/>
+              (b) Determine which end, P or Q, is at a higher potential.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 320 112" style="max-width:300px;">
+                <rect x="20" y="10" width="175" height="92" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4" stroke-dasharray="4 3" />
+                <text x="34" y="34" font-size="13" fill="#2563eb">&times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times;</text>
+                <text x="34" y="60" font-size="13" fill="#2563eb">&times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times;</text>
+                <text x="34" y="86" font-size="13" fill="#2563eb">&times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times;</text>
+                <!-- Conductor PQ -->
+                <line x1="138" y1="22" x2="138" y2="88" stroke="#0f3d7a" stroke-width="4" />
+                <text x="138" y="18" text-anchor="middle" font-size="12" font-weight="800" fill="#0f3d7a">P</text>
+                <text x="138" y="101" text-anchor="middle" font-size="12" font-weight="800" fill="#0f3d7a">Q</text>
+                <!-- Velocity left -->
+                <line x1="130" y1="55" x2="96" y2="55" stroke="#c81e1e" stroke-width="2.3" />
+                <polygon points="96,50 87,55 96,60" fill="#c81e1e" />
+                <text x="76" y="59" font-size="12" font-style="italic" font-weight="700" fill="#c81e1e">v</text>
+                <!-- Extendable wires + Galvanometer -->
+                <polyline points="138,22 256,22 256,41" fill="none" stroke="#334155" stroke-width="1.8" />
+                <polyline points="138,88 256,88 256,69" fill="none" stroke="#334155" stroke-width="1.8" />
+                <circle cx="256" cy="55" r="14" fill="#ffffff" stroke="#0f3d7a" stroke-width="2" />
+                <text x="256" y="60" text-anchor="middle" font-size="13" font-weight="800" fill="#0f3d7a">G</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 根据弗莱明右手定则，感应电流在导体中从 {{7qc2a1}} 流向 {{7qc2a2}}。">
+                (a) By Fleming’s right-hand rule, the induced current flows from <span class="blank-wrap"><input class="blank" data-id="7qc2a1" data-ans="P" style="width:45px;" /><span class="teacher-ans">P</span></span> to <span class="blank-wrap"><input class="blank" data-id="7qc2a2" data-ans="Q" style="width:45px;" /><span class="teacher-ans">Q</span></span> through the conductor.
+              </div>
+              <div style="margin-top:5px;" data-zh="(b) {{7qc2b}} 端的电势较高。">
+                (b) End <span class="blank-wrap"><input class="blank" data-id="7qc2b" data-ans="Q" style="width:45px;" /><span class="teacher-ans">Q</span></span> is at a higher potential.
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="7">
+            <li data-zh="当切割磁感线的导体中有感应电流流过时，会产生磁力 <em>F</em>。根据弗莱明 {{71b17}} 定则，该磁力的方向与运动方向 {{71b18}}。这与楞次定律一致，即感应电流流向总是阻碍引起它的变化（导体的运动）。">
+              When an induced current flows through a conductor cutting through magnetic field lines, a magnetic force <em>F</em> is produced. By Fleming’s <span class="blank-wrap"><input class="blank" data-id="71b17" data-ans="left-hand|left hand" style="width:95px;" /><span class="teacher-ans">left-hand</span></span> rule, this force points to the direction <span class="blank-wrap"><input class="blank" data-id="71b18" data-ans="opposite to|opposite" style="width:105px;" /><span class="teacher-ans">opposite to</span></span> the motion. This agrees with Lenz’s law that the induced current flows to oppose the change (motion of conductor).
+            </li>
+            <li data-zh="如果导体没有接在闭合电路中，当它切割磁感线时，没有 {{71b19}} 流过它。然而，导体两端仍然感应出 {{71b20}}，且其中一端的电势会高于另一端。">
+              If a conductor is not connected in a closed circuit, no <span class="blank-wrap"><input class="blank" data-id="71b19" data-ans="current|induced current" style="width:85px;" /><span class="teacher-ans">current</span></span> will flow through it when it cuts through magnetic field lines. However, an <span class="blank-wrap"><input class="blank" data-id="71b20" data-ans="e.m.f.|emf" style="width:70px;" /><span class="teacher-ans">e.m.f.</span></span> is still induced across it and its one end will be at a higher potential than the other.
+            </li>
+          </ol>
+
+          <!-- QUICK CHECK 3 -->
+          <div class="quick-check">
+            <div class="qc-header"><span class="qc-badge">⚡ Quick Check 3</span></div>
+            <div data-zh="一个线圈如图所示放置在一根长直导线旁边。导线中有向下的电流 <em>I</em> 流过。解释两种能在线圈中感应出顺时针方向电流的方法。">
+              A coil is placed next to a long straight wire as shown. A current <em>I</em> flows downwards in the wire. Explain two methods that can induce a clockwise current in the coil.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 260 94" style="max-width:250px;">
+                <!-- Long straight wire on left with downward current I -->
+                <line x1="74" y1="8" x2="74" y2="86" stroke="#0f3d7a" stroke-width="3" />
+                <polygon points="69,48 74,58 79,48" fill="#c81e1e" />
+                <text x="58" y="54" font-size="13" font-style="italic" font-weight="800" fill="#c81e1e">I</text>
+                <text x="40" y="24" font-size="11.5" fill="#475569">wire</text>
+                <!-- Coil on right -->
+                <rect x="128" y="22" width="62" height="50" rx="5" fill="none" stroke="#0f3d7a" stroke-width="2.5" />
+                <text x="159" y="52" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">coil</text>
+                <circle cx="105" cy="47" r="6" fill="none" stroke="#2563eb" stroke-width="1.4" />
+                <circle cx="105" cy="47" r="1.8" fill="#2563eb" />
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答" data-i18n-mode="inline">Solution</div>
+              <div data-zh="可以通过 {{7qc3_1}} 电流 <em>I</em> 或将线圈 {{7qc3_2}} 导线来在线圈中感应出顺时针电流。<br/>根据右手握拳定则，电流 <em>I</em> 在线圈处产生的磁场方向指向 {{7qc3_3}} 纸面。上述两种方法都能 {{7qc3_4}} 穿过线圈的磁场。根据楞次定律，线圈中的感应电流会产生指向 {{7qc3_5}} 纸面的磁场以阻碍这一变化。再根据右手握拳定则，线圈中的感应电流沿顺时针方向流动。">
+                A clockwise current can be induced in the coil by either <span class="blank-wrap"><input class="blank" data-id="7qc3_1" data-ans="increasing" style="width:95px;" /><span class="teacher-ans">increasing</span></span> <em>I</em> or moving the coil <span class="blank-wrap"><select class="blank-select" data-id="7qc3_2" data-ans="towards"><option value="">--</option><option>towards</option><option>away from</option></select><span class="teacher-ans">towards</span></span> the wire.<br/>
+                By the right-hand grip rule, the magnetic field produced by <em>I</em> through the coil points <span class="blank-wrap"><input class="blank" data-id="7qc3_3" data-ans="out of" style="width:75px;" /><span class="teacher-ans">out of</span></span> the page. Both methods above can <span class="blank-wrap"><input class="blank" data-id="7qc3_4" data-ans="increase" style="width:85px;" /><span class="teacher-ans">increase</span></span> the magnetic field through the coil. By Lenz’s law, the current induced in the coil will flow to produce a magnetic field pointing <span class="blank-wrap"><input class="blank" data-id="7qc3_5" data-ans="into" style="width:65px;" /><span class="teacher-ans">into</span></span> the page to oppose the change. By the right-hand grip rule again, the current induced in the coil flows clockwise.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 7.2 APPLICATIONS OF ELECTROMAGNETIC INDUCTION        -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s7-2">
+        <div class="sec-banner"><span class="sec-num">7.2</span><h2 class="sec-name" data-zh="电磁感应的应用" data-i18n-mode="inline">Applications of electromagnetic induction</h2></div>
+
+        <!-- 7.2 PART A (Items 1–7 + QC 4) -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="发电机" data-i18n-mode="inline">Generators</h3></div>
+          <ol class="ws-list">
+            <li data-zh="发电机的工作原理相当于电动机的逆过程，它将 {{72a1}} 能转化为 {{72a2}} 能。">
+              A generator works like a motor in reverse. It converts <span class="blank-wrap"><input class="blank" data-id="72a1" data-ans="kinetic|mechanical" style="width:85px;" /><span class="teacher-ans">kinetic</span></span> energy into <span class="blank-wrap"><input class="blank" data-id="72a2" data-ans="electrical" style="width:90px;" /><span class="teacher-ans">electrical</span></span> energy.
+            </li>
+            <li data-zh="简单直流发电机的构造与简单直流电动机相似，线圈位于两个相反磁极之间，线圈两端固定在一个 {{72a3}} 上，再经一对碳刷与外电路相连。当线圈在 {{72a4}} 力的驱动下旋转时，它会切割磁场并感应出电流 <em>I</em>。<br/>每当线圈经过竖直位置时，线圈内感应电流的方向就会 {{72a5}}。换向器同时 {{72a6}} 线圈与外电路的连接，因此外电路中的电流始终沿 {{72a7}} 方向流动，形成直流电 (d.c.)。">
+              A simple d.c. generator is like a simple d.c. motor. It has a coil situated between two opposite magnetic poles. The ends of the coil are fixed to a <span class="blank-wrap"><input class="blank" data-id="72a3" data-ans="commutator|split-ring commutator" style="width:115px;" /><span class="teacher-ans">commutator</span></span>, which is connected to an external circuit via a pair of carbon brushes. When the coil is rotated by an <span class="blank-wrap"><input class="blank" data-id="72a4" data-ans="external" style="width:85px;" /><span class="teacher-ans">external</span></span> force, it cuts through the magnetic field and a current <em>I</em> is induced.<br/>
+              When the coil passes the vertical position, the current induced in the coil <span class="blank-wrap"><input class="blank" data-id="72a5" data-ans="reverses" style="width:85px;" /><span class="teacher-ans">reverses</span></span> in direction. The commutator <span class="blank-wrap"><input class="blank" data-id="72a6" data-ans="reverses" style="width:85px;" /><span class="teacher-ans">reverses</span></span> the connection of the coil to the external circuit, so the current in the external circuit keeps flowing in <span class="blank-wrap"><input class="blank" data-id="72a7" data-ans="the same|same" style="width:85px;" /><span class="teacher-ans">the same</span></span> direction and is a d.c.
+            </li>
+            <li data-zh="线圈旋转时，边 WX 与 YZ 切割磁感线的速率不断变化，因此感应电流随之变化。下图显示线圈完整旋转一圈时，通过 {{72a8}} 电路的电流变化情况。">
+              When the coil rotates, the rate at which sides WX and YZ cut the field lines varies, so the induced current varies. The figure below shows how the current through the <span class="blank-wrap"><input class="blank" data-id="72a8" data-ans="external" style="width:85px;" /><span class="teacher-ans">external</span></span> circuit varies in one complete rotation of the coil.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:8px 0 12px;">
+            <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;" data-zh="直流发电机（开缝换向器）" data-i18n-mode="inline">Simple d.c. Generator (Split-Ring Commutator)</div>
+            <svg viewBox="0 0 300 105">
+              <line x1="25" y1="82" x2="280" y2="82" stroke="#64748b" stroke-width="1.5" />
+              <line x1="30" y1="15" x2="30" y2="92" stroke="#64748b" stroke-width="1.5" />
+              <path d="M 30 82 Q 60 14 90 82 Q 120 14 150 82 Q 180 14 210 82 Q 240 14 270 82" fill="none" stroke="#c81e1e" stroke-width="2.6" />
+              <text x="150" y="98" text-anchor="middle" font-size="11.5" fill="#475569">External current stays in ONE direction (pulsating d.c.)</text>
+            </svg>
+          </div>
+
+          <ol class="ws-list" start="4">
+            <li data-zh="如果把简单直流发电机的换向器换成一对 {{72a9}}，就变成简单交流发电机。线圈两端分别固定在一个滑环上，滑环再经碳刷与外电路相连。">
+              A simple d.c. generator becomes a simple a.c. generator if the commutator is replaced by a pair of <span class="blank-wrap"><input class="blank" data-id="72a9" data-ans="slip rings" style="width:95px;" /><span class="teacher-ans">slip rings</span></span>. Each end of the coil is fixed to one ring. The rings are connected to the external circuit via carbon brushes.
+            </li>
+            <li data-zh="下图显示线圈完整旋转一圈时，外电路中的电流变化情况。">
+              The figure below shows how the current in the external circuit varies in one complete rotation of the coil.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:8px 0 12px;">
+            <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;" data-zh="交流发电机（滑环）" data-i18n-mode="inline">Simple a.c. Generator (Slip Rings)</div>
+            <svg viewBox="0 0 300 105">
+              <line x1="25" y1="54" x2="280" y2="54" stroke="#64748b" stroke-width="1.5" />
+              <line x1="30" y1="12" x2="30" y2="95" stroke="#64748b" stroke-width="1.5" />
+              <path d="M 30 54 Q 60 10 90 54 T 150 54 T 210 54 T 270 54" fill="none" stroke="#2563eb" stroke-width="2.6" />
+              <text x="150" y="98" text-anchor="middle" font-size="11.5" fill="#475569">External current reverses every half turn (a.c.)</text>
+            </svg>
+          </div>
+
+          <ol class="ws-list" start="6">
+            <li data-zh="以下总结简单直流发电机和交流发电机的工作原理：<br/>在简单发电机中，当线圈旋转时，线圈的两侧切割磁感线，从而在线圈中感应出电动势并驱动电流。线圈内电流的方向每转 {{72a10}} 圈便反转一次。<br/>• 在直流发电机中，换向器每半圈将线圈与外电路的连接反转一次，因此外电路中流过直流电。<br/>• 在交流发电机中，电流经滑环流向外电路，因此外电路中流过交流电。">
+              The following summarizes how simple d.c. and a.c. generators work.<br/>
+              <span class="math-box" style="font-family:var(--font-sans); font-size:14px; display:block; margin:6px 0 2px;">
+                In a simple generator, when the coil is spun, the two sides of the coil cut the magnetic field lines. This induces an e.m.f. in the coil and drives a current. The current flowing in the coil reverses its direction every <span class="blank-wrap"><input class="blank" data-id="72a10" data-ans="half" style="width:65px;" /><span class="teacher-ans">half</span></span> turn.<br/>
+                &bull; In a d.c. generator, the commutator reverses the connections of the coil with the external circuit every half turn. Hence, a d.c. flows in the external circuit.<br/>
+                &bull; In an a.c. generator, the current flows through the slip rings to the external circuit. Hence, an a.c. flows in the external circuit.
+              </span>
+            </li>
+            <li data-zh="发电机中的感应电动势与感应电流在以下情况下会增大 (&uarr;)：<br/>(a) 磁场强度 {{72a11}}，<br/>(b) 线圈匝数 {{72a12}}，<br/>(c) 线圈（在磁场内）的面积 {{72a13}}，<br/>(d) 线圈绕在 {{72a14}} 芯上，<br/>(e) 线圈旋转的速率（即频率） {{72a15}}。">
+              The induced e.m.f. and current in a generator increase (&uarr;) if<br/>
+              (a) the strength of the magnetic field <span class="blank-wrap"><input class="blank" data-id="72a11" data-ans="increases|increase|↑" style="width:85px;" /><span class="teacher-ans">increases (&uarr;)</span></span>,<br/>
+              (b) the number of turns in the coil <span class="blank-wrap"><input class="blank" data-id="72a12" data-ans="increases|increase|↑" style="width:85px;" /><span class="teacher-ans">increases (&uarr;)</span></span>,<br/>
+              (c) the area of the coil (within the magnetic field) <span class="blank-wrap"><input class="blank" data-id="72a13" data-ans="increases|increase|↑" style="width:85px;" /><span class="teacher-ans">increases (&uarr;)</span></span>,<br/>
+              (d) the coil is wound on a <span class="blank-wrap"><input class="blank" data-id="72a14" data-ans="soft-iron|soft iron" style="width:90px;" /><span class="teacher-ans">soft-iron</span></span> core,<br/>
+              (e) the speed (i.e. frequency) of rotation of the coil <span class="blank-wrap"><input class="blank" data-id="72a15" data-ans="increases|increase|↑" style="width:85px;" /><span class="teacher-ans">increases (&uarr;)</span></span>.
+            </li>
+          </ol>
+
+          <!-- QUICK CHECK 4 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button class="btn btn-sm no-print" data-toggle="c7-qc4-sol" data-zh="👁️ 查看 (c) 示范图像" data-i18n-mode="inline">👁️ Show (c) Model Graph</button>
+            </div>
+            <div data-zh="下图显示一台简单直流发电机产生的电流 <em>I</em> 随时间 <em>t</em> 的变化关系。<br/>(a) 写出线圈平面与磁场平行的一个时刻。<br/>(b) 线圈完成一圈完整旋转需时多久？<br/>(c) 现改变线圈的转速，使其在 0.08 s 内完成一圈旋转。在下方画板绘出新的电流–时间图像。">
+              The figure shows how the current <em>I</em> produced by a simple d.c. generator varies with time <em>t</em>.<br/>
+              (a) State an instant when the plane of the coil is parallel to the magnetic field.<br/>
+              (b) How long does the coil take to complete one rotation?<br/>
+              (c) The rotating speed of the coil is now changed. It completes one rotation in 0.08 s. Sketch the graph of current against time.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 360 112" style="max-width:345px;">
+                <line x1="35" y1="86" x2="340" y2="86" stroke="#334155" stroke-width="1.6" />
+                <line x1="40" y1="14" x2="40" y2="94" stroke="#334155" stroke-width="1.6" />
+                <text x="16" y="18" font-size="11.5" font-style="italic" font-weight="700" fill="#334155">I / A</text>
+                <text x="330" y="104" font-size="11.5" font-style="italic" font-weight="700" fill="#334155">t / s</text>
+                <!-- 4 humps from 0 to 0.08 s (each 0.02 s = 70 px) -->
+                <path d="M 40 86 Q 75 10 110 86 Q 145 10 180 86 Q 215 10 250 86 Q 285 10 320 86" fill="none" stroke="#0f3d7a" stroke-width="2.5" />
+                <text x="34" y="100" font-size="11" fill="#475569">0</text>
+                <text x="110" y="100" text-anchor="middle" font-size="11" fill="#475569">0.02</text>
+                <text x="180" y="100" text-anchor="middle" font-size="11" fill="#475569">0.04</text>
+                <text x="250" y="100" text-anchor="middle" font-size="11" fill="#475569">0.06</text>
+                <text x="320" y="100" text-anchor="middle" font-size="11" fill="#475569">0.08</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) <em>t</em> = {{7qc4a}}（或 0.03 s、0.05 s 等，此时电流达峰值，切割速率最大）">
+                (a) <em>t</em> = <span class="blank-wrap"><input class="blank" data-id="7qc4a" data-ans="0.01 s|0.01|0.03 s|0.03|0.05 s|0.05|0.07 s|0.07" style="width:75px;" /><span class="teacher-ans">0.01 s</span></span> (or 0.03 s, 0.05 s, etc.)
+              </div>
+              <div style="margin-top:5px;" data-zh="(b) <em>T</em> = {{7qc4b}}（一圈包含两个波峰）">
+                (b) <em>T</em> = <span class="blank-wrap"><input class="blank" data-id="7qc4b" data-ans="0.04 s|0.04" style="width:75px;" /><span class="teacher-ans">0.04 s</span></span> (one complete rotation = 2 humps)
+              </div>
+              <div style="margin-top:5px;" data-zh="(c) 在下方画板绘出新的 <em>I</em>–<em>t</em> 曲线（转速减半 ⇒ 周期加倍为 0.08 s，每半圈宽 0.04 s，且峰值高度减半）：">
+                (c) Sketch the new <em>I</em>–<em>t</em> curve below (half speed &rArr; period doubles to 0.08 s, each hump spans 0.04 s, and peak height is <strong>halved</strong>):
+              </div>
+              <div class="canvas-shell" style="margin:8px 0 0;">
+                <div class="canvas-bar no-print">
+                  <div class="pen-group">
+                    <span data-zh="QC 4(c) 波形画板：" data-i18n-mode="inline">QC 4(c) Graph Pad:</span>
+                    <button class="pen-dot active" data-color="#c81e1e" style="background:#c81e1e;"></button>
+                    <button class="pen-dot" data-color="#0f172a" style="background:#0f172a;"></button>
+                    <button class="pen-dot" data-color="#2563eb" style="background:#2563eb;"></button>
+                  </div>
+                  <button class="btn btn-sm btn-canvas-clear">Clear</button>
+                </div>
+                <canvas class="draw-pad" width="760" height="125"></canvas>
+              </div>
+              <div id="c7-qc4-sol" class="model-sol teacher-reveal hidden">
+                <div data-zh="(c) 示范图像：虚线为原曲线（<em>T</em> = 0.04 s），红色实线为新曲线（<em>T</em> = 0.08 s，两个波峰分别在 0.02 s 和 0.06 s 达到原峰值的一半）。">Model Graph (c): dashed = original (<em>T</em> = 0.04 s); solid red = new curve (<em>T</em> = 0.08 s, 2 humps peaking at 0.02 s &amp; 0.06 s at <strong>half</strong> original height).</div>
+                <svg viewBox="0 0 360 112" style="max-width:345px; background:#ffffff; border-radius:6px; margin-top:6px;">
+                  <line x1="35" y1="86" x2="340" y2="86" stroke="#334155" stroke-width="1.5" />
+                  <line x1="40" y1="14" x2="40" y2="94" stroke="#334155" stroke-width="1.5" />
+                  <path d="M 40 86 Q 75 10 110 86 Q 145 10 180 86 Q 215 10 250 86 Q 285 10 320 86" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4 3" />
+                  <path d="M 40 86 Q 110 48 180 86 Q 250 48 320 86" fill="none" stroke="#c81e1e" stroke-width="2.8" />
+                  <text x="34" y="100" font-size="11" fill="#475569">0</text>
+                  <text x="110" y="100" text-anchor="middle" font-size="11" fill="#475569">0.02</text>
+                  <text x="180" y="100" text-anchor="middle" font-size="11" fill="#475569">0.04</text>
+                  <text x="250" y="100" text-anchor="middle" font-size="11" fill="#475569">0.06</text>
+                  <text x="320" y="100" text-anchor="middle" font-size="11" fill="#475569">0.08</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7.2 PART B (Items 1–3) -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="涡电流" data-i18n-mode="inline">Eddy currents</h3></div>
+          <ol class="ws-list">
+            <li data-zh="当一块磁铁穿过金属管下落时，金属管中会感应出电流以阻碍磁铁的运动。磁铁受到向上的磁力作用，因此下落缓慢。这些沿闭合回路流动的电流称为 {{72b1}}。">
+              When a magnet falls through a metal tube, currents are induced in the tube to oppose the motion of the magnet. The magnet is acted on by upward magnetic forces, so it falls slowly. The currents flow in closed loops and are called <span class="blank-wrap"><input class="blank" data-id="72b1" data-ans="eddy currents" style="width:120px;" /><span class="teacher-ans">eddy currents</span></span>.
+            </li>
+            <li data-zh="涡电流的一些演示实验：<br/><strong>(a) 跳起的铝环：</strong><br/>• 接通直流电源的瞬间，穿过铝环的磁场突然 {{72b2}}，因此感应出涡电流，铝环受到磁力作用而 {{72b3}}。<br/>• 直流电源保持接通时，线圈中的电流及穿过铝环的磁场变得 {{72b4}}，涡电流消失，因此铝环 {{72b5}}。<br/>• 改用交流电源并接通时，穿过铝环的磁场 {{72b6}}，铝环内持续感应出涡电流，因此铝环 {{72b7}} 在空中。<br/>• 使用带缺口的铝环时，缺口阻止涡电流沿整个圆环流动，因此铝环在线圈上保持 {{72b8}}。<br/><strong>(b) 摆动的铝片：</strong><br/>• 铝片靠近或离开磁铁时，经历磁场的变化，铝片中感应出涡电流以 {{72b9}} 该变化，使铝片迅速停下。<br/>• 使用开槽铝片时，只能形成细小的涡流环，阻碍铝片运动的磁力变得 {{72b10}}，因此铝片需要 {{72b11}} 的时间才能停下。">
+              Some demonstrations of eddy current:<br/>
+              <strong>(a) Jumping aluminium ring</strong><br/>
+              &bull; At the moment when the d.c. power supply is switched on, there is a sudden <span class="blank-wrap"><input class="blank" data-id="72b2" data-ans="increase" style="width:85px;" /><span class="teacher-ans">increase</span></span> in magnetic field through the ring. Eddy currents are therefore induced and the ring is <span class="blank-wrap"><input class="blank" data-id="72b3" data-ans="repelled upwards|repelled" style="width:130px;" /><span class="teacher-ans">repelled upwards</span></span> by a magnetic force.<br/>
+              &bull; When the power supply remains on, the current in the coil, hence the magnetic field through the ring, becomes <span class="blank-wrap"><input class="blank" data-id="72b4" data-ans="steady|constant" style="width:80px;" /><span class="teacher-ans">steady</span></span> and the eddy currents disappear. Therefore, the ring <span class="blank-wrap"><input class="blank" data-id="72b5" data-ans="drops back|falls back|落回|掉回" style="width:105px;" /><span class="teacher-ans">drops back</span></span>.<br/>
+              &bull; When an a.c. power supply is used and switched on, the magnetic field through the ring <span class="blank-wrap"><input class="blank" data-id="72b6" data-ans="keeps changing|constantly changes|varies|不断变化|持续变化" style="width:125px;" /><span class="teacher-ans">keeps changing</span></span>. Eddy currents are induced in the ring continuously and the ring <span class="blank-wrap"><input class="blank" data-id="72b7" data-ans="floats|levitates" style="width:80px;" /><span class="teacher-ans">floats</span></span> in mid-air.<br/>
+              &bull; When an aluminium ring with a slit is used, the slit prevents eddy currents from flowing around the whole ring, so the ring remains <span class="blank-wrap"><input class="blank" data-id="72b8" data-ans="stationary" style="width:95px;" /><span class="teacher-ans">stationary</span></span> on the coil.<br/>
+              <strong>(b) Swinging aluminium plate</strong><br/>
+              &bull; When the plate is approaching or leaving the magnets, it experiences a change in a magnetic field. Eddy currents are induced in the plate to <span class="blank-wrap"><input class="blank" data-id="72b9" data-ans="oppose" style="width:80px;" /><span class="teacher-ans">oppose</span></span> the change, making the plate stop quickly.<br/>
+              &bull; When a plate with slots is used, only small loops of current form. The magnetic force opposing the motion of the plate becomes <span class="blank-wrap"><input class="blank" data-id="72b10" data-ans="smaller" style="width:80px;" /><span class="teacher-ans">smaller</span></span>, so the plate takes a <span class="blank-wrap"><input class="blank" data-id="72b11" data-ans="longer" style="width:75px;" /><span class="teacher-ans">longer</span></span> time to stop.
+            </li>
+          </ol>
+
+          <div class="diagram-row" style="margin:8px 0 12px;">
+            <div class="diagram-card">
+              <svg viewBox="0 0 240 96" style="max-width:220px;">
+                <rect x="65" y="16" width="110" height="58" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+                <ellipse cx="120" cy="45" rx="38" ry="18" fill="none" stroke="#c81e1e" stroke-width="2.2" stroke-dasharray="6 3" />
+                <polygon points="154,39 158,47 162,39" fill="#c81e1e" />
+                <text x="120" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="#0f3d7a">Solid plate</text>
+              </svg>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 240 96" style="max-width:220px;">
+                <path d="M 65 16 L 175 16 L 175 74 L 154 74 L 154 34 L 144 34 L 144 74 L 125 74 L 125 34 L 115 34 L 115 74 L 96 74 L 96 34 L 86 34 L 86 74 L 65 74 Z" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+                <ellipse cx="75" cy="54" rx="5" ry="11" fill="none" stroke="#c81e1e" stroke-width="1.6" />
+                <ellipse cx="105" cy="54" rx="5" ry="11" fill="none" stroke="#c81e1e" stroke-width="1.6" />
+                <ellipse cx="134" cy="54" rx="5" ry="11" fill="none" stroke="#c81e1e" stroke-width="1.6" />
+                <ellipse cx="164" cy="54" rx="5" ry="11" fill="none" stroke="#c81e1e" stroke-width="1.6" />
+                <text x="120" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="#0f3d7a">Slotted plate</text>
+              </svg>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="3">
+            <li data-zh="涡电流的一些应用：<br/><strong>(a) 电磁炉：</strong>通过产生变化的磁场，在金属锅底感应出强涡电流。利用电流的 {{72b12}}，使锅具及食物受热。<br/><strong>(b) 涡流制动器：</strong>涡流制动器利用涡电流产生的 {{72b13}} 使过山车和高速列车等高速物体减速。其基本结构是让金属板穿过磁场，物体的 {{72b14}} 能转化为涡电流的 {{72b15}} 能，最终以 {{72b16}} 的形式散失。">
+              The following are some applications of eddy current.<br/>
+              <strong>(a) Induction cooker:</strong> A changing magnetic field is set up to induce large eddy currents in the metal cooking pot. Due to the <span class="blank-wrap"><input class="blank" data-id="72b12" data-ans="heating effect" style="width:115px;" /><span class="teacher-ans">heating effect</span></span> of current, the pot and hence the food get hot.<br/>
+              <strong>(b) Eddy current brakes:</strong> An eddy current brake makes use of the <span class="blank-wrap"><input class="blank" data-id="72b13" data-ans="magnetic force" style="width:115px;" /><span class="teacher-ans">magnetic force</span></span> due to eddy currents to slow down a fast object such as a roller coaster and a high-speed train. It is basically a metal plate passing through a magnetic field. The <span class="blank-wrap"><input class="blank" data-id="72b14" data-ans="kinetic" style="width:80px;" /><span class="teacher-ans">kinetic</span></span> energy of the object is converted to the <span class="blank-wrap"><input class="blank" data-id="72b15" data-ans="electrical" style="width:85px;" /><span class="teacher-ans">electrical</span></span> energy of the eddy currents and dissipated finally as <span class="blank-wrap"><input class="blank" data-id="72b16" data-ans="heat|thermal energy" style="width:70px;" /><span class="teacher-ans">heat</span></span>.
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 7.3 QUANTITATIVE TREATMENT OF FARADAY'S LAW (EXT)    -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s7-3">
+        <div class="sec-banner"><span class="sec-num">7.3</span><h2 class="sec-name" data-zh="法拉第定律的定量处理 (延展)" data-i18n-mode="inline">Quantitative treatment of Faraday’s law (Ext)</h2></div>
+
+        <!-- 7.3 PART A (Items 1–4 + QC 5) -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="磁通量与磁通密度" data-i18n-mode="inline">Magnetic flux and flux density</h3></div>
+          <ol class="ws-list">
+            <li data-zh="{{73a1}} &Phi; 用于量度穿过某一面积的 {{73a2}} 的数量。<br/>(a) 当面积为 <em>A</em> 的线圈置于匀强磁场 <em>B</em> 中，且磁感线与线圈的法线平行时：&Phi; = {{73a3}}<br/>(b) 一般情况下，当磁感线与线圈法线的夹角为 &theta; 时：&Phi; = {{73a4}}">
+              The <span class="blank-wrap"><input class="blank" data-id="73a1" data-ans="magnetic flux" style="width:115px;" /><span class="teacher-ans">magnetic flux</span></span> &Phi; measures the amount of <span class="blank-wrap"><input class="blank" data-id="73a2" data-ans="magnetic field lines|field lines" style="width:155px;" /><span class="teacher-ans">magnetic field lines</span></span> crossing an area.<br/>
+              (a) When a coil of area <em>A</em> is placed in a uniform magnetic field <em>B</em> with field lines parallel to the normal of the coil,<br/>
+              <span class="math-box">&Phi; = <span class="blank-wrap"><input class="blank" data-id="73a3" data-ans="BA|AB" style="width:65px;" /><span class="teacher-ans">BA</span></span></span><br/>
+              (b) In general, when the field lines make an angle &theta; to the normal of the coil,<br/>
+              <span class="math-box">&Phi; = <span class="blank-wrap"><select class="blank-select" data-id="73a4" data-ans="BA cos θ"><option value="">--</option><option>BA cos θ</option><option>BA sin θ</option><option>BA tan θ</option><option>BA / cos θ</option></select><span class="teacher-ans">BA cos &theta;</span></span></span>
+            </li>
+            <li data-zh="磁通量的国际单位是 {{73a5}}，记作 {{73a6}}。">
+              The SI unit of magnetic flux is <span class="blank-wrap"><input class="blank" data-id="73a5" data-ans="weber" style="width:80px;" /><span class="teacher-ans">weber</span></span>, written as <span class="blank-wrap"><input class="blank" data-id="73a6" data-ans="Wb" style="width:55px;" /><span class="teacher-ans">Wb</span></span>.
+            </li>
+            <li data-zh="当线圈有 <em>N</em> 匝时，穿过线圈的总磁通量称为 {{73a7}}。<br/>磁通链 = {{73a8}}">
+              When a coil has <em>N</em> turns, the total magnetic flux through the coil is called <span class="blank-wrap"><input class="blank" data-id="73a7" data-ans="magnetic flux linkage|flux linkage" style="width:165px;" /><span class="teacher-ans">magnetic flux linkage</span></span>.<br/>
+              <span class="math-box">Magnetic flux linkage = <span class="blank-wrap"><select class="blank-select" data-id="73a8" data-ans="NΦ"><option value="">--</option><option>NΦ</option><option>Φ / N</option><option>N²Φ</option><option>NB</option></select><span class="teacher-ans">N&Phi;</span></span></span>
+            </li>
+            <li data-zh="磁场 <em>B</em> 也称为 {{73a9}}，由下式给出（<em>B</em> 垂直于线圈平面）：<em>B</em> = {{73a10}}。<br/>因此其单位也可写作 {{73a11}}（1 T = 1 Wb m<sup>&minus;2</sup>）。">
+              The magnetic field <em>B</em> is also called the <span class="blank-wrap"><input class="blank" data-id="73a9" data-ans="magnetic flux density|flux density" style="width:160px;" /><span class="teacher-ans">magnetic flux density</span></span>. It is given by<br/>
+              <span class="math-box"><span class="math-var">B</span> = <span class="blank-wrap"><select class="blank-select" data-id="73a10" data-ans="Φ/A"><option value="">--</option><option>Φ/A</option><option>ΦA</option><option>A/Φ</option><option>NΦ</option></select><span class="teacher-ans">&Phi;/A</span></span> &nbsp;(perpendicular to the coil)</span><br/>
+              Its unit can therefore be written as <span class="blank-wrap"><input class="blank" data-id="73a11" data-ans="Wb m-2|Wb m^-2|Wb m⁻²|Wb/m2|Wb/m^2" style="width:90px;" /><span class="teacher-ans">Wb m⁻²</span></span>. (1 T = 1 Wb m<sup>&minus;2</sup>)
+            </li>
+          </ol>
+
+          <!-- QUICK CHECK 5 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 5</span>
+              <button class="btn btn-sm no-print" data-toggle="c7-qc5-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="一个 20 匝、面积为 40 cm² 的线圈置于磁通密度为 5 × 10⁻³ Wb m⁻² 的匀强磁场 <em>B</em> 中。求以下各情况穿过线圈的磁通链。">
+              A 20-turn coil with area 40 cm<sup>2</sup> is placed in a uniform magnetic field <em>B</em> of flux density 5 &times; 10<sup>&minus;3</sup> Wb m<sup>&minus;2</sup>. Find the magnetic flux linkage through the coil in each case below.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 420 100" style="max-width:410px;">
+                <!-- (a) B perpendicular to coil (parallel to normal) -->
+                <line x1="68" y1="18" x2="68" y2="76" stroke="#0f3d7a" stroke-width="3.2" />
+                <line x1="22" y1="47" x2="112" y2="47" stroke="#2563eb" stroke-width="2" />
+                <polygon points="112,43 120,47 112,51" fill="#2563eb" />
+                <text x="108" y="38" font-size="11.5" font-style="italic" font-weight="700" fill="#2563eb">B</text>
+                <text x="68" y="93" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">(a) B &perp; plane</text>
+                <!-- (b) B at 25 deg to normal -->
+                <line x1="208" y1="18" x2="208" y2="76" stroke="#0f3d7a" stroke-width="3.2" />
+                <line x1="168" y1="47" x2="248" y2="47" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3" />
+                <line x1="166" y1="64" x2="250" y2="28" stroke="#2563eb" stroke-width="2" />
+                <polygon points="248,24 257,25 251,32" fill="#2563eb" />
+                <text x="234" y="43" font-size="10.5" font-weight="700" fill="#c81e1e">25&deg;</text>
+                <text x="242" y="21" font-size="11.5" font-style="italic" font-weight="700" fill="#2563eb">B</text>
+                <text x="208" y="93" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">(b) 25&deg; to normal</text>
+                <!-- (c) B at 50 deg to coil plane -->
+                <line x1="348" y1="18" x2="348" y2="76" stroke="#0f3d7a" stroke-width="3.2" />
+                <line x1="312" y1="74" x2="386" y2="20" stroke="#2563eb" stroke-width="2" />
+                <polygon points="383,16 392,16 388,23" fill="#2563eb" />
+                <text x="353" y="34" font-size="10.5" font-weight="700" fill="#c81e1e">50&deg;</text>
+                <text x="384" y="13" font-size="11.5" font-style="italic" font-weight="700" fill="#2563eb">B</text>
+                <text x="348" y="93" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">(c) 50&deg; to plane</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 磁通链 = <em>N</em>&Phi; = <em>NBA</em> = {{7qc5a}} Wb">
+                (a) Magnetic flux linkage = <em>N</em>&Phi; = <em>NBA</em> = <span class="blank-wrap"><input class="blank" data-id="7qc5a" data-ans="4e-4|4*10^-4|4×10^-4|4×10⁻⁴|0.0004" style="width:105px;" /><span class="teacher-ans">4 × 10⁻⁴</span></span> Wb
+              </div>
+              <div style="margin-top:5px;" data-zh="(b) 磁通链 = <em>N</em>&Phi; = <em>NBA</em> cos &theta; = {{7qc5b}} Wb">
+                (b) Magnetic flux linkage = <em>N</em>&Phi; = <em>NBA</em> cos &theta; = <span class="blank-wrap"><input class="blank" data-id="7qc5b" data-ans="3.63e-4|3.63*10^-4|3.63×10^-4|3.63×10⁻⁴|0.000363" style="width:110px;" /><span class="teacher-ans">3.63 × 10⁻⁴</span></span> Wb
+              </div>
+              <div style="margin-top:5px;" data-zh="(c) 磁通链 = <em>N</em>&Phi; = <em>NBA</em> cos &theta; = {{7qc5c}} Wb">
+                (c) Magnetic flux linkage = <em>N</em>&Phi; = <em>NBA</em> cos &theta; = <span class="blank-wrap"><input class="blank" data-id="7qc5c" data-ans="3.06e-4|3.06*10^-4|3.06×10^-4|3.06×10⁻⁴|0.000306" style="width:110px;" /><span class="teacher-ans">3.06 × 10⁻⁴</span></span> Wb
+              </div>
+              <div id="c7-qc5-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) NΦ = 20 × 5×10⁻³ × (40×10⁻⁴) = 4×10⁻⁴ Wb；(b) 4×10⁻⁴ cos 25° = 3.63×10⁻⁴ Wb；(c) 4×10⁻⁴ cos(90° − 50°) = 3.06×10⁻⁴ Wb。">
+                (a) N&Phi; = 20 &times; 5&times;10<sup>&minus;3</sup> &times; (40&times;10<sup>&minus;4</sup>) = 4 &times; 10<sup>&minus;4</sup> Wb<br/>
+                (b) N&Phi; = 4&times;10<sup>&minus;4</sup> cos 25&deg; = 3.63 &times; 10<sup>&minus;4</sup> Wb<br/>
+                (c) N&Phi; = 4&times;10<sup>&minus;4</sup> cos(90&deg; &minus; 50&deg;) = 3.06 &times; 10<sup>&minus;4</sup> Wb
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7.3 PART B (Items 1–4 + QC 6, 7) -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="法拉第定律的数学形式" data-i18n-mode="inline">Mathematical form of Faraday’s law</h3></div>
+          <ol class="ws-list">
+            <li data-zh="法拉第定律也可以表述为：<br/>感应电动势等于磁通量的 {{73b1}} 或磁通切割的 {{73b2}}。">
+              Faraday’s law can also be stated as follows:<br/>
+              <span class="math-box" style="font-family:var(--font-sans); font-size:14.5px; display:block; margin:6px 0 2px;">
+                The induced e.m.f. is equal to the <span class="blank-wrap"><input class="blank" data-id="73b1" data-ans="rate of change" style="width:125px;" /><span class="teacher-ans">rate of change</span></span> of magnetic flux or the <span class="blank-wrap"><input class="blank" data-id="73b2" data-ans="rate" style="width:65px;" /><span class="teacher-ans">rate</span></span> of flux cutting.
+              </span>
+            </li>
+            <li data-zh="数学上，感应电动势可表示为：&varepsilon; = {{73b3}}。<br/>负号表示感应电动势的方向总是 {{73b4}} 引起它的磁通变化，这正是楞次定律的内容。（为简便起见，本章其余部分将省略负号。）">
+              Mathematically, the induced e.m.f. can be expressed as:<br/>
+              <span class="math-box">&varepsilon; = <span class="blank-wrap"><select class="blank-select" data-id="73b3" data-ans="-ΔΦ/Δt"><option value="">--</option><option value="-ΔΦ/Δt">&minus;&Delta;&Phi;/&Delta;t</option><option value="+ΔΦ/Δt">+&Delta;&Phi;/&Delta;t</option><option value="-ΦΔt">&minus;&Phi;&Delta;t</option><option value="-Δt/ΔΦ">&minus;&Delta;t/&Delta;&Phi;</option></select><span class="teacher-ans">−ΔΦ/Δt</span></span></span><br/>
+              The negative sign indicates that the e.m.f. is induced to <span class="blank-wrap"><input class="blank" data-id="73b4" data-ans="oppose" style="width:80px;" /><span class="teacher-ans">oppose</span></span> the flux change causing it, as stated by Lenz’s law. (The negative sign will be omitted in the rest of this chapter for simplicity.)
+            </li>
+            <li data-zh="对于有 <em>N</em> 匝的线圈，感应电动势的大小变为：&varepsilon; = <em>N</em> &Delta;&Phi;/&Delta;<em>t</em> = &Delta;(<em>N</em>&Phi;)/&Delta;<em>t</em>。">
+              For a coil of <em>N</em> turns, the magnitude of the induced e.m.f. becomes<br/>
+              <span class="math-box">&varepsilon; = <span class="math-var">N</span> <span class="frac"><span class="num">&Delta;&Phi;</span><span class="den">&Delta;<span class="math-var">t</span></span></span> = <span class="frac"><span class="num">&Delta;(<span class="math-var">N</span>&Phi;)</span><span class="den">&Delta;<span class="math-var">t</span></span></span></span>
+            </li>
+          </ol>
+
+          <!-- QUICK CHECK 6 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 6</span>
+              <button class="btn btn-sm no-print" data-toggle="c7-qc6-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="一个面积为 0.01 m² 的矩形线圈置于两块板状磁铁之间。线圈有 30 匝，两磁铁间的磁通密度为 0.05 Wb m⁻²。线圈如图所示在时间 <em>t</em> 内转过角度 &theta;。求以下各情况中平均感应电动势的大小：<br/>(a) <em>t</em> = 0.1 s 及 &theta; = 60°<br/>(b) <em>t</em> = 0.3 s 及 &theta; = 180°">
+              A rectangular coil with area 0.01 m<sup>2</sup> is placed between two slab-shaped magnets. The coil has 30 turns and the magnetic flux density of the field between the magnets is 0.05 Wb m<sup>&minus;2</sup>. The coil is turned by &theta; in time <em>t</em> as shown. Find the magnitude of the average induced e.m.f. in the following cases.<br/>
+              (a) <em>t</em> = 0.1 s and &theta; = 60&deg;<br/>
+              (b) <em>t</em> = 0.3 s and &theta; = 180&deg;
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 380 96" style="max-width:365px;">
+                <!-- Initial side view -->
+                <rect x="18" y="22" width="28" height="48" fill="#fee2e2" stroke="#c81e1e" stroke-width="1.6" />
+                <text x="32" y="51" text-anchor="middle" font-size="13" font-weight="800" fill="#c81e1e">N</text>
+                <rect x="132" y="22" width="28" height="48" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6" />
+                <text x="146" y="51" text-anchor="middle" font-size="13" font-weight="800" fill="#1d4ed8">S</text>
+                <line x1="89" y1="18" x2="89" y2="74" stroke="#0f3d7a" stroke-width="3.2" />
+                <circle cx="89" cy="46" r="3" fill="#c81e1e" />
+                <text x="89" y="90" text-anchor="middle" font-size="11" fill="#475569">Side view (t = 0)</text>
+                <!-- Arrow -->
+                <line x1="170" y1="46" x2="205" y2="46" stroke="#475569" stroke-width="1.8" />
+                <polygon points="205,42 213,46 205,50" fill="#475569" />
+                <text x="190" y="39" text-anchor="middle" font-size="10.5" fill="#475569">after t</text>
+                <!-- Rotated by theta -->
+                <rect x="222" y="22" width="28" height="48" fill="#fee2e2" stroke="#c81e1e" stroke-width="1.6" />
+                <text x="236" y="51" text-anchor="middle" font-size="13" font-weight="800" fill="#c81e1e">N</text>
+                <rect x="336" y="22" width="28" height="48" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6" />
+                <text x="350" y="51" text-anchor="middle" font-size="13" font-weight="800" fill="#1d4ed8">S</text>
+                <line x1="293" y1="18" x2="293" y2="74" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3" />
+                <line x1="274" y1="24" x2="312" y2="68" stroke="#0f3d7a" stroke-width="3.2" />
+                <circle cx="293" cy="46" r="3" fill="#c81e1e" />
+                <text x="281" y="24" font-size="11" font-weight="700" fill="#c81e1e">&theta;</text>
+                <text x="293" y="90" text-anchor="middle" font-size="11" fill="#475569">Turned by &theta;</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答" data-i18n-mode="inline">Solution</div>
+              <div data-zh="&varepsilon; = &Delta;(<em>N</em>&Phi;)/&Delta;<em>t</em> = <em>N</em> &Delta;&Phi;/&Delta;<em>t</em> = <em>NBA</em> (1 &minus; cos &theta;) / <em>t</em><br/>(a) 平均感应电动势的大小 = (30)(0.05)(0.01) &times; (1 &minus; cos 60°) / 0.1 = {{7qc6a}} V<br/>(b) 平均感应电动势的大小 = (30)(0.05)(0.01) &times; (1 &minus; cos 180°) / 0.3 = {{7qc6b}} V">
+                &varepsilon; = <span class="frac"><span class="num">&Delta;(<em>N</em>&Phi;)</span><span class="den">&Delta;<em>t</em></span></span> = <em>N</em> <span class="frac"><span class="num">&Delta;&Phi;</span><span class="den">&Delta;<em>t</em></span></span> = <em>NBA</em> <span class="frac"><span class="num">1 &minus; cos &theta;</span><span class="den"><em>t</em></span></span><br/>
+                (a) Magnitude of average induced e.m.f. = (30)(0.05)(0.01) &times; <span class="frac"><span class="num">1 &minus; cos 60&deg;</span><span class="den">0.1</span></span> = <span class="blank-wrap"><input class="blank" data-id="7qc6a" data-ans="0.075|0.075 V" style="width:75px;" /><span class="teacher-ans">0.075</span></span> V<br/>
+                (b) Magnitude of average induced e.m.f. = (30)(0.05)(0.01) &times; <span class="frac"><span class="num">1 &minus; cos 180&deg;</span><span class="den">0.3</span></span> = <span class="blank-wrap"><input class="blank" data-id="7qc6b" data-ans="0.1|0.1 V|0.10" style="width:75px;" /><span class="teacher-ans">0.1</span></span> V
+              </div>
+              <div id="c7-qc6-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) (30)(0.05)(0.01)(1 − 0.5) / 0.1 = 0.075 V；(b) (30)(0.05)(0.01)(1 − (−1)) / 0.3 = 0.1 V。">
+                (a) (30)(0.05)(0.01)(1 &minus; cos 60&deg;) / 0.1 = 0.015 &times; 0.5 / 0.1 = 0.075 V<br/>
+                (b) (30)(0.05)(0.01)(1 &minus; cos 180&deg;) / 0.3 = 0.015 &times; 2 / 0.3 = 0.1 V
+              </div>
+            </div>
+          </div>
+
+          <!-- QUICK CHECK 7 -->
+          <div class="quick-check">
+            <div class="qc-header"><span class="qc-badge">⚡ Quick Check 7</span></div>
+            <div data-zh="两条光滑平行金属导轨相距 <em>L</em>，水平放置。两导轨间如图所示接有一个负载。导轨精确限定了一个垂直指向水平面内的匀强磁场 <em>B</em>。金属杆 XY 沿两导轨以恒定速率 <em>v</em> 向右拉动。<br/>(a) 考虑穿过 PXYQ 的磁通量变化率，以 <em>B</em>、<em>v</em> 和 <em>L</em> 表示 XY 两端感应电动势 &varepsilon; 的大小。<br/>(b) 判断沿 XY 的感应电流方向。<br/>(c) 解释为何需要外力才能使杆 XY 以恒定速率移动。">
+              Two smooth parallel metal rails are placed at distance <em>L</em> apart on a horizontal surface. A load is connected across the two rails as shown. The rails precisely bound a uniform magnetic field <em>B</em> pointing into the surface. A metal rod XY is pulled to the right with a constant speed <em>v</em> along the two rails.<br/>
+              (a) Express the magnitude of the induced e.m.f. &varepsilon; across XY in terms of <em>B</em>, <em>v</em> and <em>L</em> by considering the rate of change of the magnetic flux through PXYQ.<br/>
+              (b) Determine the direction of the induced current along XY.<br/>
+              (c) Explain why an external force is needed to keep rod XY moving with a constant speed.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 360 112" style="max-width:345px;">
+                <rect x="78" y="20" width="235" height="70" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3" stroke-dasharray="4 3" />
+                <text x="95" y="42" font-size="13" fill="#2563eb">&times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times;</text>
+                <text x="95" y="64" font-size="13" fill="#2563eb">&times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times;</text>
+                <text x="95" y="83" font-size="13" fill="#2563eb">&times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times; &nbsp; &times;</text>
+                <!-- Rails + Load -->
+                <line x1="78" y1="20" x2="313" y2="20" stroke="#334155" stroke-width="2.6" />
+                <line x1="78" y1="90" x2="313" y2="90" stroke="#334155" stroke-width="2.6" />
+                <polyline points="78,20 44,20 44,39" fill="none" stroke="#334155" stroke-width="2" />
+                <rect x="34" y="39" width="20" height="32" fill="#fef3c7" stroke="#b45309" stroke-width="1.8" />
+                <polyline points="44,71 44,90 78,90" fill="none" stroke="#334155" stroke-width="2" />
+                <text x="20" y="59" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400e">load</text>
+                <text x="78" y="14" text-anchor="middle" font-size="11.5" font-weight="800" fill="#334155">P</text>
+                <text x="78" y="105" text-anchor="middle" font-size="11.5" font-weight="800" fill="#334155">Q</text>
+                <!-- Sliding rod XY -->
+                <line x1="210" y1="15" x2="210" y2="95" stroke="#0f3d7a" stroke-width="4.2" />
+                <text x="210" y="12" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f3d7a">X</text>
+                <text x="210" y="108" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f3d7a">Y</text>
+                <!-- Velocity arrow -->
+                <line x1="218" y1="55" x2="256" y2="55" stroke="#c81e1e" stroke-width="2.3" />
+                <polygon points="256,50 266,55 256,60" fill="#c81e1e" />
+                <text x="275" y="59" font-size="12" font-style="italic" font-weight="700" fill="#c81e1e">v</text>
+                <!-- Distance L -->
+                <line x1="326" y1="20" x2="326" y2="90" stroke="#0f3d7a" stroke-width="1.4" />
+                <text x="338" y="59" font-size="12" font-style="italic" font-weight="700" fill="#0f3d7a">L</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 设金属杆 XY 移动了时间 <em>t</em>。<br/>&Delta;&Phi; = &Delta;(<em>BA</em>) = <em>B</em> &Delta;<em>A</em> = {{7qc7a1}}<br/>&varepsilon; = &Delta;&Phi; / <em>t</em> = {{7qc7a2}}">
+                (a) Assume rod XY moves for time <em>t</em>.<br/>
+                &Delta;&Phi; = &Delta;(<em>BA</em>) = <em>B</em> &Delta;<em>A</em> = <span class="blank-wrap"><input class="blank" data-id="7qc7a1" data-ans="BLvt|Blvt|B L v t" style="width:75px;" /><span class="teacher-ans">BLvt</span></span><br/>
+                &varepsilon; = <span class="frac"><span class="num">&Delta;&Phi;</span><span class="den"><em>t</em></span></span> = <span class="blank-wrap"><input class="blank" data-id="7qc7a2" data-ans="BLv|Blv|B L v" style="width:70px;" /><span class="teacher-ans">BLv</span></span>
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 对 XY 应用弗莱明右手定则。<br/>感应电流在金属杆中从 {{7qc7b1}} 流向 {{7qc7b2}}。">
+                (b) Apply Fleming’s right-hand rule on XY.<br/>
+                The induced current flows through the rod from <span class="blank-wrap"><input class="blank" data-id="7qc7b1" data-ans="Y" style="width:45px;" /><span class="teacher-ans">Y</span></span> to <span class="blank-wrap"><input class="blank" data-id="7qc7b2" data-ans="X" style="width:45px;" /><span class="teacher-ans">X</span></span>.
+              </div>
+              <div style="margin-top:6px;" data-zh="(c) 由于感应电流的存在，金属杆受到一个向 {{7qc7c2}} 的 {{7qc7c1}} 力。因此，需要施加外力来平衡该力，使金属杆以恒定速率移动。">
+                (c) Due to the induced current, a <span class="blank-wrap"><input class="blank" data-id="7qc7c1" data-ans="magnetic" style="width:85px;" /><span class="teacher-ans">magnetic</span></span> force acts on the rod to the <span class="blank-wrap"><input class="blank" data-id="7qc7c2" data-ans="left" style="width:65px;" /><span class="teacher-ans">left</span></span>. Therefore, an external force is needed to balance this force so that the rod moves with a constant speed.
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="4">
+            <li data-zh="一般而言，当长度为 <em>L</em> 的金属杆以垂直于磁场 <em>B</em> 的速度 <em>v</em> 移动时，杆中感应出的电动势 &varepsilon; 为：&varepsilon; = {{73b5}}">
+              In general, when a metal rod of length <em>L</em> moves with a velocity <em>v</em> perpendicular to the magnetic field <em>B</em>, the induced e.m.f. &varepsilon; in the rod is<br/>
+              <span class="math-box">&varepsilon; = <span class="blank-wrap"><input class="blank" data-id="73b5" data-ans="BLv|Blv" style="width:75px;" /><span class="teacher-ans">BLv</span></span></span>
+            </li>
+          </ol>
+        </div>
+
+        <!-- 7.3 PART C (Items 1–5) -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="探测线圈" data-i18n-mode="inline">Search coil</h3></div>
+          <ol class="ws-list">
+            <li data-zh="探测线圈是一种利用电磁感应来测量 {{73c1}} 磁场的仪器，由一个多匝小圆形线圈组成。">
+              A search coil is a device that makes use of electromagnetic induction to measure a <span class="blank-wrap"><select class="blank-select" data-id="73c1" data-ans="varying"><option value="">--</option><option>steady</option><option>varying</option></select><span class="teacher-ans">varying</span></span> magnetic field. It consists of a small circular coil of many turns.
+            </li>
+            <li data-zh="使用探测线圈时，线圈平面应与磁场 {{73c2}}。">
+              When using a search coil, the plane of the coil should be <span class="blank-wrap"><input class="blank" data-id="73c2" data-ans="perpendicular" style="width:115px;" /><span class="teacher-ans">perpendicular</span></span> to the magnetic field.
+            </li>
+            <li data-zh="线圈两端感应电动势的大小由下式给出：&varepsilon; = <em>N</em> &Delta;&Phi;/&Delta;<em>t</em> = <em>NA</em> &Delta;<em>B</em>/&Delta;<em>t</em>。">
+              The magnitude of the induced e.m.f. across the coil is given by<br/>
+              <span class="math-box">&varepsilon; = <span class="math-var">N</span> <span class="frac"><span class="num">&Delta;&Phi;</span><span class="den">&Delta;<span class="math-var">t</span></span></span> = <span class="math-var">NA</span> <span class="frac"><span class="num">&Delta;<span class="math-var">B</span></span><span class="den">&Delta;<span class="math-var">t</span></span></span></span>
+            </li>
+            <li data-zh="由于 &varepsilon; 与 <em>N</em> 成正比，{{73c3}} <em>N</em> 可提高探测线圈的灵敏度，因此探测线圈通常有数千匝。另一方面，面积 <em>A</em> 通常很 {{73c4}}（约 1 cm²），以便精确测量特定位置的磁场。">
+              Since &varepsilon; is directly proportional to <em>N</em>, <span class="blank-wrap"><input class="blank" data-id="73c3" data-ans="increasing" style="width:95px;" /><span class="teacher-ans">increasing</span></span> <em>N</em> can increase the sensitivity of the search coil. That is why a search coil usually has thousands of turns. On the other hand, <em>A</em> is usually <span class="blank-wrap"><input class="blank" data-id="73c4" data-ans="small" style="width:70px;" /><span class="teacher-ans">small</span></span> (about 1 cm<sup>2</sup>) so that the magnetic field at a precise position can be measured.
+            </li>
+            <li data-zh="探测线圈 {{73c5}} 测量恒定磁场，因为线圈中无法感应出电动势。">
+              A search coil <span class="blank-wrap"><select class="blank-select" data-id="73c5" data-ans="cannot"><option value="">--</option><option>can</option><option>cannot</option></select><span class="teacher-ans">cannot</span></span> measure a steady magnetic field since no e.m.f. can be induced in the coil.
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="ch6_magnetic_force.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一章：第 6 章" data-i18n-mode="inline">← Prev: Chapter 6</a>
+        <span data-zh="牛津 HKDSE 物理 · 第四册 第 7 章" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book 4 Chapter 7</span>
+        <a href="ch8_transformers_transmission.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="下一章：第 8 章 →" data-i18n-mode="inline">Next: Chapter 8 →</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

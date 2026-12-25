@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ch 6 Force due to Magnetic Field · HKDSE Book 4 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body data-chapter="ch6">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="ch1_electrostatics.html">Ch 1</a>
+        <a class="nav-link" href="ch2_current_voltage_resistance.html">Ch 2</a>
+        <a class="nav-link" href="ch3_circuits_in_practice.html">Ch 3</a>
+        <a class="nav-link" href="ch4_domestic_electricity.html">Ch 4</a>
+        <a class="nav-link" href="ch5_magnetic_fields.html">Ch 5</a>
+        <a class="nav-link active" href="ch6_magnetic_force.html">Ch 6</a>
+        <a class="nav-link" href="ch7_electromagnetic_induction.html">Ch 7</a>
+        <a class="nav-link" href="ch8_transformers_transmission.html">Ch 8</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 第四册课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book 4 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 6 章 · 磁场产生的力" data-i18n-mode="inline">Chapter 6 · Force due to Magnetic Field</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s6-1" data-zh="6.1 通电导体所受磁力" data-i18n-mode="inline">6.1 Magnetic force on current-carrying conductor</a>
+        <a href="#s6-2" data-zh="6.2 直流电动机" data-i18n-mode="inline">6.2 D.c. motors</a>
+        <a href="#s6-3" data-zh="6.3 更多关于磁力（平行导线与运动电荷）" data-i18n-mode="inline">6.3 More about magnetic forces</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 6.1 MAGNETIC FORCE ON CURRENT-CARRYING CONDUCTOR     -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s6-1">
+        <div class="sec-banner"><span class="sec-num">6.1</span><h2 class="sec-name" data-zh="通电导体所受的磁力" data-i18n-mode="inline">Magnetic force on current-carrying conductor</h2></div>
+
+        <!-- PART 6.1 A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="磁力的方向" data-i18n-mode="inline">Direction of magnetic force</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="当通电导体置于磁场中时，导体会受到磁力的作用。其方向由 {{61a1}} 给出：">When a current-carrying conductor is placed in a magnetic field, there is a magnetic force acting on the conductor. Its direction is given by the <span class="blank-wrap"><input class="blank" data-id="61a1" data-ans="Fleming's left-hand rule|Fleming’s left-hand rule" style="width:190px;" /><span class="teacher-ans">Fleming’s left-hand rule</span></span>:</li>
+          </ol>
+
+          <table class="ws-table">
+            <tr>
+              <td style="text-align:left; width:60%;" data-zh="伸出 {{61a2}} 手的拇指和前两根手指，使三者互相垂直。若食指指向外 {{61a4}} <em>B</em> 的方向，中指指向 {{61a5}} <em>I</em> 的方向，则拇指给出 {{61a3}} <em>F</em> 的方向。">
+                Hold the thumb and the first two fingers of the <span class="blank-wrap"><input class="blank" data-id="61a2" data-ans="left" style="width:65px;" /><span class="teacher-ans">left</span></span> hand at right angles. The thumb gives the direction of the <span class="blank-wrap"><input class="blank" data-id="61a3" data-ans="magnetic force|force" style="width:120px;" /><span class="teacher-ans">magnetic force</span></span> <em>F</em>, if the first finger points in the same direction as the external <span class="blank-wrap"><input class="blank" data-id="61a4" data-ans="magnetic field|field" style="width:120px;" /><span class="teacher-ans">magnetic field</span></span> <em>B</em>, and the second finger in the same direction as the <span class="blank-wrap"><input class="blank" data-id="61a5" data-ans="current" style="width:85px;" /><span class="teacher-ans">current</span></span> <em>I</em>.
+              </td>
+              <td style="width:40%; background:#ffffff;">
+                <svg viewBox="0 0 240 155" style="max-width:225px; margin:0 auto; display:block;">
+                  <defs>
+                    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#dc2626" /></marker>
+                    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#2563eb" /></marker>
+                    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#15803d" /></marker>
+                  </defs>
+                  <!-- Origin -->
+                  <circle cx="88" cy="105" r="4" fill="#0f172a" />
+                  <!-- Right angle markers -->
+                  <polyline points="88,91 102,91 102,105" fill="none" stroke="#94a3b8" stroke-width="1.4" />
+                  <polyline points="88,93 77,102 77,114" fill="none" stroke="#94a3b8" stroke-width="1.4" />
+                  <!-- Thumb: F upwards -->
+                  <line x1="88" y1="105" x2="88" y2="24" stroke="#dc2626" stroke-width="3" marker-end="url(#arr-red)" />
+                  <text x="96" y="30" font-size="11.5" font-weight="800" fill="#dc2626">Thumb: Force F</text>
+                  <!-- First finger: B right -->
+                  <line x1="88" y1="105" x2="188" y2="105" stroke="#2563eb" stroke-width="3" marker-end="url(#arr-blue)" />
+                  <text x="128" y="96" font-size="11" font-weight="700" fill="#2563eb">1st finger: Field B</text>
+                  <!-- Second finger: I out-left -->
+                  <line x1="88" y1="105" x2="36" y2="142" stroke="#15803d" stroke-width="3" marker-end="url(#arr-green)" />
+                  <text x="8" y="151" font-size="11" font-weight="700" fill="#15803d">2nd finger: Current I</text>
+                  <text x="180" y="145" font-size="10.5" font-weight="700" fill="#64748b">(Left hand)</text>
+                </svg>
+              </td>
+            </tr>
+          </table>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 1</span>
+              <button class="btn btn-sm no-print" data-toggle="c6-qc1-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="在下列各情况中，画出箭头表示通电导线所受磁力的方向（并选择正确方向）。">In each case below, draw an arrow to represent the direction of magnetic force acting on the current-carrying wire (and select the direction below).</div>
+
+            <div class="diagram-row">
+              <div class="diagram-card">
+                <svg viewBox="0 0 260 130" style="max-width:245px;">
+                  <text x="10" y="18" font-size="12" font-weight="800" fill="#0f3d7a">(a)</text>
+                  <!-- S-pole on left, N-pole on right -->
+                  <rect x="20" y="42" width="48" height="46" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+                  <text x="44" y="70" text-anchor="middle" font-size="12" font-weight="800" fill="#1d4ed8">S-pole</text>
+                  <rect x="192" y="42" width="48" height="46" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="2" />
+                  <text x="216" y="70" text-anchor="middle" font-size="12" font-weight="800" fill="#b91c1c">N-pole</text>
+                  <!-- B field arrows left -->
+                  <line x1="186" y1="53" x2="74" y2="53" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3" />
+                  <line x1="186" y1="77" x2="74" y2="77" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3" />
+                  <polygon points="88,49 80,53 88,57" fill="#64748b" />
+                  <polygon points="88,73 80,77 88,81" fill="#64748b" />
+                  <!-- Wire current into page -->
+                  <circle cx="130" cy="65" r="12" fill="#ffffff" stroke="#0f172a" stroke-width="2.2" />
+                  <line x1="122" y1="57" x2="138" y2="73" stroke="#0f172a" stroke-width="2.2" />
+                  <line x1="138" y1="57" x2="122" y2="73" stroke="#0f172a" stroke-width="2.2" />
+                  <text x="130" y="102" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">current I (into page)</text>
+                </svg>
+                <div class="diagram-caption" data-zh="(a) 磁力 <em>F</em> 方向：{{6qc1a}}">(a) Direction of force <em>F</em>: <span class="blank-wrap"><select class="blank-select" data-id="6qc1a" data-ans="upwards"><option value="">--</option><option>upwards</option><option>downwards</option><option>to the left</option><option>to the right</option></select><span class="teacher-ans">upwards</span></span></div>
+              </div>
+
+              <div class="diagram-card">
+                <svg viewBox="0 0 260 130" style="max-width:245px;">
+                  <text x="10" y="18" font-size="12" font-weight="800" fill="#0f3d7a">(b)</text>
+                  <!-- Uniform B into page (crosses) -->
+                  <rect x="28" y="24" width="204" height="82" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4" />
+                  <g stroke="#2563eb" stroke-width="1.5" font-size="13" fill="#2563eb" text-anchor="middle">
+                    <text x="55" y="46">✕</text><text x="105" y="46">✕</text><text x="155" y="46">✕</text><text x="205" y="46">✕</text>
+                    <text x="55" y="96">✕</text><text x="105" y="96">✕</text><text x="155" y="96">✕</text><text x="205" y="96">✕</text>
+                  </g>
+                  <!-- Horizontal wire current to the right -->
+                  <line x1="36" y1="68" x2="224" y2="68" stroke="#0f172a" stroke-width="3.2" />
+                  <polygon points="142,62 154,68 142,74" fill="#0f172a" />
+                  <text x="130" y="60" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">current I</text>
+                  <text x="130" y="122" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">magnetic field B (into page)</text>
+                </svg>
+                <div class="diagram-caption" data-zh="(b) 磁力 <em>F</em> 方向：{{6qc1b}}">(b) Direction of force <em>F</em>: <span class="blank-wrap"><select class="blank-select" data-id="6qc1b" data-ans="upwards"><option value="">--</option><option>upwards</option><option>downwards</option><option>to the left</option><option>to the right</option></select><span class="teacher-ans">upwards</span></span></div>
+              </div>
+            </div>
+
+            <div id="c6-qc1-sol" class="model-sol teacher-reveal hidden" data-zh="示范解答：(a) 外磁场 B 从右向左（N→S），电流 I 穿入纸面 (⊗)，由弗莱明左手定则得磁力 F 向上 (↑)。(b) 外磁场 B 穿入纸面 (⊗)，电流 I 向右，由弗莱明左手定则得磁力 F 向上 (↑)。">
+              (a) External <em>B</em> points to the left (N → S) and current <em>I</em> points into the page (⊗). By Fleming’s left-hand rule, magnetic force <em>F</em> points <strong>upwards (↑)</strong>.<br/>
+              (b) External <em>B</em> points into the page (⊗) and current <em>I</em> points to the right. By Fleming’s left-hand rule, magnetic force <em>F</em> points <strong>upwards (↑)</strong>.
+            </div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="假设一根通电直导线置于匀强磁场中。除使用弗莱明左手定则外，还可以通过分析导线周围的合磁场来判断导线所受磁力的方向。<br/>(a) 在合磁场中，导线下方磁感线较密，此处两个原磁场相互 {{61a6}}；导线上方合磁感线较疏，此处两个原磁场相互 {{61a7}}。<br/>(b) 这种合磁场称为<strong>弹弓磁场 (catapult field)</strong>。导线受到的磁力方向类似于被弹弓弹射出去的物体。">
+              Suppose a current-carrying straight wire is placed inside a uniform magnetic field. Besides using Fleming’s left-hand rule, the direction of the magnetic force on the wire can also be found by considering the resulting magnetic field around the wire.<br/>
+              (a) In the resultant field, the field lines are denser below the wire, where the two original fields <span class="blank-wrap"><input class="blank" data-id="61a6" data-ans="reinforce" style="width:95px;" /><span class="teacher-ans">reinforce</span></span> each other. The resultant field lines are less dense above the wire, where the two original fields <span class="blank-wrap"><input class="blank" data-id="61a7" data-ans="cancel|oppose" style="width:85px;" /><span class="teacher-ans">cancel</span></span> each other.<br/>
+              (b) This resultant field is called a <strong>catapult field</strong>. The wire experiences a magnetic force in a direction similar to an object being propelled by a catapult.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 380 135" style="max-width:360px;">
+              <!-- N left, S right -->
+              <rect x="14" y="34" width="38" height="68" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="2" />
+              <text x="33" y="73" text-anchor="middle" font-size="14" font-weight="800" fill="#b91c1c">N</text>
+              <rect x="328" y="34" width="38" height="68" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+              <text x="347" y="73" text-anchor="middle" font-size="14" font-weight="800" fill="#1d4ed8">S</text>
+              <!-- Catapult field lines: sparse above, dense below -->
+              <path d="M 56 44 Q 190 36 324 44" fill="none" stroke="#2563eb" stroke-width="1.5" />
+              <path d="M 56 68 Q 190 100 324 68" fill="none" stroke="#2563eb" stroke-width="1.8" />
+              <path d="M 56 80 Q 190 112 324 80" fill="none" stroke="#2563eb" stroke-width="1.8" />
+              <path d="M 56 92 Q 190 124 324 92" fill="none" stroke="#2563eb" stroke-width="1.8" />
+              <!-- Field arrows pointing right -->
+              <polygon points="105,40 113,43 105,46" fill="#2563eb" />
+              <polygon points="105,80 113,83 105,86" fill="#2563eb" />
+              <polygon points="105,94 113,97 105,100" fill="#2563eb" />
+              <!-- Wire carrying current out of page (dot) -> anticlockwise -> cancels above, reinforces below -->
+              <circle cx="190" cy="68" r="11" fill="#ffffff" stroke="#0f172a" stroke-width="2.2" />
+              <circle cx="190" cy="68" r="3.5" fill="#0f172a" />
+              <!-- Force arrow upwards -->
+              <line x1="190" y1="54" x2="190" y2="16" stroke="#dc2626" stroke-width="3" />
+              <polygon points="184,22 190,10 196,22" fill="#dc2626" />
+              <text x="202" y="24" font-size="12" font-weight="800" fill="#dc2626">Force F</text>
+              <text x="190" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">Denser below (reinforce) → Wire pushed upwards</text>
+            </svg>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header"><span class="qc-badge">⚡ Quick Check 2</span></div>
+            <div style="display:flex; flex-wrap:wrap; gap:14px; align-items:center;">
+              <div style="flex:1 1 280px;" data-zh="一根通有<strong>穿入纸面</strong>电流 <em>I</em> 的直导线置于磁极 <em>P</em> 和 <em>Q</em> 之间的匀强磁场中。右图显示其合磁场图样。点 <em>X</em> 位于导线正上方。<br/>(a) 电流在 <em>X</em> 点产生的磁场方向是什么？<br/>(b) 磁极 <em>P</em> 和 <em>Q</em> 哪一个是 N 极？<br/>(c) 指出作用在导线上的磁力方向。">
+                A straight wire carrying current <em>I</em> pointing <strong>into the page</strong> is placed in the uniform magnetic field between magnetic poles <em>P</em> and <em>Q</em>. The figure shows the resultant field pattern. Point <em>X</em> is directly above the wire.<br/>
+                (a) What is the direction of the magnetic field produced by the current at <em>X</em>?<br/>
+                (b) Which pole, <em>P</em> or <em>Q</em>, is the N-pole?<br/>
+                (c) State the direction of the magnetic force acting on the wire.
+              </div>
+              <div class="diagram-card" style="flex:0 0 245px; margin:0;">
+                <svg viewBox="0 0 230 120" style="max-width:225px;">
+                  <rect x="8" y="28" width="32" height="64" rx="4" fill="#f1f5f9" stroke="#334155" stroke-width="2" />
+                  <text x="24" y="65" text-anchor="middle" font-size="14" font-weight="800" fill="#0f172a">P</text>
+                  <rect x="190" y="28" width="32" height="64" rx="4" fill="#f1f5f9" stroke="#334155" stroke-width="2" />
+                  <text x="206" y="65" text-anchor="middle" font-size="14" font-weight="800" fill="#0f172a">Q</text>
+                  <!-- Resultant field lines denser ABOVE wire -->
+                  <path d="M 44 36 Q 115 10 186 36" fill="none" stroke="#2563eb" stroke-width="1.7" />
+                  <path d="M 44 48 Q 115 22 186 48" fill="none" stroke="#2563eb" stroke-width="1.7" />
+                  <path d="M 44 60 Q 115 34 186 60" fill="none" stroke="#2563eb" stroke-width="1.7" />
+                  <path d="M 44 86 Q 115 96 186 86" fill="none" stroke="#2563eb" stroke-width="1.4" />
+                  <!-- Point X directly above wire -->
+                  <circle cx="115" cy="24" r="3" fill="#dc2626" />
+                  <text x="122" y="20" font-size="12" font-weight="800" fill="#dc2626">X</text>
+                  <!-- Wire into page -->
+                  <circle cx="115" cy="64" r="10" fill="#ffffff" stroke="#0f172a" stroke-width="2" />
+                  <line x1="108" y1="57" x2="122" y2="71" stroke="#0f172a" stroke-width="2" />
+                  <line x1="122" y1="57" x2="108" y2="71" stroke="#0f172a" stroke-width="2" />
+                </svg>
+              </div>
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答 Solution" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) {{6qc2a}}<br/>(b) {{6qc2b}}<br/>(c) {{6qc2c}}">
+                (a) <span class="blank-wrap"><select class="blank-select" data-id="6qc2a" data-ans="To the right"><option value="">--</option><option>To the left</option><option>To the right</option></select><span class="teacher-ans">To the right</span></span><br/>
+                (b) <span class="blank-wrap"><select class="blank-select" data-id="6qc2b" data-ans="P"><option value="">--</option><option>P</option><option>Q</option></select><span class="teacher-ans">P</span></span><br/>
+                (c) <span class="blank-wrap"><select class="blank-select" data-id="6qc2c" data-ans="Downwards"><option value="">--</option><option>Upwards</option><option>Downwards</option></select><span class="teacher-ans">Downwards</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART 6.1 B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="磁力的大小" data-i18n-mode="inline">Magnitude of magnetic force</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="可按以下方式架设 {{61b1}}，以探究不同因素如何影响磁力：<br/>• 将铜线框 <em>WXYZ</em> 架在导电支点刃 <em>C</em> 和 <em>D</em> 上，绝缘段 <em>P</em> 搁在电子秤上，将电子秤归零。<br/>• 一对平板磁铁产生与导线 <em>WX</em> {{61b1a}} 的磁场。<br/>• 当电流从 <em>C</em> 经 <em>WX</em> 流向 <em>D</em> 时，<em>WX</em> 受到方向 {{61b1b}} 的磁力 <em>F</em>。电子秤对 <em>P</em> 施加的支持力会产生力矩以抵消 <em>F</em> 产生的力矩，因此电子秤读数与 <em>F</em> 的大小 {{61b1c}} 成正比。">
+              A <span class="blank-wrap"><input class="blank" data-id="61b1" data-ans="current balance" style="width:130px;" /><span class="teacher-ans">current balance</span></span> can be set up as follows to investigate how the magnetic force is affected by different factors:<br/>
+              • Rest copper wire frame <em>WXYZ</em> on conducting pivot edges <em>C</em> and <em>D</em>. The insulating segment <em>P</em> should rest on the electronic balance. Set the balance reading to zero.<br/>
+              • A pair of slab-shaped magnets set up a magnetic field <span class="blank-wrap"><input class="blank" data-id="61b1a" data-ans="perpendicular" style="width:110px;" /><span class="teacher-ans">perpendicular</span></span> to segment <em>WX</em>.<br/>
+              • When a current flows from <em>C</em> to <em>D</em> through segment <em>WX</em>, a magnetic force <em>F</em> pointing <span class="blank-wrap"><input class="blank" data-id="61b1b" data-ans="upwards|upward" style="width:85px;" /><span class="teacher-ans">upwards</span></span> acts on segment <em>WX</em>. The normal force acting on <em>P</em> by the balance will produce a moment that cancels the moment due to <em>F</em>. Therefore, the balance reading is <span class="blank-wrap"><input class="blank" data-id="61b1c" data-ans="directly" style="width:80px;" /><span class="teacher-ans">directly</span></span> proportional to the magnitude of <em>F</em>.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 460 155" style="max-width:440px;">
+              <!-- Slab magnets on yoke (left) -->
+              <rect x="26" y="40" width="90" height="72" rx="5" fill="#f1f5f9" stroke="#64748b" stroke-width="2" />
+              <rect x="36" y="48" width="70" height="22" rx="3" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6" />
+              <text x="71" y="63" text-anchor="middle" font-size="11" font-weight="800" fill="#b91c1c">N-pole</text>
+              <rect x="36" y="82" width="70" height="22" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6" />
+              <text x="71" y="97" text-anchor="middle" font-size="11" font-weight="800" fill="#1d4ed8">S-pole</text>
+              <text x="71" y="128" text-anchor="middle" font-size="10.5" fill="#475569">Slab magnets on yoke</text>
+              <!-- Copper wire frame WXYZ -->
+              <rect x="66" y="72" width="290" height="8" rx="3" fill="#b45309" />
+              <text x="58" y="82" text-anchor="end" font-size="11" font-weight="800" fill="#92400e">WX</text>
+              <!-- Upward force F on WX -->
+              <line x1="88" y1="72" x2="88" y2="20" stroke="#dc2626" stroke-width="2.6" />
+              <polygon points="83,26 88,15 93,26" fill="#dc2626" />
+              <text x="96" y="28" font-size="11.5" font-weight="800" fill="#dc2626">Force F (upwards)</text>
+              <!-- Pivot edges C and D -->
+              <polygon points="205,80 194,110 216,110" fill="#e2e8f0" stroke="#334155" stroke-width="2" />
+              <text x="205" y="126" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Pivot edges C, D</text>
+              <text x="205" y="140" text-anchor="middle" font-size="10" fill="#64748b">(current in / out)</text>
+              <!-- Insulating segment P + Electronic balance -->
+              <rect x="342" y="70" width="26" height="12" rx="3" fill="#475569" />
+              <text x="355" y="62" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">P (insulator)</text>
+              <rect x="318" y="88" width="110" height="44" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2" />
+              <rect x="332" y="98" width="82" height="22" rx="3" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.3" />
+              <text x="373" y="113" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#0369a1">0.00 g</text>
+              <text x="373" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Electronic balance</text>
+              <!-- Pressing arrow on balance -->
+              <line x1="355" y1="82" x2="355" y2="88" stroke="#0f172a" stroke-width="2.5" />
+            </svg>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 3</span>
+              <button class="btn btn-sm no-print" data-toggle="c6-qc3-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:14px; align-items:center;">
+              <div style="flex:1 1 280px;" data-zh="右图显示一个电流天平的俯视图。无电流时电子秤读数为 0；通电后读数为 0.59 g。求作用在线框上的磁力 <em>F</em><sub>B</sub>。">
+                The figure shows the top view of a current balance. The reading of the electronic balance is 0 when there is no current. The reading is 0.59 g when a current passes through the frame. What is the magnetic force <em>F</em><sub>B</sub> acting on the frame?
+              </div>
+              <div class="diagram-card" style="flex:0 0 250px; margin:0;">
+                <svg viewBox="0 0 245 110" style="max-width:238px;">
+                  <!-- Top view frame -->
+                  <rect x="26" y="20" width="186" height="44" fill="none" stroke="#b45309" stroke-width="3" />
+                  <!-- Pivot C line -->
+                  <line x1="108" y1="12" x2="108" y2="72" stroke="#334155" stroke-width="2" stroke-dasharray="4 3" />
+                  <text x="108" y="10" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0f172a">Pivot C</text>
+                  <!-- Labels -->
+                  <text x="20" y="45" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">F_B</text>
+                  <text x="218" y="45" font-size="10.5" font-weight="700" fill="#0369a1">P</text>
+                  <!-- Dimension 20 cm -->
+                  <line x1="26" y1="84" x2="108" y2="84" stroke="#2563eb" stroke-width="1.6" />
+                  <line x1="26" y1="79" x2="26" y2="89" stroke="#2563eb" stroke-width="1.6" />
+                  <line x1="108" y1="79" x2="108" y2="89" stroke="#2563eb" stroke-width="1.6" />
+                  <text x="67" y="100" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">20 cm</text>
+                  <!-- Dimension 25 cm -->
+                  <line x1="108" y1="84" x2="212" y2="84" stroke="#15803d" stroke-width="1.6" />
+                  <line x1="212" y1="79" x2="212" y2="89" stroke="#15803d" stroke-width="1.6" />
+                  <text x="160" y="100" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">25 cm</text>
+                </svg>
+              </div>
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答 Solution" data-i18n-mode="inline">Solution</div>
+              <div data-zh="以支点刃为转轴取力矩。因线框所受净力矩为零：<br/><em>F</em><sub>B</sub> × {{6qc3_1}} = 0.59 × 10⁻³ × 9.81 × {{6qc3_2}}<br/><em>F</em><sub>B</sub> = {{6qc3}} N">
+                Take moment about the pivot edges. Since the net moment acting on the frame is zero,<br/>
+                <em>F</em><sub>B</sub> × <span class="blank-wrap"><input class="blank" data-id="6qc3_1" data-ans="20|0.2|0.20" style="width:55px;" /><span class="teacher-ans">20</span></span> = 0.59 × 10<sup>−3</sup> × 9.81 × <span class="blank-wrap"><input class="blank" data-id="6qc3_2" data-ans="25|0.25" style="width:55px;" /><span class="teacher-ans">25</span></span><br/>
+                <em>F</em><sub>B</sub> = <span class="blank-wrap"><input class="blank" data-id="6qc3" data-ans="7.23e-3|7.23*10^-3|7.23×10^-3|0.00723" style="width:105px;" placeholder="e.g. 7.23e-3" /><span class="teacher-ans">7.23 × 10⁻³</span></span> N
+              </div>
+              <div id="c6-qc3-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：F_B × 20 = 0.59 × 10⁻³ × 9.81 × 25 ⇒ F_B = 7.23 × 10⁻³ N。">
+                F_B × 20 = 0.59 × 10⁻³ × 9.81 × 25 ⇒ F_B = 7.23 × 10⁻³ N.
+              </div>
+            </div>
+          </div>
+
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：探究影响直导线所受磁力的因素" data-i18n-mode="inline">Experiment: Factors affecting magnetic force on a straight wire</div>
+            <div data-zh="按图 a 所示（包含变阻器、电子秤、电流表、电源、平板磁铁、线框、支点刃）架设电流天平，并将电子秤读数归零。<br/><strong>电流的影响：</strong>开启电源，调节滑动变阻器使不同大小的 {{61ex1}} 通过线框，记录电子秤读数。<br/><strong>磁场内导线长度的影响：</strong>保持电流不变，在原磁铁对旁逐一并排增加更多对平板磁铁（图 b），确保各磁铁产生的磁场方向相同，以增加线框处于磁场内的 {{61ex2}}，记录电子秤读数。<br/><strong>磁场强弱的影响：</strong>保持电流不变，逐一叠放更多对平板磁铁以 {{61ex3}} 磁场（图 c），记录电子秤读数。">
+              Set up the current balance (with rheostat, electronic balance, ammeter, power supply, slab-shaped magnets, wire frame and pivot edges) as shown (Fig a). Set the balance reading to zero.<br/>
+              <strong>Effect of current:</strong> Switch on the power supply. Adjust the rheostat to pass different sizes of <span class="blank-wrap"><input class="blank" data-id="61ex1" data-ans="current" style="width:80px;" /><span class="teacher-ans">current</span></span> through the wire frame. Record the balance readings.<br/>
+              <strong>Effect of length of wire inside the magnetic field:</strong> Fix the current. Add more pairs of slab-shaped magnets one by one next to the original pair (Fig b). Make sure the magnetic fields produced by the magnets are in the same direction. This increases the <span class="blank-wrap"><input class="blank" data-id="61ex2" data-ans="length" style="width:75px;" /><span class="teacher-ans">length</span></span> of the wire frame inside the magnetic field. Record the balance readings.<br/>
+              <strong>Effect of magnetic field:</strong> Fix the current. Stack more pairs of slab-shaped magnets one by one to <span class="blank-wrap"><input class="blank" data-id="61ex3" data-ans="strengthen|increase" style="width:95px;" /><span class="teacher-ans">strengthen</span></span> the magnetic field (Fig c). Record the balance readings.
+            </div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="作用在通电直导线上的磁力 <em>F</em> <strong>增大 (↑)</strong>，如果：<br/>(a) 电流 <em>I</em> {{61b2a}}；<br/>(b) 磁场内的导线长度 <em>l</em> {{61b2b}}；<br/>(c) 磁场强度 <em>B</em> {{61b2c}}。">
+              The magnetic force <em>F</em> acting on a straight current-carrying wire <strong>increases (&uarr;)</strong> if:<br/>
+              (a) the current <em>I</em> <span class="blank-wrap"><select class="blank-select" data-id="61b2a" data-ans="increases"><option value="">--</option><option>increases</option><option>decreases</option></select><span class="teacher-ans">increases</span></span>;<br/>
+              (b) the length of wire <em>l</em> inside the magnetic field <span class="blank-wrap"><select class="blank-select" data-id="61b2b" data-ans="increases"><option value="">--</option><option>increases</option><option>decreases</option></select><span class="teacher-ans">increases</span></span>;<br/>
+              (c) the magnetic field <em>B</em> <span class="blank-wrap"><select class="blank-select" data-id="61b2c" data-ans="increases"><option value="">--</option><option>increases</option><option>decreases</option></select><span class="teacher-ans">increases</span></span>.
+            </li>
+            <li data-zh="若电流 <em>I</em> 的方向与磁场 <em>B</em> 成夹角 <em>θ</em>，只有与 <em>I</em> {{61b3a}} 的磁场分量才对磁力 <em>F</em> 有贡献：<em>F</em> = {{61b3b}}。">
+              If the direction of the current <em>I</em> and the magnetic field <em>B</em> makes an angle <em>&theta;</em>, only the component of <em>B</em> <span class="blank-wrap"><input class="blank" data-id="61b3a" data-ans="perpendicular" style="width:115px;" /><span class="teacher-ans">perpendicular</span></span> to <em>I</em> contributes to the magnetic force <em>F</em>:
+              <div class="math-box"><span class="math-var">F</span> = <span class="blank-wrap"><input class="blank" data-id="61b3b" data-ans="BIl sin θ|BIl sin theta|BIlsinθ|BIlsintheta" style="width:105px;" /><span class="teacher-ans">BIl sin θ</span></span></div>
+            </li>
+            <li data-zh="当 <em>F</em> = 1 N、<em>I</em> = 1 A 且 <em>l</em> = 1 m 时，<em>B</em> = 1 T。这定义了<strong>特斯拉 (tesla)</strong>：1 T = 1 N A⁻¹ m⁻¹。">When <em>F</em> = 1 N, <em>I</em> = 1 A and <em>l</em> = 1 m, <em>B</em> = 1 T. This defines the <strong>tesla</strong>.<br/><strong>1 T = 1 N A<sup>−1</sup> m<sup>−1</sup></strong></li>
+            <li data-zh="当 <em>B</em> 与 <em>I</em> 互相平行时（即 <em>θ</em> = 0°），<em>F</em> = {{61b5}}。">When <em>B</em> and <em>I</em> are parallel to each other, i.e. <em>&theta;</em> = 0°, <em>F</em> = <span class="blank-wrap"><input class="blank" data-id="61b5" data-ans="0|zero" style="width:65px;" /><span class="teacher-ans">0</span></span>.</li>
+            <li data-zh="当 <em>B</em> 与 <em>I</em> 互相垂直时（即 <em>θ</em> = 90°），<em>F</em> = {{61b6}}，此时磁力达到最大值。">When <em>B</em> and <em>I</em> are perpendicular to each other, i.e. <em>&theta;</em> = 90°, <em>F</em> = <span class="blank-wrap"><input class="blank" data-id="61b6" data-ans="BIl" style="width:70px;" /><span class="teacher-ans">BIl</span></span> and it attains the maximum.</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button class="btn btn-sm no-print" data-toggle="c6-qc4-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="在下列各图中，标示磁场（阴影区域）内导线所受磁力的方向。已知 <em>B</em> = 0.02 T、<em>I</em> = 0.5 A，磁场内导线长度 <em>l</em> = 20 cm，求磁场内该段导线所受磁力的大小。">In each diagram below, indicate the direction of the magnetic force acting on the section of wire in the magnetic field (shaded region). Given that <em>B</em> = 0.02 T, <em>I</em> = 0.5 A, and the length <em>l</em> of the wire inside the magnetic field is 20 cm, find the magnitude of the magnetic force acting on the section of wire in the magnetic field.</div>
+
+            <div class="diagram-row" style="grid-template-columns:repeat(3, minmax(0, 1fr));">
+              <div class="diagram-card">
+                <svg viewBox="0 0 185 125" style="max-width:175px;">
+                  <text x="8" y="16" font-size="11.5" font-weight="800" fill="#0f3d7a">(a)</text>
+                  <rect x="20" y="24" width="145" height="84" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4" />
+                  <!-- B horizontal right -->
+                  <line x1="28" y1="44" x2="156" y2="44" stroke="#2563eb" stroke-width="1.5" />
+                  <polygon points="150,40 158,44 150,48" fill="#2563eb" />
+                  <line x1="28" y1="88" x2="156" y2="88" stroke="#2563eb" stroke-width="1.5" />
+                  <polygon points="150,84 158,88 150,92" fill="#2563eb" />
+                  <text x="148" y="36" font-size="11" font-weight="700" fill="#2563eb">B</text>
+                  <!-- Wire at 60 deg to horizontal B -->
+                  <line x1="56" y1="116" x2="122" y2="14" stroke="#0f172a" stroke-width="3" />
+                  <polygon points="94,48 103,43 101,53" fill="#0f172a" />
+                  <text x="128" y="22" font-size="11" font-weight="700" fill="#0f172a">I</text>
+                  <!-- Angle 60 deg with B -->
+                  <path d="M 92 88 A 18 18 0 0 0 84 73" fill="none" stroke="#dc2626" stroke-width="1.4" />
+                  <text x="97" y="81" font-size="10.5" font-weight="700" fill="#dc2626">60°</text>
+                </svg>
+              </div>
+              <div class="diagram-card">
+                <svg viewBox="0 0 185 125" style="max-width:175px;">
+                  <text x="8" y="16" font-size="11.5" font-weight="800" fill="#0f3d7a">(b)</text>
+                  <rect x="20" y="24" width="145" height="84" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4" />
+                  <!-- B horizontal right -->
+                  <line x1="28" y1="42" x2="156" y2="42" stroke="#2563eb" stroke-width="1.5" />
+                  <polygon points="150,38 158,42 150,46" fill="#2563eb" />
+                  <line x1="28" y1="90" x2="156" y2="90" stroke="#2563eb" stroke-width="1.5" />
+                  <polygon points="150,86 158,90 150,94" fill="#2563eb" />
+                  <text x="148" y="34" font-size="11" font-weight="700" fill="#2563eb">B</text>
+                  <!-- Vertical dashed normal -->
+                  <line x1="86" y1="24" x2="86" y2="108" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3" />
+                  <!-- Wire at 60 deg to vertical (30 deg to B) -->
+                  <line x1="34" y1="96" x2="152" y2="30" stroke="#0f172a" stroke-width="3" />
+                  <polygon points="116,44 126,44 120,53" fill="#0f172a" />
+                  <text x="154" y="28" font-size="11" font-weight="700" fill="#0f172a">I</text>
+                  <!-- 60 deg with vertical -->
+                  <path d="M 86 48 A 18 18 0 0 1 102 58" fill="none" stroke="#dc2626" stroke-width="1.4" />
+                  <text x="97" y="48" font-size="10.5" font-weight="700" fill="#dc2626">60°</text>
+                </svg>
+              </div>
+              <div class="diagram-card">
+                <svg viewBox="0 0 185 125" style="max-width:175px;">
+                  <text x="8" y="16" font-size="11.5" font-weight="800" fill="#0f3d7a">(c)</text>
+                  <rect x="20" y="24" width="145" height="84" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4" />
+                  <!-- B into page (crosses) -->
+                  <g font-size="12" fill="#2563eb" text-anchor="middle">
+                    <text x="45" y="46">✕</text><text x="92" y="46">✕</text><text x="140" y="46">✕</text>
+                    <text x="45" y="94">✕</text><text x="92" y="94">✕</text><text x="140" y="94">✕</text>
+                  </g>
+                  <text x="148" y="36" font-size="11" font-weight="700" fill="#2563eb">B</text>
+                  <!-- Wire at 60 deg on page -->
+                  <line x1="56" y1="116" x2="122" y2="14" stroke="#0f172a" stroke-width="3" />
+                  <polygon points="94,48 103,43 101,53" fill="#0f172a" />
+                  <text x="128" y="22" font-size="11" font-weight="700" fill="#0f172a">I</text>
+                  <line x1="74" y1="88" x2="120" y2="88" stroke="#64748b" stroke-width="1.2" stroke-dasharray="3 3" />
+                  <text x="96" y="81" font-size="10.5" font-weight="700" fill="#dc2626">60°</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答 Solution" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 方向：{{6qc4a_dir}}；磁力 <em>F</em> = <em>BIl</em> sin 60° = {{6qc4a}} N<br/>(b) 方向：{{6qc4b_dir}}；磁力 <em>F</em> = <em>BIl</em> sin (90° − 60°) = {{6qc4b}} N<br/>(c) 方向（纸面内垂直导线）：{{6qc4c_dir}}；磁力 <em>F</em> = <em>BIl</em> sin 90° = {{6qc4c}} N">
+                (a) Direction: <span class="blank-wrap"><select class="blank-select" data-id="6qc4a_dir" data-ans="into page"><option value="">--</option><option>into page</option><option>out of page</option><option>up-left (in plane)</option></select><span class="teacher-ans">into page</span></span>; Magnetic force <em>F</em> = <em>BIl</em> sin 60° = <span class="blank-wrap"><input class="blank" data-id="6qc4a" data-ans="1.73e-3|1.73*10^-3|1.73×10^-3|0.00173" style="width:100px;" /><span class="teacher-ans">1.73 × 10⁻³</span></span> N<br/>
+                (b) Direction: <span class="blank-wrap"><select class="blank-select" data-id="6qc4b_dir" data-ans="into page"><option value="">--</option><option>into page</option><option>out of page</option><option>up-left (in plane)</option></select><span class="teacher-ans">into page</span></span>; Magnetic force <em>F</em> = <em>BIl</em> sin (90° − 60°) = <span class="blank-wrap"><input class="blank" data-id="6qc4b" data-ans="10^-3|1e-3|1*10^-3|0.001" style="width:100px;" /><span class="teacher-ans">10⁻³</span></span> N<br/>
+                (c) Direction (in plane, &perp; to wire): <span class="blank-wrap"><select class="blank-select" data-id="6qc4c_dir" data-ans="up-left (in plane)|up-left|左上方（纸面内）"><option value="">--</option><option>into page</option><option>out of page</option><option>up-left (in plane)</option></select><span class="teacher-ans">up-left (in plane)</span></span>; Magnetic force <em>F</em> = <em>BIl</em> sin 90° = <span class="blank-wrap"><input class="blank" data-id="6qc4c" data-ans="2e-3|2*10^-3|2×10^-3|0.002" style="width:100px;" /><span class="teacher-ans">2 × 10⁻³</span></span> N
+              </div>
+              <div id="c6-qc4-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) F = 0.02 × 0.5 × 0.2 × sin 60° = 1.73 × 10⁻³ N（穿入纸面）。(b) F = 0.02 × 0.5 × 0.2 × sin (90° − 60°) = 10⁻³ N（穿入纸面）。(c) 因 B 穿入纸面，始终与纸面内导线垂直 (θ = 90°)：F = 0.02 × 0.5 × 0.2 × sin 90° = 2 × 10⁻³ N（纸面内向左上方垂直于导线）。">
+                (a) F = BIl sin θ = 0.02 × 0.5 × 0.2 × sin 60° = 1.73 × 10⁻³ N (into page).<br/>
+                (b) F = BIl sin θ = 0.02 × 0.5 × 0.2 × sin (90° − 60°) = 10⁻³ N (into page).<br/>
+                (c) Since B is into the page, wire in plane is always perpendicular to B (θ = 90°): F = 0.02 × 0.5 × 0.2 × sin 90° = 2 × 10⁻³ N (up-left in plane, perpendicular to wire).
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 5</span>
+              <button class="btn btn-sm no-print" data-toggle="c6-qc5-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:14px; align-items:center;">
+              <div style="flex:1 1 300px;" data-zh="右图装置用于估算两块平板磁铁之间的磁场强度。一段水平导线固定在两磁铁之间并接至电源。开启电源前将电子秤读数归零；开启电源后，2 A 电流通过导线，电子秤读数变为 2.2 g。磁铁长度为 4 cm。<br/>(a) 解释通电前后电子秤读数的变化。<br/>(b) 估算两磁铁之间的磁场强度。<br/>(c) 若将磁铁的磁极倒置，此实验是否仍有效？此时电子秤的读数会有什么变化？">
+                The set-up below is used to estimate the strength of the magnetic field between two slab-shaped magnets. A horizontal segment of wire is fixed between the magnets and is connected to a power supply. The balance reading is set to zero before switching on the power supply. When the power supply is switched on, a current of 2 A flows through the wire and the balance reading is 2.2 g. The lengths of the magnets are 4 cm.<br/>
+                (a) Explain the change in the reading before and after the current is sent.<br/>
+                (b) Estimate the strength of the magnetic field between the magnets.<br/>
+                (c) Does this experiment work if the poles of the magnets are reversed? What happens to the readings of the balance in that case?
+              </div>
+              <div class="diagram-card" style="flex:0 0 220px; margin:0;">
+                <svg viewBox="0 0 215 135" style="max-width:210px;">
+                  <!-- Electronic balance -->
+                  <rect x="28" y="88" width="158" height="36" rx="5" fill="#f8fafc" stroke="#334155" stroke-width="2" />
+                  <rect x="64" y="96" width="86" height="20" rx="3" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.3" />
+                  <text x="107" y="110" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#0369a1">2.2 g</text>
+                  <!-- Magnets on yoke -->
+                  <rect x="52" y="34" width="110" height="54" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" />
+                  <rect x="62" y="42" width="90" height="16" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4" />
+                  <rect x="62" y="66" width="90" height="16" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4" />
+                  <!-- Fixed horizontal wire -->
+                  <line x1="14" y1="62" x2="200" y2="62" stroke="#b45309" stroke-width="3.2" />
+                  <text x="107" y="24" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">4 cm (slab magnets)</text>
+                  <text x="196" y="54" text-anchor="end" font-size="10.5" font-weight="700" fill="#92400e">wire (2 A)</text>
+                </svg>
+              </div>
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答 Solution" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 通电时，磁铁对导线施加 {{6qc5a1}} 的磁力。根据牛顿第 {{6qc5a2}} 运动定律，{{6qc5a5}} 对 {{6qc5a4}} 施加 {{6qc5a3}} 的反作用力。因此，磁铁对电子秤施加的力 {{6qc5a6}}，电子秤读数随之增大。<br/>(b) 作用在导线上的磁力 <em>F</em> = 电子秤读数 × <em>g</em> ⇒ <em>BIl</em> = {{6qc5b1}} ⇒ <em>B</em>(2)(0.04) = (2.2 × 10⁻³)(9.81) ⇒ <em>B</em> = {{6qc5b2}} T。∴ 磁场强度为 0.270 T。<br/>(c) 此实验 {{6qc5c1}}。通电后电子秤读数将变为 {{6qc5c2}} 值。">
+                (a) When there is a current, <span class="blank-wrap"><select class="blank-select" data-id="6qc5a1" data-ans="an upward|upward|向上"><option value="">--</option><option>a downward</option><option>an upward</option></select><span class="teacher-ans">an upward</span></span> magnetic force acts on the wire by the magnets. According to Newton’s <span class="blank-wrap"><input class="blank" data-id="6qc5a2" data-ans="third|3rd" style="width:65px;" /><span class="teacher-ans">third</span></span> law, <span class="blank-wrap"><select class="blank-select" data-id="6qc5a3" data-ans="a downward|downward|向下"><option value="">--</option><option>a downward</option><option>an upward</option></select><span class="teacher-ans">a downward</span></span> reaction force acts on the <span class="blank-wrap"><input class="blank" data-id="6qc5a4" data-ans="magnets|magnet|磁铁" style="width:85px;" /><span class="teacher-ans">magnets</span></span> by the <span class="blank-wrap"><input class="blank" data-id="6qc5a5" data-ans="wire|导线" style="width:70px;" /><span class="teacher-ans">wire</span></span>. Therefore, the force exerted by the magnets on the balance <span class="blank-wrap"><input class="blank" data-id="6qc5a6" data-ans="increases" style="width:85px;" /><span class="teacher-ans">increases</span></span> and the balance reading increases.<br/>
+                (b) Magnetic force <em>F</em> acting on the wire = balance reading × <em>g</em><br/>
+                <em>BIl</em> = <span class="blank-wrap"><input class="blank" data-id="6qc5b1" data-ans="(2.2e-3)(9.81)|(2.2*10^-3)(9.81)|2.2e-3*9.81|0.0216|0.02158" style="width:140px;" placeholder="(2.2e-3)(9.81)" /><span class="teacher-ans">(2.2 × 10⁻³)(9.81)</span></span><br/>
+                <em>B</em>(2)(0.04) = (2.2 × 10<sup>−3</sup>)(9.81) ⇒ ∴ The strength of the magnetic field is <span class="blank-wrap"><input class="blank" data-id="6qc5b2" data-ans="0.270|0.27|0.270 T" style="width:75px;" /><span class="teacher-ans">0.270</span></span> T.<br/>
+                (c) This experiment <span class="blank-wrap"><select class="blank-select" data-id="6qc5c1" data-ans="still works|仍然有效"><option value="">--</option><option>still works</option><option>does not work anymore</option></select><span class="teacher-ans">still works</span></span>. The reading will become <span class="blank-wrap"><input class="blank" data-id="6qc5c2" data-ans="negative" style="width:85px;" /><span class="teacher-ans">negative</span></span> after a current is sent through the wire.
+              </div>
+              <div id="c6-qc5-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：B(2)(0.04) = (2.2 × 10⁻³)(9.81) ⇒ B = 0.021582 / 0.08 = 0.270 T。磁极倒置后磁力反向，导线对磁铁的反作用力变为向上，电子秤读数变为 −2.2 g（负值），实验仍有效。">
+                BIl = (2.2 × 10⁻³)(9.81) ⇒ B(2)(0.04) = 0.021582 ⇒ B = 0.270 T. Reversing the poles reverses the force so an upward reaction acts on the magnets, giving a negative balance reading (−2.2 g).
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 6.2 D.C. MOTORS                                      -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s6-2">
+        <div class="sec-banner"><span class="sec-num">6.2</span><h2 class="sec-name" data-zh="直流电动机" data-i18n-mode="inline">D.c. motors</h2></div>
+
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="线圈的转动效应" data-i18n-mode="inline">Turning effect on a coil</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="当矩形通电线圈置于磁场中时，作用在线圈上的两个磁力构成一对力偶 (couple)，产生力矩使线圈转动。">When a rectangular current loop is placed in a magnetic field, the magnetic forces acting on the loop form a couple and provide a moment to turn the loop.</li>
+            <li data-zh="当具有 <em>N</em> 匝的线圈与磁场平行时，磁力绕转轴产生的力矩可推导如下：<em>τ = N × (F × D) × 2 = N × BIl × 2D = NBI(2Dl) = BIAN</em>（其中 <em>A = 2Dl</em> 为线圈面积）。这是作用在线圈上的 {{62a2}} 转动效应。">
+              When a coil with <em>N</em> turns is parallel to the magnetic field, the moment due to the magnetic forces about the axis can be derived as follows:<br/>
+              <div class="math-box">&tau; = <em>N</em> × (<em>F</em> × <em>D</em>) × 2 = <em>N</em> × <em>BIl</em> × 2<em>D</em> = <em>NBI</em>(2<em>Dl</em>) = <em>BIAN</em></div><br/>
+              where <em>A</em> = 2<em>Dl</em> is the area of coil. This is the <span class="blank-wrap"><input class="blank" data-id="62a2" data-ans="maximum" style="width:90px;" /><span class="teacher-ans">maximum</span></span> turning effect on the coil.
+            </li>
+            <li data-zh="当线圈转动时，磁力的转动效应会随之改变。<br/>(a) 当线圈的法线与磁场成夹角 <em>θ</em> 时，力矩由公式给出：<em>τ</em> = {{62a3a}}。<br/>(b) 当线圈从水平位置转至竖直位置时，<em>θ</em> {{62a3b1}}，因此 <em>τ</em> {{62a3b2}}。<br/>(c) 当线圈处于竖直位置时，<em>τ</em> 变为 {{62a3c1}}。但线圈由于 {{62a3c2}} 而继续转动。<br/>(d) 若通过线圈的电流方向保持不变，线圈越过竖直位置后将向 {{62a3d1}} 方向转动。结果，线圈在竖直位置附近来回摆动，{{62a3d2}} 连续旋转。">
+              When the coil rotates, the turning effect of the magnetic forces changes.<br/>
+              (a) When the normal of the coil makes an angle <em>&theta;</em> to the magnetic field, the moment of force is given by:
+              <div class="math-box">&tau; = <span class="blank-wrap"><input class="blank" data-id="62a3a" data-ans="BIAN sin θ|BIAN sin theta|BIANsinθ|BIANsintheta" style="width:115px;" /><span class="teacher-ans">BIAN sin θ</span></span></div><br/>
+              (b) As the coil rotates from horizontal to vertical, <em>&theta;</em> <span class="blank-wrap"><select class="blank-select" data-id="62a3b1" data-ans="decreases"><option value="">--</option><option>increases</option><option>decreases</option></select><span class="teacher-ans">decreases</span></span> and therefore <em>&tau;</em> <span class="blank-wrap"><select class="blank-select" data-id="62a3b2" data-ans="decreases"><option value="">--</option><option>increases</option><option>decreases</option></select><span class="teacher-ans">decreases</span></span>.<br/>
+              (c) When the coil is vertical, <em>&tau;</em> becomes <span class="blank-wrap"><input class="blank" data-id="62a3c1" data-ans="zero|0" style="width:65px;" /><span class="teacher-ans">zero</span></span>. However, the coil keeps rotating due to <span class="blank-wrap"><input class="blank" data-id="62a3c2" data-ans="inertia" style="width:85px;" /><span class="teacher-ans">inertia</span></span>.<br/>
+              (d) If the direction of current through the coil remains unchanged, the coil will rotate in <span class="blank-wrap"><input class="blank" data-id="62a3d1" data-ans="reverse|opposite|the reverse|the opposite" style="width:85px;" /><span class="teacher-ans">reverse</span></span> direction after passing the vertical. As a result, the coil vibrates about the vertical position and <span class="blank-wrap"><select class="blank-select" data-id="62a3d2" data-ans="cannot"><option value="">--</option><option>can</option><option>cannot</option></select><span class="teacher-ans">cannot</span></span> rotate continuously.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 480 120" style="max-width:460px;">
+              <!-- Stage 1: Horizontal (theta = 90) -->
+              <g transform="translate(15,10)">
+                <text x="60" y="10" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0f3d7a">Horizontal (θ = 90°)</text>
+                <line x1="12" y1="54" x2="108" y2="54" stroke="#b45309" stroke-width="3.5" />
+                <circle cx="12" cy="54" r="5" fill="#fff" stroke="#0f172a" stroke-width="1.8" />
+                <circle cx="108" cy="54" r="5" fill="#fff" stroke="#0f172a" stroke-width="1.8" />
+                <line x1="12" y1="48" x2="12" y2="22" stroke="#dc2626" stroke-width="2.2" />
+                <polygon points="8,26 12,18 16,26" fill="#dc2626" />
+                <line x1="108" y1="60" x2="108" y2="86" stroke="#dc2626" stroke-width="2.2" />
+                <polygon points="104,82 108,90 112,82" fill="#dc2626" />
+                <text x="60" y="102" text-anchor="middle" font-size="10" fill="#475569">Arm = 2D (max τ = BIAN)</text>
+              </g>
+              <!-- Stage 2: Tilted (angle theta) -->
+              <g transform="translate(178,10)">
+                <text x="60" y="10" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0f3d7a">Tilted (angle θ)</text>
+                <line x1="28" y1="30" x2="92" y2="78" stroke="#b45309" stroke-width="3.5" />
+                <line x1="28" y1="26" x2="28" y2="8" stroke="#dc2626" stroke-width="2.2" />
+                <line x1="92" y1="82" x2="92" y2="96" stroke="#dc2626" stroke-width="2.2" />
+                <!-- Normal dashed -->
+                <line x1="60" y1="54" x2="86" y2="26" stroke="#2563eb" stroke-width="1.3" stroke-dasharray="3 2" />
+                <line x1="60" y1="54" x2="108" y2="54" stroke="#64748b" stroke-width="1.2" stroke-dasharray="3 2" />
+                <text x="86" y="47" font-size="10" font-weight="700" fill="#2563eb">θ</text>
+                <text x="60" y="102" text-anchor="middle" font-size="10" fill="#475569">Arm = 2D sin θ (τ = BIAN sin θ)</text>
+              </g>
+              <!-- Stage 3: Vertical (theta = 0) -->
+              <g transform="translate(340,10)">
+                <text x="60" y="10" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0f3d7a">Vertical (θ = 0°)</text>
+                <line x1="60" y1="28" x2="60" y2="80" stroke="#b45309" stroke-width="3.5" />
+                <line x1="60" y1="24" x2="60" y2="10" stroke="#dc2626" stroke-width="2.2" />
+                <line x1="60" y1="84" x2="60" y2="96" stroke="#dc2626" stroke-width="2.2" />
+                <text x="60" y="106" text-anchor="middle" font-size="10" fill="#475569">Arm = 0 (τ = 0, inertia)</text>
+              </g>
+            </svg>
+          </div>
+
+          <ol class="ws-list" start="4">
+            <li data-zh="电动机将 {{62a4a}} 能转化为 {{62a4b}} 能。简单直流电动机的结构如下图所示。">An electric motor converts <span class="blank-wrap"><input class="blank" data-id="62a4a" data-ans="electrical" style="width:95px;" /><span class="teacher-ans">electrical</span></span> energy to <span class="blank-wrap"><input class="blank" data-id="62a4b" data-ans="kinetic|mechanical" style="width:90px;" /><span class="teacher-ans">kinetic</span></span> energy. The structure of a simple d.c. motor is shown below.</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 430 148" style="max-width:415px;">
+              <!-- N and S poles -->
+              <rect x="20" y="34" width="44" height="72" rx="5" fill="#fee2e2" stroke="#dc2626" stroke-width="2" />
+              <text x="42" y="75" text-anchor="middle" font-size="16" font-weight="800" fill="#b91c1c">N</text>
+              <rect x="256" y="34" width="44" height="72" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+              <text x="278" y="75" text-anchor="middle" font-size="16" font-weight="800" fill="#1d4ed8">S</text>
+              <!-- Coil WXYZ -->
+              <polygon points="96,42 224,42 204,98 116,98" fill="none" stroke="#b45309" stroke-width="3.2" />
+              <text x="86" y="38" font-size="11.5" font-weight="800" fill="#0f172a">W</text>
+              <text x="104" y="106" font-size="11.5" font-weight="800" fill="#0f172a">X</text>
+              <text x="208" y="106" font-size="11.5" font-weight="800" fill="#0f172a">Y</text>
+              <text x="228" y="38" font-size="11.5" font-weight="800" fill="#0f172a">Z</text>
+              <!-- Force arrows on WX and YZ -->
+              <line x1="106" y1="68" x2="106" y2="20" stroke="#dc2626" stroke-width="2.4" />
+              <polygon points="101,25 106,15 111,25" fill="#dc2626" />
+              <text x="114" y="25" font-size="11" font-weight="700" fill="#dc2626">F</text>
+              <line x1="214" y1="68" x2="214" y2="118" stroke="#dc2626" stroke-width="2.4" />
+              <polygon points="209,113 214,123 219,113" fill="#dc2626" />
+              <text x="222" y="120" font-size="11" font-weight="700" fill="#dc2626">F</text>
+              <!-- Split-ring commutator & brushes -->
+              <path d="M 148 116 A 14 14 0 0 1 158 104" fill="none" stroke="#0f3d7a" stroke-width="4" />
+              <path d="M 172 116 A 14 14 0 0 0 162 104" fill="none" stroke="#0f3d7a" stroke-width="4" />
+              <rect x="132" y="112" width="12" height="10" fill="#334155" />
+              <rect x="176" y="112" width="12" height="10" fill="#334155" />
+              <text x="352" y="54" font-size="11" font-weight="700" fill="#0f3d7a">Split-ring commutator</text>
+              <text x="352" y="72" font-size="11" font-weight="700" fill="#334155">Carbon brushes</text>
+              <text x="352" y="90" font-size="11" font-weight="700" fill="#92400e">Coil WXYZ</text>
+              <text x="160" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">Simple d.c. motor (connected to d.c. supply)</text>
+            </svg>
+          </div>
+
+          <ol class="ws-list" start="5">
+            <li data-zh="{{62a5a}} 固定在线圈上并随其一同旋转。当线圈冲过竖直位置时，换向器从一个碳刷切换接触到另一个碳刷，从而反转线圈中的 {{62a5b}} 方向。磁力方向随之反转，使线圈继续沿同一方向转动。">The <span class="blank-wrap"><input class="blank" data-id="62a5a" data-ans="commutator" style="width:115px;" /><span class="teacher-ans">commutator</span></span> is fixed to the coil and rotates with it. When the coil shoots past the vertical, the commutator changes contact from one carbon brush to another. This reverses the direction of <span class="blank-wrap"><input class="blank" data-id="62a5b" data-ans="current" style="width:85px;" /><span class="teacher-ans">current</span></span> in the coil. The magnetic forces reverse in direction, so the coil keeps rotating in the same direction.</li>
+          </ol>
+
+          <div class="expt-box" data-zh="<strong>要点小结：</strong>在简单直流电动机中，直流电经换向器流入线圈，磁力作用在线圈上使其旋转。换向器每半圈反转一次 {{62a5c}} 中的电流，使线圈保持沿同一方向旋转。">
+            <strong>Key Summary:</strong> In a simple d.c. motor, a direct current flows into the coil via a commutator. Magnetic forces act on the coil and make it rotate. The commutator reverses the current in the <span class="blank-wrap"><input class="blank" data-id="62a5c" data-ans="coil" style="width:70px;" /><span class="teacher-ans">coil</span></span> every half turn and keeps the coil rotating in the same direction.
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header"><span class="qc-badge">⚡ Quick Check 6</span></div>
+            <div data-zh="参考上图所示的简单直流电动机结构：<br/>(a) 当线圈转动时，作用在边 <em>WX</em> 上的磁力大小如何变化？<br/>(b) 换向器的作用是什么？<br/>(c) 提出一种增大线圈转动效应的方法。">
+              Refer to the structure of a simple d.c. motor shown above.<br/>
+              (a) How does the magnetic force acting on side <em>WX</em> change when the coil rotates?<br/>
+              (b) What is the function of the commutator?<br/>
+              (c) Suggest a method to increase the turning effect on the coil.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答 Solution" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) {{6qc6a}}（大小保持不变，始终为 <em>BIl</em>，因为 <em>WX</em> 始终垂直于磁场；变化的是力臂）。<br/>(b) 它每半圈反转一次 {{6qc6b1}} 中的电流，使线圈保持沿 {{6qc6b2}} 方向旋转。<br/>(c) 以下任一方法均可：<br/>• {{6qc6c1}} 线圈的匝数。<br/>• {{6qc6c2}} 线圈的面积。<br/>• {{6qc6c3}} 流过线圈的电流。<br/>• 使用 {{6qc6c4}} 的磁铁。">
+                (a) <span class="blank-wrap"><input class="blank" data-id="6qc6a" data-ans="Unchanged|constant|the same" style="width:105px;" /><span class="teacher-ans">Unchanged</span></span><br/>
+                (b) It reverses the current in the <span class="blank-wrap"><input class="blank" data-id="6qc6b1" data-ans="coil" style="width:70px;" /><span class="teacher-ans">coil</span></span> every half turn and keeps the coil rotating in <span class="blank-wrap"><input class="blank" data-id="6qc6b2" data-ans="the same|same" style="width:90px;" /><span class="teacher-ans">the same</span></span> direction.<br/>
+                (c) Any one of the following:<br/>
+                • <span class="blank-wrap"><input class="blank" data-id="6qc6c1" data-ans="Increase" style="width:85px;" /><span class="teacher-ans">Increase</span></span> the number of turns of the coil.<br/>
+                • <span class="blank-wrap"><input class="blank" data-id="6qc6c2" data-ans="Increase" style="width:85px;" /><span class="teacher-ans">Increase</span></span> the area of the coil.<br/>
+                • <span class="blank-wrap"><input class="blank" data-id="6qc6c3" data-ans="Increase" style="width:85px;" /><span class="teacher-ans">Increase</span></span> the current flowing through the coil.<br/>
+                • Use a <span class="blank-wrap"><input class="blank" data-id="6qc6c4" data-ans="stronger" style="width:85px;" /><span class="teacher-ans">stronger</span></span> magnet.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 6.3 MORE ABOUT MAGNETIC FORCES                       -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s6-3">
+        <div class="sec-banner"><span class="sec-num">6.3</span><h2 class="sec-name" data-zh="更多关于磁力" data-i18n-mode="inline">More about magnetic forces</h2></div>
+
+        <!-- PART 6.3 A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="两条平行长直导线" data-i18n-mode="inline">Two long straight parallel wires</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="当两条平行长直通电导线靠近时，每条导线都会产生 {{63a1}}，并使另一条导线受到磁力作用。<br/>(a) 电流方向相同 → 两导线间为<strong>吸引力</strong>。<br/>(b) 电流方向相反 → 两导线间为 {{63a1b}}。（在右图中标出磁场与磁力的方向。）">
+              When two long straight parallel current-carrying wires are brought near each other, each sets up a <span class="blank-wrap"><input class="blank" data-id="63a1" data-ans="magnetic field" style="width:125px;" /><span class="teacher-ans">magnetic field</span></span> and causes the other wire to experience a magnetic force.<br/>
+              (a) Currents flowing in the same direction → forces are <strong>attractive</strong>.<br/>
+              (b) Currents flowing in the opposite directions → forces are <span class="blank-wrap"><input class="blank" data-id="63a1b" data-ans="repulsive" style="width:95px;" /><span class="teacher-ans">repulsive</span></span>. <em>(Mark the directions of the magnetic fields and magnetic forces.)</em>
+            </li>
+          </ol>
+
+          <div class="diagram-row">
+            <div class="diagram-card">
+              <svg viewBox="0 0 250 125" style="max-width:240px;">
+                <text x="125" y="15" text-anchor="middle" font-size="11" font-weight="800" fill="#0f3d7a">(a) Same direction (top view) → Attract</text>
+                <!-- Wire X (into page) -->
+                <circle cx="70" cy="64" r="11" fill="#fff" stroke="#0f172a" stroke-width="2" />
+                <line x1="63" y1="57" x2="77" y2="71" stroke="#0f172a" stroke-width="2" />
+                <line x1="77" y1="57" x2="63" y2="71" stroke="#0f172a" stroke-width="2" />
+                <text x="70" y="92" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">wire X</text>
+                <!-- B due to Y at X (upwards) -->
+                <line x1="70" y1="50" x2="70" y2="26" stroke="#2563eb" stroke-width="2" />
+                <polygon points="66,31 70,22 74,31" fill="#2563eb" />
+                <text x="58" y="34" text-anchor="end" font-size="10" font-weight="700" fill="#2563eb">B_Y</text>
+                <!-- Force on X by Y (right) -->
+                <line x1="82" y1="64" x2="112" y2="64" stroke="#dc2626" stroke-width="2.4" />
+                <polygon points="107,60 115,64 107,68" fill="#dc2626" />
+                <text x="102" y="57" font-size="10" font-weight="700" fill="#dc2626">F</text>
+                <!-- Wire Y (into page) -->
+                <circle cx="180" cy="64" r="11" fill="#fff" stroke="#0f172a" stroke-width="2" />
+                <line x1="173" y1="57" x2="187" y2="71" stroke="#0f172a" stroke-width="2" />
+                <line x1="187" y1="57" x2="173" y2="71" stroke="#0f172a" stroke-width="2" />
+                <text x="180" y="92" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">wire Y</text>
+                <!-- B due to X at Y (downwards) -->
+                <line x1="180" y1="78" x2="180" y2="108" stroke="#2563eb" stroke-width="2" />
+                <polygon points="176,103 180,112 184,103" fill="#2563eb" />
+                <text x="190" y="106" font-size="10" font-weight="700" fill="#2563eb">B_X</text>
+                <!-- Force on Y by X (left) -->
+                <line x1="168" y1="64" x2="138" y2="64" stroke="#dc2626" stroke-width="2.4" />
+                <polygon points="143,60 135,64 143,68" fill="#dc2626" />
+                <text x="148" y="57" font-size="10" font-weight="700" fill="#dc2626">F</text>
+              </svg>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 250 125" style="max-width:240px;">
+                <text x="125" y="15" text-anchor="middle" font-size="11" font-weight="800" fill="#0f3d7a">(b) Opposite directions (top view) → Repel</text>
+                <!-- Wire X (into page) -->
+                <circle cx="80" cy="64" r="11" fill="#fff" stroke="#0f172a" stroke-width="2" />
+                <line x1="73" y1="57" x2="87" y2="71" stroke="#0f172a" stroke-width="2" />
+                <line x1="87" y1="57" x2="73" y2="71" stroke="#0f172a" stroke-width="2" />
+                <text x="80" y="45" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">wire X</text>
+                <!-- B_Y at X (downwards) -->
+                <line x1="80" y1="78" x2="80" y2="108" stroke="#2563eb" stroke-width="2" />
+                <polygon points="76,103 80,112 84,103" fill="#2563eb" />
+                <text x="90" y="106" font-size="10" font-weight="700" fill="#2563eb">B_Y</text>
+                <!-- Repulsive Force on X (left) -->
+                <line x1="68" y1="64" x2="36" y2="64" stroke="#dc2626" stroke-width="2.4" />
+                <polygon points="41,60 33,64 41,68" fill="#dc2626" />
+                <text x="45" y="56" font-size="10" font-weight="700" fill="#dc2626">F</text>
+                <!-- Wire Y (out of page) -->
+                <circle cx="170" cy="64" r="11" fill="#fff" stroke="#0f172a" stroke-width="2" />
+                <circle cx="170" cy="64" r="3.5" fill="#0f172a" />
+                <text x="170" y="45" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">wire Y</text>
+                <!-- B_X at Y (downwards) -->
+                <line x1="170" y1="78" x2="170" y2="108" stroke="#2563eb" stroke-width="2" />
+                <polygon points="166,103 170,112 174,103" fill="#2563eb" />
+                <text x="180" y="106" font-size="10" font-weight="700" fill="#2563eb">B_X</text>
+                <!-- Repulsive Force on Y (right) -->
+                <line x1="182" y1="64" x2="214" y2="64" stroke="#dc2626" stroke-width="2.4" />
+                <polygon points="209,60 217,64 209,68" fill="#dc2626" />
+                <text x="200" y="56" font-size="10" font-weight="700" fill="#dc2626">F</text>
+              </svg>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="考虑两条相距 <em>r</em>、分别通有电流 <em>I</em><sub>P</sub> 和 <em>I</em><sub>Q</sub> 的长直导线。在 <em>Q</em> 处，<em>B</em><sub>P</sub> = μ₀<em>I</em><sub>P</sub> / (2π<em>r</em>)。由 <em>F = BIl</em>，作用在 <em>Q</em> 上的单位长度磁力为：<em>F / l</em> = <em>B</em><sub>P</sub><em>I</em><sub>Q</sub> = {{63a2}}。导线 <em>Q</em> 对 <em>P</em> 的单位长度磁力大小相同、方向相反。">
+              Consider two long straight wires <em>r</em> apart and carrying currents <em>I</em><sub>P</sub> and <em>I</em><sub>Q</sub>. At <em>Q</em>, <span class="math-var">B</span><sub>P</sub> = <span class="frac"><span class="num">&mu;<sub>0</sub><span class="math-var">I</span><sub>P</sub></span><span class="den">2&pi;<span class="math-var">r</span></span></span>. By <em>F</em> = <em>BIl</em>, the force per unit length acting on <em>Q</em> is given by:
+              <div class="math-box"><span class="frac"><span class="num"><span class="math-var">F</span></span><span class="den"><span class="math-var">l</span></span></span> = <span class="math-var">B</span><sub>P</sub><span class="math-var">I</span><sub>Q</sub> = <span class="blank-wrap"><input class="blank" data-id="63a2" data-ans="μ0 I_P I_Q / (2πr)|mu0 Ip Iq / (2pi r)|μ₀I_PI_Q/(2πr)|μ0IpIq/2πr" style="width:140px;" placeholder="μ₀I_P I_Q / (2πr)" /><span class="teacher-ans">μ₀I_P I_Q / (2πr)</span></span></div><br/>
+              The force per unit length acting on <em>P</em> by <em>Q</em> has the same size but opposite in direction.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 7</span>
+              <button class="btn btn-sm no-print" data-toggle="c6-qc7-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:14px; align-items:center;">
+              <div style="flex:1 1 280px;" data-zh="三条平行长直导线 <em>P</em>、<em>Q</em> 和 <em>R</em> 按右图排列。<br/>(a) 求导线 <em>Q</em> 作用在 <em>P</em> 上的单位长度磁力。<br/>(b) 求导线 <em>Q</em> 和 <em>R</em> 共同作用在 <em>P</em> 上的单位长度合力。">
+                Three long straight parallel wires <em>P</em>, <em>Q</em> and <em>R</em> are arranged as shown.<br/>
+                (a) Find the force per unit length acting on <em>P</em> by <em>Q</em>.<br/>
+                (b) Find the resultant force per unit length acting on <em>P</em> by <em>Q</em> and <em>R</em>.
+              </div>
+              <div class="diagram-card" style="flex:0 0 235px; margin:0;">
+                <svg viewBox="0 0 225 120" style="max-width:220px;">
+                  <!-- Wire P -->
+                  <line x1="40" y1="18" x2="40" y2="96" stroke="#0f172a" stroke-width="2.8" />
+                  <polygon points="35,44 40,34 45,44" fill="#0f172a" />
+                  <text x="40" y="13" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0f3d7a">P (1 A ↑)</text>
+                  <!-- Wire Q -->
+                  <line x1="112" y1="18" x2="112" y2="96" stroke="#0f172a" stroke-width="2.8" />
+                  <polygon points="107,44 112,34 117,44" fill="#0f172a" />
+                  <text x="112" y="13" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0f3d7a">Q (2 A ↑)</text>
+                  <!-- Wire R -->
+                  <line x1="184" y1="18" x2="184" y2="96" stroke="#0f172a" stroke-width="2.8" />
+                  <polygon points="179,68 184,78 189,68" fill="#0f172a" />
+                  <text x="184" y="13" text-anchor="middle" font-size="10.5" font-weight="800" fill="#dc2626">R (5 A ↓)</text>
+                  <!-- Distances -->
+                  <line x1="40" y1="104" x2="112" y2="104" stroke="#2563eb" stroke-width="1.5" />
+                  <text x="76" y="117" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563eb">10 cm</text>
+                  <line x1="112" y1="104" x2="184" y2="104" stroke="#15803d" stroke-width="1.5" />
+                  <text x="148" y="117" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d">10 cm</text>
+                </svg>
+              </div>
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答 Solution" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) <em>P</em> 与 <em>Q</em> 电流方向相同，因此它们互相 {{6qc7a1}}。<br/><em>F</em><sub>PQ</sub> / <em>l</em> = μ₀<em>I</em><sub>P</sub><em>I</em><sub>Q</sub> / (2π<em>r</em><sub>PQ</sub>) = {{6qc7a2}} N m⁻¹（向右）。<br/>(b) <em>P</em> 与 <em>R</em> 电流方向相反，因此它们互相 {{6qc7b1}}。取向右为正方向：单位长度合力 = <em>F</em><sub>PQ</sub>/<em>l</em> − <em>F</em><sub>PR</sub>/<em>l</em> = −10⁻⁶ N m⁻¹。<br/>∴ 单位长度合力为 {{6qc7b2}} N m⁻¹（向 {{6qc7b3}}）。">
+                (a) <em>P</em> and <em>Q</em> carry currents in the same direction, so they <span class="blank-wrap"><input class="blank" data-id="6qc7a1" data-ans="attract" style="width:75px;" /><span class="teacher-ans">attract</span></span> each other.<br/>
+                <span class="frac"><span class="num"><span class="math-var">F</span><sub>PQ</sub></span><span class="den"><span class="math-var">l</span></span></span> = <span class="frac"><span class="num">&mu;<sub>0</sub><span class="math-var">I</span><sub>P</sub><span class="math-var">I</span><sub>Q</sub></span><span class="den">2&pi;<span class="math-var">r</span><sub>PQ</sub></span></span> = <span class="blank-wrap"><input class="blank" data-id="6qc7a2" data-ans="4e-6|4*10^-6|4×10^-6" style="width:95px;" /><span class="teacher-ans">4 × 10⁻⁶</span></span> N m<sup>−1</sup> (to the right)<br/>
+                (b) <em>P</em> and <em>R</em> carry currents in opposite directions, so they <span class="blank-wrap"><input class="blank" data-id="6qc7b1" data-ans="repel" style="width:75px;" /><span class="teacher-ans">repel</span></span> each other.<br/>
+                Take the direction to the right as positive. Resultant force per unit length = <span class="frac"><span class="num"><span class="math-var">F</span><sub>PQ</sub></span><span class="den"><span class="math-var">l</span></span></span> − <span class="frac"><span class="num"><span class="math-var">F</span><sub>PR</sub></span><span class="den"><span class="math-var">l</span></span></span> = −10<sup>−6</sup> N m<sup>−1</sup>.<br/>
+                ∴ The resultant force per unit length is <span class="blank-wrap"><input class="blank" data-id="6qc7b2" data-ans="10^-6|1e-6|1*10^-6|1×10^-6" style="width:95px;" /><span class="teacher-ans">10⁻⁶</span></span> N m<sup>−1</sup> (to the <span class="blank-wrap"><select class="blank-select" data-id="6qc7b3" data-ans="left"><option value="">--</option><option>left</option><option>right</option></select><span class="teacher-ans">left</span></span>).
+              </div>
+              <div id="c6-qc7-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) F_PQ / l = (4π × 10⁻⁷)(1)(2) / [2π(0.10)] = 4 × 10⁻⁶ N m⁻¹（向右）。(b) F_PR / l = (4π × 10⁻⁷)(1)(5) / [2π(0.20)] = 5 × 10⁻⁶ N m⁻¹（向左）。合力 = 4 × 10⁻⁶ − 5 × 10⁻⁶ = −10⁻⁶ N m⁻¹，即 10⁻⁶ N m⁻¹（向左）。">
+                (a) F_PQ / l = (4π × 10⁻⁷ × 1 × 2) / (2π × 0.10) = 4 × 10⁻⁶ N m⁻¹ (to the right).<br/>
+                (b) F_PR / l = (4π × 10⁻⁷ × 1 × 5) / (2π × 0.20) = 5 × 10⁻⁶ N m⁻¹ (to the left). Resultant = 4 × 10⁻⁶ − 5 × 10⁻⁶ = −10⁻⁶ N m⁻¹, i.e. 10⁻⁶ N m⁻¹ (to the left).
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART 6.3 B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="磁场中的运动电荷" data-i18n-mode="inline">Moving charges in a magnetic field</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="考虑一个电荷量为 <em>Q</em> 的电荷，以速率 <em>v</em> 沿 {{63b1}} 于磁场 <em>B</em> 的方向运动。电荷所受磁力 <em>F</em> 的大小为：<em>F = BQv</em>。">
+              Consider a charge <em>Q</em> moving at velocity <em>v</em> in a direction <span class="blank-wrap"><input class="blank" data-id="63b1" data-ans="perpendicular" style="width:115px;" /><span class="teacher-ans">perpendicular</span></span> to a magnetic field <em>B</em>. The magnitude of the magnetic force <em>F</em> experienced by the charge is given by:
+              <div class="math-box"><span class="math-var">F</span> = <span class="math-var">BQv</span></div>
+            </li>
+            <li data-zh="作用在运动电荷上的磁力方向可用 {{63b2}} 定则判断：<br/>(a) 对于正电荷，电流 <em>I</em> 的方向与电荷的运动方向 {{63b2a}}。<br/>(b) 对于负电荷，电流 <em>I</em> 的方向与电荷的运动方向 {{63b2b}}。">
+              The direction of the magnetic force acting on a charge can be found by <span class="blank-wrap"><input class="blank" data-id="63b2" data-ans="Fleming's left-hand|Fleming’s left-hand|弗莱明左手|左手" style="width:155px;" /><span class="teacher-ans">Fleming’s left-hand</span></span> rule.<br/>
+              (a) For a positive charge, the direction of <em>I</em> is <span class="blank-wrap"><input class="blank" data-id="63b2a" data-ans="the same as|same as" style="width:105px;" /><span class="teacher-ans">the same as</span></span> the direction of motion of the charge.<br/>
+              (b) For a negative charge, the direction of <em>I</em> is <span class="blank-wrap"><input class="blank" data-id="63b2b" data-ans="opposite to|opposite" style="width:100px;" /><span class="teacher-ans">opposite to</span></span> the direction of motion of the charge.
+            </li>
+            <li data-zh="当电荷运动方向与磁场 <em>B</em> 成夹角 <em>θ</em> 时，只有 <em>B</em> 的 {{63b3a}} 分量（即 <em>B</em> sin <em>θ</em>）对带电粒子产生磁力 <em>F</em>：<em>F</em> = {{63b3b}}。">
+              When the charge moves in a direction making an angle <em>&theta;</em> with the magnetic field <em>B</em>, only the <span class="blank-wrap"><input class="blank" data-id="63b3a" data-ans="perpendicular" style="width:115px;" /><span class="teacher-ans">perpendicular</span></span> component of <em>B</em> (i.e. <em>B</em> sin <em>&theta;</em>) contributes to the magnetic force <em>F</em> on the charged particle:
+              <div class="math-box"><span class="math-var">F</span> = <span class="blank-wrap"><input class="blank" data-id="63b3b" data-ans="BQv sin θ|BQv sin theta|BQvsinθ|BQvsintheta" style="width:115px;" /><span class="teacher-ans">BQv sin θ</span></span></div>
+            </li>
+            <li data-zh="如果电荷平行于磁场运动，则 <em>θ</em> 为 0°，磁力 <em>F</em> 为 {{63b4}}。">If the charge moves parallel to the magnetic field, <em>&theta;</em> will be 0° and <em>F</em> will be <span class="blank-wrap"><input class="blank" data-id="63b4" data-ans="zero|0" style="width:65px;" /><span class="teacher-ans">zero</span></span>.</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 8</span>
+              <button class="btn btn-sm no-print" data-toggle="c6-qc8-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="在下列各图中，标示作用在粒子上的磁力方向。已知 <em>B</em> = 0.02 T，求磁力的大小。">In each diagram below, indicate the direction of the magnetic force acting on the particle. Given that <em>B</em> = 0.02 T, find the magnitude of the magnetic force.</div>
+
+            <div class="diagram-row">
+              <div class="diagram-card">
+                <svg viewBox="0 0 245 125" style="max-width:235px;">
+                  <text x="10" y="16" font-size="11.5" font-weight="800" fill="#0f3d7a">(a)</text>
+                  <rect x="26" y="20" width="195" height="72" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4" />
+                  <g font-size="12" fill="#2563eb" text-anchor="middle">
+                    <text x="52" y="42">✕</text><text x="100" y="42">✕</text><text x="148" y="42">✕</text><text x="196" y="42">✕</text>
+                    <text x="52" y="80">✕</text><text x="100" y="80">✕</text><text x="148" y="80">✕</text><text x="196" y="80">✕</text>
+                  </g>
+                  <text x="208" y="34" font-size="11" font-weight="700" fill="#2563eb">B</text>
+                  <!-- Positive charge moving at 60 deg on page -->
+                  <circle cx="98" cy="68" r="9" fill="#fee2e2" stroke="#dc2626" stroke-width="2" />
+                  <text x="98" y="72" text-anchor="middle" font-size="13" font-weight="800" fill="#dc2626">+</text>
+                  <line x1="103" y1="60" x2="128" y2="22" stroke="#0f172a" stroke-width="2.4" />
+                  <polygon points="122,25 130,19 128,29" fill="#0f172a" />
+                  <text x="135" y="28" font-size="11" font-weight="700" fill="#0f172a">v</text>
+                  <line x1="108" y1="68" x2="152" y2="68" stroke="#64748b" stroke-width="1.2" stroke-dasharray="3 3" />
+                  <text x="122" y="62" font-size="10" font-weight="700" fill="#475569">60°</text>
+                  <text x="122" y="108" text-anchor="middle" font-size="10.5" fill="#334155">charge = +3.20 × 10⁻¹⁹ C</text>
+                  <text x="122" y="121" text-anchor="middle" font-size="10.5" fill="#334155">speed = 2.85 × 10⁶ m s⁻¹</text>
+                </svg>
+              </div>
+              <div class="diagram-card">
+                <svg viewBox="0 0 245 125" style="max-width:235px;">
+                  <text x="10" y="16" font-size="11.5" font-weight="800" fill="#0f3d7a">(b)</text>
+                  <rect x="26" y="20" width="195" height="72" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4" />
+                  <!-- B horizontal right -->
+                  <line x1="36" y1="38" x2="206" y2="38" stroke="#2563eb" stroke-width="1.5" />
+                  <polygon points="200,34 208,38 200,42" fill="#2563eb" />
+                  <line x1="36" y1="74" x2="206" y2="74" stroke="#2563eb" stroke-width="1.5" />
+                  <polygon points="200,70 208,74 200,78" fill="#2563eb" />
+                  <text x="208" y="32" font-size="11" font-weight="700" fill="#2563eb">B</text>
+                  <!-- Negative charge moving at 60 deg to B -->
+                  <circle cx="96" cy="74" r="9" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+                  <text x="96" y="78" text-anchor="middle" font-size="14" font-weight="800" fill="#1d4ed8">−</text>
+                  <line x1="101" y1="66" x2="128" y2="24" stroke="#0f172a" stroke-width="2.4" />
+                  <polygon points="122,27 130,21 128,31" fill="#0f172a" />
+                  <text x="135" y="29" font-size="11" font-weight="700" fill="#0f172a">v</text>
+                  <text x="122" y="68" font-size="10.5" font-weight="700" fill="#dc2626">60°</text>
+                  <text x="122" y="108" text-anchor="middle" font-size="10.5" fill="#334155">charge = −1.60 × 10⁻¹⁹ C</text>
+                  <text x="122" y="121" text-anchor="middle" font-size="10.5" fill="#334155">speed = 1.70 × 10⁷ m s⁻¹</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答 Solution" data-i18n-mode="inline">Solution</div>
+              <div data-zh="应用 <em>F = BQv</em> sin <em>θ</em>：<br/>(a) 方向（纸面内垂直于 <em>v</em>）：{{6qc8a_dir}}；磁力大小 = {{6qc8a}} N<br/>(b) 方向：{{6qc8b_dir}}；磁力大小 = {{6qc8b}} N">
+                Apply <em>F</em> = <em>BQv</em> sin <em>&theta;</em>.<br/>
+                (a) Direction (in plane, &perp; to <em>v</em>): <span class="blank-wrap"><select class="blank-select" data-id="6qc8a_dir" data-ans="up-left (in plane)|up-left|左上方（纸面内）"><option value="">--</option><option>up-left (in plane)</option><option>into page</option><option>out of page</option></select><span class="teacher-ans">up-left (in plane)</span></span>; Magnitude of magnetic force = <span class="blank-wrap"><input class="blank" data-id="6qc8a" data-ans="1.82e-14|1.82*10^-14|1.82×10^-14" style="width:110px;" /><span class="teacher-ans">1.82 × 10⁻¹⁴</span></span> N<br/>
+                (b) Direction: <span class="blank-wrap"><select class="blank-select" data-id="6qc8b_dir" data-ans="out of page"><option value="">--</option><option>up-left (in plane)</option><option>into page</option><option>out of page</option></select><span class="teacher-ans">out of page</span></span>; Magnitude of magnetic force = <span class="blank-wrap"><input class="blank" data-id="6qc8b" data-ans="4.71e-14|4.71*10^-14|4.71×10^-14" style="width:110px;" /><span class="teacher-ans">4.71 × 10⁻¹⁴</span></span> N
+              </div>
+              <div id="c6-qc8-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) B 穿入纸面故 v ⊥ B (θ = 90°)：F = 0.02 × 3.20 × 10⁻¹⁹ × 2.85 × 10⁶ × sin 90° = 1.82 × 10⁻¹⁴ N（纸面内左上方）。(b) 负电荷电流方向与 v 相反，由左手定则得 F 穿出纸面 (⊙)：F = 0.02 × 1.60 × 10⁻¹⁹ × 1.70 × 10⁷ × sin 60° = 4.71 × 10⁻¹⁴ N。">
+                (a) F = 0.02 × 3.20 × 10⁻¹⁹ × 2.85 × 10⁶ × sin 90° = 1.82 × 10⁻¹⁴ N (up-left in plane, perpendicular to v).<br/>
+                (b) F = 0.02 × 1.60 × 10⁻¹⁹ × 1.70 × 10⁷ × sin 60° = 4.71 × 10⁻¹⁴ N (out of page, since I is opposite to v for negative charge).
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="5">
+            <li data-zh="当质量为 <em>m</em>、带电量 +<em>Q</em> 的粒子以初速率 <em>v</em> 垂直于匀强磁场 <em>B</em> 运动时，它做 {{63b5a}} 运动。<br/>当粒子在磁场中运动时，它始终受到一个与运动方向 {{63b5b}} 的磁力。由于该力对粒子 {{63b5c}}，粒子以 {{63b5d}} 速率 <em>v</em> 运动，从而形成匀速圆周运动。">
+              When a particle of mass <em>m</em> and charge +<em>Q</em> moves perpendicularly to a uniform magnetic field <em>B</em> with initial speed <em>v</em>, it undergoes <span class="blank-wrap"><input class="blank" data-id="63b5a" data-ans="uniform circular|circular|匀速圆周" style="width:130px;" /><span class="teacher-ans">uniform circular</span></span> motion.<br/>
+              When the particle moves in the field, it always experiences a magnetic force <span class="blank-wrap"><input class="blank" data-id="63b5b" data-ans="perpendicular" style="width:110px;" /><span class="teacher-ans">perpendicular</span></span> to its motion. Since the force <span class="blank-wrap"><select class="blank-select" data-id="63b5c" data-ans="does no work"><option value="">--</option><option>does work</option><option>does no work</option></select><span class="teacher-ans">does no work</span></span> on the particle, the particle moves at a <span class="blank-wrap"><input class="blank" data-id="63b5d" data-ans="constant" style="width:85px;" /><span class="teacher-ans">constant</span></span> speed <em>v</em>. This results in a uniform circular motion.
+            </li>
+            <li data-zh="磁力提供圆周运动的 {{63b6a}} 力。若圆轨道半径为 <em>r</em>，则：<em>BQv</em> = {{63b6b}}。">
+              The magnetic force provides the <span class="blank-wrap"><input class="blank" data-id="63b6a" data-ans="centripetal" style="width:95px;" /><span class="teacher-ans">centripetal</span></span> force of the circular motion. If the radius of the circular path is <em>r</em>,
+              <div class="math-box"><span class="math-var">BQv</span> = <span class="blank-wrap"><input class="blank" data-id="63b6b" data-ans="mv^2/r|mv²/r|mv2/r" style="width:85px;" placeholder="mv²/r" /><span class="teacher-ans">mv²/r</span></span></div>
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 9</span>
+              <button class="btn btn-sm no-print" data-toggle="c6-qc9-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="一个带正电粒子垂直射入磁通密度为 5 mT 的匀强磁场，一段时间后沿相反方向离开磁场。<br/>(a) 补全粒子的运动轨迹（可在下方画板作图）。<br/>(b) 粒子带电量为 +4.80 × 10⁻¹⁹ C，质量为 3.35 × 10⁻²⁷ kg，以 2.5 × 10⁴ m s⁻¹ 射入磁场。求粒子在磁场中走过的路程。<br/>(c) 若粒子质量更小，其轨迹会如何变化？在同一图中绘出新轨迹。">
+              A positively charged particle enters a uniform magnetic field of 5 mT. After a period of time, it leaves the field in the opposite direction.<br/>
+              (a) Complete the path of the particle (sketch on the pad below).<br/>
+              (b) The particle carries a charge of +4.80 × 10<sup>−19</sup> C and has a mass of 3.35 × 10<sup>−27</sup> kg. It enters the field at 2.5 × 10<sup>4</sup> m s<sup>−1</sup>. Find the distance travelled by the particle in the field.<br/>
+              (c) If the particle had a smaller mass, how would the path change? Sketch the new path in the same figure.
+            </div>
+            <div class="canvas-shell" style="margin:8px 0;">
+              <div class="canvas-bar no-print">
+                <div class="pen-group">
+                  <span data-zh="QC 9(a)(c) 轨迹画板（左进磁场 B = 5 mT ⊗，画出半圆及更小质量的小半圆）：" data-i18n-mode="inline">QC 9(a)(c) Path Pad (enter B = 5 mT ⊗ from left; draw semicircle &amp; smaller-mass semicircle):</span>
+                  <button class="pen-dot active" data-color="#0f172a" style="background:#0f172a;"></button>
+                  <button class="pen-dot" data-color="#dc2626" style="background:#dc2626;"></button>
+                  <button class="pen-dot" data-color="#2563eb" style="background:#2563eb;"></button>
+                </div>
+                <button class="btn btn-sm btn-canvas-clear">Clear</button>
+              </div>
+              <canvas class="draw-pad" width="760" height="140"></canvas>
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答 Solution" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(b) 由 <em>BQv = mv² / r</em>，得 <em>r = mv / (BQ)</em> = {{6qc9_r}} m。<br/>总路程 = π<em>r</em> = π(0.0349) = {{6qc9_d}} m。">
+                (b) By <span class="math-var">BQv</span> = <span class="frac"><span class="num"><span class="math-var">mv</span><sup>2</sup></span><span class="den"><span class="math-var">r</span></span></span>, <em>r</em> = <span class="frac"><span class="num"><span class="math-var">mv</span></span><span class="den"><span class="math-var">BQ</span></span></span> = <span class="blank-wrap"><input class="blank" data-id="6qc9_r" data-ans="0.0349|0.0349 m" style="width:80px;" /><span class="teacher-ans">0.0349</span></span> m.<br/>
+                Total distance travelled = &pi;<em>r</em> = &pi;(0.0349) = <span class="blank-wrap"><input class="blank" data-id="6qc9_d" data-ans="0.110|0.11|0.110 m" style="width:80px;" /><span class="teacher-ans">0.110</span></span> m.
+              </div>
+              <div id="c6-qc9-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 粒子沿半圆形轨迹偏转并反向射出。(b) r = (3.35×10⁻²⁷)(2.5×10⁴) / [(5×10⁻³)(4.80×10⁻¹⁹)] = 0.0349 m；总路程 = πr = 0.110 m。(c) 由 r = mv/(BQ)，质量越小，轨道半径 r 越小（半圆更紧、更小）。">
+                (a) Semicircular path curving inside the field and exiting in the opposite direction.<br/>
+                (b) r = mv / (BQ) = (3.35×10⁻²⁷)(2.5×10⁴) / [(5×10⁻³)(4.80×10⁻¹⁹)] = 0.0349 m; Total distance = πr = π(0.0349) = 0.110 m.<br/>
+                (c) Since r = mv / (BQ), a smaller mass gives a smaller radius r (a tighter semicircle inside the original path).
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="7">
+            <li data-zh="考虑一个质量为 <em>m</em>、带正电 <em>Q</em> 的电荷以速率 <em>v</em> 在场强为 <em>E</em> 的匀强电场（向下）和磁通密度为 <em>B</em> 的匀强磁场（穿入纸面）中运动。<br/>(a) 若作用在粒子上的磁力 <em>F</em><sub>B</sub> 与电力 <em>F</em><sub>E</sub> 相互平衡，粒子将沿直线穿过该区域，即 <em>F</em><sub>B</sub> = <em>F</em><sub>E</sub> ⇒ <em>BQv</em> = <em>QE</em> ⇒ <em>v</em> = {{63b7a1}}。此速率与粒子所带电荷的 {{63b7a2}} 和 {{63b7a3}} 无关。<br/>(b) 若带正电粒子以其他速率进入该区域，它会向上或向下偏转；带负电粒子则会向 {{63b7b}} 方向偏转。<br/>(c) 若 <em>F</em><sub>B</sub> 与 <em>F</em><sub>E</sub> 指向同一方向，它们永远不会抵消，带电粒子必定发生偏转。">
+              Consider a positive charge <em>Q</em> of mass <em>m</em> moving with a speed <em>v</em> inside a uniform electric field of strength <em>E</em> and a uniform magnetic field of strength <em>B</em>. The electric field points downwards and the magnetic field points into the page.<br/>
+              (a) The particle will travel along a straight line through the region if the magnetic force <em>F</em><sub>B</sub> and electric force <em>F</em><sub>E</sub> acting on it balance each other, i.e.<br/>
+              <em>F</em><sub>B</sub> = <em>F</em><sub>E</sub> ⇒ <em>BQv</em> = <em>QE</em> ⇒ <em>v</em> = <span class="blank-wrap"><input class="blank" data-id="63b7a1" data-ans="E/B|E / B" style="width:65px;" /><span class="teacher-ans">E / B</span></span><br/>
+              This speed is independent of the <span class="blank-wrap"><input class="blank" data-id="63b7a2" data-ans="type|sign" style="width:75px;" /><span class="teacher-ans">type</span></span> and <span class="blank-wrap"><input class="blank" data-id="63b7a3" data-ans="amount|magnitude" style="width:85px;" /><span class="teacher-ans">amount</span></span> of charge that the particle carries.<br/>
+              (b) If a positively charged particle enters the region with another speed, it will be deflected upwards or downwards. A negatively charged particle will be deflected in the <span class="blank-wrap"><input class="blank" data-id="63b7b" data-ans="opposite" style="width:85px;" /><span class="teacher-ans">opposite</span></span> direction.<br/>
+              (c) If <em>F</em><sub>B</sub> and <em>F</em><sub>E</sub> point in the same direction, they will never cancel each other, and a charged particle will always be deflected.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 380 120" style="max-width:365px;">
+              <!-- Plates -->
+              <rect x="65" y="14" width="240" height="8" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" />
+              <text x="56" y="22" text-anchor="end" font-size="11" font-weight="800" fill="#dc2626">+</text>
+              <rect x="65" y="98" width="240" height="8" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" />
+              <text x="56" y="106" text-anchor="end" font-size="12" font-weight="800" fill="#2563eb">−</text>
+              <!-- Crossed B (into page) & E (downwards) -->
+              <g font-size="12" fill="#2563eb" text-anchor="middle">
+                <text x="95" y="42">✕</text><text x="155" y="42">✕</text><text x="215" y="42">✕</text><text x="275" y="42">✕</text>
+                <text x="95" y="84">✕</text><text x="155" y="84">✕</text><text x="215" y="84">✕</text><text x="275" y="84">✕</text>
+              </g>
+              <line x1="252" y1="28" x2="252" y2="90" stroke="#15803d" stroke-width="1.5" stroke-dasharray="3 2" />
+              <polygon points="248,85 252,93 256,85" fill="#15803d" />
+              <text x="262" y="64" font-size="11" font-weight="800" fill="#15803d">E ↓</text>
+              <text x="315" y="42" font-size="11" font-weight="700" fill="#2563eb">B (⊗)</text>
+              <!-- Positive particle moving straight right -->
+              <line x1="20" y1="60" x2="345" y2="60" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4" />
+              <circle cx="170" cy="60" r="9" fill="#fee2e2" stroke="#dc2626" stroke-width="2" />
+              <text x="170" y="64" text-anchor="middle" font-size="13" font-weight="800" fill="#dc2626">+</text>
+              <line x1="181" y1="60" x2="212" y2="60" stroke="#0f172a" stroke-width="2.2" />
+              <polygon points="207,56 215,60 207,64" fill="#0f172a" />
+              <text x="218" y="56" font-size="11" font-weight="700" fill="#0f172a">v</text>
+              <!-- F_B up, F_E down -->
+              <line x1="170" y1="49" x2="170" y2="29" stroke="#dc2626" stroke-width="2.2" />
+              <polygon points="166,34 170,25 174,34" fill="#dc2626" />
+              <text x="180" y="36" font-size="10.5" font-weight="700" fill="#dc2626">F_B</text>
+              <line x1="170" y1="71" x2="170" y2="91" stroke="#15803d" stroke-width="2.2" />
+              <polygon points="166,86 170,95 174,86" fill="#15803d" />
+              <text x="180" y="92" font-size="10.5" font-weight="700" fill="#15803d">F_E</text>
+            </svg>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 10</span>
+              <button class="btn btn-sm no-print" data-toggle="c6-qc10-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:14px; align-items:center;">
+              <div style="flex:1 1 300px;" data-zh="一个带电量为 −3.2 × 10⁻¹⁹ C 的粒子射入同时存在匀强磁场 <em>B</em> 和匀强电场 <em>E</em> 的区域。右图仅示出磁场方向（穿入纸面）。磁场强度为 4 mT，粒子以 3 × 10⁶ m s⁻¹ 的恒定速度直线穿过该区域（忽略重力）。<br/>(a) 指出电场的方向。<br/>(b) 求电场的强度。<br/>(c) 该电场由两块电势差为 120 V 的平行金属板产生，求两板间距 <em>d</em>。<br/>(d) 解释若发生以下变化时粒子轨迹有何改变：(i) 粒子电荷量增大；(ii) 粒子初速度增大。">
+                A particle of charge −3.2 × 10<sup>−19</sup> C enters a region of uniform magnetic field <em>B</em> and electric field <em>E</em>. The figure only shows the direction of the magnetic field (into the page). The strength of the magnetic field is 4 mT. The particle moves with a constant velocity of 3 × 10<sup>6</sup> m s<sup>−1</sup> through the region. Neglect the effect of the gravitational force.<br/>
+                (a) Indicate the direction of the electric field.<br/>
+                (b) Find the strength of the electric field.<br/>
+                (c) The electric field is produced by two parallel metal plates with a potential difference of 120 V. Find the separation <em>d</em> between the plates.<br/>
+                (d) Explain any changes in the path of the particle if:<br/>
+                (i) the quantity of charge of the particle increases;<br/>
+                (ii) the initial velocity of the particle increases.
+              </div>
+              <div class="diagram-card" style="flex:0 0 215px; margin:0;">
+                <svg viewBox="0 0 210 110" style="max-width:205px;">
+                  <rect x="64" y="16" width="132" height="78" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4" />
+                  <g font-size="12" fill="#2563eb" text-anchor="middle">
+                    <text x="90" y="38">✕</text><text x="130" y="38">✕</text><text x="170" y="38">✕</text>
+                    <text x="90" y="76">✕</text><text x="130" y="76">✕</text><text x="170" y="76">✕</text>
+                  </g>
+                  <text x="180" y="29" font-size="11" font-weight="700" fill="#2563eb">B</text>
+                  <!-- Negative charge entering from left -->
+                  <circle cx="24" cy="55" r="9" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+                  <text x="24" y="59" text-anchor="middle" font-size="14" font-weight="800" fill="#1d4ed8">−</text>
+                  <line x1="35" y1="55" x2="58" y2="55" stroke="#0f172a" stroke-width="2.2" />
+                  <polygon points="53,51 61,55 53,59" fill="#0f172a" />
+                  <text x="46" y="47" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">v</text>
+                </svg>
+              </div>
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答 Solution" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 磁力指向 {{6qc10a1}}，因此电力指向 {{6qc10a2}}。由于粒子带负电，电场指向 {{6qc10a3}}。<br/>(b) 由于粒子匀速运动，<em>F</em><sub>E</sub> = <em>F</em><sub>B</sub> ⇒ <em>QE = BQv</em> ⇒ <em>E</em> = (4 × 10⁻³)(3 × 10⁶) = {{6qc10b}} N C⁻¹。<br/>(c) 由 <em>E = V / d</em>，12 000 = 120 / <em>d</em> ⇒ <em>d</em> = {{6qc10c}} m。<br/>(d)(i) 磁力和电力均与粒子电荷量 <em>Q</em> {{6qc10d1}} 成正比。当 <em>Q</em> 增大时，电力与磁力大小依然 {{6qc10d2}}，因此粒子的轨迹 {{6qc10d3}}。<br/>(ii) 当 <em>v</em> 增大时，磁力变得比电力 {{6qc10d4}}，结果粒子轨迹 {{6qc10d5}}。">
+                (a) The magnetic force points <span class="blank-wrap"><select class="blank-select" data-id="6qc10a1" data-ans="downwards"><option value="">--</option><option>upwards</option><option>downwards</option></select><span class="teacher-ans">downwards</span></span>, so the electric force points <span class="blank-wrap"><select class="blank-select" data-id="6qc10a2" data-ans="upwards"><option value="">--</option><option>upwards</option><option>downwards</option></select><span class="teacher-ans">upwards</span></span>. Since the particle carries a negative charge, the electric field points <span class="blank-wrap"><select class="blank-select" data-id="6qc10a3" data-ans="downwards"><option value="">--</option><option>upwards</option><option>downwards</option></select><span class="teacher-ans">downwards</span></span>.<br/>
+                (b) Since the particle moves with a constant velocity, <em>F</em><sub>E</sub> = <em>F</em><sub>B</sub> ⇒ <em>QE</em> = <em>BQv</em> ⇒ <em>E</em> = (4 × 10<sup>−3</sup>)(3 × 10<sup>6</sup>) = <span class="blank-wrap"><input class="blank" data-id="6qc10b" data-ans="12000|12 000" style="width:85px;" /><span class="teacher-ans">12 000</span></span> N C<sup>−1</sup>.<br/>
+                (c) By <span class="math-var">E</span> = <span class="frac"><span class="num"><span class="math-var">V</span></span><span class="den"><span class="math-var">d</span></span></span>, 12 000 = <span class="frac"><span class="num">120</span><span class="den"><span class="math-var">d</span></span></span> ⇒ <em>d</em> = <span class="blank-wrap"><input class="blank" data-id="6qc10c" data-ans="0.01|0.01 m|1 cm" style="width:70px;" /><span class="teacher-ans">0.01</span></span> m.<br/>
+                (d) (i) Both the magnetic force and the electric force are <span class="blank-wrap"><input class="blank" data-id="6qc10d1" data-ans="directly" style="width:80px;" /><span class="teacher-ans">directly</span></span> proportional to the charge <em>Q</em> of the particle. As <em>Q</em> increases, the electric force and the magnetic force are still <span class="blank-wrap"><input class="blank" data-id="6qc10d2" data-ans="equal" style="width:70px;" /><span class="teacher-ans">equal</span></span> in magnitude. Therefore, the path of the particle <span class="blank-wrap"><input class="blank" data-id="6qc10d3" data-ans="remains unchanged|does not change|unchanged" style="width:135px;" /><span class="teacher-ans">remains unchanged</span></span>.<br/>
+                (ii) As <em>v</em> increases, the magnetic force becomes <span class="blank-wrap"><input class="blank" data-id="6qc10d4" data-ans="larger|greater" style="width:75px;" /><span class="teacher-ans">larger</span></span> than the electric force. As a result, the path of the particle <span class="blank-wrap"><input class="blank" data-id="6qc10d5" data-ans="bends downwards|deflects downwards" style="width:135px;" /><span class="teacher-ans">bends downwards</span></span>.
+              </div>
+              <div id="c6-qc10-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 负电荷向右运动等价于电流向左，磁场穿入纸面 (⊗)，由左手定则得磁力 F_B 向下 ⇒ 电力 F_E 向上 ⇒ 负电荷受力与 E 反向，故电场 E 向下。(b) QE = BQv ⇒ E = (4×10⁻³)(3×10⁶) = 12 000 N C⁻¹。(c) d = 120 / 12 000 = 0.01 m。">
+                (a) Negative charge moving right ⇒ conventional current I points left; B into page (⊗) ⇒ F_B points downwards ⇒ F_E must point upwards ⇒ for a negative charge, E points downwards.<br/>
+                (b) QE = BQv ⇒ E = Bv = (4 × 10⁻³)(3 × 10⁶) = 12 000 N C⁻¹.<br/>
+                (c) E = V / d ⇒ 12 000 = 120 / d ⇒ d = 0.01 m.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="ch5_magnetic_fields.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一章：第 5 章" data-i18n-mode="inline">← Prev: Chapter 5</a>
+        <span data-zh="牛津 HKDSE 物理 · 第四册 第 6 章" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book 4 Chapter 6</span>
+        <a href="ch7_electromagnetic_induction.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="下一章：第 7 章 →" data-i18n-mode="inline">Next: Chapter 7 →</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ch 5 Magnetic Fields · HKDSE Book 4 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body data-chapter="ch5">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="ch1_electrostatics.html">Ch 1</a>
+        <a class="nav-link" href="ch2_current_voltage_resistance.html">Ch 2</a>
+        <a class="nav-link" href="ch3_circuits_in_practice.html">Ch 3</a>
+        <a class="nav-link" href="ch4_domestic_electricity.html">Ch 4</a>
+        <a class="nav-link active" href="ch5_magnetic_fields.html">Ch 5</a>
+        <a class="nav-link" href="ch6_magnetic_force.html">Ch 6</a>
+        <a class="nav-link" href="ch7_electromagnetic_induction.html">Ch 7</a>
+        <a class="nav-link" href="ch8_transformers_transmission.html">Ch 8</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 第四册课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book 4 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 5 章 · 磁场" data-i18n-mode="inline">Chapter 5 · Magnetic Fields</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s5-1" data-zh="5.1 磁力与磁场" data-i18n-mode="inline">5.1 Magnetic forces and magnetic fields</a>
+        <a href="#s5-2" data-zh="5.2 电流的磁效应" data-i18n-mode="inline">5.2 Magnetic effect of electric currents</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 5.1 MAGNETIC FORCES AND MAGNETIC FIELDS              -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s5-1">
+        <div class="sec-banner"><span class="sec-num">5.1</span><h2 class="sec-name" data-zh="磁力与磁场" data-i18n-mode="inline">Magnetic forces and magnetic fields</h2></div>
+
+        <!-- 5.1 Part A: Magnets (Items 1-3) -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="磁铁" data-i18n-mode="inline">Magnets</h3></div>
+          <ol class="ws-list">
+            <li data-zh="一块磁铁有一个 {{51a1}} 极 (N-pole) 和一个 {{51a2}} 极 (S-pole)。磁铁中的两个磁极总是成对出现。">A magnet has a <span class="blank-wrap"><input class="blank" data-id="51a1" data-ans="north" style="width:80px;" /><span class="teacher-ans">north</span></span> pole (N-pole) and a <span class="blank-wrap"><input class="blank" data-id="51a2" data-ans="south" style="width:80px;" /><span class="teacher-ans">south</span></span> pole (S-pole). The two poles always exist in pair in a magnet.</li>
+            <li data-zh="同名磁极互相 {{51a3}}；异名磁极互相 {{51a4}}。">Like poles <span class="blank-wrap"><input class="blank" data-id="51a3" data-ans="repel" style="width:80px;" /><span class="teacher-ans">repel</span></span>; unlike poles <span class="blank-wrap"><input class="blank" data-id="51a4" data-ans="attract" style="width:80px;" /><span class="teacher-ans">attract</span></span>.</li>
+            <li data-zh="(a) 磁性材料能被磁铁 {{51a5}}。<br/>例子：铁、钢、镍、钴<br/>(b) 非磁性材料不受磁铁影响。<br/>例子：塑料、木材、铜">
+              (a) Magnetic materials can be <span class="blank-wrap"><input class="blank" data-id="51a5" data-ans="attracted" style="width:95px;" /><span class="teacher-ans">attracted</span></span> by a magnet.<br/>
+              Examples: iron, steel, nickel, cobalt<br/>
+              (b) Non-magnetic materials are unaffected by a magnet.<br/>
+              Examples: plastic, wood, copper
+            </li>
+          </ol>
+        </div>
+
+        <!-- 5.1 Part B: Magnetic fields of magnets (Items 1-7) -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="磁铁的磁场" data-i18n-mode="inline">Magnetic fields of magnets</h3></div>
+          <ol class="ws-list">
+            <li data-zh="磁铁无需接触另一块磁铁便能对其施加作用力。换言之，磁力是一种非接触力。我们可以像研究电力一样，运用「场」的概念来研究磁力。">A magnet can exert a force on another magnet without touching it. In other words, a magnetic force is a non-contact force. We can use the concept of field to study magnetic forces, just like we did in studying electric forces.</li>
+            <li data-zh="磁场可以用 {{51b1}} 来表示。">A magnetic field can be represented using <span class="blank-wrap"><input class="blank" data-id="51b1" data-ans="magnetic field lines|field lines" style="width:165px;" /><span class="teacher-ans">magnetic field lines</span></span>.</li>
+            <li data-zh="磁感线的性质包括：<br/>(a) 在磁铁外部，磁感线从 {{51b2}} 极指向 {{51b3}} 极。<br/>(b) 磁感线 {{51b4}} 的区域 → 磁场更强。<br/>(c) 某点处磁感线的方向表示作用在磁铁 {{51b5}} 极上的磁力方向。指南针磁针是一根小条形磁铁，静止时会沿磁感线方向排列。作用在磁针上的磁力使其与磁感线对齐。<br/>(d) 磁感线永不相交。">
+              The properties of magnetic field lines include:<br/>
+              (a) The field lines go from a <span class="blank-wrap"><input class="blank" data-id="51b2" data-ans="north|N" style="width:75px;" /><span class="teacher-ans">north</span></span> pole to a <span class="blank-wrap"><input class="blank" data-id="51b3" data-ans="south|S" style="width:75px;" /><span class="teacher-ans">south</span></span> pole outside the magnet.<br/>
+              (b) Region with <span class="blank-wrap"><input class="blank" data-id="51b4" data-ans="denser|closer" style="width:85px;" /><span class="teacher-ans">denser</span></span> field lines → stronger field<br/>
+              (c) The direction of field line at a point indicates the direction of the magnetic force acting on the <span class="blank-wrap"><input class="blank" data-id="51b5" data-ans="north|N" style="width:75px;" /><span class="teacher-ans">north</span></span> pole of a magnet. A compass needle, which is a small bar magnet, aligns with the field line when it comes to rest. The magnetic force acting on the compass needle causes it to align with the field lines.<br/>
+              (d) Field lines never cross each other.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;" data-zh="条形磁铁的磁场图案与指南针指向（两极处磁感线较密，磁场较强）" data-i18n-mode="inline">Bar Magnet Field Pattern &amp; Compass Alignment (Denser Lines = Stronger Field)</div>
+            <svg viewBox="0 0 420 150" style="max-width:400px;">
+              <!-- Field lines -->
+              <g fill="none" stroke="#0f3d7a" stroke-width="1.5">
+                <path d="M 150 62 C 130 22, 290 22, 270 62" />
+                <path d="M 150 58 C 100 6, 320 6, 270 58" />
+                <path d="M 150 88 C 130 128, 290 128, 270 88" />
+                <path d="M 150 92 C 100 144, 320 144, 270 92" />
+                <path d="M 150 75 L 70 75" />
+                <path d="M 150 68 Q 105 56 76 34" />
+                <path d="M 150 82 Q 105 94 76 116" />
+                <path d="M 350 75 L 270 75" />
+                <path d="M 344 34 Q 315 56 270 68" />
+                <path d="M 344 116 Q 315 94 270 82" />
+              </g>
+              <!-- Direction arrows (from N on left to S on right) -->
+              <polygon points="216,32 206,27 206,37" fill="#0f3d7a" />
+              <polygon points="216,118 206,113 206,123" fill="#0f3d7a" />
+              <polygon points="104,75 114,70 114,80" fill="#0f3d7a" />
+              <polygon points="306,75 316,70 316,80" fill="#0f3d7a" />
+              <!-- Bar magnet -->
+              <rect x="150" y="58" width="60" height="34" fill="#fef2f2" stroke="#dc2626" stroke-width="2" />
+              <rect x="210" y="58" width="60" height="34" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+              <text x="180" y="80" text-anchor="middle" font-size="14" font-weight="800" fill="#dc2626">N</text>
+              <text x="240" y="80" text-anchor="middle" font-size="14" font-weight="800" fill="#2563eb">S</text>
+              <!-- Compass needles -->
+              <g transform="translate(210,19)">
+                <circle r="8" fill="#ffffff" stroke="#475569" stroke-width="1.2" />
+                <polygon points="6,0 0,-3 0,3" fill="#dc2626" />
+                <polygon points="-6,0 0,-3 0,3" fill="#2563eb" />
+              </g>
+              <g transform="translate(118,46) rotate(220)">
+                <circle r="7.5" fill="#ffffff" stroke="#475569" stroke-width="1.2" />
+                <polygon points="5.5,0 0,-2.8 0,2.8" fill="#dc2626" />
+                <polygon points="-5.5,0 0,-2.8 0,2.8" fill="#2563eb" />
+              </g>
+              <g transform="translate(302,46) rotate(140)">
+                <circle r="7.5" fill="#ffffff" stroke="#475569" stroke-width="1.2" />
+                <polygon points="5.5,0 0,-2.8 0,2.8" fill="#dc2626" />
+                <polygon points="-5.5,0 0,-2.8 0,2.8" fill="#2563eb" />
+              </g>
+              <!-- Stronger / Weaker labels -->
+              <text x="48" y="64" text-anchor="middle" font-size="10.5" font-weight="700" fill="#c81e1e">stronger</text>
+              <text x="48" y="76" text-anchor="middle" font-size="10.5" font-weight="700" fill="#c81e1e">field</text>
+              <text x="366" y="138" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">weaker field</text>
+            </svg>
+            <div class="diagram-caption" data-zh="靠近磁极处磁感线密集（磁场较强），远离磁极处磁感线稀疏（磁场较弱）；指南针红端 (N) 指向磁感线方向。">Field lines are denser near the poles (stronger field) and farther apart away from the poles (weaker field); the compass N-pole aligns with the field line.</div>
+          </div>
+
+          <ol class="ws-list" start="4">
+            <li data-zh="两个条形磁铁磁极之间的磁场图案">Magnetic field patterns between two poles of bar magnets</li>
+          </ol>
+
+          <div class="diagram-row" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top:8px;">
+            <div class="diagram-card">
+              <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;" data-zh="同名磁极（N–N 间存在中性点）" data-i18n-mode="inline">Like Poles (N–N with Neutral Point)</div>
+              <svg viewBox="0 0 300 95" style="max-width:265px;">
+                <rect x="20" y="32" width="56" height="30" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="2" />
+                <text x="48" y="52" text-anchor="middle" font-size="13" font-weight="800" fill="#dc2626">N</text>
+                <rect x="224" y="32" width="56" height="30" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="2" />
+                <text x="252" y="52" text-anchor="middle" font-size="13" font-weight="800" fill="#dc2626">N</text>
+                <g fill="none" stroke="#0f3d7a" stroke-width="1.6">
+                  <path d="M 76 42 Q 134 40 142 10" /><path d="M 76 52 Q 134 54 142 84" />
+                  <path d="M 224 42 Q 166 40 158 10" /><path d="M 224 52 Q 166 54 158 84" />
+                </g>
+                <polygon points="122,33 112,30 115,40" fill="#0f3d7a" />
+                <polygon points="178,33 188,30 185,40" fill="#0f3d7a" />
+                <circle cx="150" cy="47" r="3.5" fill="#c81e1e" />
+                <text x="150" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="#c81e1e">Neutral point</text>
+              </svg>
+            </div>
+            <div class="diagram-card">
+              <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;" data-zh="同名磁极（S–S 间存在中性点）" data-i18n-mode="inline">Like Poles (S–S with Neutral Point)</div>
+              <svg viewBox="0 0 300 95" style="max-width:265px;">
+                <rect x="20" y="32" width="56" height="30" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+                <text x="48" y="52" text-anchor="middle" font-size="13" font-weight="800" fill="#2563eb">S</text>
+                <rect x="224" y="32" width="56" height="30" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+                <text x="252" y="52" text-anchor="middle" font-size="13" font-weight="800" fill="#2563eb">S</text>
+                <g fill="none" stroke="#0f3d7a" stroke-width="1.6">
+                  <path d="M 76 42 Q 134 40 142 10" /><path d="M 76 52 Q 134 54 142 84" />
+                  <path d="M 224 42 Q 166 40 158 10" /><path d="M 224 52 Q 166 54 158 84" />
+                </g>
+                <polygon points="111,36 121,39 118,29" fill="#0f3d7a" />
+                <polygon points="189,36 179,39 182,29" fill="#0f3d7a" />
+                <circle cx="150" cy="47" r="3.5" fill="#c81e1e" />
+                <text x="150" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="#c81e1e">Neutral point</text>
+              </svg>
+            </div>
+            <div class="diagram-card">
+              <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;" data-zh="异名磁极（N–S 间场线连贯）" data-i18n-mode="inline">Unlike Poles (N–S Attraction)</div>
+              <svg viewBox="0 0 300 95" style="max-width:265px;">
+                <rect x="20" y="32" width="56" height="30" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="2" />
+                <text x="48" y="52" text-anchor="middle" font-size="13" font-weight="800" fill="#dc2626">N</text>
+                <rect x="224" y="32" width="56" height="30" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+                <text x="252" y="52" text-anchor="middle" font-size="13" font-weight="800" fill="#2563eb">S</text>
+                <g fill="none" stroke="#0f3d7a" stroke-width="1.7">
+                  <line x1="76" y1="47" x2="224" y2="47" />
+                  <path d="M 76 38 Q 150 18 224 38" /><path d="M 76 56 Q 150 76 224 56" />
+                </g>
+                <polygon points="156,47 146,42 146,52" fill="#0f3d7a" />
+                <polygon points="156,28 146,23 146,33" fill="#0f3d7a" />
+                <polygon points="156,66 146,61 146,71" fill="#0f3d7a" />
+              </svg>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="5">
+            <li data-zh="平板磁铁 N 极与 S 极之间的磁场是均匀的。这种匀强磁场用 {{51b6}} 且 {{51b7}} 的磁感线表示。">The magnetic field between an N-pole and an S-pole of slab-shaped magnets is uniform. Such field is represented by <span class="blank-wrap"><input class="blank" data-id="51b6" data-ans="parallel" style="width:85px;" /><span class="teacher-ans">parallel</span></span> and <span class="blank-wrap"><input class="blank" data-id="51b7" data-ans="evenly-spaced|evenly spaced" style="width:120px;" /><span class="teacher-ans">evenly-spaced</span></span> field lines.</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:8px 0 12px;">
+            <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;" data-zh="平板磁铁异名极间的匀强磁场" data-i18n-mode="inline">Uniform Magnetic Field Between Slab-Shaped Magnets</div>
+            <svg viewBox="0 0 340 100" style="max-width:320px;">
+              <rect x="30" y="14" width="38" height="72" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="2" />
+              <text x="49" y="55" text-anchor="middle" font-size="14" font-weight="800" fill="#dc2626">N</text>
+              <rect x="272" y="14" width="38" height="72" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+              <text x="291" y="55" text-anchor="middle" font-size="14" font-weight="800" fill="#2563eb">S</text>
+              <g stroke="#0f3d7a" stroke-width="1.7">
+                <line x1="68" y1="26" x2="272" y2="26" />
+                <line x1="68" y1="42" x2="272" y2="42" />
+                <line x1="68" y1="58" x2="272" y2="58" />
+                <line x1="68" y1="74" x2="272" y2="74" />
+              </g>
+              <g fill="#0f3d7a">
+                <polygon points="176,26 166,22 166,30" />
+                <polygon points="176,42 166,38 166,46" />
+                <polygon points="176,58 166,54 166,62" />
+                <polygon points="176,74 166,70 166,78" />
+              </g>
+            </svg>
+          </div>
+
+          <ol class="ws-list" start="6">
+            <li data-zh="地球如同一块巨大的磁铁。地磁 {{51b8}} 极靠近地球的地理南极。">The Earth behaves like a large magnet. The magnetic <span class="blank-wrap"><input class="blank" data-id="51b8" data-ans="north|N" style="width:75px;" /><span class="teacher-ans">north</span></span> pole is close to the South pole of the Earth.</li>
+            <li data-zh="磁场的强弱又称为 {{51b9}}，可用探查线圈 (search coil)、霍尔探头 (Hall probe) 或磁场传感器测量，其单位为 {{51b10}} (T)。">The strength of a magnetic field, also known as the <span class="blank-wrap"><input class="blank" data-id="51b9" data-ans="magnetic flux density" style="width:165px;" /><span class="teacher-ans">magnetic flux density</span></span>, can be measured using a search coil, a Hall probe or a magnetic field sensor. Its unit is the <span class="blank-wrap"><input class="blank" data-id="51b10" data-ans="tesla" style="width:80px;" /><span class="teacher-ans">tesla</span></span> (T).</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 5.2 MAGNETIC EFFECT OF ELECTRIC CURRENTS             -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s5-2">
+        <div class="sec-banner"><span class="sec-num">5.2</span><h2 class="sec-name" data-zh="电流的磁效应" data-i18n-mode="inline">Magnetic effect of electric currents</h2></div>
+
+        <!-- 5.2 Part A: Magnetic field patterns due to electric currents (Items 1-7 + QC 1 + QC 2) -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="电流产生的磁场图案" data-i18n-mode="inline">Magnetic field patterns due to electric currents</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="电流会产生磁场。">An electric current produces a magnetic field.</li>
+            <li data-zh="叉号 (⊗) 和圆点 (⊙) 符号可用来表示穿入纸面和穿出纸面的方向。">The cross and dot symbols can be used to represent the direction into and out of page.</li>
+          </ol>
+
+          <table class="ws-table" style="max-width:560px; margin:10px auto;">
+            <thead>
+              <tr>
+                <th data-zh="叉号符号（方向穿入纸面）" data-i18n-mode="inline">cross symbol (direction into page)</th>
+                <th data-zh="圆点符号（方向穿出纸面）" data-i18n-mode="inline">dot symbol (direction out of page)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <svg viewBox="0 0 60 60" style="width:44px; height:44px;">
+                    <circle cx="30" cy="30" r="20" fill="#fef2f2" stroke="#c81e1e" stroke-width="2.5" />
+                    <line x1="18" y1="18" x2="42" y2="42" stroke="#c81e1e" stroke-width="3" />
+                    <line x1="42" y1="18" x2="18" y2="42" stroke="#c81e1e" stroke-width="3" />
+                  </svg>
+                </td>
+                <td>
+                  <svg viewBox="0 0 60 60" style="width:44px; height:44px;">
+                    <circle cx="30" cy="30" r="20" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5" />
+                    <circle cx="30" cy="30" r="6" fill="#2563eb" />
+                  </svg>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <ol class="ws-list" start="3">
+            <li data-zh="长直导线周围的磁场图案：<br/>(a) 磁感线是以导线为 {{52a2}} 的 {{52a1}}。<br/>(b) 反转 {{52a3}} 方向会使磁场方向反转。<br/>(c) 在距离导线 {{52a4}} 的区域，磁感线排列更密集（磁场更强）。<br/>(d) 可利用「长直导线右手握拳定则」由电流方向判断磁场方向。">
+              The magnetic field pattern around a long straight wire:<br/>
+              (a) The field lines form <span class="blank-wrap"><input class="blank" data-id="52a1" data-ans="circles|concentric circles" style="width:110px;" /><span class="teacher-ans">circles</span></span> with the wire as the <span class="blank-wrap"><input class="blank" data-id="52a2" data-ans="centre|center" style="width:80px;" /><span class="teacher-ans">centre</span></span>.<br/>
+              (b) Reversing the <span class="blank-wrap"><input class="blank" data-id="52a3" data-ans="current" style="width:80px;" /><span class="teacher-ans">current</span></span> reverses the direction of the field.<br/>
+              (c) The field lines are more closely-spaced (the magnetic field is stronger) in the region <span class="blank-wrap"><input class="blank" data-id="52a4" data-ans="closer|nearer" style="width:80px;" /><span class="teacher-ans">closer</span></span> to the wire.<br/>
+              (d) The direction of the field can be worked out from the direction of the current with the right-hand grip rule for long straight wires.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:8px 0;">
+            <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;" data-zh="长直导线磁场（右手握拳定则）" data-i18n-mode="inline">Long Straight Wire (Right-Hand Grip Rule)</div>
+            <svg viewBox="0 0 320 130">
+              <circle cx="80" cy="62" r="42" fill="none" stroke="#0f3d7a" stroke-width="1.6" stroke-dasharray="5 3" />
+              <circle cx="80" cy="62" r="24" fill="none" stroke="#0f3d7a" stroke-width="2" />
+              <circle cx="80" cy="62" r="10" fill="#fef2f2" stroke="#c81e1e" stroke-width="2" />
+              <line x1="74" y1="56" x2="86" y2="68" stroke="#c81e1e" stroke-width="2.2" />
+              <line x1="86" y1="56" x2="74" y2="68" stroke="#c81e1e" stroke-width="2.2" />
+              <polygon points="86,20 75,15 76,25" fill="#0f3d7a" />
+              <text x="80" y="122" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">Into page (⊗) → Clockwise</text>
+              <circle cx="240" cy="62" r="42" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="5 3" />
+              <circle cx="240" cy="62" r="24" fill="none" stroke="#2563eb" stroke-width="2" />
+              <circle cx="240" cy="62" r="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+              <circle cx="240" cy="62" r="3.5" fill="#2563eb" />
+              <polygon points="234,20 245,15 244,25" fill="#2563eb" />
+              <text x="240" y="122" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">Out of page (⊙) → Anticlockwise</text>
+            </svg>
+          </div>
+
+          <table class="ws-table" style="margin:8px 0 12px;">
+            <tbody>
+              <tr>
+                <td style="text-align:left; width:72%;" data-zh="若用 {{52a5}} 手握住导线，使拇指指向与 {{52a6}} 相同，则弯曲的四指指向与 {{52a7}} 方向相同。">
+                  If the <span class="blank-wrap"><input class="blank" data-id="52a5" data-ans="right" style="width:70px;" /><span class="teacher-ans">right</span></span> hand grips the wire so that the thumb points the same way as the <span class="blank-wrap"><input class="blank" data-id="52a6" data-ans="current" style="width:85px;" /><span class="teacher-ans">current</span></span>, the fingers curl in the same way as the <span class="blank-wrap"><input class="blank" data-id="52a7" data-ans="field|magnetic field" style="width:110px;" /><span class="teacher-ans">field</span></span>.
+                </td>
+                <td style="width:28%;">
+                  <svg viewBox="0 0 140 90" style="width:125px; height:auto;">
+                    <line x1="70" y1="82" x2="70" y2="14" stroke="#c81e1e" stroke-width="3" />
+                    <polygon points="70,8 64,20 76,20" fill="#c81e1e" />
+                    <ellipse cx="70" cy="48" rx="44" ry="15" fill="none" stroke="#0f3d7a" stroke-width="2" />
+                    <polygon points="108,55 117,46 119,58" fill="#0f3d7a" />
+                    <text x="80" y="20" font-size="10.5" font-weight="700" fill="#c81e1e">I (thumb)</text>
+                    <text x="70" y="76" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f3d7a">B (fingers)</text>
+                  </svg>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <ol class="ws-list" start="4">
+            <li data-zh="下图显示圆形线圈所产生的磁场图案。">The following shows the magnetic field patterns produced by a circular coil.</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:8px 0 12px;">
+            <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;" data-zh="圆形线圈的磁场图案（横截面视图）" data-i18n-mode="inline">Magnetic Field Pattern of a Circular Coil (Cross-Sectional View)</div>
+            <svg viewBox="0 0 320 130" style="max-width:300px;">
+              <!-- Field lines looping around left (⊙) and right (⊗) wires, going up through centre -->
+              <g fill="none" stroke="#0f3d7a" stroke-width="1.6">
+                <line x1="160" y1="115" x2="160" y2="15" />
+                <circle cx="95" cy="65" r="24" />
+                <circle cx="95" cy="65" r="44" />
+                <circle cx="225" cy="65" r="24" />
+                <circle cx="225" cy="65" r="44" />
+              </g>
+              <!-- Centre upward arrow -->
+              <polygon points="160,12 154,23 166,23" fill="#0f3d7a" />
+              <!-- Left anticlockwise arrow -->
+              <polygon points="119,59 114,69 124,69" fill="#0f3d7a" />
+              <!-- Right clockwise arrow -->
+              <polygon points="201,59 196,69 206,69" fill="#0f3d7a" />
+              <!-- Left wire (⊙ out of page) -->
+              <circle cx="95" cy="65" r="9" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+              <circle cx="95" cy="65" r="3" fill="#2563eb" />
+              <!-- Right wire (⊗ into page) -->
+              <circle cx="225" cy="65" r="9" fill="#fef2f2" stroke="#c81e1e" stroke-width="2" />
+              <line x1="220" y1="60" x2="230" y2="70" stroke="#c81e1e" stroke-width="2" />
+              <line x1="230" y1="60" x2="220" y2="70" stroke="#c81e1e" stroke-width="2" />
+              <text x="160" y="126" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">Circular coil</text>
+            </svg>
+            <div class="diagram-caption" data-zh="线圈左侧电流穿出纸面 (⊙，逆时针场)、右侧电流穿入纸面 (⊗，顺时针场)，两处磁场在线圈中心同向叠加。">Current flows out on the left (⊙, anticlockwise) and into the page on the right (⊗, clockwise); the fields reinforce along the axis at the centre.</div>
+          </div>
+
+          <ol class="ws-list" start="5">
+            <li data-zh="{{52a8}} 是由许多匝导线绕成的长线圈。<br/>(a) 螺线管内部的磁感线是平直且等距分布的，表示内部为 {{52a9}} 磁场。<br/>(b) 螺线管外部的磁场图案与条形磁铁相似，一端相当于 N 极，另一端相当于 S 极。<br/>(c) 可利用「螺线管右手握拳定则」判断螺线管 {{52a10}} 的磁场方向及其磁极。">
+              A <span class="blank-wrap"><input class="blank" data-id="52a8" data-ans="solenoid" style="width:95px;" /><span class="teacher-ans">solenoid</span></span> is a long coil made up of a number of turns of wire.<br/>
+              (a) Inside a solenoid, the field lines are straight and evenly spaced, indicating a <span class="blank-wrap"><input class="blank" data-id="52a9" data-ans="uniform" style="width:90px;" /><span class="teacher-ans">uniform</span></span> field.<br/>
+              (b) Outside a solenoid, the pattern is similar to that around a bar magnet, with one end of the solenoid behaving like an N-pole and the other end like an S-pole.<br/>
+              (c) The right-hand grip rule for solenoids can be used to determine the direction of the magnetic field <span class="blank-wrap"><input class="blank" data-id="52a10" data-ans="inside" style="width:80px;" /><span class="teacher-ans">inside</span></span> a solenoid and the pole of the solenoid.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:8px 0;">
+            <div style="font-size:12.5px; font-weight:700; color:#0f3d7a;" data-zh="长螺线管（内部匀强磁场）" data-i18n-mode="inline">Long Solenoid (Uniform Field Inside)</div>
+            <svg viewBox="0 0 320 130">
+              <rect x="75" y="34" width="170" height="52" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5" />
+              <g stroke="#b45309" stroke-width="2.4" fill="none">
+                <path d="M 90 34 Q 98 60 90 86" /><path d="M 115 34 Q 123 60 115 86" />
+                <path d="M 140 34 Q 148 60 140 86" /><path d="M 165 34 Q 173 60 165 86" />
+                <path d="M 190 34 Q 198 60 190 86" /><path d="M 215 34 Q 223 60 215 86" />
+              </g>
+              <g stroke="#0f3d7a" stroke-width="2">
+                <line x1="45" y1="48" x2="275" y2="48" /><line x1="45" y1="60" x2="275" y2="60" /><line x1="45" y1="72" x2="275" y2="72" />
+              </g>
+              <polygon points="280,60 268,54 268,66" fill="#0f3d7a" />
+              <text x="58" y="30" font-size="12.5" font-weight="800" fill="#2563eb">S-pole</text>
+              <text x="242" y="30" font-size="12.5" font-weight="800" fill="#c81e1e">N-pole</text>
+              <text x="160" y="114" text-anchor="middle" font-size="11.5" fill="#475569">Thumb → N-pole (field inside); Fingers → Current</text>
+            </svg>
+          </div>
+
+          <table class="ws-table" style="margin:8px 0 12px;">
+            <tbody>
+              <tr>
+                <td style="text-align:left;" data-zh="若用 {{52a11}} 手握住螺线管，使弯曲的四指指向与 {{52a12}} 相同，则拇指指向与螺线管内部的 {{52a13}} 方向相同。拇指所指的一端为 {{52a14}}。">
+                  If the <span class="blank-wrap"><input class="blank" data-id="52a11" data-ans="right" style="width:70px;" /><span class="teacher-ans">right</span></span> hand grips the solenoid so that the fingers curl in the same way as the <span class="blank-wrap"><input class="blank" data-id="52a12" data-ans="current" style="width:85px;" /><span class="teacher-ans">current</span></span>, the thumb points the same way as the <span class="blank-wrap"><input class="blank" data-id="52a13" data-ans="field|magnetic field" style="width:95px;" /><span class="teacher-ans">field</span></span> inside the solenoid. The end pointed by the thumb is the <span class="blank-wrap"><input class="blank" data-id="52a14" data-ans="N-pole|north pole|N pole" style="width:85px;" /><span class="teacher-ans">N-pole</span></span>.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <ol class="ws-list" start="6">
+            <li data-zh="我们使用 <strong>① 向上 (upwards)</strong>、<strong>② 向下 (downwards)</strong>、<strong>③ 向左 (to the left)</strong>、<strong>④ 向右 (to the right)</strong>、<strong>⑤ 穿入纸面 (into page)</strong>、<strong>⑥ 穿出纸面 (out of page)</strong>、<strong>⑦ 顺时针 (clockwise)</strong> 和 <strong>⑧ 逆时针 (anticlockwise)</strong> 来描述方向。">We use <strong>① upwards</strong>, <strong>② downwards</strong>, <strong>③ to the left</strong>, <strong>④ to the right</strong>, <strong>⑤ into page</strong>, <strong>⑥ out of page</strong>, <strong>⑦ clockwise</strong> and <strong>⑧ anticlockwise</strong> to describe directions.</li>
+          </ol>
+
+          <!-- Quick Check 1 -->
+          <div class="quick-check">
+            <div class="qc-header"><span class="qc-badge">⚡ Quick Check 1</span></div>
+            <div class="diagram-row" style="margin:6px 0 10px;">
+              <div class="diagram-card">
+                <div style="font-size:12px; font-weight:700; color:#0f3d7a;" data-zh="(a) 长直导线（电流向上）" data-i18n-mode="inline">(a) Straight wire (current upwards)</div>
+                <svg viewBox="0 0 220 110" style="max-width:210px;">
+                  <line x1="110" y1="98" x2="110" y2="14" stroke="#1e293b" stroke-width="3" />
+                  <polygon points="110,10 103,24 117,24" fill="#c81e1e" />
+                  <text x="122" y="24" font-size="12" font-weight="800" fill="#c81e1e">I</text>
+                  <circle cx="55" cy="58" r="3.5" fill="#0f3d7a" />
+                  <text x="40" y="62" font-size="13" font-weight="800" fill="#0f3d7a">X</text>
+                  <circle cx="165" cy="58" r="3.5" fill="#0f3d7a" />
+                  <text x="176" y="62" font-size="13" font-weight="800" fill="#0f3d7a">Y</text>
+                </svg>
+              </div>
+              <div class="diagram-card">
+                <div style="font-size:12px; font-weight:700; color:#0f3d7a;" data-zh="(b) 螺线管（正面电流向上；X 在管内，Y 在管外上方）" data-i18n-mode="inline">(b) Solenoid (front current upwards; X inside, Y outside)</div>
+                <svg viewBox="0 0 260 110" style="max-width:250px;">
+                  <rect x="48" y="42" width="164" height="44" rx="5" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+                  <g stroke="#b45309" stroke-width="2.4" fill="none">
+                    <path d="M 65 42 Q 72 64 65 86" /><path d="M 92 42 Q 99 64 92 86" />
+                    <path d="M 119 42 Q 126 64 119 86" /><path d="M 146 42 Q 153 64 146 86" />
+                    <path d="M 173 42 Q 180 64 173 86" /><path d="M 200 42 Q 207 64 200 86" />
+                  </g>
+                  <!-- Upward current arrows on front turns -->
+                  <polygon points="68,54 63,64 73,64" fill="#c81e1e" />
+                  <polygon points="149,54 144,64 154,64" fill="#c81e1e" />
+                  <polygon points="203,54 198,64 208,64" fill="#c81e1e" />
+                  <text x="218" y="66" font-size="11.5" font-weight="800" fill="#c81e1e">I ↑</text>
+                  <!-- Points X (inside) and Y (outside above) -->
+                  <circle cx="132" cy="64" r="3.5" fill="#0f3d7a" />
+                  <text x="132" y="81" text-anchor="middle" font-size="12" font-weight="800" fill="#0f3d7a">X</text>
+                  <circle cx="132" cy="20" r="3.5" fill="#0f3d7a" />
+                  <text x="144" y="24" font-size="12" font-weight="800" fill="#0f3d7a">Y</text>
+                </svg>
+              </div>
+            </div>
+            <div data-zh="就以上每幅图，判断点 <strong>X</strong> 和点 <strong>Y</strong> 处的磁场方向。">In each case above, determine the direction of the magnetic field at <strong>X</strong> and <strong>Y</strong>.</div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) X：{{5qc1a1}}；&nbsp;&nbsp; Y：{{5qc1a2}}">
+                (a) X: <span class="blank-wrap"><select class="blank-select" data-id="5qc1a1" data-ans="out of page"><option value="">--</option><option>upwards</option><option>downwards</option><option>to the left</option><option>to the right</option><option>into page</option><option>out of page</option></select><span class="teacher-ans">out of page</span></span>; &nbsp;
+                Y: <span class="blank-wrap"><select class="blank-select" data-id="5qc1a2" data-ans="into page"><option value="">--</option><option>upwards</option><option>downwards</option><option>to the left</option><option>to the right</option><option>into page</option><option>out of page</option></select><span class="teacher-ans">into page</span></span>
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) X：{{5qc1b1}}；&nbsp;&nbsp; Y：{{5qc1b2}}">
+                (b) X: <span class="blank-wrap"><select class="blank-select" data-id="5qc1b1" data-ans="to the left"><option value="">--</option><option>upwards</option><option>downwards</option><option>to the left</option><option>to the right</option><option>into page</option><option>out of page</option></select><span class="teacher-ans">to the left</span></span>; &nbsp;
+                Y: <span class="blank-wrap"><select class="blank-select" data-id="5qc1b2" data-ans="to the right"><option value="">--</option><option>upwards</option><option>downwards</option><option>to the left</option><option>to the right</option><option>into page</option><option>out of page</option></select><span class="teacher-ans">to the right</span></span>
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="7">
+            <li data-zh="若存在两个磁场，某一点的合磁场等于该点两个磁场的 {{52a15}} 和。">If there are two magnetic fields, the resultant field at a certain point is the <span class="blank-wrap"><input class="blank" data-id="52a15" data-ans="vector" style="width:85px;" /><span class="teacher-ans">vector</span></span> sum of the two fields at that point.</li>
+          </ol>
+
+          <!-- Quick Check 2 -->
+          <div class="quick-check">
+            <div class="qc-header"><span class="qc-badge">⚡ Quick Check 2</span></div>
+            <div data-zh="两条平行直导线 X 和 Y 均载有穿入纸面的电流。求点 A 和点 B 处的合磁场方向。">Two parallel straight wires X and Y carry currents flowing into the page. Find the direction of the resultant magnetic field at points A and B.</div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 340 72" style="max-width:320px;">
+                <line x1="25" y1="36" x2="315" y2="36" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4" />
+                <!-- Point B (left) -->
+                <circle cx="52" cy="36" r="4" fill="#0f3d7a" />
+                <text x="52" y="22" text-anchor="middle" font-size="13" font-weight="800" fill="#0f3d7a">B</text>
+                <!-- Wire X (into page) -->
+                <circle cx="130" cy="36" r="11" fill="#fef2f2" stroke="#c81e1e" stroke-width="2" />
+                <line x1="123" y1="29" x2="137" y2="43" stroke="#c81e1e" stroke-width="2.2" />
+                <line x1="137" y1="29" x2="123" y2="43" stroke="#c81e1e" stroke-width="2.2" />
+                <text x="130" y="63" text-anchor="middle" font-size="12.5" font-weight="800" fill="#c81e1e">X (⊗)</text>
+                <!-- Wire Y (into page) -->
+                <circle cx="210" cy="36" r="11" fill="#fef2f2" stroke="#c81e1e" stroke-width="2" />
+                <line x1="203" y1="29" x2="217" y2="43" stroke="#c81e1e" stroke-width="2.2" />
+                <line x1="217" y1="29" x2="203" y2="43" stroke="#c81e1e" stroke-width="2.2" />
+                <text x="210" y="63" text-anchor="middle" font-size="12.5" font-weight="800" fill="#c81e1e">Y (⊗)</text>
+                <!-- Point A (right) -->
+                <circle cx="288" cy="36" r="4" fill="#0f3d7a" />
+                <text x="288" y="22" text-anchor="middle" font-size="13" font-weight="800" fill="#0f3d7a">A</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答" data-i18n-mode="inline">Solution</div>
+              <div data-zh="在点 A，导线 X 和 Y 产生的磁场均指向 {{5qc2a1}}。<br/>∴ 点 A 的合磁场指向 {{5qc2a2}}。">
+                At A, both the magnetic fields due to X and Y point <span class="blank-wrap"><select class="blank-select" data-id="5qc2a1" data-ans="downwards"><option value="">--</option><option>upwards</option><option>downwards</option><option>to the left</option><option>to the right</option></select><span class="teacher-ans">downwards</span></span>.<br/>
+                &there4; The resultant magnetic field at A points <span class="blank-wrap"><select class="blank-select" data-id="5qc2a2" data-ans="downwards"><option value="">--</option><option>upwards</option><option>downwards</option><option>to the left</option><option>to the right</option></select><span class="teacher-ans">downwards</span></span>.
+              </div>
+              <div style="margin-top:6px;" data-zh="在点 B，导线 X 和 Y 产生的磁场均指向 {{5qc2b1}}。<br/>∴ 点 B 的合磁场指向 {{5qc2b2}}。">
+                At B, both the magnetic fields due to X and Y point <span class="blank-wrap"><select class="blank-select" data-id="5qc2b1" data-ans="upwards"><option value="">--</option><option>upwards</option><option>downwards</option><option>to the left</option><option>to the right</option></select><span class="teacher-ans">upwards</span></span>.<br/>
+                &there4; The resultant magnetic field at B points <span class="blank-wrap"><select class="blank-select" data-id="5qc2b2" data-ans="upwards"><option value="">--</option><option>upwards</option><option>downwards</option><option>to the left</option><option>to the right</option></select><span class="teacher-ans">upwards</span></span>.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5.2 Part B: Electromagnets (Items 1, Experiment, 2, 3) -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="电磁铁" data-i18n-mode="inline">Electromagnets</h3></div>
+          <ol class="ws-list">
+            <li data-zh="螺线管通电时表现得像一块永久磁铁。它可用作 {{52b1}}，且可以随时开启和关闭。">A solenoid behaves like a permanent magnet when there is current passing through it. It can be used as an <span class="blank-wrap"><input class="blank" data-id="52b1" data-ans="electromagnet" style="width:125px;" /><span class="teacher-ans">electromagnet</span></span> and can be switched on and off.</li>
+          </ol>
+
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：影响电磁铁强弱的因素" data-i18n-mode="inline">Experiment: Factors affecting the strength of an electromagnet</div>
+            <ol class="ws-list" style="margin-top:4px;">
+              <li data-zh="将软铁芯插入塑料管内。用绝缘铜线在塑料管上绕制一个约 50 匝的线圈。将线圈接至电源构成电磁铁，同时将一个滑动变阻器和一个电流表与线圈串联。">Insert a soft-iron core in a plastic tube. Use an insulated copper wire to wind a coil of about 50 turns onto the tube. Connect the coil to the power supply to make an electromagnet. A rheostat and an ammeter are also connected in series to the coil.</li>
+              <li data-zh="将一个铁块放在电子秤上，并将读数归零。">Put an iron mass on an electronic balance and set the reading to zero.</li>
+              <li data-zh="将电磁铁固定在铁块正上方并接通电源。">Fix the electromagnet above the mass and turn on the power supply.</li>
+              <li data-zh="分别记录以下情况下的电子秤读数：<br/>(a) 通过电磁铁的电流不同；<br/>(b) 相同长度内绕制不同匝数的电磁铁；<br/>(c) 插入不同材料铁芯的电磁铁。">
+                Record the balance readings with<br/>
+                (a) different current passing through the electromagnet,<br/>
+                (b) electromagnets wound with different number of turns within the same length and<br/>
+                (c) electromagnets with cores made of different materials.
+              </li>
+            </ol>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="可通过以下方法增强电磁铁：<br/>(a) {{52b2}} 通过线圈的电流；<br/>(b) {{52b3}} 线圈单位长度的匝数；<br/>(c) 在线圈中插入一块 {{52b4}} 芯。">
+              An electromagnet can be made stronger by<br/>
+              (a) <span class="blank-wrap"><input class="blank" data-id="52b2" data-ans="increasing" style="width:95px;" /><span class="teacher-ans">increasing</span></span> the current through the coil,<br/>
+              (b) <span class="blank-wrap"><input class="blank" data-id="52b3" data-ans="increasing" style="width:95px;" /><span class="teacher-ans">increasing</span></span> the number of turns per unit length of the coil,<br/>
+              (c) inserting a <span class="blank-wrap"><input class="blank" data-id="52b4" data-ans="soft-iron|soft iron" style="width:95px;" /><span class="teacher-ans">soft-iron</span></span> core into the coil.
+            </li>
+            <li data-zh="电磁铁广泛应用于电磁起重机、耳机、磁悬浮列车、电铃等设备中。">Electromagnets are used in electromagnetic cranes, earphones, maglev trains, electric bells, etc.</li>
+          </ol>
+        </div>
+
+        <!-- 5.2 Part C: Calculating magnetic fields (Items 1-3, QC 3, Items 4-6, QC 4) -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="磁场强度的计算" data-i18n-mode="inline">Calculating magnetic fields</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="距载有 {{52c3}} <em>I</em> 的无限长直导线 {{52c2}} 为 <em>r</em> 处的 {{52c1}} 强度 <em>B</em> 由下式给出：">The strength of the <span class="blank-wrap"><input class="blank" data-id="52c1" data-ans="magnetic field" style="width:125px;" /><span class="teacher-ans">magnetic field</span></span> <em>B</em> at a <span class="blank-wrap"><input class="blank" data-id="52c2" data-ans="perpendicular distance|垂直距离|垂直距離" style="width:160px;" /><span class="teacher-ans">perpendicular distance</span></span> <em>r</em> from an infinitely long straight wire carrying a <span class="blank-wrap"><input class="blank" data-id="52c3" data-ans="current" style="width:85px;" /><span class="teacher-ans">current</span></span> <em>I</em> is given by:</li>
+          </ol>
+
+          <div class="math-box" style="margin-left:24px;">
+            <span class="math-var">B</span> = <span class="frac"><span class="num">&mu;<sub>0</sub><span class="math-var">I</span></span><span class="den">2&pi;<span class="math-var">r</span></span></span>
+          </div>
+          <p style="margin:4px 0 10px 24px; font-size:14px;" data-zh="其中 &mu;<sub>0</sub> 称为真空磁导率，等于 4&pi; × 10<sup>−7</sup> T m A<sup>−1</sup>。">where &mu;<sub>0</sub> is called the permeability of free space and is equal to 4&pi; &times; 10<sup>&minus;7</sup> T m A<sup>&minus;1</sup>.</p>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="电流越大，产生的磁场 {{52c4}}。">A larger current sets up a <span class="blank-wrap"><input class="blank" data-id="52c4" data-ans="stronger" style="width:90px;" /><span class="teacher-ans">stronger</span></span> magnetic field.</li>
+            <li data-zh="距离导线越远，磁场变得 {{52c5}}。">The magnetic field becomes <span class="blank-wrap"><input class="blank" data-id="52c5" data-ans="weaker" style="width:85px;" /><span class="teacher-ans">weaker</span></span> when the distance from the wire increases.</li>
+          </ol>
+
+          <!-- Quick Check 3 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 3</span>
+              <button class="btn btn-sm no-print" data-toggle="c5-qc3-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div class="diagram-card" style="margin:6px 0 10px;">
+              <svg viewBox="0 0 320 120" style="max-width:300px;">
+                <!-- Wire M (left, 8 A downwards) -->
+                <line x1="80" y1="12" x2="80" y2="104" stroke="#1e293b" stroke-width="3" />
+                <polygon points="80,68 74,56 86,56" fill="#c81e1e" />
+                <text x="50" y="24" font-size="11.5" font-weight="800" fill="#1e293b">wire M</text>
+                <text x="48" y="65" font-size="11.5" font-weight="800" fill="#c81e1e">8 A</text>
+                <!-- Wire N (right, 8 A downwards) -->
+                <line x1="230" y1="12" x2="230" y2="104" stroke="#1e293b" stroke-width="3" />
+                <polygon points="230,68 224,56 236,56" fill="#c81e1e" />
+                <text x="238" y="24" font-size="11.5" font-weight="800" fill="#1e293b">wire N</text>
+                <text x="240" y="65" font-size="11.5" font-weight="800" fill="#c81e1e">8 A</text>
+                <!-- Reference horizontal line -->
+                <line x1="80" y1="44" x2="230" y2="44" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3" />
+                <!-- Point Y (2 cm from M -> x = 80 + 150*2/5 = 140) -->
+                <circle cx="140" cy="44" r="3.8" fill="#2563eb" />
+                <text x="140" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#2563eb">Y</text>
+                <!-- Point X (midpoint, 2.5 cm from M -> x = 155) -->
+                <circle cx="155" cy="44" r="3.8" fill="#0f3d7a" />
+                <text x="155" y="62" text-anchor="middle" font-size="12" font-weight="800" fill="#0f3d7a">X</text>
+                <!-- Distance 5 cm -->
+                <line x1="80" y1="96" x2="230" y2="96" stroke="#475569" stroke-width="1.3" />
+                <line x1="80" y1="91" x2="80" y2="101" stroke="#475569" stroke-width="1.3" />
+                <line x1="230" y1="91" x2="230" y2="101" stroke="#475569" stroke-width="1.3" />
+                <text x="155" y="112" text-anchor="middle" font-size="11.5" font-weight="700" fill="#475569">5 cm</text>
+              </svg>
+            </div>
+            <div data-zh="两条相距 <strong>5 cm</strong> 的平行长直导线 M 和 N 载有相同方向（向下）的电流，每条导线的电流均为 <strong>8 A</strong>。X 是两导线之间的中点。<br/>(a) 求导线 M 在 X 处产生的磁场。<br/>(b) 解释为何 X 处的合磁场为零。<br/>(c) Y 是两导线之间与 M 垂直距离为 <strong>2 cm</strong> 的一点。求 Y 处的合磁场。">
+              Two long parallel wires M and N at a distance <strong>5 cm</strong> apart carry currents in the same direction (downwards). The current carried by each wire is <strong>8 A</strong>. X is a mid-point between the two wires.<br/>
+              (a) Find the magnetic field at X due to wire M.<br/>
+              (b) Explain why the resultant magnetic field at X is zero.<br/>
+              (c) Y is a point which is at a perpendicular distance <strong>2 cm</strong> from M (between M and N). Find the resultant magnetic field at Y.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 磁场大小 <em>B</em><sub>M</sub> = &mu;<sub>0</sub><em>I</em> / (2&pi;<em>r</em>) = (4&pi; × 10<sup>−7</sup> × 8) / (2&pi; × 0.025)<br/>所求磁场为 {{5qc3a1}}，方向指向 {{5qc3a2}}。">
+                (a) Magnitude of magnetic field <em>B</em><sub>M</sub> = <span class="frac"><span class="num">&mu;<sub>0</sub><em>I</em></span><span class="den">2&pi;<em>r</em></span></span> = <span class="frac"><span class="num">(4&pi; &times; 10<sup>&minus;7</sup>)(8)</span><span class="den">2&pi;(0.025)</span></span><br/>
+                The required magnetic field is <span class="blank-wrap"><input class="blank" data-id="5qc3a1" data-ans="6.4×10⁻⁵ T|6.4×10⁻⁵|6.4*10^-5 T|6.4*10^-5|6.4e-5 T|6.4e-5|0.000064 T|0.000064" style="width:120px;" placeholder="e.g. 6.4e-5 T" /><span class="teacher-ans">6.4 × 10⁻⁵ T</span></span> and points <span class="blank-wrap"><select class="blank-select" data-id="5qc3a2" data-ans="out of page"><option value="">--</option><option>out of page</option><option>into page</option><option>upwards</option><option>downwards</option></select><span class="teacher-ans">out of page</span></span>.
+              </div>
+              <div style="margin-top:8px;" data-zh="(b) 导线 N 在 X 处产生的磁场与导线 M 所产生的具有相同的 {{5qc3b1}}，但方向 {{5qc3b2}}。M 和 N 在 X 处的磁场 {{5qc3b3}}，因此合磁场为零。">
+                (b) The magnetic field at X due to wire N has the same <span class="blank-wrap"><input class="blank" data-id="5qc3b1" data-ans="strength|magnitude" style="width:90px;" /><span class="teacher-ans">strength</span></span> as that due to wire M but points in the <span class="blank-wrap"><input class="blank" data-id="5qc3b2" data-ans="opposite" style="width:85px;" /><span class="teacher-ans">opposite</span></span> direction. The magnetic fields at X due to M and N <span class="blank-wrap"><input class="blank" data-id="5qc3b3" data-ans="cancel out|cancel" style="width:95px;" /><span class="teacher-ans">cancel out</span></span> each other and therefore the resultant magnetic field is zero.
+              </div>
+              <div style="margin-top:8px;" data-zh="(c) Y 处合磁场的强度 = <em>B</em><sub>M</sub> − <em>B</em><sub>N</sub><br/>合磁场为 {{5qc3c1}}，方向指向 {{5qc3c2}}。">
+                (c) Strength of resultant magnetic field at Y = <em>B</em><sub>M</sub> &minus; <em>B</em><sub>N</sub><br/>
+                The resultant magnetic field is <span class="blank-wrap"><input class="blank" data-id="5qc3c1" data-ans="2.67×10⁻⁵ T|2.67×10⁻⁵|2.67*10^-5 T|2.67*10^-5|2.67e-5 T|2.67e-5|2.7*10^-5 T|2.7e-5" style="width:120px;" placeholder="e.g. 2.67e-5 T" /><span class="teacher-ans">2.67 × 10⁻⁵ T</span></span> and points <span class="blank-wrap"><select class="blank-select" data-id="5qc3c2" data-ans="out of page"><option value="">--</option><option>out of page</option><option>into page</option><option>upwards</option><option>downwards</option></select><span class="teacher-ans">out of page</span></span>.
+              </div>
+              <div id="c5-qc3-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：<br/>(a) <em>B</em><sub>M</sub> = (4π × 10⁻⁷ × 8) / (2π × 0.025) = 6.4 × 10⁻⁵ T（由右手定则，方向穿出纸面）。<br/>(c) Y 距 M 为 0.02 m、距 N 为 0.03 m：<em>B</em><sub>M</sub> − <em>B</em><sub>N</sub> = (4π × 10⁻⁷ × 8)/(2π) × (1/0.02 − 1/0.03) = 8.0 × 10⁻⁵ − 5.33 × 10⁻⁵ = 2.67 × 10⁻⁵ T（穿出纸面）。">
+                (a) B_M = (4&pi; &times; 10<sup>&minus;7</sup>)(8) / (2&pi; &times; 0.025) = 6.4 &times; 10<sup>&minus;5</sup> T (out of page by right-hand grip rule).<br/>
+                (c) Y is 0.02 m from M and 0.03 m from N: B = B_M &minus; B_N = (2 &times; 10<sup>&minus;7</sup> &times; 8)(1/0.02 &minus; 1/0.03) = 8.0 &times; 10<sup>&minus;5</sup> &minus; 5.33 &times; 10<sup>&minus;5</sup> = 2.67 &times; 10<sup>&minus;5</sup> T (out of page).
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="4">
+            <li data-zh="考虑一个 {{52c6}} 为 <em>l</em>、{{52c7}} 为 <em>r</em>、共 <em>N</em> {{52c8}} 且载有 {{52c9}} <em>I</em> 的长螺线管。螺线管 {{52c10}}（远离两端）的磁场强度 <em>B</em> 为：">Consider a long solenoid of <span class="blank-wrap"><input class="blank" data-id="52c6" data-ans="length" style="width:80px;" /><span class="teacher-ans">length</span></span> <em>l</em> and <span class="blank-wrap"><input class="blank" data-id="52c7" data-ans="radius" style="width:80px;" /><span class="teacher-ans">radius</span></span> <em>r</em> with <em>N</em> <span class="blank-wrap"><input class="blank" data-id="52c8" data-ans="turns" style="width:75px;" /><span class="teacher-ans">turns</span></span> carrying a <span class="blank-wrap"><input class="blank" data-id="52c9" data-ans="current" style="width:85px;" /><span class="teacher-ans">current</span></span> <em>I</em>. The strength of the magnetic field <em>B</em> <span class="blank-wrap"><select class="blank-select" data-id="52c10" data-ans="inside"><option value="">--</option><option>inside</option><option>outside</option></select><span class="teacher-ans">inside</span></span> the solenoid (far away from both ends) is:</li>
+          </ol>
+
+          <div class="math-box" style="margin-left:24px;">
+            <span class="math-var">B</span> = <span class="frac"><span class="num">&mu;<sub>0</sub><span class="math-var">NI</span></span><span class="den"><span class="math-var">l</span></span></span> = &mu;<sub>0</sub><span class="math-var">nI</span>
+          </div>
+          <p style="margin:4px 0 4px 24px; font-size:14px;" data-zh="其中 <em>n</em> = <em>N</em> / <em>l</em>，为单位长度的 {{52c11}}。">where <em>n</em> = <span class="frac"><span class="num"><em>N</em></span><span class="den"><em>l</em></span></span>, which is the <span class="blank-wrap"><input class="blank" data-id="52c11" data-ans="number of turns" style="width:130px;" /><span class="teacher-ans">number of turns</span></span> per unit length.</p>
+          <p style="margin:0 0 10px 24px; font-size:13.5px; color:var(--muted);" data-zh="* 若 <em>r</em> ≪ <em>l</em>，则该螺线管可视为长螺线管，其内部磁场与半径 <em>r</em> 无关。">* If <em>r</em> &ll; <em>l</em>, a solenoid is regarded as long and the magnetic field inside the solenoid is independent of <em>r</em>.</p>
+
+          <ol class="ws-list" start="5">
+            <li data-zh="电流越大，在螺线管内部产生的磁场 {{52c12}}。">A larger current produces a <span class="blank-wrap"><input class="blank" data-id="52c12" data-ans="stronger" style="width:90px;" /><span class="teacher-ans">stronger</span></span> magnetic field inside the solenoid.</li>
+            <li data-zh="单位长度内的线圈匝数 {{52c13}}（即线圈之间的间距 {{52c14}}）时，螺线管内部的磁场变得更强。">The magnetic field inside the solenoid becomes stronger when there are <span class="blank-wrap"><input class="blank" data-id="52c13" data-ans="more" style="width:70px;" /><span class="teacher-ans">more</span></span> turns of coil per unit length (i.e. the separation of the turns of the coils <span class="blank-wrap"><input class="blank" data-id="52c14" data-ans="decreases" style="width:95px;" /><span class="teacher-ans">decreases</span></span>).</li>
+          </ol>
+
+          <!-- Quick Check 4 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button class="btn btn-sm no-print" data-toggle="c5-qc4-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="一根长螺线管每厘米有 <strong>20 匝</strong>，通有 <strong>10 A</strong> 的电流。<br/>(a) 求螺线管内部的磁场强度。<br/>(b) 若出现以下情况，(a) 部的答案会有何变化？<br/>(i) 线圈绕得更紧密；<br/>(ii) 改用半径较小的螺线管；<br/>(iii) 通过螺线管的电流减小？">
+              A long solenoid has <strong>20 turns per cm</strong>. A current of <strong>10 A</strong> flows through the solenoid.<br/>
+              (a) Find the strength of the magnetic field inside the solenoid.<br/>
+              (b) What will happen to the answer in (a) if<br/>
+              (i) the turns are more closely wound;<br/>
+              (ii) a solenoid of smaller radius is used;<br/>
+              (iii) the current through the solenoid decreases?
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="解答" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) <em>B</em> = &mu;<sub>0</sub><em>nI</em> = (4&pi; × 10<sup>−7</sup>)(20 / 0.01)(10) = {{5qc4a}} T">
+                (a) <em>B</em> = &mu;<sub>0</sub><em>nI</em> = (4&pi; &times; 10<sup>&minus;7</sup>)<span class="frac"><span class="num">20</span><span class="den">0.01</span></span>(10) = <span class="blank-wrap"><input class="blank" data-id="5qc4a" data-ans="0.0251|0.0251 T|2.51e-2|2.51*10^-2|2.51×10⁻²" style="width:95px;" /><span class="teacher-ans">0.0251</span></span> T
+              </div>
+              <div style="margin-top:6px;" data-zh="(b)(i) (a) 部的答案将会 {{5qc4b1a}}，因为单位长度的匝数 {{5qc4b1b}}。">
+                (b)(i) The answer in (a) will <span class="blank-wrap"><select class="blank-select" data-id="5qc4b1a" data-ans="increase"><option value="">--</option><option>increase</option><option>decrease</option><option>not change</option></select><span class="teacher-ans">increase</span></span> as the number of turns per unit length <span class="blank-wrap"><select class="blank-select" data-id="5qc4b1b" data-ans="increases"><option value="">--</option><option>increases</option><option>decreases</option><option>remains unchanged</option></select><span class="teacher-ans">increases</span></span>.
+              </div>
+              <div style="margin-top:5px;" data-zh="(ii) (a) 部的答案将会 {{5qc4b2}}。">
+                (ii) The answer in (a) will <span class="blank-wrap"><select class="blank-select" data-id="5qc4b2" data-ans="not change"><option value="">--</option><option>increase</option><option>decrease</option><option>not change</option></select><span class="teacher-ans">not change</span></span>.
+              </div>
+              <div style="margin-top:5px;" data-zh="(iii) (a) 部的答案将会 {{5qc4b3}}。">
+                (iii) The answer in (a) will <span class="blank-wrap"><select class="blank-select" data-id="5qc4b3" data-ans="decrease"><option value="">--</option><option>increase</option><option>decrease</option><option>not change</option></select><span class="teacher-ans">decrease</span></span>.
+              </div>
+              <div id="c5-qc4-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) <em>n</em> = 20 / 0.01 m = 2000 m⁻¹；<em>B</em> = (4π × 10⁻⁷)(2000)(10) = 0.0251 T。(b)(ii) 长螺线管内部磁场与半径无关，故不变。">
+                (a) n = 20 turns / 0.01 m = 2000 m<sup>&minus;1</sup>; B = &mu;<sub>0</sub>nI = (4&pi; &times; 10<sup>&minus;7</sup>)(2000)(10) = 0.0251 T.<br/>
+                (b)(ii) For a long solenoid (r &ll; l), B inside is independent of radius, so it does not change.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="ch4_domestic_electricity.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一章：第 4 章" data-i18n-mode="inline">← Prev: Chapter 4</a>
+        <span data-zh="牛津 HKDSE 物理 · 第四册 第 5 章" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book 4 Chapter 5</span>
+        <a href="ch6_magnetic_force.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="下一章：第 6 章 →" data-i18n-mode="inline">Next: Chapter 6 →</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

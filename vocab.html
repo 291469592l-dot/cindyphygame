@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全册词汇表 · HKDSE 牛津物理题库</title>
+<link rel="stylesheet" href="assets/app.css">
+<style>
+.tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap;align-items:center}
+.tabs button{border:1px solid var(--line);background:#fff;border-radius:9px;padding:7px 14px;font-size:13.5px;color:var(--ink2)}
+.tabs button.on{background:var(--accent-soft);border-color:#c2d6fb;color:#1d4ed8;font-weight:600}
+.cfilters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px}
+.cfilters button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;font-size:12.5px;color:var(--ink2)}
+.cfilters button.on{background:var(--teal-soft);border-color:#bfe6e1;color:#0f766e;font-weight:600}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:11px;padding:11px 13px}
+.vcard .vw{font-family:var(--en);font-size:15.5px;font-weight:600;color:var(--ink);display:flex;align-items:baseline;gap:7px}
+.vcard .vw i{font-style:normal;font-size:11.5px;color:var(--ink3);font-family:var(--zh)}
+.vcard .vw em{font-style:normal;font-size:10.5px;color:#7e8b98;background:#f2f5f8;border-radius:4px;padding:1px 5px;margin-left:auto;white-space:nowrap;flex:0 0 auto}
+.vcard .vz{font-size:14px;color:var(--teal);margin-top:4px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.vadd{border:1px solid var(--line);background:#fbfcfd;color:var(--ink3);border-radius:6px;padding:2px 7px;font-size:11.5px;flex:0 0 auto}
+.vadd:hover{border-color:#c2d6fb;color:#1d4ed8}
+.vadd.on{background:var(--teal-soft);border-color:#bfe6e1;color:#0f766e}
+.wbg{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.wcard{background:#fff;border:1px solid var(--line);border-radius:11px;padding:11px 13px;display:flex;flex-direction:column;gap:3px}
+.wtop-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.wcard b{font-family:var(--en);font-size:15.5px}
+.wcard span{color:var(--teal);font-size:14px}
+.wcard i{font-style:normal;color:var(--ink3);font-size:11.5px}
+.wb-del{border:0;background:transparent;color:var(--ink3);font-size:16px;line-height:1;padding:2px 5px;border-radius:6px}
+.wb-del:hover{background:var(--rose-soft);color:var(--rose)}
+.vtop{display:flex;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.vtop input{flex:1;min-width:200px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;font-size:14px;font-family:var(--zh);outline:none}
+.vtop input:focus{border-color:#b9cdf5}
+#vcount{font-size:12.5px;color:var(--ink3)}
+</style>
+</head>
+<body class="lang2">
+<div class="home">
+  <div class="hero" style="margin-bottom:22px">
+    <h1 style="font-size:24px">全册词汇表 · 我的生词本</h1>
+    <p>合并 HKDSE 物理全部 9 册（必修 1–5 + 选修 E1–E4）高频物理术语、题干常考指令词（find / explain / suggest…）与学术词。做题时收藏的生词会统一汇总在这里。</p>
+  </div>
+  <div class="tabs">
+    <button class="on" data-tab="all">全部词汇</button>
+    <button data-tab="wb">我的生词本</button>
+    <a class="btn sm" href="index.html">← 返回全 9 册总题库</a>
+  </div>
+  <div class="vtop">
+    <input id="vsearch" placeholder="搜索英文或中文，例如 velocity / 位移 / photon / 光子">
+    <span id="vcount"></span>
+  </div>
+  <div class="cfilters">
+    <button class="on" data-cat="all">全部</button>
+    <button data-cat="term">物理术语</button>
+    <button data-cat="cmd">题干指令词</button>
+    <button data-cat="common">常用词</button>
+    <button data-cat="basic">基础词</button>
+  </div>
+  <div id="vlist"></div>
+</div>
+<script src="assets/glossary.js"></script>
+<script src="assets/common.js"></script>
+<script src="assets/vocab.js"></script>
+</body>
+</html>

@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ch 3 Force and Motion (I) · HKDSE Book 2 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body data-chapter="b2ch3">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="b2_ch1_motion.html">C1</a>
+        <a class="nav-link" href="b2_ch2_straight_line_motion.html">C2</a>
+        <a class="nav-link active" href="b2_ch3_force_motion_1.html">C3</a>
+        <a class="nav-link" href="b2_ch4_force_motion_2.html">C4</a>
+        <a class="nav-link" href="b2_ch5_moment.html">C5</a>
+        <a class="nav-link" href="b2_ch6_work_energy_power.html">C6</a>
+        <a class="nav-link" href="b2_ch7_momentum.html">C7</a>
+        <a class="nav-link" href="b2_ch8_projectile_motion.html">C8</a>
+        <a class="nav-link" href="b2_ch9_circular_motion.html">C9</a>
+        <a class="nav-link" href="b2_ch10_gravitation.html">C10</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 第二册课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book 2 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 3 课 · 力与运动 (I)" data-i18n-mode="inline">Chapter 3 · Force and Motion (I)</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s3-1" data-zh="3.1 力" data-i18n-mode="inline">3.1 Force</a>
+        <a href="#s3-2" data-zh="3.2 牛顿第一运动定律" data-i18n-mode="inline">3.2 Newton’s 1st law</a>
+        <a href="#s3-3" data-zh="3.3 牛顿第二运动定律" data-i18n-mode="inline">3.3 Newton’s 2nd law</a>
+        <a href="#s3-4" data-zh="3.4 重量与牛顿第二定律" data-i18n-mode="inline">3.4 Weight &amp; 2nd law</a>
+        <a href="#s3-5" data-zh="3.5 流体阻力" data-i18n-mode="inline">3.5 Fluid resistance</a>
+        <a href="#s3-6" data-zh="3.6 摩擦力" data-i18n-mode="inline">3.6 Friction</a>
+        <a href="#s3-7" data-zh="3.7 牛顿第三运动定律" data-i18n-mode="inline">3.7 Newton’s 3rd law</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.1 FORCE                                            -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-1">
+        <div class="sec-banner"><span class="sec-num">3.1</span><h2 class="sec-name" data-zh="力" data-i18n-mode="inline">Force</h2></div>
+
+        <!-- Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="力是什么？" data-i18n-mode="inline">What are forces?</h3></div>
+          <ol class="ws-list">
+            <li data-zh="• 力能使物体加快或减慢。<br/>• 力能改变物体的移动方向。<br/>• 力能改变物体的形状。">
+              &bull; A force can speed up or slow down an object.<br/>
+              &bull; A force can change the moving direction of an object.<br/>
+              &bull; A force can change the shape of an object.
+            </li>
+            <li data-zh="力是 {{b2c3_31a1}}。<br/>绘图时会用箭号来表达力的 {{b2c3_31a2}} 和大小。">
+              Force is a <span class="blank-wrap"><select class="blank-select" data-id="b2c3_31a1" data-ans="vector|矢量"><option value="">--</option><option value="vector">vector</option><option value="scalar">scalar</option></select><span class="teacher-ans">vector</span></span> quantity.<br/>
+              An arrow is used to represent a force in drawings to indicate its <span class="blank-wrap"><input class="blank" data-id="b2c3_31a2" data-ans="direction|方向" style="width:105px;" /><span class="teacher-ans">direction</span></span> and size.
+            </li>
+            <li data-zh="力是 {{b2c3_31a3}} 出现的。">
+              Forces exist in <span class="blank-wrap"><input class="blank" data-id="b2c3_31a3" data-ans="pairs|成对" style="width:90px;" /><span class="teacher-ans">pairs</span></span>.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 460 145" style="max-width:440px;">
+              <defs>
+                <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#2563eb"/></marker>
+                <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#dc2626"/></marker>
+                <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#15803d"/></marker>
+                <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#d97706"/></marker>
+                <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#334155"/></marker>
+              </defs>
+              <!-- Sandbag hanging -->
+              <line x1="305" y1="6" x2="305" y2="28" stroke="#475569" stroke-width="2.2"/>
+              <rect x="275" y="28" width="60" height="96" rx="22" fill="#fde68a" stroke="#92400e" stroke-width="2.2"/>
+              <text x="305" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#78350f">Sandbag</text>
+              <!-- Fist hitting sandbag -->
+              <rect x="195" y="62" width="76" height="28" rx="10" fill="#fed7aa" stroke="#9a3412" stroke-width="2"/>
+              <circle cx="262" cy="76" r="16" fill="#fdba74" stroke="#9a3412" stroke-width="2"/>
+              <text x="230" y="80" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7c2d12">Fist</text>
+              <!-- Force arrows -->
+              <line x1="274" y1="64" x2="365" y2="64" stroke="#dc2626" stroke-width="3" marker-end="url(#arr-red)"/>
+              <text x="372" y="54" font-size="10.5" font-weight="700" fill="#dc2626">force on sandbag</text>
+              <text x="372" y="68" font-size="10.5" font-weight="700" fill="#dc2626">by fist</text>
+              <line x1="270" y1="90" x2="178" y2="90" stroke="#2563eb" stroke-width="3" marker-end="url(#arr-blue)"/>
+              <text x="16" y="86" font-size="10.5" font-weight="700" fill="#2563eb">force on fist</text>
+              <text x="16" y="100" font-size="10.5" font-weight="700" fill="#2563eb">by sandbag</text>
+            </svg>
+            <div class="diagram-caption" data-zh="拳头击中沙包时，会对沙包施力。同一时间，沙包也对拳头施力。">When you punch a sandbag, you apply a force on it. At the same time, the sandbag applies a force on your fist.</div>
+          </div>
+
+          <ol class="ws-list" start="4">
+            <li data-zh="力的单位是 {{b2c3_31a4}}，简写为 {{b2c3_31a5}}。">
+              The unit of force is the <span class="blank-wrap"><input class="blank" data-id="b2c3_31a4" data-ans="newton|牛顿" style="width:95px;" /><span class="teacher-ans">newton</span></span>, written as <span class="blank-wrap"><input class="blank" data-id="b2c3_31a5" data-ans="N" style="width:50px;" /><span class="teacher-ans">N</span></span>.
+            </li>
+            <li data-zh="力的大小可以用 {{b2c3_31a6}} 或力感应器来量度。">
+              Forces can be measured by <span class="blank-wrap"><input class="blank" data-id="b2c3_31a6" data-ans="spring balances|spring balance|弹簧秤" style="width:135px;" /><span class="teacher-ans">spring balances</span></span> or force sensors.
+            </li>
+          </ol>
+        </div>
+
+        <!-- Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="力的不同种类" data-i18n-mode="inline">Different types of forces</h3></div>
+          <ol class="ws-list">
+            <li data-zh="力可分为<strong>接触力</strong>和<strong>非接触力</strong>两大类别。">Force can be classified into <strong>contact forces</strong> and <strong>non-contact forces</strong>.</li>
+            <li>
+              <div data-zh="<strong>接触力的例子：</strong>"><strong>Examples of contact force:</strong></div>
+              <div style="margin-top:6px;" data-zh="(a) <strong>摩擦力</strong><br/>• 当两个物体的表面互相滑动或 {{b2c3_31b1}} 时产生的力<br/>• 方向：总是相反于两个物体表面的相互运动或相互运动趋势的方向">
+                (a) <strong>Friction</strong><br/>
+                &bull; arises when two objects are sliding or <span class="blank-wrap"><input class="blank" data-id="b2c3_31b1" data-ans="tend to slide|tending to slide|出现滑动的趋势" style="width:135px;" /><span class="teacher-ans">tend to slide</span></span> over one another.<br/>
+                &bull; direction: always opposite to the relative motion or the tendency of relative motion between two surfaces.
+              </div>
+              <div style="margin-top:6px;" data-zh="在下列各图中，绘画箭号来表示斜面作用于箱子的摩擦力方向。">Draw an arrow to show the direction of friction acting on the box by the slope in each of the following diagrams.</div>
+
+              <div class="diagram-row">
+                <div class="diagram-card">
+                  <svg viewBox="0 0 240 130" style="max-width:230px;">
+                    <polygon points="20,115 220,115 220,30" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+                    <g transform="translate(125,68) rotate(-23)">
+                      <rect x="-24" y="-26" width="48" height="26" rx="3" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                      <line x1="-10" y1="-38" x2="22" y2="-38" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+                    </g>
+                    <text x="120" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">moving up the slope</text>
+                  </svg>
+                  <div class="diagram-caption" data-zh="（图一）沿斜面向上移动">(i) moving up the slope</div>
+                </div>
+                <div class="diagram-card">
+                  <svg viewBox="0 0 240 130" style="max-width:230px;">
+                    <polygon points="20,115 220,115 220,30" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+                    <g transform="translate(125,68) rotate(-23)">
+                      <rect x="-24" y="-26" width="48" height="26" rx="3" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                    </g>
+                    <text x="120" y="18" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">stationary, tendency to slide down</text>
+                  </svg>
+                  <div class="diagram-caption" data-zh="（图二）静止，但有滑下斜面的趋势">(ii) stationary, with a tendency of sliding down the slope</div>
+                </div>
+              </div>
+
+              <div class="canvas-shell no-print">
+                <div class="canvas-bar">
+                  <span data-zh="✏️ 草图板：画出图(i)与图(ii)中斜面施于箱子的摩擦力方向" data-i18n-mode="inline">✏️ Sketch Pad: Draw the friction arrows for (i) and (ii)</span>
+                  <div class="pen-group">
+                    <button type="button" class="pen-dot active" data-color="#dc2626" style="background:#dc2626;"></button>
+                    <button type="button" class="pen-dot" data-color="#2563eb" style="background:#2563eb;"></button>
+                    <button type="button" class="pen-dot" data-color="#0f172a" style="background:#0f172a;"></button>
+                    <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+                  </div>
+                </div>
+                <canvas class="draw-pad" width="760" height="145"></canvas>
+              </div>
+
+              <div style="margin:6px 0 8px;">
+                <button type="button" class="btn btn-sm no-print" data-toggle="b2c3-fric-sol" data-zh="👁️ 查看参考答案图示" data-i18n-mode="inline">👁️ Show Model Friction Arrows</button>
+              </div>
+              <div id="b2c3-fric-sol" class="model-sol teacher-reveal hidden">
+                <div class="diagram-row" style="margin:4px 0;">
+                  <div class="diagram-card">
+                    <svg viewBox="0 0 240 125" style="max-width:220px;">
+                      <polygon points="20,110 220,110 220,25" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+                      <g transform="translate(125,63) rotate(-23)">
+                        <rect x="-24" y="-26" width="48" height="26" rx="3" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                        <line x1="5" y1="0" x2="-48" y2="0" stroke="#dc2626" stroke-width="3" marker-end="url(#arr-red)"/>
+                        <text x="-38" y="-7" font-size="11" font-weight="800" fill="#dc2626">friction</text>
+                      </g>
+                    </svg>
+                    <div class="diagram-caption" data-zh="(i) 沿斜面向上移动 → 摩擦力沿斜面向下">(i) Moving up → friction points down the slope</div>
+                  </div>
+                  <div class="diagram-card">
+                    <svg viewBox="0 0 240 125" style="max-width:220px;">
+                      <polygon points="20,110 220,110 220,25" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+                      <g transform="translate(125,63) rotate(-23)">
+                        <rect x="-24" y="-26" width="48" height="26" rx="3" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                        <line x1="-5" y1="0" x2="48" y2="0" stroke="#dc2626" stroke-width="3" marker-end="url(#arr-red)"/>
+                        <text x="10" y="-7" font-size="11" font-weight="800" fill="#dc2626">friction</text>
+                      </g>
+                    </svg>
+                    <div class="diagram-caption" data-zh="(ii) 有滑下趋势 → 摩擦力沿斜面向上">(ii) Tendency to slide down → friction points up the slope</div>
+                  </div>
+                </div>
+              </div>
+
+              <div style="margin-top:6px;" data-zh="• 平滑的表面不会对其他物体施加摩擦力。">&bull; A smooth surface does not exert friction on other objects.</div>
+
+              <div style="margin-top:10px;" data-zh="(b) <strong>法向力</strong><br/>• 一个表面与物体接触时，会对该物体施加的力<br/>• 方向：{{b2c3_31b2}} 表面">
+                (b) <strong>Normal force</strong><br/>
+                &bull; acting on an object by the surface in contact with it<br/>
+                &bull; direction: <span class="blank-wrap"><input class="blank" data-id="b2c3_31b2" data-ans="perpendicular|垂直于|垂直" style="width:120px;" /><span class="teacher-ans">perpendicular</span></span> to the surface
+              </div>
+
+              <div class="diagram-row">
+                <div class="diagram-card">
+                  <svg viewBox="0 0 220 115" style="max-width:210px;">
+                    <line x1="20" y1="95" x2="200" y2="95" stroke="#475569" stroke-width="2.5"/>
+                    <rect x="75" y="55" width="70" height="40" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+                    <line x1="110" y1="95" x2="110" y2="20" stroke="#15803d" stroke-width="3" marker-end="url(#arr-green)"/>
+                    <rect x="110" y="84" width="11" height="11" fill="none" stroke="#15803d" stroke-width="1.5"/>
+                    <text x="122" y="30" font-size="11.5" font-weight="700" fill="#15803d">normal force</text>
+                  </svg>
+                  <div class="diagram-caption" data-zh="水平面上的法向力（垂直向上）">Normal force on a horizontal surface</div>
+                </div>
+                <div class="diagram-card">
+                  <svg viewBox="0 0 220 115" style="max-width:210px;">
+                    <polygon points="20,105 200,105 200,25" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+                    <g transform="translate(115,61) rotate(-24)">
+                      <rect x="-24" y="-26" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+                      <line x1="0" y1="0" x2="0" y2="-56" stroke="#15803d" stroke-width="3" marker-end="url(#arr-green)"/>
+                      <rect x="0" y="-9" width="9" height="9" fill="none" stroke="#15803d" stroke-width="1.5"/>
+                    </g>
+                    <text x="30" y="28" font-size="11.5" font-weight="700" fill="#15803d">normal force</text>
+                  </svg>
+                  <div class="diagram-caption" data-zh="斜面上的法向力（垂直于斜面）">Normal force on a slope</div>
+                </div>
+              </div>
+
+              <div style="margin-top:8px;" data-zh="(c) <strong>张力</strong><br/>• 绳索绷紧时产生的力<br/>• 方向：总是沿着绳索 {{b2c3_31b3}} 物体<br/>• 在绳子的每一点上，张力的量值都 {{b2c3_31b4}}">
+                (c) <strong>Tension</strong><br/>
+                &bull; exists when a string is stretched<br/>
+                &bull; direction: always <span class="blank-wrap"><input class="blank" data-id="b2c3_31b3" data-ans="pulls|pull|拉" style="width:75px;" /><span class="teacher-ans">pulls</span></span> objects along the string<br/>
+                &bull; <span class="blank-wrap"><select class="blank-select" data-id="b2c3_31b4" data-ans="same|相同"><option value="">--</option><option value="same">same</option><option value="different">different</option></select><span class="teacher-ans">same</span></span> magnitude at every point on the string
+              </div>
+
+              <div class="diagram-card" style="margin:8px 0;">
+                <svg viewBox="0 0 380 90" style="max-width:360px;">
+                  <rect x="30" y="25" width="54" height="36" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                  <rect x="296" y="25" width="54" height="36" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                  <line x1="84" y1="43" x2="296" y2="43" stroke="#64748b" stroke-width="2.2" stroke-dasharray="5 3"/>
+                  <line x1="84" y1="43" x2="152" y2="43" stroke="#dc2626" stroke-width="3" marker-end="url(#arr-red)"/>
+                  <text x="118" y="33" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">tension T₁</text>
+                  <line x1="296" y1="43" x2="228" y2="43" stroke="#dc2626" stroke-width="3" marker-end="url(#arr-red)"/>
+                  <text x="262" y="33" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">tension T₂</text>
+                  <text x="190" y="76" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0f3d7a">T₁ = T₂</text>
+                </svg>
+              </div>
+            </li>
+            <li>
+              <div data-zh="<strong>非接触力的例子：</strong><br/>(a) <strong>重量</strong><br/>• 地球施于物体的 {{b2c3_31b5}}<br/>• 方向：总是指向下（地球中心）<br/>(b) <strong>静电力和磁力</strong><br/>• 静电力在电荷之间出现<br/>• 磁力在磁铁之间出现<br/>• 两种力均可以是吸力或斥力">
+                <strong>Examples of non-contact force:</strong><br/>
+                (a) <strong>Weight</strong><br/>
+                &bull; the <span class="blank-wrap"><input class="blank" data-id="b2c3_31b5" data-ans="gravitational force|gravity|重力" style="width:145px;" /><span class="teacher-ans">gravitational force</span></span> acting on an object by the Earth<br/>
+                &bull; direction: always points downwards (to the centre of the Earth)<br/>
+                (b) <strong>Electrostatic and magnetic force</strong><br/>
+                &bull; electrostatic force exists between electric charges<br/>
+                &bull; magnetic force exists between magnets<br/>
+                &bull; both kinds of force can be attractive or repulsive
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Part C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="隔离体图" data-i18n-mode="inline">Free-body diagrams</h3></div>
+          <ol class="ws-list">
+            <li data-zh="隔离体图用来显示所有作用于物体的 {{b2c3_31c1}}。">
+              A free-body diagram displays all the <span class="blank-wrap"><input class="blank" data-id="b2c3_31c1" data-ans="forces|force|力" style="width:90px;" /><span class="teacher-ans">forces</span></span> acting on an object.
+            </li>
+          </ol>
+
+          <div class="diagram-row">
+            <div class="diagram-card">
+              <svg viewBox="0 0 220 135" style="max-width:210px;">
+                <polygon points="20,120 200,120 200,35" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+                <g transform="translate(115,74) rotate(-25)">
+                  <rect x="-24" y="-26" width="48" height="26" rx="3" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                </g>
+              </svg>
+              <div class="diagram-caption" data-zh="在斜面上静止的盒子">a box resting on a slope</div>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 220 135" style="max-width:210px;">
+                <g transform="translate(115,74) rotate(-25)">
+                  <rect x="-24" y="-26" width="48" height="26" rx="3" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                  <line x1="0" y1="0" x2="0" y2="-54" stroke="#15803d" stroke-width="2.8" marker-end="url(#arr-green)"/>
+                  <line x1="0" y1="0" x2="46" y2="0" stroke="#dc2626" stroke-width="2.8" marker-end="url(#arr-red)"/>
+                </g>
+                <line x1="110" y1="64" x2="110" y2="122" stroke="#2563eb" stroke-width="2.8" marker-end="url(#arr-blue)"/>
+                <text x="128" y="20" font-size="11" font-weight="700" fill="#15803d">normal force</text>
+                <text x="155" y="54" font-size="11" font-weight="700" fill="#dc2626">friction</text>
+                <text x="118" y="122" font-size="11" font-weight="700" fill="#2563eb">weight</text>
+              </svg>
+              <div class="diagram-caption" data-zh="隔离体图">free-body diagram</div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 1</span>
+              <button type="button" class="btn btn-sm no-print" data-toggle="b2c3-qc1-sol" data-zh="👁️ 查看参考隔离体图" data-i18n-mode="inline">👁️ Show Model FBDs</button>
+            </div>
+            <div data-zh="下图中，盒子 A 和 B 以绳子连接，两者都静止不动。试绘画盒子 A 和 B 各自的隔离体图。">In the figure below, boxes A and B are connected by a string and both of them are stationary. Draw the free-body diagram for each box.</div>
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 360 155" style="max-width:340px;">
+                <!-- Table -->
+                <rect x="20" y="68" width="230" height="16" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+                <rect x="36" y="84" width="16" height="62" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+                <rect x="220" y="84" width="16" height="62" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+                <!-- Pulley -->
+                <circle cx="258" cy="64" r="12" fill="#f8fafc" stroke="#334155" stroke-width="2.2"/>
+                <circle cx="258" cy="64" r="3" fill="#334155"/>
+                <!-- Box A -->
+                <rect x="110" y="34" width="60" height="34" rx="3" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                <text x="140" y="56" text-anchor="middle" font-size="13" font-weight="800" fill="#78350f">box A</text>
+                <!-- String -->
+                <line x1="170" y1="52" x2="258" y2="52" stroke="#334155" stroke-width="2"/>
+                <line x1="270" y1="64" x2="270" y2="104" stroke="#334155" stroke-width="2"/>
+                <!-- Box B -->
+                <rect x="248" y="104" width="44" height="34" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+                <text x="270" y="126" text-anchor="middle" font-size="13" font-weight="800" fill="#1e3a8a">box B</text>
+                <text x="135" y="104" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">rough horizontal table surface</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解（请在画板上画出盒子 A 和盒子 B 的隔离体图）" data-i18n-mode="inline">Solution (Draw FBDs for Box A &amp; Box B)</div>
+              <div class="canvas-shell no-print">
+                <div class="canvas-bar">
+                  <span data-zh="✏️ 左侧画盒子 A，右侧画盒子 B" data-i18n-mode="inline">✏️ Left: Box A &nbsp;|&nbsp; Right: Box B</span>
+                  <div class="pen-group">
+                    <button type="button" class="pen-dot active" data-color="#0f172a" style="background:#0f172a;"></button>
+                    <button type="button" class="pen-dot" data-color="#dc2626" style="background:#dc2626;"></button>
+                    <button type="button" class="pen-dot" data-color="#2563eb" style="background:#2563eb;"></button>
+                    <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+                  </div>
+                </div>
+                <canvas class="draw-pad" width="760" height="170"></canvas>
+              </div>
+              <div id="b2c3-qc1-sol" class="model-sol teacher-reveal hidden">
+                <div class="diagram-row" style="margin:4px 0;">
+                  <div class="diagram-card">
+                    <svg viewBox="0 0 220 140" style="max-width:210px;">
+                      <rect x="82" y="54" width="56" height="32" rx="3" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                      <text x="110" y="75" text-anchor="middle" font-size="12" font-weight="800" fill="#78350f">A</text>
+                      <line x1="110" y1="54" x2="110" y2="16" stroke="#15803d" stroke-width="2.6" marker-end="url(#arr-green)"/>
+                      <text x="118" y="24" font-size="10.5" font-weight="700" fill="#15803d">normal force</text>
+                      <line x1="110" y1="86" x2="110" y2="126" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+                      <text x="118" y="126" font-size="10.5" font-weight="700" fill="#2563eb">weight</text>
+                      <line x1="138" y1="70" x2="188" y2="70" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arr-red)"/>
+                      <text x="165" y="62" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">tension</text>
+                      <line x1="82" y1="70" x2="32" y2="70" stroke="#d97706" stroke-width="2.6" marker-end="url(#arr-amber)"/>
+                      <text x="52" y="62" text-anchor="middle" font-size="10.5" font-weight="700" fill="#d97706">friction</text>
+                    </svg>
+                    <div class="diagram-caption" data-zh="盒子 A：法向力（上）、重量（下）、张力（右）、摩擦力（左）">Box A: normal force, weight, tension, friction</div>
+                  </div>
+                  <div class="diagram-card">
+                    <svg viewBox="0 0 220 140" style="max-width:210px;">
+                      <rect x="86" y="54" width="48" height="32" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+                      <text x="110" y="75" text-anchor="middle" font-size="12" font-weight="800" fill="#1e3a8a">B</text>
+                      <line x1="110" y1="54" x2="110" y2="16" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arr-red)"/>
+                      <text x="118" y="26" font-size="10.5" font-weight="700" fill="#dc2626">tension</text>
+                      <line x1="110" y1="86" x2="110" y2="126" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+                      <text x="118" y="126" font-size="10.5" font-weight="700" fill="#2563eb">weight</text>
+                    </svg>
+                    <div class="diagram-caption" data-zh="盒子 B：张力（上）、重量（下）">Box B: tension, weight</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part D -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">D</span><h3 class="part-title" data-zh="净力" data-i18n-mode="inline">Net force</h3></div>
+          <ol class="ws-list">
+            <li data-zh="把所有作用于物体的力加起来，所得到的就是作用于物体的 {{b2c3_31d1}}。">
+              All the forces acting on an object can be added up and the result is the <span class="blank-wrap"><input class="blank" data-id="b2c3_31d1" data-ans="net force|净力" style="width:100px;" /><span class="teacher-ans">net force</span></span>.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 2</span>
+              <button type="button" class="btn btn-sm no-print" data-toggle="b2c3-qc2-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="求作用于图中物体的净力。">Find the net force acting on the object.</div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 340 85" style="max-width:320px;">
+                <rect x="135" y="22" width="60" height="40" rx="5" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                <!-- Left forces: 2 N and 10 N -->
+                <line x1="135" y1="33" x2="90" y2="33" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+                <text x="72" y="37" text-anchor="end" font-size="12" font-weight="700" fill="#2563eb">2 N</text>
+                <line x1="135" y1="52" x2="62" y2="52" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+                <text x="54" y="56" text-anchor="end" font-size="12" font-weight="700" fill="#2563eb">10 N</text>
+                <!-- Right force: 18 N -->
+                <line x1="195" y1="42" x2="292" y2="42" stroke="#dc2626" stroke-width="2.8" marker-end="url(#arr-red)"/>
+                <text x="300" y="46" font-size="12" font-weight="700" fill="#dc2626">18 N</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="取向右为正。<br/>净力 = 18 + (−2) + (−10) = {{b2c3_qc2_1}} N<br/>作用于物体的净力是 {{b2c3_qc2_2}}。">
+                Take the direction to the right as positive.<br/>
+                Net force = 18 + (&minus;2) + (&minus;10) = <span class="blank-wrap"><input class="blank" data-id="b2c3_qc2_1" data-ans="6|6 N" style="width:65px;" /><span class="teacher-ans">6</span></span> N<br/>
+                The net force is <span class="blank-wrap"><input class="blank" data-id="b2c3_qc2_2" data-ans="6 N (to the right)|6 N to the right|向右 6 N|向右6 N" style="width:155px;" /><span class="teacher-ans">6 N (to the right)</span></span>.
+              </div>
+              <div id="b2c3-qc2-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：取向右为正。净力 = 18 + (−2) + (−10) = 6 N。因此净力是向右 6 N。">
+                Take right as positive. Net force = 18 + (&minus;2) + (&minus;10) = 6 N. The net force is 6 N (to the right).
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.2 NEWTON'S FIRST LAW OF MOTION                     -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-2">
+        <div class="sec-banner"><span class="sec-num">3.2</span><h2 class="sec-name" data-zh="牛顿第一运动定律" data-i18n-mode="inline">Newton’s first law of motion</h2></div>
+
+        <!-- Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="力和惯性" data-i18n-mode="inline">Force and inertia</h3></div>
+
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：摩擦运动与无摩擦运动" data-i18n-mode="inline">Experiment: Motion with and without friction</div>
+            <ol class="ws-list">
+              <li data-zh="如图设置实验仪器（气垫导轨、小车、运动感应器、气泵）。">Set the apparatus as shown (air track, glider, motion sensor, air pump).</li>
+              <li data-zh="关掉气泵，把小车放在运动感应器附近，并轻推它一下。">Without turning on the pump, give a soft push to the glider from a position close to the motion sensor.</li>
+              <li data-zh="启动气泵，在相同位置轻推小车一下。">Turn on the air pump. Give a soft push to the glider from the same position.</li>
+            </ol>
+            <div style="margin-top:6px;" data-zh="<strong>实验结果：</strong><br/>从步骤 3 所得的 <em>s</em>–<em>t</em> 线图是 {{b2c3_32e1}}。<br/>这印证了没有摩擦力时，物体会以 {{b2c3_32e2}} 移动。">
+              <strong>Result:</strong><br/>
+              The <em>s</em>&minus;<em>t</em> graph obtained in step 3 is a <span class="blank-wrap"><input class="blank" data-id="b2c3_32e1" data-ans="straight line|直线" style="width:115px;" /><span class="teacher-ans">straight line</span></span>.<br/>
+              This shows that when there is no friction, an object moves at a <span class="blank-wrap"><input class="blank" data-id="b2c3_32e2" data-ans="constant|恒速度|恒定" style="width:95px;" /><span class="teacher-ans">constant</span></span> velocity.
+            </div>
+          </div>
+
+          <ol class="ws-list">
+            <li data-zh="惯性指物体维持在 {{b2c3_32a1}} 状态或 {{b2c3_32a2}} 运动状态的倾向。">
+              Inertia is the tendency of an object to maintain its state of <span class="blank-wrap"><input class="blank" data-id="b2c3_32a1" data-ans="rest|静止" style="width:75px;" /><span class="teacher-ans">rest</span></span> or of <span class="blank-wrap"><input class="blank" data-id="b2c3_32a2" data-ans="constant|恒速度|匀速" style="width:95px;" /><span class="teacher-ans">constant</span></span> velocity.
+            </li>
+          </ol>
+        </div>
+
+        <!-- Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="惯性与质量" data-i18n-mode="inline">Inertia and mass</h3></div>
+          <ol class="ws-list">
+            <li data-zh="物体的质量反映 {{b2c3_32b1}} 的大小。">
+              Mass is a measure of an object’s <span class="blank-wrap"><input class="blank" data-id="b2c3_32b1" data-ans="inertia|惯性" style="width:95px;" /><span class="teacher-ans">inertia</span></span>.
+            </li>
+            <li data-zh="在国际单位制中，质量的单位是 {{b2c3_32b2}}（又称千克），简写为 {{b2c3_32b3}}。">
+              The SI unit of mass is the <span class="blank-wrap"><input class="blank" data-id="b2c3_32b2" data-ans="kilogram|公斤|千克" style="width:100px;" /><span class="teacher-ans">kilogram</span></span>, written as <span class="blank-wrap"><input class="blank" data-id="b2c3_32b3" data-ans="kg" style="width:55px;" /><span class="teacher-ans">kg</span></span>.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header"><span class="qc-badge">⚡ Quick Check 3</span></div>
+            <div data-zh="静止的货车上放着一箱货物。货车向前加速时，货物由车厢的中央移到后方，试解释原因。">A box is placed inside a stationary lorry. When the lorry accelerates forwards, the box moves from the middle to the back of the cargo compartment. Explain why this happens.</div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 340 100" style="max-width:320px;">
+                <!-- Cargo bed -->
+                <rect x="45" y="18" width="160" height="54" rx="3" fill="#f1f5f9" stroke="#334155" stroke-width="2.2"/>
+                <!-- Cab -->
+                <path d="M205,34 L250,34 L268,52 L268,72 L205,72 Z" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.2"/>
+                <rect x="216" y="40" width="28" height="15" rx="2" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.4"/>
+                <!-- Wheels -->
+                <circle cx="88" cy="76" r="13" fill="#334155"/><circle cx="88" cy="76" r="5" fill="#cbd5e1"/>
+                <circle cx="238" cy="76" r="13" fill="#334155"/><circle cx="238" cy="76" r="5" fill="#cbd5e1"/>
+                <!-- Box -->
+                <rect x="112" y="42" width="32" height="28" rx="2" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                <text x="128" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#78350f">box</text>
+                <!-- Acceleration arrow -->
+                <line x1="276" y1="45" x2="322" y2="45" stroke="#dc2626" stroke-width="2.8" marker-end="url(#arr-red)"/>
+                <text x="299" y="37" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">a</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="货车由静止向前加速时，货物因 {{b2c3_qc3_2}} 而倾向保持原来的 {{b2c3_qc3_1}} 状态，所以相对于货车，货物会向后移动。">
+                When the lorry accelerates forwards from rest, the box tends to remain in a state of <span class="blank-wrap"><input class="blank" data-id="b2c3_qc3_1" data-ans="rest|静止" style="width:75px;" /><span class="teacher-ans">rest</span></span> due to <span class="blank-wrap"><input class="blank" data-id="b2c3_qc3_2" data-ans="inertia|惯性" style="width:85px;" /><span class="teacher-ans">inertia</span></span>. As a result, it moves backwards relative to the lorry.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="牛顿第一运动定律" data-i18n-mode="inline">Newton’s first law of motion</h3></div>
+          <ol class="ws-list">
+            <li data-zh="牛顿第一运动定律指出：<br/>物体除非受净力作用，否则都会保持 {{b2c3_32c1}} 状态或匀速运动（以 {{b2c3_32c2}} 移动）状态。">
+              Newton’s first law of motion states that:<br/>
+              Every object remains in a state of <span class="blank-wrap"><input class="blank" data-id="b2c3_32c1" data-ans="rest|静止" style="width:75px;" /><span class="teacher-ans">rest</span></span> or uniform motion (i.e. constant <span class="blank-wrap"><input class="blank" data-id="b2c3_32c2" data-ans="velocity|恒速度|速度" style="width:95px;" /><span class="teacher-ans">velocity</span></span>) unless acted on by a net force.
+            </li>
+          </ol>
+
+          <div class="diagram-row">
+            <div class="diagram-card">
+              <svg viewBox="0 0 240 95" style="max-width:230px;">
+                <line x1="16" y1="74" x2="224" y2="74" stroke="#64748b" stroke-width="2.2"/>
+                <rect x="75" y="42" width="48" height="30" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+                <line x1="123" y1="32" x2="170" y2="32" stroke="#15803d" stroke-width="2.4" marker-end="url(#arr-green)"/>
+                <text x="148" y="25" text-anchor="middle" font-size="11.5" font-weight="700" fill="#15803d">v (constant)</text>
+                <text x="120" y="90" text-anchor="middle" font-size="11" fill="#475569">smooth surface (moving at v initially)</text>
+              </svg>
+              <div class="diagram-caption" data-zh="如果没有摩擦力，物体会保持以恒速度移动。">If there is no friction, an object will move forever with a constant velocity.</div>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 240 95" style="max-width:230px;">
+                <line x1="16" y1="74" x2="224" y2="74" stroke="#64748b" stroke-width="2.5" stroke-dasharray="4 3"/>
+                <rect x="92" y="42" width="48" height="30" rx="3" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                <line x1="140" y1="57" x2="195" y2="57" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arr-red)"/>
+                <text x="172" y="49" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">F</text>
+                <line x1="92" y1="68" x2="38" y2="68" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+                <text x="64" y="60" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">f</text>
+                <text x="120" y="90" text-anchor="middle" font-size="11" fill="#475569">rough surface (F = f ⇒ constant v)</text>
+              </svg>
+              <div class="diagram-caption" data-zh="如果物体受摩擦力作用，要让物体以恒速移动，便须对物体施力来 {{b2c3_32c3}} 摩擦力。">
+                If there is friction acting on the object, a force which <span class="blank-wrap"><input class="blank" data-id="b2c3_32c3" data-ans="balances|cancels|offsets|抵消" style="width:90px;" /><span class="teacher-ans">balances</span></span> the friction is required to keep the object moving at a constant speed.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.3 NEWTON'S SECOND LAW OF MOTION                    -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-3">
+        <div class="sec-banner"><span class="sec-num">3.3</span><h2 class="sec-name" data-zh="牛顿第二运动定律" data-i18n-mode="inline">Newton’s second law of motion</h2></div>
+
+        <!-- Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="净力、加速度和质量" data-i18n-mode="inline">Net force, acceleration and mass</h3></div>
+          <ol class="ws-list">
+            <li data-zh="牛顿第二运动定律指出：<br/>物体的加速度 <em>a</em> 与作用于它的 {{b2c3_33a2}} <em>F</em><sub>net</sub> 成正比，与它的 {{b2c3_33a3}} <em>m</em> 成反比；加速度与净力方向 {{b2c3_33a1}}。">
+              Newton’s second law of motion states that:<br/>
+              The acceleration <em>a</em> of an object is directly proportional to, and in the <span class="blank-wrap"><select class="blank-select" data-id="b2c3_33a1" data-ans="same|相同"><option value="">--</option><option value="same">same</option><option value="opposite">opposite</option></select><span class="teacher-ans">same</span></span> direction as, the <span class="blank-wrap"><input class="blank" data-id="b2c3_33a2" data-ans="net force|净力" style="width:95px;" /><span class="teacher-ans">net force</span></span> <em>F</em><sub>net</sub> acting on it, and inversely proportional to the <span class="blank-wrap"><input class="blank" data-id="b2c3_33a3" data-ans="mass|质量" style="width:75px;" /><span class="teacher-ans">mass</span></span> <em>m</em> of the object.
+            </li>
+          </ol>
+
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：加速度、净力和质量的关系" data-i18n-mode="inline">Experiment: Relationship between acceleration, net force and mass</div>
+            <div style="font-weight:700; margin-top:4px;" data-zh="甲部：净力怎样影响加速度？">Part I: How does net force affect acceleration?</div>
+            <ol class="ws-list">
+              <li data-zh="如图所示装置实验器材，调整跑道的斜度以补偿摩擦作用。">Set up the apparatus as shown. Adjust the runway for friction compensation.</li>
+              <li data-zh="开始记录数据，以橡筋拉动小车，过程中橡筋延伸的幅度须保持不变。">Start data-logging. Move the trolley by pulling the elastic thread. The elastic thread should be stretched by the same amount all the time.</li>
+              <li data-zh="从所得的 <em>v</em>–<em>t</em> 线图找出小车的 {{b2c3_33e1}} <em>a</em>。">Find the <span class="blank-wrap"><input class="blank" data-id="b2c3_33e1" data-ans="acceleration|加速度" style="width:110px;" /><span class="teacher-ans">acceleration</span></span> <em>a</em> of the trolley from the <em>v</em>&minus;<em>t</em> graph obtained.</li>
+              <li data-zh="以 2 条、3 条和 4 条橡筋轮流重复步骤 2 和 3，每次橡筋延伸的幅度须相同。">Repeat steps 2 and 3 with 2, 3 and 4 elastic threads stretched by the same amount.</li>
+              <li data-zh="标绘加速度 <em>a</em> 对橡筋数量（净力 <em>F</em><sub>net</sub>）的关系线图。">Plot a graph of acceleration <em>a</em> against number of elastic threads (net force <em>F</em><sub>net</sub>).</li>
+            </ol>
+            <div style="font-weight:700; margin-top:6px;" data-zh="乙部：质量怎样影响加速度？">Part II: How does mass affect acceleration?</div>
+            <ol class="ws-list" start="6">
+              <li data-zh="改变小车的质量 <em>m</em>，并重复步骤 2 和 3。">Repeat steps 2 and 3 by changing the mass <em>m</em> of the trolley.</li>
+              <li data-zh="标绘加速度 <em>a</em> 对 1/<em>m</em> 的关系线图。">Plot a graph of <em>a</em> against 1/<em>m</em>.</li>
+            </ol>
+
+            <div class="diagram-row">
+              <div class="diagram-card">
+                <svg viewBox="0 0 200 135" style="max-width:190px;">
+                  <line x1="35" y1="110" x2="180" y2="110" stroke="#334155" stroke-width="2" marker-end="url(#arr-dark)"/>
+                  <line x1="35" y1="110" x2="35" y2="16" stroke="#334155" stroke-width="2" marker-end="url(#arr-dark)"/>
+                  <line x1="35" y1="110" x2="162" y2="26" stroke="#2563eb" stroke-width="2.8"/>
+                  <text x="22" y="22" font-size="13" font-weight="700" font-style="italic" fill="#0f172a">a</text>
+                  <text x="172" y="126" text-anchor="middle" font-size="12" font-weight="700" font-style="italic" fill="#0f172a">Fₙₑₜ</text>
+                  <text x="24" y="122" font-size="11.5" fill="#475569">0</text>
+                </svg>
+              </div>
+              <div class="diagram-card">
+                <svg viewBox="0 0 200 135" style="max-width:190px;">
+                  <line x1="35" y1="110" x2="180" y2="110" stroke="#334155" stroke-width="2" marker-end="url(#arr-dark)"/>
+                  <line x1="35" y1="110" x2="35" y2="16" stroke="#334155" stroke-width="2" marker-end="url(#arr-dark)"/>
+                  <line x1="35" y1="110" x2="162" y2="26" stroke="#dc2626" stroke-width="2.8"/>
+                  <text x="22" y="22" font-size="13" font-weight="700" font-style="italic" fill="#0f172a">a</text>
+                  <text x="172" y="126" text-anchor="middle" font-size="12" font-weight="700" font-style="italic" fill="#0f172a">1/m</text>
+                  <text x="24" y="122" font-size="11.5" fill="#475569">0</text>
+                </svg>
+              </div>
+            </div>
+
+            <div data-zh="<strong>实验结果：</strong><br/>两幅线图都是穿过 {{b2c3_33e3}} 的 {{b2c3_33e2}}，由此可知：<br/>• <em>m</em> 不变时，<em>a</em> ∝ {{b2c3_33e4}}<br/>• <em>F</em><sub>net</sub> 不变时，<em>a</em> ∝ {{b2c3_33e5}}">
+              <strong>Result:</strong><br/>
+              Both graphs are <span class="blank-wrap"><input class="blank" data-id="b2c3_33e2" data-ans="straight lines|straight line|直线" style="width:115px;" /><span class="teacher-ans">straight lines</span></span> passing through the <span class="blank-wrap"><input class="blank" data-id="b2c3_33e3" data-ans="origin|原点" style="width:75px;" /><span class="teacher-ans">origin</span></span>.<br/>
+              Therefore,<br/>
+              &bull; for constant <em>m</em>, <em>a</em> &prop; <span class="blank-wrap"><input class="blank" data-id="b2c3_33e4" data-ans="Fnet|F_net|F" style="width:65px;" /><span class="teacher-ans">F_net</span></span><br/>
+              &bull; for constant <em>F</em><sub>net</sub>, <em>a</em> &prop; <span class="blank-wrap"><input class="blank" data-id="b2c3_33e5" data-ans="1/m" style="width:65px;" /><span class="teacher-ans">1/m</span></span>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="牛顿第二运动定律通常写作：<em>F</em><sub>net</sub> = {{b2c3_33a4}}">
+              Newton’s second law of motion is commonly written as:
+              <span class="math-box"><span class="math-var">F</span><sub>net</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c3_33a4" data-ans="ma|m*a" style="width:65px;" /><span class="teacher-ans">ma</span></span></span>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="应用牛顿第二运动定律解题" data-i18n-mode="inline">Solving problems using Newton’s second law of motion</h3></div>
+          <ol class="ws-list">
+            <li data-zh="解题流程：">Flow of solving problems:</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:8px 0;">
+            <svg viewBox="0 0 640 70" style="max-width:620px;">
+              <rect x="6" y="14" width="136" height="42" rx="7" fill="#eaf1fb" stroke="#0f3d7a" stroke-width="1.8"/>
+              <text x="74" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="#0f3d7a">1. Draw free-body</text>
+              <text x="74" y="47" text-anchor="middle" font-size="11" font-weight="700" fill="#0f3d7a">diagram</text>
+              <line x1="142" y1="35" x2="168" y2="35" stroke="#0f3d7a" stroke-width="2" marker-end="url(#arr-dark)"/>
+              <rect x="172" y="14" width="136" height="42" rx="7" fill="#eaf1fb" stroke="#0f3d7a" stroke-width="1.8"/>
+              <text x="240" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="#0f3d7a">2. Choose positive</text>
+              <text x="240" y="47" text-anchor="middle" font-size="11" font-weight="700" fill="#0f3d7a">direction</text>
+              <line x1="308" y1="35" x2="334" y2="35" stroke="#0f3d7a" stroke-width="2" marker-end="url(#arr-dark)"/>
+              <rect x="338" y="14" width="136" height="42" rx="7" fill="#eaf1fb" stroke="#0f3d7a" stroke-width="1.8"/>
+              <text x="406" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="#0f3d7a">3. Find net force</text>
+              <text x="406" y="47" text-anchor="middle" font-size="11" font-weight="700" fill="#0f3d7a">Fₙₑₜ</text>
+              <line x1="474" y1="35" x2="500" y2="35" stroke="#0f3d7a" stroke-width="2" marker-end="url(#arr-dark)"/>
+              <rect x="504" y="14" width="130" height="42" rx="7" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+              <text x="569" y="39" text-anchor="middle" font-size="12" font-weight="800" fill="#1e3a8a">4. Apply Fₙₑₜ = ma</text>
+            </svg>
+            <div class="diagram-caption" data-zh="1. 绘画隔离体图 → 2. 选定正方向 → 3. 求出净力 F_net → 4. 应用 F_net = ma">1. Draw FBD &rarr; 2. Choose positive direction &rarr; 3. Find F<sub>net</sub> &rarr; 4. Apply F<sub>net</sub> = ma</div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button type="button" class="btn btn-sm no-print" data-toggle="b2c3-qc4-sol" data-zh="👁️ 查看示范步骤与隔离体图" data-i18n-mode="inline">👁️ Show Model FBD &amp; Steps</button>
+            </div>
+            <div data-zh="汽车以 4 m s<sup>−2</sup> 向右加速，推进力为 5000 N，作用于汽车的摩擦力为 600 N。求汽车的质量。">A car accelerates towards the right at 4 m s<sup>&minus;2</sup> with a driving force of 5000 N. The friction acting on the car is 600 N. Find the mass of the car.</div>
+            <div class="qc-solution">
+              <div data-zh="绘画汽车的隔离体图：">Draw the free-body diagram for the car:</div>
+              <div class="canvas-shell no-print">
+                <div class="canvas-bar">
+                  <span data-zh="✏️ 草图板：画出汽车的隔离体图（推进力 D、摩擦力 f、法向力 R、重量 W）" data-i18n-mode="inline">✏️ Sketch Pad: Draw the FBD for the car</span>
+                  <div class="pen-group">
+                    <button type="button" class="pen-dot active" data-color="#0f172a" style="background:#0f172a;"></button>
+                    <button type="button" class="pen-dot" data-color="#dc2626" style="background:#dc2626;"></button>
+                    <button type="button" class="pen-dot" data-color="#2563eb" style="background:#2563eb;"></button>
+                    <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+                  </div>
+                </div>
+                <canvas class="draw-pad" width="760" height="145"></canvas>
+              </div>
+              <div data-zh="取向右为正。根据 <em>F</em><sub>net</sub> = <em>ma</em>，<br/>5000 − 600 = <em>m</em> × 4 ⇒ 汽车的质量是 {{b2c3_qc4_1}}。">
+                Take the direction to the right as positive. By <em>F</em><sub>net</sub> = <em>ma</em>,<br/>
+                5000 &minus; 600 = <em>m</em> &times; 4 &rArr; The mass of the car is <span class="blank-wrap"><input class="blank" data-id="b2c3_qc4_1" data-ans="1100 kg|1100kg|1100" style="width:95px;" /><span class="teacher-ans">1100 kg</span></span>.
+              </div>
+              <div id="b2c3-qc4-sol" class="model-sol teacher-reveal hidden">
+                <div class="diagram-card" style="margin:6px 0;">
+                  <svg viewBox="0 0 280 140" style="max-width:265px;">
+                    <rect x="98" y="54" width="84" height="32" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+                    <text x="140" y="75" text-anchor="middle" font-size="12" font-weight="800" fill="#1e3a8a">Car</text>
+                    <line x1="140" y1="54" x2="140" y2="16" stroke="#15803d" stroke-width="2.6" marker-end="url(#arr-green)"/>
+                    <text x="148" y="25" font-size="10.5" font-weight="700" fill="#15803d">normal force R</text>
+                    <line x1="140" y1="86" x2="140" y2="126" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+                    <text x="148" y="126" font-size="10.5" font-weight="700" fill="#2563eb">weight W</text>
+                    <line x1="182" y1="70" x2="255" y2="70" stroke="#dc2626" stroke-width="2.8" marker-end="url(#arr-red)"/>
+                    <text x="225" y="61" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">driving force D</text>
+                    <line x1="98" y1="70" x2="36" y2="70" stroke="#d97706" stroke-width="2.6" marker-end="url(#arr-amber)"/>
+                    <text x="62" y="61" text-anchor="middle" font-size="10.5" font-weight="700" fill="#d97706">friction f</text>
+                  </svg>
+                </div>
+                <div data-zh="示范步骤：5000 − 600 = m × 4 ⇒ 4400 = 4m ⇒ m = 1100 kg。">5000 &minus; 600 = m &times; 4 &rArr; 4400 = 4m &rArr; m = 1100 kg.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 5</span>
+              <button type="button" class="btn btn-sm no-print" data-toggle="b2c3-qc5-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="方块 A 的质量为 4 kg，位于粗糙的水平面上，受 20 N 的水平拉力作用，而水平面施于 A 的摩擦力为 15 N。<br/>(a) 求 A 的加速度。<br/>(b) 当 A 的速率达到 2.5 m s<sup>−1</sup> 时，20 N 的拉力突然消失。<br/>&nbsp;&nbsp;(i) 拉力刚消失时，求 A 的加速度。<br/>&nbsp;&nbsp;(ii) A 最终停下。求拉力消失后 A 移动的距离。">
+              Block A of mass 4 kg is placed on a rough horizontal surface and is pulled by a 20-N horizontal force. The friction acting on A is 15 N.<br/>
+              (a) Find the acceleration of A.<br/>
+              (b) The 20-N pulling force disappears when A’s speed is 2.5 m s<sup>&minus;1</sup>.<br/>
+              &nbsp;&nbsp;(i) Find the acceleration of A just after the pulling force disappears.<br/>
+              &nbsp;&nbsp;(ii) A stops eventually. Find the distance A travels after the pulling force disappears.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 320 82" style="max-width:300px;">
+                <line x1="20" y1="68" x2="300" y2="68" stroke="#475569" stroke-width="2.4" stroke-dasharray="5 3"/>
+                <rect x="125" y="28" width="60" height="38" rx="3" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                <text x="155" y="52" text-anchor="middle" font-size="13" font-weight="800" fill="#78350f">A</text>
+                <line x1="185" y1="47" x2="262" y2="47" stroke="#dc2626" stroke-width="2.8" marker-end="url(#arr-red)"/>
+                <text x="225" y="39" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">20 N</text>
+                <line x1="125" y1="60" x2="62" y2="60" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+                <text x="90" y="52" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">15 N</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="取向右为正。<br/>(a) 根据 <em>F</em><sub>net</sub> = <em>ma</em>，A 的加速度是 {{b2c3_qc5_a}}。">
+                Take the direction to the right as positive.<br/>
+                (a) By <em>F</em><sub>net</sub> = <em>ma</em>, the acceleration of A is <span class="blank-wrap"><input class="blank" data-id="b2c3_qc5_a" data-ans="1.25 m s^-2 to the right|1.25 m s-2 to the right|1.25 m/s^2 to the right|向右 1.25 m s^-2|向右1.25 m s^-2|1.25" style="width:175px;" /><span class="teacher-ans">1.25 m s⁻² to the right</span></span>.
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) (i) 拉力刚消失后，{{b2c3_qc5_b1}} 会成为作用于 A 的净力。根据 <em>F</em><sub>net</sub> = <em>ma</em>，A 的加速度是 {{b2c3_qc5_b2}}。">
+                (b) (i) Just after the pulling force disappears, the <span class="blank-wrap"><input class="blank" data-id="b2c3_qc5_b1" data-ans="friction|摩擦力" style="width:85px;" /><span class="teacher-ans">friction</span></span> becomes the net force acting on A. By <em>F</em><sub>net</sub> = <em>ma</em>, the acceleration of A is <span class="blank-wrap"><input class="blank" data-id="b2c3_qc5_b2" data-ans="3.75 m s^-2 to the left|3.75 m s-2 to the left|3.75 m/s^2 to the left|向左 3.75 m s^-2|向左3.75 m s^-2|-3.75" style="width:175px;" /><span class="teacher-ans">3.75 m s⁻² to the left</span></span>.
+              </div>
+              <div style="margin-top:6px;" data-zh="(ii) 根据 <em>v</em><sup>2</sup> = <em>u</em><sup>2</sup> + 2<em>as</em>，A 移动的距离是 {{b2c3_qc5_b3}}。">
+                (ii) By <em>v</em><sup>2</sup> = <em>u</em><sup>2</sup> + 2<em>as</em>, the distance travelled is <span class="blank-wrap"><input class="blank" data-id="b2c3_qc5_b3" data-ans="0.833 m|0.833m|0.833" style="width:90px;" /><span class="teacher-ans">0.833 m</span></span>.
+              </div>
+              <div id="b2c3-qc5-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 20 − 15 = 4a ⇒ a = 1.25 m s⁻²（向右）；(b)(i) −15 = 4a ⇒ a = −3.75 m s⁻²（即向左 3.75 m s⁻²）；(ii) 0 = 2.5² + 2(−3.75)s ⇒ s = 0.833 m。">
+                (a) 20 &minus; 15 = 4a &rArr; a = 1.25 m s⁻² (to the right). (b)(i) &minus;15 = 4a &rArr; a = &minus;3.75 m s⁻² (3.75 m s⁻² to the left). (ii) 0 = 2.5² + 2(&minus;3.75)s &rArr; s = 0.833 m.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.4 WEIGHT AND NEWTON'S SECOND LAW OF MOTION         -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-4">
+        <div class="sec-banner"><span class="sec-num">3.4</span><h2 class="sec-name" data-zh="重量与牛顿第二运动定律" data-i18n-mode="inline">Weight and Newton’s second law of motion</h2></div>
+
+        <!-- Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="重量" data-i18n-mode="inline">Weight</h3></div>
+          <ol class="ws-list">
+            <li data-zh="物体在地球上的重量是地球作用于它的 {{b2c3_34a1}}。<br/><em>W</em> = {{b2c3_34a2}}">
+              The weight of an object on the Earth is the <span class="blank-wrap"><input class="blank" data-id="b2c3_34a1" data-ans="gravitational force|gravity|重力" style="width:145px;" /><span class="teacher-ans">gravitational force</span></span> acting on it by the Earth.<br/>
+              <span class="math-box"><span class="math-var">W</span> = <span class="blank-wrap"><input class="blank" data-id="b2c3_34a2" data-ans="mg|m*g" style="width:65px;" /><span class="teacher-ans">mg</span></span></span>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="质量与重量" data-i18n-mode="inline">Mass and weight</h3></div>
+          <ol class="ws-list">
+            <li data-zh="下表列出质量和重量的分别：">The table below compares mass and weight:</li>
+          </ol>
+
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th style="width:24%;" data-zh="比较项目" data-i18n-mode="inline">Property</th>
+                <th style="width:38%;" data-zh="质量" data-i18n-mode="inline">Mass</th>
+                <th style="width:38%;" data-zh="重量" data-i18n-mode="inline">Weight</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th data-zh="意义" data-i18n-mode="inline">Meaning</th>
+                <td data-zh="反映物体 {{b2c3_34b1}} 的大小">measure of <span class="blank-wrap"><input class="blank" data-id="b2c3_34b1" data-ans="inertia|惯性" style="width:85px;" /><span class="teacher-ans">inertia</span></span> of object</td>
+                <td data-zh="等同作用于物体的 {{b2c3_34b2}}"><span class="blank-wrap"><input class="blank" data-id="b2c3_34b2" data-ans="gravitational force|gravity|重力" style="width:135px;" /><span class="teacher-ans">gravitational force</span></span> acting on object</td>
+              </tr>
+              <tr>
+                <th data-zh="单位" data-i18n-mode="inline">Unit</th>
+                <td data-zh="{{b2c3_34b3}} ({{b2c3_34b4}})"><span class="blank-wrap"><input class="blank" data-id="b2c3_34b3" data-ans="kilogram|公斤|千克" style="width:90px;" /><span class="teacher-ans">kilogram</span></span> (<span class="blank-wrap"><input class="blank" data-id="b2c3_34b4" data-ans="kg" style="width:48px;" /><span class="teacher-ans">kg</span></span>)</td>
+                <td data-zh="{{b2c3_34b5}} ({{b2c3_34b6}})"><span class="blank-wrap"><input class="blank" data-id="b2c3_34b5" data-ans="newton|牛顿" style="width:90px;" /><span class="teacher-ans">newton</span></span> (<span class="blank-wrap"><input class="blank" data-id="b2c3_34b6" data-ans="N" style="width:48px;" /><span class="teacher-ans">N</span></span>)</td>
+              </tr>
+              <tr>
+                <th data-zh="标量或矢量？" data-i18n-mode="inline">Scalar or vector?</th>
+                <td data-zh="{{b2c3_34b7}}"><span class="blank-wrap"><select class="blank-select" data-id="b2c3_34b7" data-ans="scalar|标量"><option value="">--</option><option value="scalar">scalar</option><option value="vector">vector</option></select><span class="teacher-ans">scalar</span></span></td>
+                <td data-zh="{{b2c3_34b8}}"><span class="blank-wrap"><select class="blank-select" data-id="b2c3_34b8" data-ans="vector|矢量"><option value="">--</option><option value="scalar">scalar</option><option value="vector">vector</option></select><span class="teacher-ans">vector</span></span></td>
+              </tr>
+              <tr>
+                <th data-zh="会否改变？" data-i18n-mode="inline">Does it change?</th>
+                <td data-zh="{{b2c3_34b9}}"><span class="blank-wrap"><select class="blank-select" data-id="b2c3_34b9" data-ans="no|不会"><option value="">--</option><option value="no">no</option><option value="yes">yes</option></select><span class="teacher-ans">no</span></span></td>
+                <td data-zh="{{b2c3_34b10}}，取决于 {{b2c3_34b11}}"><span class="blank-wrap"><select class="blank-select" data-id="b2c3_34b10" data-ans="yes|会"><option value="">--</option><option value="yes">yes</option><option value="no">no</option></select><span class="teacher-ans">yes</span></span>, depends on <span class="blank-wrap"><input class="blank" data-id="b2c3_34b11" data-ans="location|position|位置" style="width:85px;" /><span class="teacher-ans">location</span></span></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="重量可用弹簧秤量度。">Weight can be measured by a spring balance.</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:8px 0;">
+            <svg viewBox="0 0 320 135" style="max-width:300px;">
+              <!-- Support & spring balance -->
+              <line x1="70" y1="10" x2="150" y2="10" stroke="#334155" stroke-width="3"/>
+              <rect x="96" y="16" width="28" height="44" rx="4" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+              <line x1="110" y1="10" x2="110" y2="16" stroke="#334155" stroke-width="2"/>
+              <line x1="102" y1="26" x2="118" y2="26" stroke="#94a3b8" stroke-width="1.4"/>
+              <line x1="102" y1="36" x2="118" y2="36" stroke="#dc2626" stroke-width="2"/>
+              <line x1="102" y1="46" x2="118" y2="46" stroke="#94a3b8" stroke-width="1.4"/>
+              <!-- Hook & object -->
+              <line x1="110" y1="60" x2="110" y2="78" stroke="#334155" stroke-width="2"/>
+              <rect x="92" y="78" width="36" height="28" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+              <!-- Forces -->
+              <line x1="110" y1="78" x2="110" y2="48" stroke="#15803d" stroke-width="2.6" marker-end="url(#arr-green)"/>
+              <line x1="110" y1="106" x2="110" y2="132" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+              <text x="142" y="42" font-size="11" font-weight="700" fill="#15803d">pulling force R on object by hook</text>
+              <text x="142" y="122" font-size="11" font-weight="700" fill="#2563eb">weight W</text>
+              <text x="142" y="78" font-size="11" font-weight="600" fill="#475569">The reading gives the size of R.</text>
+            </svg>
+            <div class="diagram-caption" data-zh="弹簧秤读数显示钩施于物体的拉力 R 的大小">Spring balance reading gives the size of pulling force R</div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 6</span>
+              <button type="button" class="btn btn-sm no-print" data-toggle="b2c3-qc6-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="地球和水星的重力加速度分别是 9.81 m s<sup>−2</sup> 和 3.72 m s<sup>−2</sup>。如果某物体在地球上的重量是 60 N，它的质量和它在水星上的重量是多少？">The acceleration due to gravity on the Earth and on Mercury are 9.81 m s<sup>&minus;2</sup> and 3.72 m s<sup>&minus;2</sup> respectively. If an object weighs 60 N on the Earth, what is its mass and its weight on Mercury?</div>
+            <div class="qc-solution">
+              <div data-zh="应用 <em>W</em> = <em>mg</em>。<br/>物体的质量 = <em>W</em> / <em>g</em> = 60 / 9.81 = {{b2c3_qc6_1}}<br/>物体在水星上的重量 = <em>mg</em><sub>M</sub> = 6.12 × 3.72 = {{b2c3_qc6_2}}">
+                Apply <em>W</em> = <em>mg</em>.<br/>
+                Mass of the object = <em>W</em> / <em>g</em> = 60 / 9.81 = <span class="blank-wrap"><input class="blank" data-id="b2c3_qc6_1" data-ans="6.12 kg|6.12kg|6.12" style="width:90px;" /><span class="teacher-ans">6.12 kg</span></span><br/>
+                Weight on Mercury = <em>mg</em><sub>M</sub> = 6.12 &times; 3.72 = <span class="blank-wrap"><input class="blank" data-id="b2c3_qc6_2" data-ans="22.8 N|22.8N|22.8" style="width:90px;" /><span class="teacher-ans">22.8 N</span></span>
+              </div>
+              <div id="b2c3-qc6-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：m = W / g = 60 / 9.81 = 6.12 kg；水星上重量 = 6.12 × 3.72 = 22.8 N。">
+                m = W / g = 60 / 9.81 = 6.12 kg; Weight on Mercury = 6.12 &times; 3.72 = 22.8 N.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="对重量的感觉" data-i18n-mode="inline">Feeling of weight</h3></div>
+          <ol class="ws-list">
+            <li>
+              <div data-zh="考虑一个人站在升降机内的磅上。取向下为正。">Consider a passenger standing on a weighing scale in a lift. Take downwards as positive.</div>
+
+              <div class="diagram-card" style="margin:8px 0;">
+                <svg viewBox="0 0 320 145" style="max-width:300px;">
+                  <!-- Lift cabin -->
+                  <rect x="45" y="14" width="110" height="122" rx="4" fill="#f8fafc" stroke="#334155" stroke-width="2.4"/>
+                  <!-- Scale -->
+                  <rect x="68" y="120" width="64" height="14" rx="2" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/>
+                  <!-- Person -->
+                  <circle cx="100" cy="48" r="11" fill="#fde68a" stroke="#92400e" stroke-width="1.8"/>
+                  <line x1="100" y1="59" x2="100" y2="95" stroke="#334155" stroke-width="2.6"/>
+                  <line x1="84" y1="74" x2="116" y2="74" stroke="#334155" stroke-width="2.2"/>
+                  <line x1="100" y1="95" x2="88" y2="120" stroke="#334155" stroke-width="2.4"/>
+                  <line x1="100" y1="95" x2="112" y2="120" stroke="#334155" stroke-width="2.4"/>
+                  <!-- Forces on person -->
+                  <line x1="196" y1="75" x2="196" y2="28" stroke="#15803d" stroke-width="2.8" marker-end="url(#arr-green)"/>
+                  <text x="206" y="38" font-size="11" font-weight="700" fill="#15803d">normal force R</text>
+                  <line x1="196" y1="75" x2="196" y2="125" stroke="#2563eb" stroke-width="2.8" marker-end="url(#arr-blue)"/>
+                  <text x="206" y="122" font-size="11" font-weight="700" fill="#2563eb">weight W</text>
+                  <circle cx="196" cy="75" r="4.5" fill="#0f172a"/>
+                  <text x="206" y="80" font-size="10.5" fill="#475569">reading gives size of R</text>
+                </svg>
+                <div class="diagram-caption" data-zh="磅的读数显示法向力 R 的大小">Weighing scale reading gives the size of normal force R</div>
+              </div>
+
+              <div style="margin-top:6px;" data-zh="(a) 升降机静止不动时，作用于这人的净力是 {{b2c3_34c1}}。<br/><em>W</em> + (−<em>R</em>) = <em>ma</em> = 0 ⇒ <em>R</em> = <em>W</em><br/>磅的读数与这人的重量 {{b2c3_34c2}}。">
+                (a) When the lift is stationary, the net force acting on the passenger is <span class="blank-wrap"><input class="blank" data-id="b2c3_34c1" data-ans="zero|0|零" style="width:70px;" /><span class="teacher-ans">zero</span></span>.<br/>
+                <em>W</em> + (&minus;<em>R</em>) = <em>ma</em> = 0 &rArr; <em>R</em> = <em>W</em><br/>
+                The scale reading is the <span class="blank-wrap"><input class="blank" data-id="b2c3_34c2" data-ans="same|相同" style="width:75px;" /><span class="teacher-ans">same</span></span> as the passenger’s weight.
+              </div>
+              <div style="margin-top:8px;" data-zh="(b) 升降机向下加速时，<br/><em>W</em> + (−<em>R</em>) = <em>ma</em> &gt; 0 ⇒ <em>R</em> &lt; <em>W</em><br/>磅的读数 {{b2c3_34c3}} 这人的重量。⇒ 这人会感到重量 {{b2c3_34c4}}。">
+                (b) When the lift is accelerating downwards,<br/>
+                <em>W</em> + (&minus;<em>R</em>) = <em>ma</em> &gt; 0 &rArr; <em>R</em> &lt; <em>W</em><br/>
+                The scale reading is <span class="blank-wrap"><input class="blank" data-id="b2c3_34c3" data-ans="smaller|less|小于" style="width:85px;" /><span class="teacher-ans">smaller</span></span> than the passenger’s weight. &rArr; Passenger feels a <span class="blank-wrap"><select class="blank-select" data-id="b2c3_34c4" data-ans="loss|减小"><option value="">--</option><option value="gain">gain</option><option value="loss">loss</option></select><span class="teacher-ans">loss</span></span> in weight.
+              </div>
+              <div style="margin-top:8px;" data-zh="(c) 升降机匀速移动时，<br/><em>W</em> + (−<em>R</em>) = <em>ma</em> = 0 ⇒ <em>R</em> = <em>W</em><br/>磅的读数与这人的重量 {{b2c3_34c5}}。">
+                (c) When the lift is moving uniformly,<br/>
+                <em>W</em> + (&minus;<em>R</em>) = <em>ma</em> = 0 &rArr; <em>R</em> = <em>W</em><br/>
+                The scale reading is the <span class="blank-wrap"><input class="blank" data-id="b2c3_34c5" data-ans="same|相同" style="width:75px;" /><span class="teacher-ans">same</span></span> as the passenger’s weight.
+              </div>
+              <div style="margin-top:8px;" data-zh="(d) 当升降机向上方加速时，<br/><em>W</em> + (−<em>R</em>) = <em>ma</em> &lt; 0 ⇒ <em>R</em> &gt; <em>W</em><br/>磅的读数 {{b2c3_34c6}} 这人的重量。⇒ 这人会感到重量 {{b2c3_34c7}}。">
+                (d) When the lift is accelerating upwards,<br/>
+                <em>W</em> + (&minus;<em>R</em>) = <em>ma</em> &lt; 0 &rArr; <em>R</em> &gt; <em>W</em><br/>
+                The scale reading is <span class="blank-wrap"><input class="blank" data-id="b2c3_34c6" data-ans="larger|greater|bigger|大于" style="width:85px;" /><span class="teacher-ans">larger</span></span> than the passenger’s weight. &rArr; Passenger feels a <span class="blank-wrap"><select class="blank-select" data-id="b2c3_34c7" data-ans="gain|增加"><option value="">--</option><option value="gain">gain</option><option value="loss">loss</option></select><span class="teacher-ans">gain</span></span> in weight.
+              </div>
+              <div style="margin-top:8px;" data-zh="(e) 如果升降机自由下落，这人的加速度便是 <em>g</em>。<br/><em>W</em> + (−<em>R</em>) = <em>ma</em> ⇒ <em>mg</em> − <em>R</em> = <em>mg</em> ⇒ <em>R</em> = 0<br/>磅的读数会显示为 {{b2c3_34c8}}。⇒ 这人会感到 {{b2c3_34c9}}。">
+                (e) If the lift fell freely, the acceleration of the passenger would be <em>g</em>.<br/>
+                <em>W</em> + (&minus;<em>R</em>) = <em>ma</em> &rArr; <em>mg</em> &minus; <em>R</em> = <em>mg</em> &rArr; <em>R</em> = 0<br/>
+                The scale reading is <span class="blank-wrap"><input class="blank" data-id="b2c3_34c8" data-ans="zero|0|零" style="width:70px;" /><span class="teacher-ans">zero</span></span>. &rArr; Passenger feels <span class="blank-wrap"><input class="blank" data-id="b2c3_34c9" data-ans="weightless|失重" style="width:100px;" /><span class="teacher-ans">weightless</span></span>.
+              </div>
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header"><span class="qc-badge">⚡ Quick Check 7</span></div>
+            <div data-zh="一部升降机的运动如下：<br/>(a) 从静止开始向上加速<br/>(b) 以恒速率向上移动<br/>(c) 减速直至停下<br/>升降机内的人会感到自己的重量怎样改变？">
+              A lift moves as follows:<br/>
+              (a) Accelerates upwards from rest.<br/>
+              (b) Moves upwards at constant speed.<br/>
+              (c) Decelerates to a stop.<br/>
+              How does a person in the lift feel his weight change?
+            </div>
+            <div class="qc-solution">
+              <div data-zh="取向上为正。<br/>(a) <em>a</em> {{b2c3_qc7_a1}} 0 ⇒ <em>R</em> {{b2c3_qc7_a2}} <em>W</em>；会感到自己的重量 {{b2c3_qc7_a3}} 了。">
+                Take the upward direction as positive.<br/>
+                (a) <em>a</em> <span class="blank-wrap"><select class="blank-select" data-id="b2c3_qc7_a1" data-ans=">"><option value="">--</option><option value=">">&gt;</option><option value="=">=</option><option value="<">&lt;</option></select><span class="teacher-ans">&gt;</span></span> 0 &rArr; <em>R</em> <span class="blank-wrap"><select class="blank-select" data-id="b2c3_qc7_a2" data-ans=">"><option value="">--</option><option value=">">&gt;</option><option value="=">=</option><option value="<">&lt;</option></select><span class="teacher-ans">&gt;</span></span> <em>W</em>. The person feels a <span class="blank-wrap"><input class="blank" data-id="b2c3_qc7_a3" data-ans="gain|增加" style="width:75px;" /><span class="teacher-ans">gain</span></span> in weight.
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) <em>a</em> {{b2c3_qc7_b1}} ⇒ <em>R</em> {{b2c3_qc7_b2}} <em>W</em>；会感到 {{b2c3_qc7_b3}}。">
+                (b) <em>a</em> <span class="blank-wrap"><input class="blank" data-id="b2c3_qc7_b1" data-ans="= 0|=0|0" style="width:60px;" /><span class="teacher-ans">= 0</span></span> &rArr; <em>R</em> <span class="blank-wrap"><select class="blank-select" data-id="b2c3_qc7_b2" data-ans="="><option value="">--</option><option value=">">&gt;</option><option value="=">=</option><option value="<">&lt;</option></select><span class="teacher-ans">=</span></span> <em>W</em>. The person feels <span class="blank-wrap"><input class="blank" data-id="b2c3_qc7_b3" data-ans="his actual weight|actual weight|normal weight|自己的重量跟平常一样|跟平常一样" style="width:155px;" /><span class="teacher-ans">his actual weight</span></span>.
+              </div>
+              <div style="margin-top:6px;" data-zh="(c) <em>a</em> {{b2c3_qc7_c1}} ⇒ <em>R</em> {{b2c3_qc7_c2}} <em>W</em>；会感到 {{b2c3_qc7_c3}}。">
+                (c) <em>a</em> <span class="blank-wrap"><input class="blank" data-id="b2c3_qc7_c1" data-ans="< 0|<0" style="width:60px;" /><span class="teacher-ans">&lt; 0</span></span> &rArr; <em>R</em> <span class="blank-wrap"><select class="blank-select" data-id="b2c3_qc7_c2" data-ans="<"><option value="">--</option><option value=">">&gt;</option><option value="=">=</option><option value="<">&lt;</option></select><span class="teacher-ans">&lt;</span></span> <em>W</em>. The person feels <span class="blank-wrap"><input class="blank" data-id="b2c3_qc7_c3" data-ans="a loss in weight|loss in weight|loss|自己的重量减小了|重量减小了" style="width:155px;" /><span class="teacher-ans">a loss in weight</span></span>.
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 8</span>
+              <button type="button" class="btn btn-sm no-print" data-toggle="b2c3-qc8-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="弹簧秤固定在升降机的天花板，下方吊着一个 10 kg 的砝码。升降机向下移动，在 10 s 内从 12 m s<sup>−1</sup> 匀减速至静止。弹簧秤在这段时间内的读数是多少？">A spring balance is fixed at the roof of a lift. It hangs a mass of 10 kg. The lift moves downwards and decelerates uniformly from 12 m s<sup>&minus;1</sup> to rest in 10 s. Find the reading of the spring balance during this period of time.</div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 280 120" style="max-width:260px;">
+                <rect x="65" y="44" width="44" height="32" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                <text x="87" y="65" text-anchor="middle" font-size="11.5" font-weight="800" fill="#78350f">10 kg</text>
+                <line x1="87" y1="44" x2="87" y2="10" stroke="#15803d" stroke-width="2.6" marker-end="url(#arr-green)"/>
+                <text x="118" y="24" font-size="10.5" font-weight="700" fill="#15803d">upward force R by spring balance</text>
+                <line x1="87" y1="76" x2="87" y2="112" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+                <text x="118" y="106" font-size="10.5" font-weight="700" fill="#2563eb">weight W</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="取向下为正。<br/>加速度 <em>a</em> = (<em>v</em> − <em>u</em>) / <em>t</em> = (0 − 12) / 10 = {{b2c3_qc8_1}}<br/>根据 <em>F</em><sub>net</sub> = <em>ma</em>，<em>W</em> − <em>R</em> = <em>ma</em> ⇒ 10 × 9.81 − <em>R</em> = 10 × (−1.2)<br/>弹簧秤的读数是 {{b2c3_qc8_2}}。">
+                Take the downward direction as positive.<br/>
+                Acceleration <em>a</em> = (<em>v</em> &minus; <em>u</em>) / <em>t</em> = (0 &minus; 12) / 10 = <span class="blank-wrap"><input class="blank" data-id="b2c3_qc8_1" data-ans="-1.2 m s^-2|-1.2 m s-2|-1.2 m/s^2|-1.2" style="width:110px;" /><span class="teacher-ans">−1.2 m s⁻²</span></span><br/>
+                By <em>F</em><sub>net</sub> = <em>ma</em>, <em>W</em> &minus; <em>R</em> = <em>ma</em> &rArr; 10 &times; 9.81 &minus; <em>R</em> = 10 &times; (&minus;1.2)<br/>
+                The reading is <span class="blank-wrap"><input class="blank" data-id="b2c3_qc8_2" data-ans="110 N|110N|110" style="width:85px;" /><span class="teacher-ans">110 N</span></span>.
+              </div>
+              <div id="b2c3-qc8-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：a = (0 − 12) / 10 = −1.2 m s⁻²；W − R = ma ⇒ 10 × 9.81 − R = 10 × (−1.2) ⇒ R = 110.1 ≈ 110 N。">
+                a = (0 &minus; 12) / 10 = &minus;1.2 m s⁻²; W &minus; R = ma &rArr; 10 &times; 9.81 &minus; R = 10 &times; (&minus;1.2) &rArr; R = 110.1 &approx; 110 N.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.5 FLUID RESISTANCE                                 -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-5">
+        <div class="sec-banner"><span class="sec-num">3.5</span><h2 class="sec-name" data-zh="流体阻力" data-i18n-mode="inline">Fluid resistance</h2></div>
+
+        <ol class="ws-list">
+          <li data-zh="物体在流体（气体或液体）中移动时，会受阻力作用，这阻力称为 {{b2c3_35_1}}。">
+            An object experiences a resistive force when it moves through a fluid (i.e. a gas or a liquid). This resistive force is called <span class="blank-wrap"><input class="blank" data-id="b2c3_35_1" data-ans="fluid resistance|流体阻力" style="width:125px;" /><span class="teacher-ans">fluid resistance</span></span>.
+          </li>
+          <li data-zh="物体的速率 ↑ ⇒ 流体阻力 {{b2c3_35_2}}<br/>物体的速率 = 0 ⇒ 流体阻力 = 0">
+            Speed of object &uarr; &rArr; fluid resistance <span class="blank-wrap"><select class="blank-select" data-id="b2c3_35_2" data-ans="↑|increases|增加"><option value="">--</option><option value="↑">&uarr;</option><option value="↓">&darr;</option></select><span class="teacher-ans">&uarr;</span></span><br/>
+            Speed of object = 0 &rArr; fluid resistance = 0
+          </li>
+          <li>
+            <div data-zh="考虑一个从静止开始下落的跳伞员：">Consider a skydiver falling from rest:</div>
+            <table class="ws-table">
+              <thead>
+                <tr>
+                  <th style="width:22%;" data-zh="阶段" data-i18n-mode="inline">Stage</th>
+                  <th style="width:78%;" data-zh="受力与运动分析" data-i18n-mode="inline">Force &amp; Motion Analysis</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th data-zh="1. 刚开始下落" data-i18n-mode="inline">1. Initially at rest</th>
+                  <td style="text-align:left;" data-zh="跳伞员一开始是静止的：空气阻力 <em>f</em> = 0，净力 <em>F</em><sub>net</sub> = 重量 <em>W</em>，加速度 <em>a</em> = <em>g</em>。">The skydiver is at rest initially. Air resistance <em>f</em> = 0, net force <em>F</em><sub>net</sub> = weight <em>W</em>, acceleration <em>a</em> = <em>g</em>.</td>
+                </tr>
+                <tr>
+                  <th data-zh="2. 加速下落" data-i18n-mode="inline">2. Accelerating</th>
+                  <td style="text-align:left;" data-zh="跳伞员下落时，速率 <em>v</em> ↑ ⇒ 空气阻力 <em>f</em> {{b2c3_35_3}}，净力 <em>F</em><sub>net</sub> (<em>W</em> − <em>f</em>) {{b2c3_35_4}}，加速度 <em>a</em> {{b2c3_35_5}}。跳伞员的速率依然在增加，但增加得较慢。">
+                    As the skydiver falls, speed <em>v</em> &uarr; &rArr; air resistance <em>f</em> <span class="blank-wrap"><select class="blank-select" data-id="b2c3_35_3" data-ans="↑"><option value="">--</option><option value="↑">&uarr;</option><option value="↓">&darr;</option></select><span class="teacher-ans">&uarr;</span></span>, net force <em>F</em><sub>net</sub> (<em>W</em> &minus; <em>f</em>) <span class="blank-wrap"><select class="blank-select" data-id="b2c3_35_4" data-ans="↓"><option value="">--</option><option value="↑">&uarr;</option><option value="↓">&darr;</option></select><span class="teacher-ans">&darr;</span></span>, acceleration <em>a</em> <span class="blank-wrap"><select class="blank-select" data-id="b2c3_35_5" data-ans="↓"><option value="">--</option><option value="↑">&uarr;</option><option value="↓">&darr;</option></select><span class="teacher-ans">&darr;</span></span>. The skydiver speeds up, but at a lower rate.
+                  </td>
+                </tr>
+                <tr>
+                  <th data-zh="3. 达到终端速率" data-i18n-mode="inline">3. Terminal speed</th>
+                  <td style="text-align:left;" data-zh="空气阻力 <em>f</em> 增大至足以抵消 <em>W</em>：净力 <em>F</em><sub>net</sub> = {{b2c3_35_6}}，加速度 <em>a</em> = {{b2c3_35_7}}。跳伞员以恒速率下落，称为 {{b2c3_35_8}}。">
+                    Air resistance <em>f</em> increases until it balances <em>W</em>: net force <em>F</em><sub>net</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c3_35_6" data-ans="0|zero|零" style="width:50px;" /><span class="teacher-ans">0</span></span>, acceleration <em>a</em> = <span class="blank-wrap"><input class="blank" data-id="b2c3_35_7" data-ans="0|zero|零" style="width:50px;" /><span class="teacher-ans">0</span></span>. The skydiver falls with a constant speed called <span class="blank-wrap"><input class="blank" data-id="b2c3_35_8" data-ans="terminal speed|terminal velocity|终端速率|终端速度" style="width:125px;" /><span class="teacher-ans">terminal speed</span></span>.
+                  </td>
+                </tr>
+                <tr>
+                  <th data-zh="4. 打开降落伞" data-i18n-mode="inline">4. Parachute opens</th>
+                  <td style="text-align:left;" data-zh="跳伞员继续以终端速率下落。降落伞打开后，空气阻力 <em>f</em> 大幅 ↑，净力 <em>F</em><sub>net</sub> (<em>W</em> − <em>f</em>) 指向上，加速度 <em>a</em> 指向上，跳伞员减速。">The skydiver keeps on falling at the terminal speed. After the parachute is opened, air resistance <em>f</em> &uarr; sharply, net force <em>F</em><sub>net</sub> (<em>W</em> &minus; <em>f</em>) points upwards, acceleration <em>a</em> points upwards. The skydiver slows down.</td>
+                </tr>
+              </tbody>
+            </table>
+          </li>
+          <li>
+            <div data-zh="跳伞员的 <em>v</em>–<em>t</em> 线图和 <em>a</em>–<em>t</em> 线图如下：">The <em>v</em>&minus;<em>t</em> and <em>a</em>&minus;<em>t</em> graphs of the skydiver are as follows:</div>
+            <div class="diagram-row">
+              <div class="diagram-card">
+                <svg viewBox="0 0 230 140" style="max-width:220px;">
+                  <line x1="34" y1="115" x2="210" y2="115" stroke="#334155" stroke-width="2" marker-end="url(#arr-dark)"/>
+                  <line x1="34" y1="115" x2="34" y2="16" stroke="#334155" stroke-width="2" marker-end="url(#arr-dark)"/>
+                  <line x1="34" y1="38" x2="200" y2="38" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+                  <path d="M34,115 Q52,44 135,38 L198,38" fill="none" stroke="#2563eb" stroke-width="2.8"/>
+                  <text x="20" y="22" font-size="13" font-weight="700" font-style="italic" fill="#0f172a">v</text>
+                  <text x="208" y="130" font-size="12" font-weight="700" font-style="italic" fill="#0f172a">t</text>
+                  <text x="22" y="128" font-size="11" fill="#475569">0</text>
+                  <text x="145" y="30" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">terminal speed</text>
+                </svg>
+                <div class="diagram-caption" data-zh="v–t 线图（逐渐趋近终端速率）">v&minus;t graph approaching terminal speed</div>
+              </div>
+              <div class="diagram-card">
+                <svg viewBox="0 0 230 140" style="max-width:220px;">
+                  <line x1="34" y1="115" x2="210" y2="115" stroke="#334155" stroke-width="2" marker-end="url(#arr-dark)"/>
+                  <line x1="34" y1="115" x2="34" y2="16" stroke="#334155" stroke-width="2" marker-end="url(#arr-dark)"/>
+                  <path d="M34,34 Q68,108 138,114 L198,115" fill="none" stroke="#dc2626" stroke-width="2.8"/>
+                  <text x="20" y="22" font-size="13" font-weight="700" font-style="italic" fill="#0f172a">a</text>
+                  <text x="22" y="38" font-size="11.5" font-weight="700" font-style="italic" fill="#dc2626">g</text>
+                  <text x="208" y="130" font-size="12" font-weight="700" font-style="italic" fill="#0f172a">t</text>
+                  <text x="22" y="128" font-size="11" fill="#475569">0</text>
+                </svg>
+                <div class="diagram-caption" data-zh="a–t 线图（加速度由 g 逐渐减至 0）">a&minus;t graph decreasing from g to 0</div>
+              </div>
+            </div>
+          </li>
+          <li data-zh="综上所述：<br/>(a) 下落的物体受流体阻力作用，加速度会逐渐 {{b2c3_35_9}}，最后变为 {{b2c3_35_10}}，那时物体便以最高的恒速率（终端速率）下落。<br/>(b) 物体所受的流体阻力会随它的速率 {{b2c3_35_11}}。当流体阻力等于物体的重量，作用于物体的净力便等于 {{b2c3_35_12}}。根据牛顿第一运动定律，物体会以恒速率下落。">
+            In summary,<br/>
+            (a) Under the effect of fluid resistance, an object falls with <span class="blank-wrap"><input class="blank" data-id="b2c3_35_9" data-ans="decreasing|减小" style="width:100px;" /><span class="teacher-ans">decreasing</span></span> acceleration until the acceleration becomes <span class="blank-wrap"><input class="blank" data-id="b2c3_35_10" data-ans="zero|0|零" style="width:65px;" /><span class="teacher-ans">zero</span></span>, and the object falls with a maximum constant speed (terminal speed).<br/>
+            (b) The fluid resistance acting on an object <span class="blank-wrap"><input class="blank" data-id="b2c3_35_11" data-ans="increases|increase|增加" style="width:95px;" /><span class="teacher-ans">increases</span></span> with its speed. When the fluid resistance equals to its weight, the net force acting on it becomes <span class="blank-wrap"><input class="blank" data-id="b2c3_35_12" data-ans="zero|0|零" style="width:65px;" /><span class="teacher-ans">zero</span></span>. By Newton’s first law of motion, it falls with a constant speed.
+          </li>
+        </ol>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.6 FRICTION                                         -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-6">
+        <div class="sec-banner"><span class="sec-num">3.6</span><h2 class="sec-name" data-zh="摩擦力" data-i18n-mode="inline">Friction</h2></div>
+
+        <ol class="ws-list">
+          <li>
+            <div data-zh="一个箱子静止在粗糙的水平地面上，它受一道水平力 <em>F</em> 作用。<em>F</em> 的量值由零开始逐渐增加，最终令箱子移动。">Consider a box resting on a rough horizontal ground. A horizontal force <em>F</em> which acts on the box increases gradually from zero and moves the box finally.</div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 320 82" style="max-width:300px;">
+                <line x1="20" y1="68" x2="300" y2="68" stroke="#475569" stroke-width="2.4" stroke-dasharray="5 3"/>
+                <rect x="125" y="28" width="60" height="38" rx="3" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                <line x1="185" y1="47" x2="255" y2="47" stroke="#dc2626" stroke-width="2.8" marker-end="url(#arr-red)"/>
+                <text x="225" y="39" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">F</text>
+                <line x1="125" y1="60" x2="55" y2="60" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+                <text x="86" y="52" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">friction f</text>
+              </svg>
+            </div>
+            <div style="margin-top:6px;" data-zh="(a) 箱子保持静止不动。<br/>• <em>F</em> = 0 时，<em>f</em> 也是 {{b2c3_36_1}}。<br/>• 随着 <em>F</em> 增加，<em>f</em> 也随之增加。（即 <em>f</em> 并非 {{b2c3_36_2}}）<br/>• <em>f</em> 与 <em>F</em> 的 {{b2c3_36_3}} 相同，但 {{b2c3_36_4}} 相反。">
+              (a) The box remains at rest.<br/>
+              &bull; When <em>F</em> = 0, <em>f</em> is <span class="blank-wrap"><input class="blank" data-id="b2c3_36_1" data-ans="zero|0|零" style="width:65px;" /><span class="teacher-ans">zero</span></span>.<br/>
+              &bull; When <em>F</em> increases, <em>f</em> increases accordingly. (i.e. <em>f</em> is not <span class="blank-wrap"><input class="blank" data-id="b2c3_36_2" data-ans="constant|常数" style="width:90px;" /><span class="teacher-ans">constant</span></span>)<br/>
+              &bull; <em>f</em> and <em>F</em> have the same <span class="blank-wrap"><input class="blank" data-id="b2c3_36_3" data-ans="magnitude|size|量值" style="width:95px;" /><span class="teacher-ans">magnitude</span></span> but act in opposite <span class="blank-wrap"><input class="blank" data-id="b2c3_36_4" data-ans="directions|direction|方向" style="width:95px;" /><span class="teacher-ans">directions</span></span>.
+            </div>
+            <div style="margin-top:6px;" data-zh="(b) <em>f</em> 达至最大值 <em>f</em><sub>max</sub> 后便不再增加，当 <em>F</em> &gt; <em>f</em><sub>max</sub>，箱子便开始移动。">
+              (b) <em>f</em> has a certain maximum value <em>f</em><sub>max</sub>. When <em>F</em> &gt; <em>f</em><sub>max</sub>, the box starts to move.
+            </div>
+            <div style="margin-top:6px;" data-zh="(c) 箱子在移动。<br/>• <em>f</em> 的量值 {{b2c3_36_5}}，它的方向总是与箱子的运动 {{b2c3_36_6}}。">
+              (c) The box is moving.<br/>
+              &bull; <em>f</em> remains <span class="blank-wrap"><input class="blank" data-id="b2c3_36_5" data-ans="constant|恒定不变|不变" style="width:95px;" /><span class="teacher-ans">constant</span></span>. Its direction is always <span class="blank-wrap"><input class="blank" data-id="b2c3_36_6" data-ans="opposite|相反" style="width:90px;" /><span class="teacher-ans">opposite</span></span> to the motion of the box.
+            </div>
+          </li>
+        </ol>
+
+        <div class="quick-check">
+          <div class="qc-header">
+            <span class="qc-badge">⚡ Quick Check 9</span>
+            <button type="button" class="btn btn-sm no-print" data-toggle="b2c3-qc9-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+          </div>
+          <div data-zh="一个 2 kg 的方块最初在粗糙的水平面上静止，然后方块受水平力 <em>F</em><sub>1</sub> 作用。<br/>(a) <em>F</em><sub>1</sub> 为向右 20 N 时，方块便以 4 m s<sup>−2</sup> 向右加速。求水平面施于方块的摩擦力 <em>f</em>。<br/>(b) <em>F</em><sub>1</sub> 变为向右 10 N 后，方块便减速，最后停下来。<br/>&nbsp;&nbsp;(i) 方块减速时，<em>f</em> 是多少？<br/>&nbsp;&nbsp;(ii) 据此计算方块的减速度。<br/>&nbsp;&nbsp;(iii) 方块静止时，<em>f</em> 是多少？<br/>(c) 随后，<em>F</em><sub>1</sub> 消失。这时 <em>f</em> 是多少？">
+            A 2-kg block is at rest on a rough horizontal surface. It is then pulled by a horizontal force <em>F</em><sub>1</sub>.<br/>
+            (a) When <em>F</em><sub>1</sub> is 20 N towards the right, the block accelerates at 4 m s<sup>&minus;2</sup> towards the right. Find the friction <em>f</em> acting on the block by the horizontal surface.<br/>
+            (b) <em>F</em><sub>1</sub> then becomes 10 N towards the right. The block decelerates until it stops.<br/>
+            &nbsp;&nbsp;(i) Find <em>f</em> as the block decelerates.<br/>
+            &nbsp;&nbsp;(ii) Hence find the deceleration of the block.<br/>
+            &nbsp;&nbsp;(iii) Find <em>f</em> when the block remains stationary.<br/>
+            (c) Now, <em>F</em><sub>1</sub> disappears. What is the size of <em>f</em>?
+          </div>
+          <div class="diagram-card" style="margin:8px 0;">
+            <svg viewBox="0 0 320 82" style="max-width:300px;">
+              <line x1="20" y1="68" x2="300" y2="68" stroke="#475569" stroke-width="2.4" stroke-dasharray="5 3"/>
+              <rect x="125" y="28" width="60" height="38" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+              <text x="155" y="51" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1e3a8a">block</text>
+              <line x1="185" y1="47" x2="258" y2="47" stroke="#dc2626" stroke-width="2.8" marker-end="url(#arr-red)"/>
+              <text x="225" y="39" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">F₁</text>
+              <text x="155" y="80" text-anchor="middle" font-size="10.5" fill="#475569">rough horizontal surface</text>
+            </svg>
+          </div>
+          <div class="qc-solution">
+            <div data-zh="取向右为正。<br/>(a) 根据 <em>F</em><sub>net</sub> = <em>ma</em>，20 − <em>f</em> = 2 × 4 ⇒ <em>f</em> 是 {{b2c3_qc9_a1}}，指向 {{b2c3_qc9_a2}}。">
+              Take the direction to the right as positive.<br/>
+              (a) By <em>F</em><sub>net</sub> = <em>ma</em>, 20 &minus; <em>f</em> = 2 &times; 4 &rArr; <em>f</em> is <span class="blank-wrap"><input class="blank" data-id="b2c3_qc9_a1" data-ans="12 N|12N|12" style="width:75px;" /><span class="teacher-ans">12 N</span></span> (towards the <span class="blank-wrap"><input class="blank" data-id="b2c3_qc9_a2" data-ans="left|左方|左" style="width:65px;" /><span class="teacher-ans">left</span></span>).
+            </div>
+            <div style="margin-top:6px;" data-zh="(b) (i) <em>f</em> 是 {{b2c3_qc9_b1}}。<br/>(ii) 根据 <em>F</em><sub>net</sub> = <em>ma</em>，方块的减速度是 {{b2c3_qc9_b2}}。<br/>(iii) <em>f</em> 是 {{b2c3_qc9_b3}}。">
+              (b) (i) <em>f</em> is <span class="blank-wrap"><input class="blank" data-id="b2c3_qc9_b1" data-ans="12 N (towards the left)|12 N towards the left|12 N to the left|12 N，指向左方|12 N" style="width:175px;" /><span class="teacher-ans">12 N (towards the left)</span></span>.<br/>
+              (ii) By <em>F</em><sub>net</sub> = <em>ma</em>, the deceleration is <span class="blank-wrap"><input class="blank" data-id="b2c3_qc9_b2" data-ans="1 m s^-2|1 m s-2|1 m/s^2|1" style="width:95px;" /><span class="teacher-ans">1 m s⁻²</span></span>.<br/>
+              (iii) <em>f</em> is <span class="blank-wrap"><input class="blank" data-id="b2c3_qc9_b3" data-ans="10 N (towards the left)|10 N towards the left|10 N to the left|10 N，指向左方|10 N" style="width:175px;" /><span class="teacher-ans">10 N (towards the left)</span></span>.
+            </div>
+            <div style="margin-top:6px;" data-zh="(c) <em>f</em> 是 {{b2c3_qc9_c1}}。">
+              (c) <em>f</em> is <span class="blank-wrap"><input class="blank" data-id="b2c3_qc9_c1" data-ans="zero|0|0 N|零" style="width:75px;" /><span class="teacher-ans">zero</span></span>.
+            </div>
+            <div id="b2c3-qc9-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 20 − f = 2 × 4 ⇒ f = 12 N（向左）；(b)(i) 方块仍在向右滑动，动摩擦力保持不变，f = 12 N（向左）；(ii) 10 − 12 = 2a ⇒ a = −1 m s⁻²，减速度为 1 m s⁻²；(iii) 静止时净力为 0，f = F₁ = 10 N（向左）；(c) F₁ = 0 ⇒ f = 0。">
+              (a) 20 &minus; f = 2 &times; 4 &rArr; f = 12 N (left). (b)(i) Still moving right, kinetic friction stays 12 N (left). (ii) 10 &minus; 12 = 2a &rArr; a = &minus;1 m s⁻² (deceleration = 1 m s⁻²). (iii) Stationary: f = F₁ = 10 N (left). (c) F₁ = 0 &rArr; f = 0.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.7 NEWTON'S THIRD LAW OF MOTION                     -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-7">
+        <div class="sec-banner"><span class="sec-num">3.7</span><h2 class="sec-name" data-zh="牛顿第三运动定律" data-i18n-mode="inline">Newton’s third law of motion</h2></div>
+
+        <!-- Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="牛顿第三运动定律" data-i18n-mode="inline">Newton’s third law of motion</h3></div>
+
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：成对的力" data-i18n-mode="inline">Experiment: Paired forces</div>
+            <ol class="ws-list">
+              <li data-zh="如图装置实验器材（装有力感应器的小车 A 与小车 B）。">Set up the apparatus as shown (trolley A and trolley B fitted with force sensors).</li>
+              <li data-zh="开始记录数据：(a) 把小车 A 推向小车 B；(b) 把小车 A 和 B 推向对方。观察每次得出的力—时间关系线图（<em>F</em>–<em>t</em> 线图）。">Start data-logging. (a) Push trolley A towards trolley B. (b) Push both trolleys A and B towards each other. Note the force&minus;time graph (<em>F</em>&minus;<em>t</em> graph) obtained in each case.</li>
+              <li data-zh="用以下方法重复步骤 2：(a) 用较大的力推小车；(b) 把小车 A 的质量增至原本的 2 倍。">Repeat step 2 with (a) a harder push and (b) the mass of trolley A doubled.</li>
+            </ol>
+            <div style="margin-top:6px;" data-zh="<strong>实验结果：</strong><br/>A 施于 B 的力和 B 施于 A 的力 {{b2c3_37e1}} 出现，而且在任何时候都是量值 {{b2c3_37e2}}，但方向 {{b2c3_37e3}}。">
+              <strong>Result:</strong><br/>
+              The force acting on B by A and the force acting on A by B appear at the <span class="blank-wrap"><input class="blank" data-id="b2c3_37e1" data-ans="same|同时" style="width:75px;" /><span class="teacher-ans">same</span></span> time, have <span class="blank-wrap"><input class="blank" data-id="b2c3_37e2" data-ans="equal|same|相同|相等" style="width:75px;" /><span class="teacher-ans">equal</span></span> magnitude but are <span class="blank-wrap"><input class="blank" data-id="b2c3_37e3" data-ans="opposite|相反" style="width:85px;" /><span class="teacher-ans">opposite</span></span> in direction all the time.
+            </div>
+          </div>
+
+          <ol class="ws-list">
+            <li data-zh="牛顿第三运动定律指出：<br/>一道作用力出现时，就会有另一道量值 {{b2c3_37a1}}、方向 {{b2c3_37a2}} 的反作用力出现。这两道力同时作用于不同的物体。">
+              Newton’s third law of motion states that:<br/>
+              For every action, there is an <span class="blank-wrap"><input class="blank" data-id="b2c3_37a1" data-ans="equal|相等|相同" style="width:75px;" /><span class="teacher-ans">equal</span></span> and <span class="blank-wrap"><input class="blank" data-id="b2c3_37a2" data-ans="opposite|相反" style="width:85px;" /><span class="teacher-ans">opposite</span></span> reaction. The action and reaction forces act on different interacting objects simultaneously.
+            </li>
+            <li data-zh="注意：<br/>(a) 力总是在 {{b2c3_37a4}} 相互作用的物体上 {{b2c3_37a3}} 出现。<br/>(b) 这两道力是 {{b2c3_37a5}} 出现的。">
+              Note that:<br/>
+              (a) Forces always occur in <span class="blank-wrap"><input class="blank" data-id="b2c3_37a3" data-ans="pairs|成对" style="width:75px;" /><span class="teacher-ans">pairs</span></span> between <span class="blank-wrap"><input class="blank" data-id="b2c3_37a4" data-ans="two|2|两个" style="width:65px;" /><span class="teacher-ans">two</span></span> interacting objects.<br/>
+              (b) The forces in a pair appear at the <span class="blank-wrap"><input class="blank" data-id="b2c3_37a5" data-ans="same|同时" style="width:75px;" /><span class="teacher-ans">same</span></span> time.
+            </li>
+          </ol>
+        </div>
+
+        <!-- Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="作用力—反作用力对" data-i18n-mode="inline">Action-and-reaction pairs</h3></div>
+          <ol class="ws-list">
+            <li data-zh="作用力—反作用力对有以下特点：<br/>(a) 作用于两个相互作用的物体上；<br/>(b) 在任何时候量值都 {{b2c3_37b1}}；<br/>(c) 方向 {{b2c3_37b2}}。">
+              The action-and-reaction pair should<br/>
+              (a) act on two different objects that interact with each other,<br/>
+              (b) have an <span class="blank-wrap"><input class="blank" data-id="b2c3_37b1" data-ans="equal|相同|相等" style="width:75px;" /><span class="teacher-ans">equal</span></span> magnitude at all times, and<br/>
+              (c) act in <span class="blank-wrap"><input class="blank" data-id="b2c3_37b2" data-ans="opposite|相反" style="width:85px;" /><span class="teacher-ans">opposite</span></span> directions.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header"><span class="qc-badge">⚡ Quick Check 10</span></div>
+            <div data-zh="表演者如图所示站在皮球上。<br/>(a) 指出上图标示的力中，哪些是作用力—反作用力对。<br/>(b) 对于没有在 (a) 部组成作用力—反作用力对的力，试写出与它配对的反作用力。">
+              A man is standing on a ball.<br/>
+              (a) Identify the action-and-reaction pair among the given forces.<br/>
+              (b) For the given force not mentioned in (a), state the reaction force which pairs with it.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 360 155" style="max-width:340px;">
+                <!-- Ball -->
+                <circle cx="95" cy="116" r="28" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.2"/>
+                <text x="95" y="121" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e3a8a">ball</text>
+                <!-- Man -->
+                <circle cx="95" cy="24" r="10" fill="#fde68a" stroke="#92400e" stroke-width="1.8"/>
+                <line x1="95" y1="34" x2="95" y2="66" stroke="#334155" stroke-width="2.5"/>
+                <line x1="78" y1="48" x2="112" y2="48" stroke="#334155" stroke-width="2.2"/>
+                <line x1="95" y1="66" x2="86" y2="88" stroke="#334155" stroke-width="2.4"/>
+                <line x1="95" y1="66" x2="104" y2="88" stroke="#334155" stroke-width="2.4"/>
+                <!-- Arrows -->
+                <line x1="76" y1="54" x2="76" y2="96" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+                <text x="64" y="72" text-anchor="end" font-size="11" font-weight="800" fill="#2563eb">(i)</text>
+                <line x1="114" y1="88" x2="114" y2="46" stroke="#15803d" stroke-width="2.4" marker-end="url(#arr-green)"/>
+                <text x="122" y="64" font-size="11" font-weight="800" fill="#15803d">(ii)</text>
+                <line x1="114" y1="90" x2="114" y2="132" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-red)"/>
+                <text x="122" y="126" font-size="11" font-weight="800" fill="#dc2626">(iii)</text>
+                <!-- Legend -->
+                <text x="165" y="48" font-size="11" font-weight="700" fill="#2563eb">(i) weight of the man</text>
+                <text x="165" y="76" font-size="11" font-weight="700" fill="#15803d">(ii) force acting on the man by the ball</text>
+                <text x="165" y="104" font-size="11" font-weight="700" fill="#dc2626">(iii) force acting on the ball by the man</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) {{b2c3_qc10_a}} 组成作用力—反作用力对。">
+                (a) <span class="blank-wrap"><input class="blank" data-id="b2c3_qc10_a" data-ans="(ii) and (iii)|(ii) & (iii)|(ii) 和 (iii)|(ii)和(iii)" style="width:120px;" /><span class="teacher-ans">(ii) and (iii)</span></span> form an action-and-reaction pair.
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) {{b2c3_qc10_b}}">
+                (b) <span class="blank-wrap"><input class="blank" data-id="b2c3_qc10_b" data-ans="The force (gravitational force) acting on the Earth by the man|gravitational force acting on the Earth by the man|force acting on the Earth by the man|表演者施于地球的力（重力）|表演者施于地球的重力|表演者施于地球的力" style="width:320px;" /><span class="teacher-ans">The force (gravitational force) acting on the Earth by the man</span></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header"><span class="qc-badge">⚡ Quick Check 11</span></div>
+            <div data-zh="以下两辆风扇车起初都是静止的。它们的风扇开动后，风扇车会怎样移动？试解释。假设作用于风扇车的摩擦力可以略去不计。">The following fan carts are initially at rest. Explain what happens to each cart when its fan is switched on. Assume the friction acting on each cart is negligible.</div>
+            <div class="diagram-row">
+              <div class="diagram-card">
+                <svg viewBox="0 0 240 115" style="max-width:230px;">
+                  <line x1="16" y1="98" x2="224" y2="98" stroke="#64748b" stroke-width="2"/>
+                  <!-- Cart -->
+                  <rect x="64" y="64" width="90" height="22" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                  <circle cx="82" cy="90" r="8" fill="#334155"/><circle cx="136" cy="90" r="8" fill="#334155"/>
+                  <!-- Fan -->
+                  <rect x="92" y="34" width="16" height="30" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1.6"/>
+                  <ellipse cx="111" cy="49" rx="5" ry="18" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.6"/>
+                  <!-- Force arrows -->
+                  <line x1="118" y1="44" x2="178" y2="44" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-red)"/>
+                  <text x="155" y="35" text-anchor="middle" font-size="10" font-weight="700" fill="#dc2626">F₁ (on air)</text>
+                  <line x1="90" y1="49" x2="36" y2="49" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+                  <text x="58" y="40" text-anchor="middle" font-size="10" font-weight="700" fill="#2563eb">F₂ (on fan)</text>
+                </svg>
+                <div class="diagram-caption" data-zh="(a) 无帆风扇车">(a) Fan cart without sail</div>
+              </div>
+              <div class="diagram-card">
+                <svg viewBox="0 0 240 115" style="max-width:230px;">
+                  <line x1="16" y1="98" x2="224" y2="98" stroke="#64748b" stroke-width="2"/>
+                  <!-- Cart -->
+                  <rect x="48" y="64" width="128" height="22" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                  <circle cx="72" cy="90" r="8" fill="#334155"/><circle cx="152" cy="90" r="8" fill="#334155"/>
+                  <!-- Fan -->
+                  <rect x="64" y="34" width="14" height="30" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1.6"/>
+                  <ellipse cx="81" cy="49" rx="4" ry="17" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.6"/>
+                  <!-- Sail -->
+                  <rect x="150" y="20" width="8" height="44" rx="2" fill="#cbd5e1" stroke="#334155" stroke-width="1.8"/>
+                  <!-- Forces -->
+                  <line x1="87" y1="44" x2="122" y2="44" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)"/>
+                  <text x="104" y="36" text-anchor="middle" font-size="10" font-weight="700" fill="#dc2626">F₁</text>
+                  <line x1="62" y1="49" x2="24" y2="49" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+                  <text x="40" y="41" text-anchor="middle" font-size="10" font-weight="700" fill="#2563eb">F₂</text>
+                  <line x1="148" y1="54" x2="115" y2="54" stroke="#d97706" stroke-width="2.2" marker-end="url(#arr-amber)"/>
+                  <text x="132" y="48" text-anchor="middle" font-size="10" font-weight="700" fill="#d97706">F₃</text>
+                  <line x1="160" y1="44" x2="202" y2="44" stroke="#15803d" stroke-width="2.2" marker-end="url(#arr-green)"/>
+                  <text x="184" y="36" text-anchor="middle" font-size="10" font-weight="700" fill="#15803d">F₄</text>
+                </svg>
+                <div class="diagram-caption" data-zh="(b) 有帆风扇车">(b) Fan cart with sail</div>
+              </div>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 风扇对 {{b2c3_qc11_a1}} 施加力 <em>F</em><sub>1</sub>。<br/>{{b2c3_qc11_a2}} 对风扇施加量值相同、方向相反的力 <em>F</em><sub>2</sub>（牛顿第三运动定律）。<br/>风扇车向 {{b2c3_qc11_a3}} 移动。">
+                (a) The fan exerts a force <em>F</em><sub>1</sub> on <span class="blank-wrap"><input class="blank" data-id="b2c3_qc11_a1" data-ans="air|the air|空气" style="width:70px;" /><span class="teacher-ans">air</span></span>.<br/>
+                The <span class="blank-wrap"><input class="blank" data-id="b2c3_qc11_a2" data-ans="air|空气" style="width:70px;" /><span class="teacher-ans">air</span></span> exerts an equal and opposite force <em>F</em><sub>2</sub> on the fan (Newton’s third law).<br/>
+                The cart moves towards the <span class="blank-wrap"><input class="blank" data-id="b2c3_qc11_a3" data-ans="left|左|左方" style="width:70px;" /><span class="teacher-ans">left</span></span>.
+              </div>
+              <div style="margin-top:8px;" data-zh="(b) 风扇推动的空气全部被帆挡着 ⇒ <em>F</em><sub>1</sub> = <em>F</em><sub>3</sub>。<br/>根据牛顿第三运动定律，<em>F</em><sub>1</sub> = {{b2c3_qc11_b1}}，<em>F</em><sub>3</sub> = {{b2c3_qc11_b2}}。<br/>作用于风扇车的净力 = <em>F</em><sub>4</sub> − <em>F</em><sub>2</sub> = {{b2c3_qc11_b3}}。<br/>风扇车 {{b2c3_qc11_b4}}。">
+                (b) The air pushed by the fan is blocked by the sail &rArr; <em>F</em><sub>1</sub> = <em>F</em><sub>3</sub>.<br/>
+                By Newton’s third law of motion, <em>F</em><sub>1</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c3_qc11_b1" data-ans="F2|F_2|F₂" style="width:55px;" /><span class="teacher-ans">F₂</span></span> and <em>F</em><sub>3</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c3_qc11_b2" data-ans="F4|F_4|F₄" style="width:55px;" /><span class="teacher-ans">F₄</span></span>.<br/>
+                Net force acting on the cart = <em>F</em><sub>4</sub> &minus; <em>F</em><sub>2</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c3_qc11_b3" data-ans="0|zero|零" style="width:55px;" /><span class="teacher-ans">0</span></span>.<br/>
+                The cart <span class="blank-wrap"><input class="blank" data-id="b2c3_qc11_b4" data-ans="does not move|remains at rest|stays stationary|不会动|保持静止" style="width:155px;" /><span class="teacher-ans">does not move</span></span>.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="b2_ch2_straight_line_motion.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一课：第 2 课" data-i18n-mode="inline">← Prev: Chapter 2</a>
+        <span data-zh="牛津 HKDSE 物理 · 第二册 第 3 课" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book 2 Chapter 3</span>
+        <a href="b2_ch4_force_motion_2.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="下一课：第 4 课 →" data-i18n-mode="inline">Next: Chapter 4 →</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

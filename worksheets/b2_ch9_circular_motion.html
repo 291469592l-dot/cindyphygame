@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ch 9 Uniform Circular Motion · HKDSE Book 2 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body data-chapter="b2ch9">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="b2_ch1_motion.html">C1</a>
+        <a class="nav-link" href="b2_ch2_straight_line_motion.html">C2</a>
+        <a class="nav-link" href="b2_ch3_force_motion_1.html">C3</a>
+        <a class="nav-link" href="b2_ch4_force_motion_2.html">C4</a>
+        <a class="nav-link" href="b2_ch5_moment.html">C5</a>
+        <a class="nav-link" href="b2_ch6_work_energy_power.html">C6</a>
+        <a class="nav-link" href="b2_ch7_momentum.html">C7</a>
+        <a class="nav-link" href="b2_ch8_projectile_motion.html">C8</a>
+        <a class="nav-link active" href="b2_ch9_circular_motion.html">C9</a>
+        <a class="nav-link" href="b2_ch10_gravitation.html">C10</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 第二册课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book 2 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 9 课 · 匀速圆周运动 (延展)" data-i18n-mode="inline">Chapter 9 · Uniform Circular Motion (Ext)</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s9-1" data-zh="9.1 描述圆周运动" data-i18n-mode="inline">9.1 Describing circular motion</a>
+        <a href="#s9-2" data-zh="9.2 向心力与向心加速度" data-i18n-mode="inline">9.2 Centripetal force and centripetal acceleration</a>
+        <a href="#s9-3" data-zh="9.3 匀速圆周运动的例子" data-i18n-mode="inline">9.3 Examples of uniform circular motion</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 9.1 DESCRIBING CIRCULAR MOTION                       -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s9-1">
+        <div class="sec-banner"><span class="sec-num">9.1</span><h2 class="sec-name" data-zh="描述圆周运动" data-i18n-mode="inline">Describing circular motion</h2></div>
+
+        <!-- PART A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="以弧度为角度单位" data-i18n-mode="inline">Radian as a unit of angle</h3></div>
+          <ol class="ws-list">
+            <li data-zh="弧度 (rad)：国际单位制中 {{b2c9_91a1}} 的单位。<br/>角 <em>θ</em> 以弧度量度时，会写成弧长 <em>s</em> 与半径 <em>r</em> 的比：<em>θ</em> = <em>s</em> / <em>r</em>。">
+              Radian (rad): SI unit of <span class="blank-wrap"><input class="blank" data-id="b2c9_91a1" data-ans="angle|角" style="width:85px;" /><span class="teacher-ans">angle</span></span>.<br/>
+              An angle <em>θ</em> in radians is the ratio of the arc length <em>s</em> to the radius <em>r</em>:
+              <div class="math-box"><span class="math-var">θ</span> = <span class="frac"><span class="num"><span class="math-var">s</span></span><span class="den"><span class="math-var">r</span></span></span></div>
+            </li>
+            <li data-zh="如果圆形的半径是 <em>r</em>，圆周就是 2<em>πr</em>，圆心角 <em>θ</em><sub>圆</sub> 以弧度量度时可写成：<em>θ</em><sub>圆</sub> = 2<em>πr</em> / <em>r</em> = {{b2c9_91a2}}。<br/>用 <em>π</em> 来表示角度时，一般会略去单位「rad」。">
+              Since the circumference of a circle of radius <em>r</em> is 2<em>πr</em>, the angle around a point <em>θ</em><sub>circle</sub> can be expressed in radians as:
+              <div class="math-box"><span class="math-var">θ</span><sub>circle</sub> = <span class="frac"><span class="num">2<em>πr</em></span><span class="den"><span class="math-var">r</span></span></span> = <span class="blank-wrap"><input class="blank" data-id="b2c9_91a2" data-ans="2π|2pi|2π rad" style="width:65px;" /><span class="teacher-ans">2π</span></span></div><br/>
+              The unit ‘rad’ is often omitted when the angle is expressed in terms of <em>π</em>.
+            </li>
+            <li data-zh="弧度与度 (°) 的关系是：2<em>π</em> rad = 360°（或 <em>π</em> rad = 180°，1 rad = 180° / <em>π</em> ≈ 57.3°）。">
+              The radian is related to the degree (°) by:
+              <div class="math-box">2<em>π</em> rad = 360° &nbsp;&nbsp;⇔&nbsp;&nbsp; <em>π</em> rad = 180° &nbsp;&nbsp;⇔&nbsp;&nbsp; 1 rad = <span class="frac"><span class="num">180°</span><span class="den"><em>π</em></span></span> ≈ 57.3°</div>
+            </li>
+            <li data-zh="弧度与度互换的例子：">Some conversion between radian and degree:</li>
+          </ol>
+
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th data-zh="角" data-i18n-mode="inline">Angle</th>
+                <th data-zh="直角 (1/4 圆)" data-i18n-mode="inline">Quarter circle</th>
+                <th data-zh="平角 (1/2 圆)" data-i18n-mode="inline">Half circle</th>
+                <th data-zh="周角 (整圆)" data-i18n-mode="inline">Full circle</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th data-zh="以 ° 表示" data-i18n-mode="inline">Expressed in °</th>
+                <td>90°</td>
+                <td data-zh="{{b2c9_91a3}}"><span class="blank-wrap"><input class="blank" data-id="b2c9_91a3" data-ans="180°|180" style="width:70px;" /><span class="teacher-ans">180°</span></span></td>
+                <td data-zh="{{b2c9_91a4}}"><span class="blank-wrap"><input class="blank" data-id="b2c9_91a4" data-ans="360°|360" style="width:70px;" /><span class="teacher-ans">360°</span></span></td>
+              </tr>
+              <tr>
+                <th data-zh="以 rad 表示" data-i18n-mode="inline">Expressed in rad</th>
+                <td><span class="frac"><span class="num"><em>π</em></span><span class="den">2</span></span></td>
+                <td><em>π</em></td>
+                <td>2<em>π</em></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- PART B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="角位移" data-i18n-mode="inline">Angular displacement</h3></div>
+
+          <div class="diagram-row">
+            <div class="diagram-card">
+              <svg viewBox="0 0 300 175" style="max-width:290px;">
+                <circle cx="115" cy="92" r="66" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="5 4" />
+                <path d="M 181 92 A 66 66 0 0 0 148 35" fill="none" stroke="#2563eb" stroke-width="3.2" />
+                <line x1="115" y1="92" x2="181" y2="92" stroke="#334155" stroke-width="1.8" />
+                <line x1="115" y1="92" x2="148" y2="35" stroke="#334155" stroke-width="1.8" />
+                <path d="M 140 92 A 25 25 0 0 0 128 70" fill="none" stroke="#c81e1e" stroke-width="2" />
+                <circle cx="115" cy="92" r="3.5" fill="#0f172a" />
+                <circle cx="181" cy="92" r="5" fill="#64748b" />
+                <circle cx="148" cy="35" r="6" fill="#2563eb" />
+                <text x="96" y="108" font-size="11.5" font-weight="700" fill="#334155">centre</text>
+                <text x="145" y="107" font-size="12" font-style="italic" font-weight="700" fill="#334155">radius r</text>
+                <text x="142" y="84" font-size="13" font-style="italic" font-weight="800" fill="#c81e1e">θ</text>
+                <text x="176" y="54" font-size="11.5" font-weight="700" fill="#2563eb">distance travelled = s</text>
+                <text x="140" y="23" font-size="11.5" font-weight="700" fill="#1d4ed8">object</text>
+              </svg>
+              <div class="diagram-caption" data-zh="角位移 θ = s / r（仅取决于转过的角度）" data-i18n-mode="inline">Angular displacement θ = s / r</div>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 300 175" style="max-width:290px;">
+                <circle cx="95" cy="120" r="52" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4" />
+                <circle cx="95" cy="120" r="95" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4" />
+                <line x1="95" y1="120" x2="195" y2="120" stroke="#334155" stroke-width="1.6" />
+                <line x1="95" y1="120" x2="152" y2="42" stroke="#334155" stroke-width="1.6" />
+                <path d="M 147 120 A 52 52 0 0 0 126 78" fill="none" stroke="#16a34a" stroke-width="3" />
+                <path d="M 190 120 A 95 95 0 0 0 151 43" fill="none" stroke="#2563eb" stroke-width="3" />
+                <path d="M 120 120 A 25 25 0 0 0 110 100" fill="none" stroke="#c81e1e" stroke-width="2" />
+                <circle cx="95" cy="120" r="3.5" fill="#0f172a" />
+                <circle cx="126" cy="78" r="5" fill="#16a34a" />
+                <circle cx="151" cy="43" r="5.5" fill="#2563eb" />
+                <text x="122" y="113" font-size="13" font-style="italic" font-weight="800" fill="#c81e1e">θ</text>
+                <text x="148" y="96" font-size="11.5" font-weight="700" fill="#15803d">s₁ (smaller r)</text>
+                <text x="188" y="74" font-size="11.5" font-weight="700" fill="#1d4ed8">s₂ (larger r)</text>
+                <text x="72" y="136" font-size="11" fill="#475569">centre</text>
+              </svg>
+              <div class="diagram-caption" data-zh="相同角位移 θ 下，半径越大，弧长 s 越大" data-i18n-mode="inline">Same θ: larger r gives larger arc length s</div>
+            </div>
+          </div>
+
+          <ol class="ws-list">
+            <li data-zh="我们可以用 {{b2c9_91b1}} <em>θ</em> 来描述物体在圆形路径上的运动。角位移所量度的只是角，而不是移动的距离。<br/><em>θ</em> = {{b2c9_91b2}}">
+              The motion of an object moving in a circle can be described by <span class="blank-wrap"><input class="blank" data-id="b2c9_91b1" data-ans="angular displacement|角位移" style="width:160px;" /><span class="teacher-ans">angular displacement</span></span> <em>θ</em>, which concerns only the angle but not the distance travelled.
+              <div class="math-box"><span class="math-var">θ</span> = <span class="blank-wrap"><input class="blank" data-id="b2c9_91b2" data-ans="s/r|s / r" style="width:65px;" /><span class="teacher-ans">s / r</span></span></div>
+            </li>
+            <li data-zh="如果角位移 <em>θ</em> 相同，半径较大的物体所移动的距离 {{b2c9_91b3}}。">
+              For the same angular displacement <em>θ</em>, an object with a larger radius travels a <span class="blank-wrap"><input class="blank" data-id="b2c9_91b3" data-ans="larger|longer|greater|较大" style="width:85px;" /><span class="teacher-ans">larger</span></span> distance.
+            </li>
+          </ol>
+        </div>
+
+        <!-- PART C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="角速度和角速率" data-i18n-mode="inline">Angular velocity and angular speed</h3></div>
+          <ol class="ws-list">
+            <li data-zh="{{b2c9_91c1}} <em>ω</em> 描述角位移改变得有多快。角速度的定义是每单位时间的角位移，即：<br/><em>ω</em> = {{b2c9_91c2}}<br/>角速度的单位是 {{b2c9_91c3}}。">
+              <span class="blank-wrap"><input class="blank" data-id="b2c9_91c1" data-ans="Angular velocity|角速度" style="width:135px;" /><span class="teacher-ans">Angular velocity</span></span> <em>ω</em> describes the rate of change of angular displacement. It is defined as the angular displacement per unit time.
+              <div class="math-box"><span class="math-var">ω</span> = <span class="blank-wrap"><input class="blank" data-id="b2c9_91c2" data-ans="θ/t|theta/t|θ / t" style="width:65px;" /><span class="teacher-ans">θ / t</span></span></div><br/>
+              The unit of angular velocity is <span class="blank-wrap"><input class="blank" data-id="b2c9_91c3" data-ans="rad s^-1|rad s−1|rad s⁻¹|rad/s" style="width:90px;" /><span class="teacher-ans">rad s⁻¹</span></span>.
+            </li>
+            <li data-zh="当物体以恒定的角速度作圆周运动，这种运动就称为 {{b2c9_91c4}}。">
+              When an object performs circular motion with a constant angular velocity, such motion is called <span class="blank-wrap"><input class="blank" data-id="b2c9_91c4" data-ans="uniform circular motion|匀速圆周运动" style="width:185px;" /><span class="teacher-ans">uniform circular motion</span></span>.
+            </li>
+            <li data-zh="角位移和角速度都是矢量，不过为简单起见，本书不考虑两者的方向。此外，角速度的量值其实就是 {{b2c9_91c5}}。">
+              Angular displacement and angular velocity are vectors. For simplicity, we omit their directions in this book. The magnitude of the angular velocity is the <span class="blank-wrap"><input class="blank" data-id="b2c9_91c5" data-ans="angular speed|角速率" style="width:125px;" /><span class="teacher-ans">angular speed</span></span>.
+            </li>
+          </ol>
+        </div>
+
+        <!-- PART D -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">D</span><h3 class="part-title" data-zh="线速率" data-i18n-mode="inline">Linear speed</h3></div>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 420 175" style="max-width:410px;">
+              <defs>
+                <marker id="arr-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+                </marker>
+              </defs>
+              <!-- Left: tangent velocity -->
+              <circle cx="105" cy="95" r="56" fill="none" stroke="#94a3b8" stroke-width="2" />
+              <circle cx="105" cy="95" r="3" fill="#0f172a" />
+              <line x1="105" y1="95" x2="161" y2="95" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3" />
+              <line x1="105" y1="95" x2="105" y2="39" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3" />
+              <path d="M 161 95 A 56 56 0 0 0 105 39" fill="none" stroke="#0f3d7a" stroke-width="2.6" />
+              <circle cx="161" cy="95" r="4.5" fill="#2563eb" />
+              <circle cx="105" cy="39" r="4.5" fill="#2563eb" />
+              <line x1="161" y1="95" x2="161" y2="48" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-v)" />
+              <line x1="105" y1="39" x2="58" y2="39" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-v)" />
+              <text x="169" y="68" font-size="13" font-style="italic" font-weight="800" fill="#2563eb">v</text>
+              <text x="72" y="31" font-size="13" font-style="italic" font-weight="800" fill="#2563eb">v</text>
+              <text x="130" y="109" font-size="12" font-style="italic" font-weight="700" fill="#334155">r</text>
+              <text x="148" y="54" font-size="12" font-style="italic" font-weight="700" fill="#0f3d7a">s</text>
+              <text x="105" y="168" text-anchor="middle" font-size="11.5" font-weight="700" fill="#475569">v along tangent</text>
+
+              <!-- Right: same omega comparison -->
+              <circle cx="305" cy="95" r="30" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-dasharray="4 3" />
+              <circle cx="305" cy="95" r="60" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="4 3" />
+              <line x1="305" y1="95" x2="365" y2="95" stroke="#475569" stroke-width="1.5" />
+              <circle cx="305" cy="95" r="3" fill="#0f172a" />
+              <circle cx="335" cy="95" r="4.5" fill="#16a34a" />
+              <circle cx="365" cy="95" r="4.5" fill="#2563eb" />
+              <line x1="335" y1="95" x2="335" y2="68" stroke="#16a34a" stroke-width="2.2" marker-end="url(#arr-v)" />
+              <line x1="365" y1="95" x2="365" y2="41" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-v)" />
+              <text x="323" y="72" font-size="11.5" font-weight="700" fill="#15803d">v_A</text>
+              <text x="372" y="64" font-size="11.5" font-weight="700" fill="#1d4ed8">v_B = 2v_A</text>
+              <text x="305" y="168" text-anchor="middle" font-size="11.5" font-weight="700" fill="#475569">Same ω: r_B = 2r_A ⇒ v_B = 2v_A</text>
+            </svg>
+            <div class="diagram-caption" data-zh="左：线速度沿圆的切线方向不断改变；右：相同角速率 ω 时，线速率 v 与半径 r 成正比" data-i18n-mode="inline">Left: linear velocity lies along the tangent; Right: at the same ω, v ∝ r</div>
+          </div>
+
+          <ol class="ws-list">
+            <li data-zh="物体以匀速率 <em>v</em> 作匀速圆周运动时，线速率 <em>v</em> 就是 {{b2c9_91d1}} 的量值。在圆形路径上任何一点的线速度，都与该点的 {{b2c9_91d2}} 方向平行，因此会随着物体移动而不断改变。">
+              For an object performing uniform circular motion, linear speed <em>v</em> is equal to the magnitude of the object’s <span class="blank-wrap"><input class="blank" data-id="b2c9_91d1" data-ans="linear velocity|线速度" style="width:125px;" /><span class="teacher-ans">linear velocity</span></span>. The linear velocity at a point lies along the <span class="blank-wrap"><input class="blank" data-id="b2c9_91d2" data-ans="tangent|切线" style="width:85px;" /><span class="teacher-ans">tangent</span></span> of the circle at that point. Therefore, it keeps changing as the object moves.
+            </li>
+            <li data-zh="物体在圆形路径上以恒定的速率 <em>v</em> 移动，圆形路径的半径是 <em>r</em>，角位移是 <em>θ</em>，它所移动的距离 <em>s</em> 就是 {{b2c9_91d3}}。此外，<em>v</em> = <em>s</em> / <em>t</em> = <em>rθ</em> / <em>t</em> = <em>rω</em>。<br/>因此，物体的线速率 <em>v</em> 与角速率 <em>ω</em> 的关系如下：<em>v</em> = {{b2c9_91d4}}">
+              When an object travels an angular displacement of <em>θ</em> along a circular path of radius <em>r</em> at a uniform speed <em>v</em>, the distance travelled <em>s</em> is given by <span class="blank-wrap"><input class="blank" data-id="b2c9_91d3" data-ans="rθ|r theta|r*theta" style="width:65px;" /><span class="teacher-ans">rθ</span></span>. Besides,
+              <div class="math-box"><span class="math-var">v</span> = <span class="frac"><span class="num"><span class="math-var">s</span></span><span class="den"><span class="math-var">t</span></span></span> = <span class="frac"><span class="num"><span class="math-var">rθ</span></span><span class="den"><span class="math-var">t</span></span></span> = <span class="math-var">rω</span></div><br/>
+              Therefore, the relationship between the linear speed <em>v</em> and the angular speed <em>ω</em> is:
+              <div class="math-box"><span class="math-var">v</span> = <span class="blank-wrap"><input class="blank" data-id="b2c9_91d4" data-ans="rω|rw|r*w|r omega" style="width:65px;" /><span class="teacher-ans">rω</span></span></div>
+            </li>
+            <li data-zh="如果不同物体以相同的角速率 <em>ω</em> 移动，则它们的线速率 <em>v</em> 与路径的半径 <em>r</em> 成 {{b2c9_91d5}} 比。（若 <em>ω</em><sub>B</sub> = <em>ω</em><sub>A</sub>，且 <em>r</em><sub>B</sub> = 2<em>r</em><sub>A</sub>，则 <em>v</em><sub>B</sub> = 2<em>v</em><sub>A</sub>。）">
+              For objects moving with the same angular speed <em>ω</em>, the linear speed <em>v</em> is <span class="blank-wrap"><input class="blank" data-id="b2c9_91d5" data-ans="directly|正" style="width:85px;" /><span class="teacher-ans">directly</span></span> proportional to the radius of the path <em>r</em>. (If <em>ω</em><sub>B</sub> = <em>ω</em><sub>A</sub>, then <em>r</em><sub>B</sub> = 2<em>r</em><sub>A</sub> implies <em>v</em><sub>B</sub> = 2<em>v</em><sub>A</sub>.)
+            </li>
+            <li data-zh="如果两个物体的 <em>v</em> 相同，则 <em>r</em> 较小的物体具有 {{b2c9_91d6}} 的 <em>ω</em>。（若 <em>v</em><sub>Q</sub> = <em>v</em><sub>P</sub>，且 <em>r</em><sub>Q</sub> &lt; <em>r</em><sub>P</sub>，则 <em>ω</em><sub>Q</sub> &gt; <em>ω</em><sub>P</sub>。）">
+              If two objects have the same <em>v</em>, the one with smaller <em>r</em> has a <span class="blank-wrap"><input class="blank" data-id="b2c9_91d6" data-ans="larger|greater|higher|较大" style="width:85px;" /><span class="teacher-ans">larger</span></span> <em>ω</em>. (If <em>v</em><sub>Q</sub> = <em>v</em><sub>P</sub>, then smaller <em>r</em> implies larger <em>ω</em>.)
+            </li>
+          </ol>
+        </div>
+
+        <!-- PART E -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">E</span><h3 class="part-title" data-zh="周期" data-i18n-mode="inline">Period</h3></div>
+          <ol class="ws-list">
+            <li data-zh="匀速圆周运动的周期 <em>T</em> 是物体转动一周所需的时间：<br/><em>T</em> = {{b2c9_91e1}} / <em>ω</em> = {{b2c9_91e2}} / <em>v</em>">
+              The period <em>T</em> of a uniform circular motion is the time that the object takes to complete one revolution.
+              <div class="math-box">
+                <span class="math-var">T</span> =
+                <span class="frac"><span class="num"><span class="blank-wrap"><input class="blank" data-id="b2c9_91e1" data-ans="2π|2pi" style="width:55px;" /><span class="teacher-ans">2π</span></span></span><span class="den"><span class="math-var">ω</span></span></span> =
+                <span class="frac"><span class="num"><span class="blank-wrap"><input class="blank" data-id="b2c9_91e2" data-ans="2πr|2pir|2π r" style="width:60px;" /><span class="teacher-ans">2πr</span></span></span><span class="den"><span class="math-var">v</span></span></span>
+              </div>
+            </li>
+          </ol>
+
+          <!-- QUICK CHECK 1 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 1</span>
+              <button class="btn btn-sm no-print" data-toggle="c9-qc1-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="学生 A (Anson) 和学生 B (Benny) 以相同的线速率 5 m s⁻¹ 在圆形跑道上跑步。两条跑道的圆心相同，Anson 的跑道半径是 18 m，Benny 则是 12 m。<br/>(a) 求他们的角速率。<br/>(b) 求他们的周期。">
+              Both Anson and Benny run at the same linear speed of 5 m s⁻¹ in circular paths around the same centre. The radii of Anson’s and Benny’s paths are 18 m and 12 m respectively.<br/>
+              (a) Find their angular speeds.<br/>
+              (b) Find their periods.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 280 140" style="max-width:265px;">
+                <circle cx="140" cy="72" r="56" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 3" />
+                <circle cx="140" cy="72" r="37" fill="none" stroke="#16a34a" stroke-width="2" stroke-dasharray="5 3" />
+                <circle cx="140" cy="72" r="3" fill="#0f172a" />
+                <line x1="140" y1="72" x2="196" y2="72" stroke="#2563eb" stroke-width="1.4" />
+                <line x1="140" y1="72" x2="140" y2="35" stroke="#16a34a" stroke-width="1.4" />
+                <circle cx="196" cy="72" r="5" fill="#2563eb" />
+                <circle cx="140" cy="35" r="5" fill="#16a34a" />
+                <text x="206" y="76" font-size="11.5" font-weight="700" fill="#1d4ed8">Anson (18 m)</text>
+                <text x="150" y="34" font-size="11.5" font-weight="700" fill="#15803d">Benny (12 m)</text>
+                <text x="163" y="67" font-size="10.5" fill="#1d4ed8">r = 18 m</text>
+                <text x="102" y="56" font-size="10.5" fill="#15803d">r = 12 m</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 应用 <em>ω</em> = {{b2c9_qc1a0}}。<br/>Anson 的角速率 = 5 / 18 = {{b2c9_qc1a1}} rad s⁻¹<br/>Benny 的角速率 = 5 / 12 = {{b2c9_qc1a2}} rad s⁻¹">
+                (a) Apply <em>ω</em> = <span class="blank-wrap"><input class="blank" data-id="b2c9_qc1a0" data-ans="v/r|v / r" style="width:65px;" /><span class="teacher-ans">v / r</span></span>.<br/>
+                Angular speed of Anson = 5 / 18 = <span class="blank-wrap"><input class="blank" data-id="b2c9_qc1a1" data-ans="0.278|0.278 rad s^-1|0.278 rad/s" style="width:75px;" /><span class="teacher-ans">0.278</span></span> rad s⁻¹<br/>
+                Angular speed of Benny = 5 / 12 = <span class="blank-wrap"><input class="blank" data-id="b2c9_qc1a2" data-ans="0.417|0.417 rad s^-1|0.417 rad/s" style="width:75px;" /><span class="teacher-ans">0.417</span></span> rad s⁻¹
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 应用 <em>T</em> = {{b2c9_qc1b0}}。<br/>Anson 的周期 = 2<em>π</em> / (5/18) = {{b2c9_qc1b1}} s<br/>Benny 的周期 = 2<em>π</em> / (5/12) = {{b2c9_qc1b2}} s">
+                (b) Apply <em>T</em> = <span class="blank-wrap"><input class="blank" data-id="b2c9_qc1b0" data-ans="2π/ω|2pi/w|2πr/v|2π / ω" style="width:75px;" /><span class="teacher-ans">2π / ω</span></span>.<br/>
+                Period of Anson = 2<em>π</em> / (5/18) = <span class="blank-wrap"><input class="blank" data-id="b2c9_qc1b1" data-ans="22.6|22.6 s" style="width:70px;" /><span class="teacher-ans">22.6</span></span> s<br/>
+                Period of Benny = 2<em>π</em> / (5/12) = <span class="blank-wrap"><input class="blank" data-id="b2c9_qc1b2" data-ans="15.1|15.1 s" style="width:70px;" /><span class="teacher-ans">15.1</span></span> s
+              </div>
+              <div id="c9-qc1-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) ω = v/r：Anson = 5/18 = 0.278 rad s⁻¹；Benny = 5/12 = 0.417 rad s⁻¹。(b) T = 2π/ω：Anson = 2π/(5/18) = 22.6 s；Benny = 2π/(5/12) = 15.1 s。">
+                (a) ω = v/r ⇒ Anson: 5/18 = 0.278 rad s⁻¹; Benny: 5/12 = 0.417 rad s⁻¹. (b) T = 2π/ω ⇒ Anson: 2π/(5/18) = 22.6 s; Benny: 2π/(5/12) = 15.1 s.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 9.2 CENTRIPETAL FORCE AND CENTRIPETAL ACCELERATION   -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s9-2">
+        <div class="sec-banner"><span class="sec-num">9.2</span><h2 class="sec-name" data-zh="向心力与向心加速度" data-i18n-mode="inline">Centripetal force and centripetal acceleration</h2></div>
+
+        <!-- PART A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="向心力" data-i18n-mode="inline">Centripetal force</h3></div>
+          <ol class="ws-list">
+            <li data-zh="物体作匀速圆周运动时，作用于物体的净力指向圆形路径的 {{b2c9_92a1}}，因此称为 {{b2c9_92a2}}。">
+              When an object performs uniform circular motion, the net force acting on it points towards the <span class="blank-wrap"><input class="blank" data-id="b2c9_92a1" data-ans="centre|center|圆心" style="width:85px;" /><span class="teacher-ans">centre</span></span> of the circular path and is called the <span class="blank-wrap"><input class="blank" data-id="b2c9_92a2" data-ans="centripetal force|向心力" style="width:140px;" /><span class="teacher-ans">centripetal force</span></span>.
+            </li>
+          </ol>
+        </div>
+
+        <!-- PART B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="向心加速度" data-i18n-mode="inline">Centripetal acceleration</h3></div>
+          <ol class="ws-list">
+            <li data-zh="物体作匀速圆周运动时，它的加速度总是指向路径的 {{b2c9_92b1}}，这加速度称为 {{b2c9_92b2}} 加速度。">
+              When an object performs uniform circular motion, its acceleration always points towards the <span class="blank-wrap"><input class="blank" data-id="b2c9_92b1" data-ans="centre|center|中心|圆心" style="width:85px;" /><span class="teacher-ans">centre</span></span> of the path and is called the <span class="blank-wrap"><input class="blank" data-id="b2c9_92b2" data-ans="centripetal|向心" style="width:105px;" /><span class="teacher-ans">centripetal</span></span> acceleration.
+            </li>
+            <li data-zh="假设物体以匀速率 <em>v</em> 或匀角速率 <em>ω</em> 在半径 <em>r</em> 的圆形路径上运动，向心加速度的量值如下：<br/><em>a</em> = {{b2c9_92b3}}（以 <em>v</em> 表示）&nbsp;&nbsp;或&nbsp;&nbsp;<em>a</em> = {{b2c9_92b4}}（以 <em>ω</em> 表示）">
+              Suppose an object travels in a circle of radius <em>r</em> at a uniform speed <em>v</em>, or at a uniform angular speed <em>ω</em>. The magnitude of the centripetal acceleration is given by:
+              <div class="math-box">
+                <span class="math-var">a</span> = <span class="blank-wrap"><input class="blank" data-id="b2c9_92b3" data-ans="v^2/r|v²/r|v2/r" style="width:75px;" /><span class="teacher-ans">v² / r</span></span> <span style="font-size:13px;font-family:var(--font-sans);">(in terms of <em>v</em>)</span>
+                &nbsp;&nbsp;or&nbsp;&nbsp;
+                <span class="math-var">a</span> = <span class="blank-wrap"><input class="blank" data-id="b2c9_92b4" data-ans="rω²|rω^2|rw^2|rw2|ω²r|ω^2r" style="width:75px;" /><span class="teacher-ans">rω²</span></span> <span style="font-size:13px;font-family:var(--font-sans);">(in terms of <em>ω</em>)</span>
+              </div>
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 320 170" style="max-width:305px;">
+              <defs>
+                <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#c81e1e" />
+                </marker>
+                <marker id="arr-blue2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+                </marker>
+              </defs>
+              <circle cx="160" cy="88" r="60" fill="none" stroke="#94a3b8" stroke-width="2" />
+              <circle cx="160" cy="88" r="4" fill="#0f172a" />
+              <text x="155" y="106" font-size="11.5" font-weight="700" fill="#334155">O</text>
+              <!-- Object at right -->
+              <circle cx="220" cy="88" r="5.5" fill="#0f3d7a" />
+              <line x1="220" y1="88" x2="220" y2="38" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arr-blue2)" />
+              <line x1="220" y1="88" x2="174" y2="88" stroke="#c81e1e" stroke-width="2.4" marker-end="url(#arr-red)" />
+              <rect x="210" y="78" width="10" height="10" fill="none" stroke="#475569" stroke-width="1.2" />
+              <text x="228" y="55" font-size="12.5" font-style="italic" font-weight="800" fill="#2563eb">v</text>
+              <text x="184" y="79" font-size="12" font-weight="800" fill="#c81e1e">F, a</text>
+              <!-- Object at top -->
+              <circle cx="160" cy="28" r="5.5" fill="#0f3d7a" />
+              <line x1="160" y1="28" x2="112" y2="28" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arr-blue2)" />
+              <line x1="160" y1="28" x2="160" y2="74" stroke="#c81e1e" stroke-width="2.4" marker-end="url(#arr-red)" />
+              <text x="122" y="20" font-size="12.5" font-style="italic" font-weight="800" fill="#2563eb">v</text>
+              <text x="167" y="56" font-size="12" font-weight="800" fill="#c81e1e">F, a</text>
+              <text x="160" y="164" text-anchor="middle" font-size="11.5" font-weight="700" fill="#475569">F and a always point towards O and are perpendicular to v</text>
+            </svg>
+            <div class="diagram-caption" data-zh="向心力 F 与向心加速度 a 始终指向圆心 O，且与速度 v 垂直" data-i18n-mode="inline">Centripetal force F and acceleration a always point to O and satisfy F ⊥ v</div>
+          </div>
+
+          <!-- QUICK CHECK 2 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 2</span>
+              <button class="btn btn-sm no-print" data-toggle="c9-qc2-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="汽车在路口转弯，在 2.6 s 内以匀速率 <em>v</em> 行驶了 4 分之 1 个圆，该圆的半径为 21 m。<br/>(a) 求 <em>v</em>。<br/>(b) 汽车转弯时的加速度是多少？">
+              A car turns at a junction as shown. It travels a quarter of a circle of radius 21 m at a uniform speed <em>v</em> in 2.6 s.<br/>
+              (a) Find <em>v</em>.<br/>
+              (b) Find the acceleration of the car when it turns.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 240 130" style="max-width:230px;">
+                <path d="M 60 110 A 80 80 0 0 1 140 30" fill="none" stroke="#2563eb" stroke-width="3" />
+                <line x1="140" y1="110" x2="60" y2="110" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" />
+                <line x1="140" y1="110" x2="140" y2="30" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" />
+                <rect x="130" y="100" width="10" height="10" fill="none" stroke="#475569" stroke-width="1.2" />
+                <circle cx="140" cy="110" r="3" fill="#0f172a" />
+                <rect x="74" y="46" width="24" height="13" rx="3" fill="#0f3d7a" transform="rotate(-45 86 52)" />
+                <text x="95" y="124" font-size="11.5" font-weight="700" fill="#334155">r = 21 m</text>
+                <text x="150" y="75" font-size="11.5" font-weight="700" fill="#334155">r = 21 m</text>
+                <text x="48" y="34" font-size="11.5" font-weight="700" fill="#1d4ed8">1/4 circle in 2.6 s</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) <em>v</em> = (2<em>π</em> × 21 × 1/4) / 2.6 = 12.69 m s⁻¹ ≈ {{b2c9_qc2a}} m s⁻¹">
+                (a) <em>v</em> = <span class="frac"><span class="num">2<em>π</em> × 21 × 1/4</span><span class="den">2.6</span></span> = 12.69 m s⁻¹ ≈ <span class="blank-wrap"><input class="blank" data-id="b2c9_qc2a" data-ans="12.7|12.69|12.7 m s^-1" style="width:75px;" /><span class="teacher-ans">12.7</span></span> m s⁻¹
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 向心加速度 = <em>v</em>² / <em>r</em> = 12.69² / 21 = {{b2c9_qc2b}} m s⁻²">
+                (b) Centripetal acceleration = <span class="frac"><span class="num"><em>v</em>²</span><span class="den"><em>r</em></span></span> = <span class="frac"><span class="num">12.69²</span><span class="den">21</span></span> = <span class="blank-wrap"><input class="blank" data-id="b2c9_qc2b" data-ans="7.67|7.67 m s^-2|7.68" style="width:75px;" /><span class="teacher-ans">7.67</span></span> m s⁻²
+              </div>
+              <div id="c9-qc2-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) s = (1/4)(2π × 21) = 32.99 m，v = 32.99 / 2.6 = 12.69 ≈ 12.7 m s⁻¹。(b) a = v²/r = 12.69² / 21 = 7.67 m s⁻²（指向圆心）。">
+                (a) v = (2π × 21 / 4) / 2.6 = 12.69 ≈ 12.7 m s⁻¹. (b) a = v²/r = 12.69² / 21 = 7.67 m s⁻² (towards the centre).
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="圆周运动和牛顿定律" data-i18n-mode="inline">Circular motion and Newton’s laws</h3></div>
+          <ol class="ws-list">
+            <li data-zh="根据 <em>F</em> = <em>ma</em>，向心力的量值是：<br/><em>F</em> = {{b2c9_92c1}}（以 <em>v</em> 表示）&nbsp;&nbsp;或&nbsp;&nbsp;<em>F</em> = {{b2c9_92c2}}（以 <em>ω</em> 表示）">
+              By <em>F</em> = <em>ma</em>, the magnitude of the centripetal force is given by:
+              <div class="math-box">
+                <span class="math-var">F</span> = <span class="blank-wrap"><input class="blank" data-id="b2c9_92c1" data-ans="mv^2/r|mv²/r|mv2/r" style="width:80px;" /><span class="teacher-ans">mv² / r</span></span> <span style="font-size:13px;font-family:var(--font-sans);">(in terms of <em>v</em>)</span>
+                &nbsp;&nbsp;or&nbsp;&nbsp;
+                <span class="math-var">F</span> = <span class="blank-wrap"><input class="blank" data-id="b2c9_92c2" data-ans="mrω²|mrω^2|mrw^2|mrw2" style="width:80px;" /><span class="teacher-ans">mrω²</span></span> <span style="font-size:13px;font-family:var(--font-sans);">(in terms of <em>ω</em>)</span>
+              </div>
+            </li>
+            <li data-zh="向心力是作用于物体的净力，使物体一直作圆周运动。向心力可以由不同种类的力提供（例如：例 1 绳子张力；例 2 万有引力）。">
+              The centripetal force is the net force acting on an object to keep it in circular motion. The centripetal force can be provided by different kinds of forces (e.g. Example 1: tension in a string; Example 2: gravitational force on a satellite).
+            </li>
+            <li data-zh="向心力和向心加速度都具有 {{b2c9_92c3}} 量值，但它们的方向却不断改变。">
+              The centripetal force and the centripetal acceleration are <span class="blank-wrap"><input class="blank" data-id="b2c9_92c3" data-ans="constant|恒定的|恒定" style="width:95px;" /><span class="teacher-ans">constant</span></span> in magnitude, but their directions are constantly changing.
+            </li>
+            <li data-zh="向心力必然与物体的速度互相 {{b2c9_92c4}}，因此向心力不会对物体作功。">
+              The centripetal force is always <span class="blank-wrap"><input class="blank" data-id="b2c9_92c4" data-ans="perpendicular|垂直" style="width:120px;" /><span class="teacher-ans">perpendicular</span></span> to the velocity of the object. Therefore, the centripetal force does no work on the object.
+            </li>
+          </ol>
+
+          <!-- QUICK CHECK 3 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 3</span>
+              <button class="btn btn-sm no-print" data-toggle="c9-qc3-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="质量为 0.5 kg 的小球以一根 20 cm 长的绳子与固定点 <em>O</em> 连接，并以恒速率 0.8 m s⁻¹ 在水平的光滑桌面上沿圆形路径运动。<br/>(a) 求绳子上的张力 <em>T</em>。<br/>(b) 如果小球的速率变为原来的两倍，张力 <em>T</em> 会怎样变化？">
+              A ball of 0.5 kg is connected to a fixed point <em>O</em> by a string of 20 cm long. It moves in a circle on a smooth horizontal table with a constant speed 0.8 m s⁻¹.<br/>
+              (a) Find the tension <em>T</em> in the string.<br/>
+              (b) If the speed of the ball doubles, how will <em>T</em> change?
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 260 120" style="max-width:245px;">
+                <ellipse cx="130" cy="64" rx="82" ry="34" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="5 3" />
+                <circle cx="130" cy="64" r="3.5" fill="#0f172a" />
+                <line x1="130" y1="64" x2="212" y2="64" stroke="#334155" stroke-width="2" />
+                <circle cx="212" cy="64" r="7" fill="#2563eb" />
+                <text x="124" y="80" font-size="11.5" font-weight="700" fill="#0f172a">O</text>
+                <text x="160" y="57" font-size="11.5" font-weight="700" fill="#334155">20 cm</text>
+                <text x="184" y="94" font-size="11.5" font-weight="700" fill="#1d4ed8">0.8 m s⁻¹</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) <em>T</em> = 向心力 = <em>mv</em>² / <em>r</em> = (0.5 × 0.8²) / 0.2 = {{b2c9_qc3a}} N">
+                (a) <em>T</em> = centripetal force = <span class="frac"><span class="num">0.5 × 0.8²</span><span class="den">0.2</span></span> = <span class="blank-wrap"><input class="blank" data-id="b2c9_qc3a" data-ans="1.6|1.6 N" style="width:70px;" /><span class="teacher-ans">1.6</span></span> N
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 由于 <em>T</em> ∝ {{b2c9_qc3b1}}，<em>T</em> 会 {{b2c9_qc3b2}} 至 {{b2c9_qc3b3}}。">
+                (b) Since <em>T</em> ∝ <span class="blank-wrap"><input class="blank" data-id="b2c9_qc3b1" data-ans="v^2|v²|v2" style="width:55px;" /><span class="teacher-ans">v²</span></span>, <em>T</em> will
+                <span class="blank-wrap"><select class="blank-select" data-id="b2c9_qc3b2" data-ans="increase"><option value="">—</option><option value="increase">increase</option><option value="decrease">decrease</option></select><span class="teacher-ans">increase</span></span>
+                to <span class="blank-wrap"><input class="blank" data-id="b2c9_qc3b3" data-ans="6.4 N|6.4N|6.4" style="width:75px;" /><span class="teacher-ans">6.4 N</span></span>.
+              </div>
+              <div id="c9-qc3-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) r = 20 cm = 0.2 m，T = mv²/r = 0.5 × 0.8² / 0.2 = 1.6 N。(b) 由于 T ∝ v²，速率加倍时 T 增至 2² = 4 倍，即 4 × 1.6 = 6.4 N。">
+                (a) T = mv²/r = 0.5 × 0.8² / 0.2 = 1.6 N. (b) Since T ∝ v², doubling v increases T by 4 times to 4 × 1.6 = 6.4 N.
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="5">
+            <li data-zh="假设物体在水平的光滑表面作匀速圆周运动时，向心力突然消失。根据牛顿运动 {{b2c9_92c5}} 定律，物体会继续循圆形路径的切线方向沿 {{b2c9_92c6}} 路径移动。">
+              Suppose the centripetal force disappears suddenly when an object performs uniform circular motion on a smooth horizontal surface. According to Newton’s <span class="blank-wrap"><input class="blank" data-id="b2c9_92c5" data-ans="first|1st|第一" style="width:75px;" /><span class="teacher-ans">first</span></span> law, the object will continue to move along a <span class="blank-wrap"><input class="blank" data-id="b2c9_92c6" data-ans="straight|直线" style="width:85px;" /><span class="teacher-ans">straight</span></span> path tangential to the circle.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 420 140" style="max-width:410px;">
+              <defs>
+                <marker id="arr-tang" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a" />
+                </marker>
+              </defs>
+              <circle cx="95" cy="78" r="46" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="5 3" />
+              <circle cx="95" cy="78" r="3.5" fill="#0f172a" />
+              <line x1="95" y1="78" x2="95" y2="32" stroke="#c81e1e" stroke-width="2" stroke-dasharray="3 2" />
+              <circle cx="95" cy="32" r="5.5" fill="#2563eb" />
+              <line x1="95" y1="32" x2="225" y2="32" stroke="#16a34a" stroke-width="2.6" marker-end="url(#arr-tang)" />
+              <circle cx="170" cy="32" r="5" fill="#16a34a" opacity="0.65" />
+              <text x="158" y="21" font-size="11.5" font-weight="700" fill="#15803d">Straight tangential path</text>
+              <text x="242" y="42" font-size="11" font-weight="700" fill="#334155">1. Tension provides F_c</text>
+              <text x="242" y="64" font-size="11" font-weight="700" fill="#c81e1e">2. String breaks suddenly</text>
+              <text x="242" y="86" font-size="11" font-weight="700" fill="#15803d">3. No unbalanced force</text>
+              <text x="242" y="102" font-size="10.5" fill="#475569">→ uniform motion along tangent</text>
+            </svg>
+            <div class="diagram-caption" data-zh="绳子突然断开时，小球不受不平衡力作用，沿切线作匀速直线运动" data-i18n-mode="inline">When the string breaks, no unbalanced force acts on the ball and it flies off along the tangent</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 9.3 EXAMPLES OF UNIFORM CIRCULAR MOTION              -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s9-3">
+        <div class="sec-banner"><span class="sec-num">9.3</span><h2 class="sec-name" data-zh="匀速圆周运动的例子" data-i18n-mode="inline">Examples of uniform circular motion</h2></div>
+
+        <!-- PART A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="在平路上转弯" data-i18n-mode="inline">Making turns on level roads</h3></div>
+          <ol class="ws-list">
+            <li data-zh="汽车在平路上转弯时，向心力来自路面和汽车之间的 {{b2c9_93a1}} <em>f</em>。汽车的隔离体图如下：">
+              When a car makes a turn on a level road, the centripetal force comes from the <span class="blank-wrap"><input class="blank" data-id="b2c9_93a1" data-ans="sideways friction|侧向摩擦力" style="width:140px;" /><span class="teacher-ans">sideways friction</span></span> <em>f</em>, which acts laterally between the road and the car. The free-body diagram of the car is as follows:
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:8px 0;">
+            <svg viewBox="0 0 320 155" style="max-width:305px;">
+              <defs>
+                <marker id="arr-blk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f3d7a" />
+                </marker>
+                <marker id="arr-f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#c81e1e" />
+                </marker>
+              </defs>
+              <line x1="25" y1="115" x2="295" y2="115" stroke="#475569" stroke-width="2.5" />
+              <!-- Car rear view -->
+              <rect x="135" y="74" width="76" height="32" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2" />
+              <rect x="148" y="56" width="50" height="20" rx="5" fill="#dbeafe" stroke="#334155" stroke-width="1.8" />
+              <rect x="141" y="104" width="14" height="11" rx="2" fill="#1e293b" />
+              <rect x="191" y="104" width="14" height="11" rx="2" fill="#1e293b" />
+              <!-- Forces -->
+              <line x1="173" y1="68" x2="173" y2="20" stroke="#0f3d7a" stroke-width="2.4" marker-end="url(#arr-blk)" />
+              <line x1="173" y1="88" x2="173" y2="146" stroke="#0f3d7a" stroke-width="2.4" marker-end="url(#arr-blk)" />
+              <line x1="148" y1="114" x2="88" y2="114" stroke="#c81e1e" stroke-width="2.8" marker-end="url(#arr-f)" />
+              <text x="182" y="34" font-size="13" font-style="italic" font-weight="800" fill="#0f3d7a">R</text>
+              <text x="182" y="144" font-size="13" font-style="italic" font-weight="800" fill="#0f3d7a">mg</text>
+              <text x="74" y="105" font-size="12.5" font-style="italic" font-weight="800" fill="#c81e1e">f</text>
+              <text x="32" y="90" font-size="11" font-weight="700" fill="#64748b">← to centre</text>
+            </svg>
+            <div class="diagram-caption" data-zh="平路转弯汽车的隔离体图：侧向摩擦力 f 提供向心力，R = mg" data-i18n-mode="inline">FBD on a level road: sideways friction f provides centripetal force; R = mg</div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="汽车驶过较急的弯角时需要 {{b2c9_93a2}} 的侧向摩擦力。">
+              When a car turns a sharper corner, a <span class="blank-wrap"><input class="blank" data-id="b2c9_93a2" data-ans="larger|greater|较大" style="width:85px;" /><span class="teacher-ans">larger</span></span> sideways friction is required.
+            </li>
+            <li data-zh="汽车和路面之间的摩擦力有一个最大值 <em>f</em><sub>max</sub>。如果所需的向心力超过 <em>f</em><sub>max</sub>，汽车便无法保持圆周运动，并会向 {{b2c9_93a3}} 打滑；发生这种情况的原因是弯角 {{b2c9_93a4}}，或汽车转弯时的速率 {{b2c9_93a5}}。">
+              If the centripetal force required exceeds the maximum value of sideways friction <em>f</em><sub>max</sub>, the car can no longer keep its circular motion but skids
+              <span class="blank-wrap"><select class="blank-select" data-id="b2c9_93a3" data-ans="outwards"><option value="">—</option><option value="inwards">inwards</option><option value="outwards">outwards</option></select><span class="teacher-ans">outwards</span></span>.
+              This happens when a car turns a corner which is too <span class="blank-wrap"><input class="blank" data-id="b2c9_93a4" data-ans="sharp|过急" style="width:80px;" /><span class="teacher-ans">sharp</span></span> or when its speed is too <span class="blank-wrap"><input class="blank" data-id="b2c9_93a5" data-ans="high|fast|过高" style="width:80px;" /><span class="teacher-ans">high</span></span>.
+            </li>
+          </ol>
+
+          <!-- QUICK CHECK 4 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button class="btn btn-sm no-print" data-toggle="c9-qc4-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="质量为 1000 kg 的汽车以 60 km h⁻¹ 沿平路转入半径为 <em>r</em> 的弯角。车轮与路面的最大摩擦力是 9000 N。<em>r</em> 的大小有什么限制？">
+              A car of mass 1000 kg turns a corner of radius <em>r</em> at 60 km h⁻¹ on a level road. The maximum friction between the car’s tyres and the road is 9000 N. Find the limitation of the value of <em>r</em>.
+            </div>
+            <div class="qc-solution">
+              <div data-zh="提供向心力的是 {{b2c9_qc4_1}} <em>f</em>。<br/><em>f</em> = {{b2c9_qc4_2}} ⇒ <em>r</em> = {{b2c9_qc4_3}}<br/>由于 <em>f</em> 的最大值是 9000 N，<em>r</em> 的 {{b2c9_qc4_4}} 值 = 1000 × (60/3.6)² / 9000 = {{b2c9_qc4_5}} m（故 <em>r</em> ≥ 30.9 m）。">
+                The <span class="blank-wrap"><input class="blank" data-id="b2c9_qc4_1" data-ans="sideways friction|侧向摩擦力" style="width:135px;" /><span class="teacher-ans">sideways friction</span></span> <em>f</em> provides the centripetal force.<br/>
+                <em>f</em> = <span class="blank-wrap"><input class="blank" data-id="b2c9_qc4_2" data-ans="mv^2/r|mv²/r|mv2/r" style="width:75px;" /><span class="teacher-ans">mv² / r</span></span> &nbsp;⇒&nbsp; <em>r</em> = <span class="blank-wrap"><input class="blank" data-id="b2c9_qc4_3" data-ans="mv^2/f|mv²/f|mv2/f" style="width:75px;" /><span class="teacher-ans">mv² / f</span></span><br/>
+                Since <em>f</em> has a maximum value of 9000 N, <span class="blank-wrap"><input class="blank" data-id="b2c9_qc4_4" data-ans="minimum|最小" style="width:90px;" /><span class="teacher-ans">minimum</span></span> value of <em>r</em> = <span class="frac"><span class="num">1000 × (60/3.6)²</span><span class="den">9000</span></span> = <span class="blank-wrap"><input class="blank" data-id="b2c9_qc4_5" data-ans="30.9|30.9 m" style="width:70px;" /><span class="teacher-ans">30.9</span></span> m (so <em>r</em> ≥ 30.9 m).
+              </div>
+              <div id="c9-qc4-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：v = 60 / 3.6 = 16.67 m s⁻¹；f = mv²/r ⇒ r_min = 1000 × 16.67² / 9000 = 30.9 m，故转弯半径至少为 30.9 m。">
+                v = 60 / 3.6 = 16.67 m s⁻¹; r_min = mv² / f_max = 1000 × (60/3.6)² / 9000 = 30.9 m. Thus r ≥ 30.9 m.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="在空中转弯" data-i18n-mode="inline">Making turns in the air</h3></div>
+          <ol class="ws-list">
+            <li data-zh="考虑正在飞行的飞机。机翼保持水平时，飞机的隔离体图如下（升力 <em>L</em> 向上与重量 <em>mg</em> 向下平衡）：">
+              Consider a flying aeroplane. When the wings are horizontal, the free-body diagram of the aeroplane is as follows:
+            </li>
+          </ol>
+
+          <div class="diagram-row">
+            <div class="diagram-card">
+              <svg viewBox="0 0 260 155" style="max-width:250px;">
+                <line x1="65" y1="80" x2="195" y2="80" stroke="#334155" stroke-width="5" stroke-linecap="round" />
+                <ellipse cx="130" cy="80" rx="14" ry="10" fill="#cbd5e1" stroke="#334155" stroke-width="2" />
+                <line x1="130" y1="70" x2="130" y2="20" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-blk)" />
+                <line x1="130" y1="90" x2="130" y2="142" stroke="#0f3d7a" stroke-width="2.5" marker-end="url(#arr-blk)" />
+                <text x="139" y="34" font-size="12.5" font-weight="800" fill="#2563eb">L (lift)</text>
+                <text x="139" y="138" font-size="12.5" font-weight="800" fill="#0f3d7a">mg</text>
+              </svg>
+              <div class="diagram-caption" data-zh="机翼水平：L = mg" data-i18n-mode="inline">Horizontal wings: L = mg</div>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 260 155" style="max-width:250px;">
+                <g transform="rotate(-24 135 82)">
+                  <line x1="72" y1="82" x2="198" y2="82" stroke="#334155" stroke-width="5" stroke-linecap="round" />
+                  <ellipse cx="135" cy="82" rx="14" ry="10" fill="#cbd5e1" stroke="#334155" stroke-width="2" />
+                </g>
+                <line x1="135" y1="82" x2="135" y2="20" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3" />
+                <line x1="135" y1="82" x2="108" y2="24" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-blk)" />
+                <line x1="135" y1="82" x2="108" y2="82" stroke="#c81e1e" stroke-width="2.2" stroke-dasharray="4 2" marker-end="url(#arr-f)" />
+                <line x1="135" y1="82" x2="135" y2="142" stroke="#0f3d7a" stroke-width="2.4" marker-end="url(#arr-blk)" />
+                <path d="M 135 54 A 28 28 0 0 0 123 57" fill="none" stroke="#c81e1e" stroke-width="1.8" />
+                <text x="122" y="50" font-size="12" font-style="italic" font-weight="800" fill="#c81e1e">θ</text>
+                <text x="90" y="25" font-size="12.5" font-style="italic" font-weight="800" fill="#2563eb">L</text>
+                <text x="58" y="96" font-size="11" font-weight="700" fill="#c81e1e">L sin θ</text>
+                <text x="142" y="34" font-size="11" font-weight="700" fill="#475569">L cos θ</text>
+                <text x="143" y="138" font-size="12" font-style="italic" font-weight="800" fill="#0f3d7a">mg</text>
+              </svg>
+              <div class="diagram-caption" data-zh="机身倾斜转弯：L sin θ 提供向心力，L cos θ = mg" data-i18n-mode="inline">Banking turn: L sin θ provides F_c; L cos θ = mg</div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="飞机转弯时，升力 <em>L</em> 的水平分量提供向心力，让飞机转弯：{{b2c9_93b1}} = <em>mv</em>² / <em>r</em>。<br/>升力的垂直分量与重量互相抵销：{{b2c9_93b2}} = <em>mg</em>。">
+              When the aeroplane banks, the horizontal component of the lifting force <em>L</em> provides the centripetal force for the aeroplane to make a turn:
+              <div class="math-box"><span class="blank-wrap"><input class="blank" data-id="b2c9_93b1" data-ans="L sin θ|L sin theta|Lsinθ" style="width:90px;" /><span class="teacher-ans">L sin θ</span></span> = <span class="frac"><span class="num"><em>mv</em>²</span><span class="den"><em>r</em></span></span></div><br/>
+              The vertical component of the lifting force and the weight balance each other:
+              <div class="math-box"><span class="blank-wrap"><input class="blank" data-id="b2c9_93b2" data-ans="L cos θ|L cos theta|Lcosθ" style="width:90px;" /><span class="teacher-ans">L cos θ</span></span> = <em>mg</em></div>
+            </li>
+          </ol>
+
+          <!-- QUICK CHECK 5 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 5</span>
+              <button class="btn btn-sm no-print" data-toggle="c9-qc5-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="质量为 3.6 × 10⁶ kg 的飞机沿水平路线转弯。转弯时，飞机的机身倾斜，作用于飞机的升力与垂直线的夹角为 <em>θ</em>。如果飞机转弯路线的曲率半径是 2400 m，飞机的速率是 280 km h⁻¹，<em>θ</em> 是多少？">
+              An aeroplane of mass 3.6 × 10⁶ kg is about to make a turn horizontally. It tilts so that the lifting force makes an angle <em>θ</em> to the vertical. If the radius of curvature of the turn is 2400 m and the speed of the aeroplane is 280 km h⁻¹, what should <em>θ</em> be?
+            </div>
+            <div class="qc-solution">
+              <div data-zh="考虑垂直方向：{{b2c9_qc5_1}} ………(1)<br/>考虑水平方向：{{b2c9_qc5_2}} ………(2)<br/>(2) ÷ (1)：tan <em>θ</em> = <em>v</em>² / (<em>gr</em>) = (280/3.6)² / (9.81 × 2400) ⇒ <em>θ</em> = {{b2c9_qc5_3}}">
+                Consider the vertical direction: <span class="blank-wrap"><input class="blank" data-id="b2c9_qc5_1" data-ans="L cos θ = mg|L cos theta = mg|Lcosθ=mg" style="width:125px;" /><span class="teacher-ans">L cos θ = mg</span></span> ………(1)<br/>
+                Consider the horizontal direction: <span class="blank-wrap"><input class="blank" data-id="b2c9_qc5_2" data-ans="L sin θ = mv^2/r|L sin θ = mv²/r|L sin theta = mv^2/r" style="width:140px;" /><span class="teacher-ans">L sin θ = mv² / r</span></span> ………(2)<br/>
+                (2) ÷ (1): tan <em>θ</em> = <span class="frac"><span class="num"><em>v</em>²</span><span class="den"><em>gr</em></span></span> = <span class="frac"><span class="num">(280/3.6)²</span><span class="den">9.81 × 2400</span></span> &nbsp;⇒&nbsp; <em>θ</em> = <span class="blank-wrap"><input class="blank" data-id="b2c9_qc5_3" data-ans="14.4°|14.4" style="width:75px;" /><span class="teacher-ans">14.4°</span></span>
+              </div>
+              <div id="c9-qc5-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：v = 280/3.6 = 77.78 m s⁻¹；tan θ = v²/(gr) = 77.78² / (9.81 × 2400) = 0.2569 ⇒ θ = 14.4°。">
+                v = 280/3.6 = 77.78 m s⁻¹; tan θ = v²/(gr) = 77.78² / (9.81 × 2400) = 0.2569 ⇒ θ = 14.4°.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="在倾斜路面转弯" data-i18n-mode="inline">Making turns on banked roads</h3></div>
+          <ol class="ws-list">
+            <li data-zh="考虑汽车在倾斜路面转弯。除侧向摩擦力 <em>f</em> 外，倾斜的路面对汽车所作的 {{b2c9_93c1}} <em>R</em> 也能提供部分向心力。<br/>(a) 在理想的倾斜路面上，作用于汽车的 {{b2c9_93c2}} 的水平分量提供全部向心力。这时，汽车没有沿斜坡上移或下移的趋势，因此不受侧向摩擦力作用。<br/>(b) 在非理想情况下，{{b2c9_93c3}} 会向侧面作用于汽车。<em>R</em> 和 <em>f</em> 的 {{b2c9_93c4}} 分量加起来，提供汽车所需的向心力。">
+              Consider a car turning on a banked road. Beside the sideways friction <em>f</em>, the <span class="blank-wrap"><input class="blank" data-id="b2c9_93c1" data-ans="normal force|normal reaction|法向力" style="width:115px;" /><span class="teacher-ans">normal force</span></span> <em>R</em> acting on the car by a tilted road can also contribute to the centripetal force.<br/>
+              (a) If the road is ideally-banked, the centripetal force is only provided by the horizontal component of the <span class="blank-wrap"><input class="blank" data-id="b2c9_93c2" data-ans="normal force|normal reaction|法向力" style="width:115px;" /><span class="teacher-ans">normal force</span></span> on the car. The car does not tend to move up or down the slope and there is no sideways friction acting on the car.<br/>
+              (b) In non-ideal cases, a <span class="blank-wrap"><input class="blank" data-id="b2c9_93c3" data-ans="friction|sideways friction|摩擦力" style="width:95px;" /><span class="teacher-ans">friction</span></span> acts on the car sideways. The <span class="blank-wrap"><input class="blank" data-id="b2c9_93c4" data-ans="horizontal|水平" style="width:95px;" /><span class="teacher-ans">horizontal</span></span> components of <em>R</em> and <em>f</em> add up to provide the centripetal force.
+            </li>
+          </ol>
+
+          <p style="margin:8px 0 4px; font-weight:600;" data-zh="完成下表，并在下方图/画板中标示所有作用于汽车的力。">Complete the following table. Label all forces acting on the car in each figure.</p>
+
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th data-zh="情况" data-i18n-mode="inline">Case</th>
+                <th data-zh="条件与分析" data-i18n-mode="inline">Condition &amp; Analysis</th>
+                <th data-zh="受力特点" data-i18n-mode="inline">Force Characteristics</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>(i)</strong></td>
+                <td style="text-align:left;" data-zh="<strong>在理想的倾斜路面：</strong><br/><em>R</em> 的水平分量 = 向心力"><strong>Ideal banking:</strong><br/>Horizontal component of <em>R</em> = centripetal force</td>
+                <td style="text-align:left;" data-zh="没有侧向摩擦力作用（仅有 <em>R</em> 与 <em>mg</em>）。">No sideways friction (only <em>R</em> and <em>mg</em> act).</td>
+              </tr>
+              <tr>
+                <td><strong>(ii)</strong></td>
+                <td style="text-align:left;" data-zh="<strong>非理想情况（速率过大）：</strong><br/><em>R</em> 的水平分量 &lt; 所需的向心力"><strong>Non-ideal case (too fast):</strong><br/>Horizontal component of <em>R</em> &lt; centripetal force required</td>
+                <td style="text-align:left;" data-zh="汽车有向 {{b2c9_93c5}} 滑行的倾向。<br/>侧向摩擦力指向 {{b2c9_93c6}}（沿斜面向下）。">
+                  The car tends to skid <span class="blank-wrap"><select class="blank-select" data-id="b2c9_93c5" data-ans="outwards"><option value="">—</option><option value="inwards">inwards</option><option value="outwards">outwards</option></select><span class="teacher-ans">outwards</span></span>.<br/>
+                  Sideways friction points <span class="blank-wrap"><select class="blank-select" data-id="b2c9_93c6" data-ans="inwards"><option value="">—</option><option value="inwards">inwards</option><option value="outwards">outwards</option></select><span class="teacher-ans">inwards</span></span> (down the slope).
+                </td>
+              </tr>
+              <tr>
+                <td><strong>(iii)</strong></td>
+                <td style="text-align:left;" data-zh="<strong>非理想情况（速率过小）：</strong><br/><em>R</em> 的水平分量 &gt; 所需的向心力"><strong>Non-ideal case (too slow):</strong><br/>Horizontal component of <em>R</em> &gt; centripetal force required</td>
+                <td style="text-align:left;" data-zh="汽车有向 {{b2c9_93c7}} 滑行的倾向。<br/>侧向摩擦力指向 {{b2c9_93c8}}（沿斜面向上）。">
+                  The car tends to slide <span class="blank-wrap"><select class="blank-select" data-id="b2c9_93c7" data-ans="inwards"><option value="">—</option><option value="inwards">inwards</option><option value="outwards">outwards</option></select><span class="teacher-ans">inwards</span></span>.<br/>
+                  Sideways friction points <span class="blank-wrap"><select class="blank-select" data-id="b2c9_93c8" data-ans="outwards"><option value="">—</option><option value="inwards">inwards</option><option value="outwards">outwards</option></select><span class="teacher-ans">outwards</span></span> (up the slope).
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 460 148" style="max-width:450px;">
+              <!-- (i) Ideal -->
+              <line x1="20" y1="115" x2="130" y2="75" stroke="#475569" stroke-width="2.2" />
+              <line x1="20" y1="115" x2="130" y2="115" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3" />
+              <g transform="rotate(-20 78 93)">
+                <rect x="60" y="75" width="36" height="18" rx="3" fill="#dbeafe" stroke="#334155" stroke-width="1.6" />
+              </g>
+              <line x1="78" y1="84" x2="60" y2="36" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-blk)" />
+              <line x1="78" y1="84" x2="78" y2="134" stroke="#0f3d7a" stroke-width="2.2" marker-end="url(#arr-blk)" />
+              <text x="48" y="38" font-size="12" font-style="italic" font-weight="800" fill="#2563eb">R</text>
+              <text x="84" y="132" font-size="11.5" font-style="italic" font-weight="800" fill="#0f3d7a">mg</text>
+              <text x="75" y="145" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">(i) Ideal (f = 0)</text>
+
+              <!-- (ii) Fast: f downwards along slope -->
+              <line x1="175" y1="115" x2="285" y2="75" stroke="#475569" stroke-width="2.2" />
+              <line x1="175" y1="115" x2="285" y2="115" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3" />
+              <g transform="rotate(-20 233 93)">
+                <rect x="215" y="75" width="36" height="18" rx="3" fill="#dbeafe" stroke="#334155" stroke-width="1.6" />
+              </g>
+              <line x1="233" y1="84" x2="215" y2="36" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-blk)" />
+              <line x1="233" y1="84" x2="233" y2="134" stroke="#0f3d7a" stroke-width="2.2" marker-end="url(#arr-blk)" />
+              <line x1="233" y1="93" x2="195" y2="107" stroke="#c81e1e" stroke-width="2.4" marker-end="url(#arr-f)" />
+              <text x="203" y="38" font-size="12" font-style="italic" font-weight="800" fill="#2563eb">R</text>
+              <text x="239" y="132" font-size="11.5" font-style="italic" font-weight="800" fill="#0f3d7a">mg</text>
+              <text x="184" y="102" font-size="12" font-style="italic" font-weight="800" fill="#c81e1e">f</text>
+              <text x="230" y="145" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">(ii) Fast (f inwards)</text>
+
+              <!-- (iii) Slow: f upwards along slope -->
+              <line x1="330" y1="115" x2="440" y2="75" stroke="#475569" stroke-width="2.2" />
+              <line x1="330" y1="115" x2="440" y2="115" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3" />
+              <g transform="rotate(-20 388 93)">
+                <rect x="370" y="75" width="36" height="18" rx="3" fill="#dbeafe" stroke="#334155" stroke-width="1.6" />
+              </g>
+              <line x1="388" y1="84" x2="370" y2="36" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-blk)" />
+              <line x1="388" y1="84" x2="388" y2="134" stroke="#0f3d7a" stroke-width="2.2" marker-end="url(#arr-blk)" />
+              <line x1="388" y1="93" x2="426" y2="79" stroke="#c81e1e" stroke-width="2.4" marker-end="url(#arr-f)" />
+              <text x="358" y="38" font-size="12" font-style="italic" font-weight="800" fill="#2563eb">R</text>
+              <text x="394" y="132" font-size="11.5" font-style="italic" font-weight="800" fill="#0f3d7a">mg</text>
+              <text x="428" y="75" font-size="12" font-style="italic" font-weight="800" fill="#c81e1e">f</text>
+              <text x="385" y="145" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">(iii) Slow (f outwards)</text>
+            </svg>
+            <div class="diagram-caption" data-zh="倾斜弯道三种情况的隔离体图（圆心在左侧）" data-i18n-mode="inline">FBDs for banked road cases (centre of circular turn is to the left)</div>
+          </div>
+
+          <!-- QUICK CHECK 6 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 6</span>
+              <button class="btn btn-sm no-print" data-toggle="c9-qc6-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="质量为 1000 kg 的汽车转弯。弯道的曲率半径是 400 m，倾斜角度是 8°。<br/>(a) 假设转弯时没有摩擦力作用在汽车上：<br/>(i) 求路面作用于汽车的法向反作用力。<br/>(ii) 求汽车的速率。<br/>(b) 假设汽车以 20 m s⁻¹ 转弯时没有打滑，且受摩擦力 <em>f</em> 向侧面作用：<br/>(i) 摩擦力 <em>f</em> 指向弯道的内侧还是外侧？<br/>(ii) 写出两条联系法向反作用力 <em>R</em> 和摩擦力 <em>f</em> 的方程。">
+              A car of mass 1000 kg turns a corner. The radius of curvature of the corner is 400 m and the road is banked at 8°.<br/>
+              (a) Assume the car turns the corner without friction acting on it.<br/>
+              &nbsp;&nbsp;(i) Find the normal reaction acting on the car by the road.<br/>
+              &nbsp;&nbsp;(ii) Find the speed of the car.<br/>
+              (b) Assume the car turns the corner at 20 m s⁻¹ without skidding. There is a friction <em>f</em> acting sideways on the car.<br/>
+              &nbsp;&nbsp;(i) Does the friction <em>f</em> point inwards or outwards of the corner?<br/>
+              &nbsp;&nbsp;(ii) Write two equations that relate the normal reaction <em>R</em> and the friction <em>f</em>.
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a)(i) 考虑垂直方向：<em>R</em> cos 8° = 1000 × 9.81 ⇒ 法向反作用力 <em>R</em> = {{b2c9_qc6a1}}。<br/>(ii) <em>R</em> 的水平分量提供向心力：<em>R</em> sin 8° = <em>mv</em>² / <em>r</em> ⇒ 汽车的速率 <em>v</em> = {{b2c9_qc6a2}}。">
+                (a)(i) Consider the vertical direction: <em>R</em> cos 8° = 1000 × 9.81 ⇒ The normal reaction is <span class="blank-wrap"><input class="blank" data-id="b2c9_qc6a1" data-ans="9910 N|9910|9910N" style="width:85px;" /><span class="teacher-ans">9910 N</span></span>.<br/>
+                (ii) The horizontal component of <em>R</em> provides the centripetal force: <em>R</em> sin 8° = <em>mv</em>² / <em>r</em> ⇒ The speed of the car is <span class="blank-wrap"><input class="blank" data-id="b2c9_qc6a2" data-ans="23.5 m s^-1|23.5 m s−1|23.5 m s⁻¹|23.5|23.5 m/s" style="width:95px;" /><span class="teacher-ans">23.5 m s⁻¹</span></span>.
+              </div>
+              <div style="margin-top:7px;" data-zh="(b)(i) 汽车的速率比 (a)(ii) 部的 {{b2c9_qc6b1}}，所需的向心力比 (a)(ii) 部 {{b2c9_qc6b2}}。因此，摩擦力指向 {{b2c9_qc6b3}}。">
+                (b)(i) As the speed is <span class="blank-wrap"><input class="blank" data-id="b2c9_qc6b1" data-ans="lower|smaller|低" style="width:80px;" /><span class="teacher-ans">lower</span></span> than that in (a)(ii), a <span class="blank-wrap"><input class="blank" data-id="b2c9_qc6b2" data-ans="smaller|lower|小" style="width:80px;" /><span class="teacher-ans">smaller</span></span> centripetal force is required. Therefore, the friction points <span class="blank-wrap"><input class="blank" data-id="b2c9_qc6b3" data-ans="outwards|外侧|向外" style="width:90px;" /><span class="teacher-ans">outwards</span></span>.
+              </div>
+              <div style="margin-top:7px;" data-zh="(b)(ii) 在下方画板画出隔离体图，并写出垂直与水平方向方程：<br/>考虑垂直方向：{{b2c9_qc6b4}}<br/>考虑水平方向：{{b2c9_qc6b5}}">
+                (b)(ii) Sketch the free-body diagram below and write the equations:<br/>
+                Consider the vertical direction: <span class="blank-wrap"><input class="blank" data-id="b2c9_qc6b4" data-ans="R cos 8° + f sin 8° = mg|R cos 8 + f sin 8 = mg|R cos 8° + f sin 8° = 9810|R cos 8 + f sin 8 = 9810" style="width:210px;" /><span class="teacher-ans">R cos 8° + f sin 8° = mg</span></span><br/>
+                Consider the horizontal direction: <span class="blank-wrap"><input class="blank" data-id="b2c9_qc6b5" data-ans="R sin 8° - f cos 8° = 1000|R sin 8° − f cos 8° = 1000|R sin 8 - f cos 8 = 1000|R sin 8° - f cos 8° = mv^2/r|R sin 8° − f cos 8° = mv²/r" style="width:215px;" /><span class="teacher-ans">R sin 8° − f cos 8° = 1000</span></span>
+              </div>
+              <div class="canvas-shell no-print">
+                <div class="canvas-bar">
+                  <span data-zh="✏️ 练习画板：画出 (b)(ii) 汽车在 8° 倾斜弯道的隔离体图（标出 R、mg、f）" data-i18n-mode="inline">✏️ Sketch Pad: Draw FBD for (b)(ii) on 8° banked road (label R, mg, f)</span>
+                  <div class="pen-group">
+                    <button type="button" class="pen-dot active" data-color="#0f172a" style="background:#0f172a;" title="Black"></button>
+                    <button type="button" class="pen-dot" data-color="#2563eb" style="background:#2563eb;" title="Blue"></button>
+                    <button type="button" class="pen-dot" data-color="#c81e1e" style="background:#c81e1e;" title="Red"></button>
+                    <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+                  </div>
+                </div>
+                <canvas class="draw-pad" width="680" height="180"></canvas>
+              </div>
+              <div id="c9-qc6-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a)(i) R cos 8° = 1000 × 9.81 ⇒ R = 9910 N。(ii) R sin 8° = 1000 v² / 400 ⇒ v = 23.5 m s⁻¹。(b)(i) 20 &lt; 23.5，需较小向心力，故 f 指向外侧（沿斜面向上）。(ii) 垂直：R cos 8° + f sin 8° = 9810；水平：R sin 8° − f cos 8° = 1000 × 20² / 400 = 1000。">
+                (a)(i) R = 9810 / cos 8° = 9910 N. (ii) v = √(R sin 8° × 400 / 1000) = 23.5 m s⁻¹. (b)(i) Lower speed → smaller F_c → f outwards. (ii) Vertical: R cos 8° + f sin 8° = 9810; Horizontal: R sin 8° − f cos 8° = 1000 × 20² / 400 = 1000.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART D -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">D</span><h3 class="part-title" data-zh="旋转箱" data-i18n-mode="inline">Rotor</h3></div>
+          <ol class="ws-list">
+            <li data-zh="考虑旋转箱内的参加者。地板逐渐下降时，参加者会受三道力作用，分别是 {{b2c9_93d1}} <em>mg</em>、来自墙壁的 {{b2c9_93d2}} <em>R</em> 和 {{b2c9_93d3}} <em>f</em>。参加者的隔离体图如下：">
+              Consider a rider in a rotor. When the floor is lowered, the rider is acted on by three forces, its <span class="blank-wrap"><input class="blank" data-id="b2c9_93d1" data-ans="weight|重量" style="width:85px;" /><span class="teacher-ans">weight</span></span> <em>mg</em>, the <span class="blank-wrap"><input class="blank" data-id="b2c9_93d2" data-ans="normal force|normal reaction|法向力" style="width:115px;" /><span class="teacher-ans">normal force</span></span> <em>R</em> and the <span class="blank-wrap"><input class="blank" data-id="b2c9_93d3" data-ans="friction|摩擦力" style="width:90px;" /><span class="teacher-ans">friction</span></span> <em>f</em> from the wall. The free-body diagram of the rider is as follows:
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:8px 0;">
+            <svg viewBox="0 0 320 155" style="max-width:305px;">
+              <!-- Rotor drum wall -->
+              <rect x="215" y="18" width="14" height="120" fill="#cbd5e1" stroke="#475569" stroke-width="1.8" />
+              <line x1="90" y1="18" x2="90" y2="138" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4" />
+              <text x="64" y="148" font-size="10.5" fill="#64748b">axis of rotation</text>
+              <!-- Rider block -->
+              <rect x="193" y="56" width="22" height="44" rx="4" fill="#dbeafe" stroke="#0f3d7a" stroke-width="1.8" />
+              <!-- Forces -->
+              <line x1="204" y1="56" x2="204" y2="18" stroke="#16a34a" stroke-width="2.4" marker-end="url(#arr-blk)" />
+              <line x1="204" y1="100" x2="204" y2="142" stroke="#0f3d7a" stroke-width="2.4" marker-end="url(#arr-blk)" />
+              <line x1="193" y1="78" x2="132" y2="78" stroke="#c81e1e" stroke-width="2.6" marker-end="url(#arr-f)" />
+              <text x="142" y="30" font-size="11.5" font-weight="700" fill="#15803d">friction f</text>
+              <text x="140" y="138" font-size="11.5" font-weight="700" fill="#0f3d7a">weight mg</text>
+              <text x="115" y="70" font-size="11" font-weight="700" fill="#c81e1e">normal force R</text>
+              <text x="235" y="82" font-size="11" font-weight="700" fill="#475569">wall</text>
+            </svg>
+            <div class="diagram-caption" data-zh="旋转箱内参加者的隔离体图：墙壁法向力 R 提供向心力，静摩擦力 f 平衡重量 mg" data-i18n-mode="inline">FBD of a rider in a rotor: normal reaction R provides centripetal force; friction f balances mg</div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="在水平方向，法向力提供向心力：<em>R</em> = {{b2c9_93d4}}<br/>在垂直方向，力全都互相抵销：<em>f</em> = {{b2c9_93d5}}">
+              In the horizontal direction, the normal force provides the centripetal force:
+              <div class="math-box"><span class="math-var">R</span> = <span class="blank-wrap"><input class="blank" data-id="b2c9_93d4" data-ans="mrω²|mrω^2|mrw^2|mv^2/r|mv²/r" style="width:85px;" /><span class="teacher-ans">mrω²</span></span></div><br/>
+              In the vertical direction, the forces balance each other:
+              <div class="math-box"><span class="math-var">f</span> = <span class="blank-wrap"><input class="blank" data-id="b2c9_93d5" data-ans="mg" style="width:65px;" /><span class="teacher-ans">mg</span></span></div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- PART E -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">E</span><h3 class="part-title" data-zh="圆锥摆（锥摆）" data-i18n-mode="inline">Conical pendulum</h3></div>
+
+          <div class="diagram-row">
+            <div class="diagram-card">
+              <svg viewBox="0 0 260 175" style="max-width:250px;">
+                <line x1="90" y1="16" x2="170" y2="16" stroke="#334155" stroke-width="3" />
+                <line x1="130" y1="16" x2="130" y2="128" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3" />
+                <ellipse cx="130" cy="128" rx="64" ry="18" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 3" />
+                <line x1="130" y1="16" x2="194" y2="128" stroke="#334155" stroke-width="2" />
+                <circle cx="194" cy="128" r="7" fill="#0f3d7a" />
+                <!-- Forces on bob -->
+                <line x1="194" y1="128" x2="167" y2="81" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-blk)" />
+                <line x1="194" y1="128" x2="194" y2="168" stroke="#0f3d7a" stroke-width="2.4" marker-end="url(#arr-blk)" />
+                <line x1="194" y1="128" x2="152" y2="128" stroke="#c81e1e" stroke-width="2" stroke-dasharray="4 2" marker-end="url(#arr-f)" />
+                <path d="M 130 48 A 32 32 0 0 0 146 44" fill="none" stroke="#c81e1e" stroke-width="1.8" />
+                <text x="137" y="60" font-size="12" font-style="italic" font-weight="800" fill="#c81e1e">θ</text>
+                <text x="176" y="79" font-size="12.5" font-style="italic" font-weight="800" fill="#2563eb">T</text>
+                <text x="202" y="164" font-size="12" font-style="italic" font-weight="800" fill="#0f3d7a">mg</text>
+                <text x="148" y="121" font-size="11" font-weight="700" fill="#c81e1e">T sin θ</text>
+                <text x="158" y="142" font-size="11" font-style="italic" fill="#475569">r</text>
+              </svg>
+              <div class="diagram-caption" data-zh="圆锥摆：T sin θ = mrω²，T cos θ = mg" data-i18n-mode="inline">Conical pendulum: T sin θ = mrω²; T cos θ = mg</div>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 260 175" style="max-width:250px;">
+                <!-- Glass tube -->
+                <rect x="114" y="54" width="12" height="58" rx="3" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" />
+                <ellipse cx="120" cy="48" rx="74" ry="18" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 3" />
+                <!-- String from bung to tube to screw nuts -->
+                <line x1="120" y1="54" x2="194" y2="48" stroke="#334155" stroke-width="2" />
+                <line x1="120" y1="54" x2="120" y2="146" stroke="#334155" stroke-width="2" />
+                <!-- Paper marker -->
+                <rect x="114" y="120" width="12" height="6" fill="#f59e0b" stroke="#b45309" stroke-width="1" />
+                <!-- Rubber bung -->
+                <circle cx="194" cy="48" r="7" fill="#c81e1e" />
+                <!-- Screw nuts -->
+                <rect x="110" y="146" width="20" height="18" rx="2" fill="#64748b" stroke="#1e293b" stroke-width="1.5" />
+                <text x="155" y="42" font-size="11.5" font-style="italic" font-weight="700" fill="#334155">L, T</text>
+                <text x="172" y="25" font-size="11" font-weight="700" fill="#c81e1e">rubber bung (m)</text>
+                <text x="48" y="88" font-size="11" font-weight="700" fill="#475569">glass tube</text>
+                <text x="132" y="126" font-size="10.5" font-weight="700" fill="#b45309">paper marker</text>
+                <text x="135" y="160" font-size="11" font-weight="700" fill="#334155">screw nuts (M)</text>
+              </svg>
+              <div class="diagram-caption" data-zh="验证 T = mω²L 实验装置（玻璃管、胶塞、纸标记、螺帽）" data-i18n-mode="inline">Apparatus for verifying T = mω²L</div>
+            </div>
+          </div>
+
+          <ol class="ws-list">
+            <li data-zh="锥摆的摆锤作匀速圆周运动，摆锤受两道力作用，分别是 {{b2c9_93e1}} <em>mg</em> 和绳子的 {{b2c9_93e2}} <em>T</em>。">
+              The bob in a conical pendulum performs uniform circular motion. The bob is acted on by two forces: its <span class="blank-wrap"><input class="blank" data-id="b2c9_93e1" data-ans="weight|重量" style="width:85px;" /><span class="teacher-ans">weight</span></span> <em>mg</em> and the <span class="blank-wrap"><input class="blank" data-id="b2c9_93e2" data-ans="tension|张力" style="width:85px;" /><span class="teacher-ans">tension</span></span> <em>T</em> in the string.
+            </li>
+            <li data-zh="在水平方向，<em>T</em> 的水平分量提供向心力：{{b2c9_93e3}}<br/>在垂直方向，<em>T</em> 的垂直分量与重量互相抵销：{{b2c9_93e4}}">
+              In the horizontal direction, the horizontal component of <em>T</em> provides the centripetal force:
+              <div class="math-box"><span class="blank-wrap"><input class="blank" data-id="b2c9_93e3" data-ans="T sin θ = mrω²|T sin θ = mrω^2|T sin theta = mrw^2|T sin θ = mv^2/r|T sin θ = mv²/r" style="width:140px;" /><span class="teacher-ans">T sin θ = mrω²</span></span></div><br/>
+              In the vertical direction, the vertical component of <em>T</em> and the weight balance each other:
+              <div class="math-box"><span class="blank-wrap"><input class="blank" data-id="b2c9_93e4" data-ans="T cos θ = mg|T cos theta = mg|Tcosθ=mg" style="width:125px;" /><span class="teacher-ans">T cos θ = mg</span></span></div>
+            </li>
+          </ol>
+
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：验证 T = mω²L" data-i18n-mode="inline">Experiment: Verifying T = mω²L</div>
+            <div data-zh="① 制作研究向心力的仪器。量度胶塞的质量 <em>m</em> 和螺丝帽的质量 <em>M</em>，再量度胶塞至玻璃管一段尼龙绳的长度 <em>L</em>，在尼龙绳贴上纸标记以标示该段长度。<br/>② 旋转胶塞。<br/>③ 量度转动数圈所需的时间，并计算角速率 <em>ω</em>。<br/>④ 以不同长度 <em>L</em> 重复步骤 ② 和 ③。">
+              ① Construct the centripetal force apparatus. Measure the mass <em>m</em> of the rubber bung and the mass <em>M</em> of the screw nuts. Measure a length <em>L</em> of the nylon string from the rubber bung to the glass tube. Mark this length by sticking a paper marker on the string.<br/>
+              ② Whirl the rubber bung.<br/>
+              ③ Measure the time taken for several revolutions and calculate the angular speed <em>ω</em>.<br/>
+              ④ Repeat steps ② and ③ with different lengths <em>L</em>.
+            </div>
+          </div>
+
+          <!-- QUICK CHECK 7 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 7</span>
+              <button class="btn btn-sm no-print" data-toggle="c9-qc7-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="以上实验用来验证方程 <em>T</em> = <em>mω</em>²<em>L</em>，其中 <em>T</em> 是尼龙绳的张力。<br/>(a) 考虑作用于胶塞的向心力，证明 <em>T</em> = <em>mω</em>²<em>L</em>。<br/>(b) 在实验中，怎样量度张力 <em>T</em> 的大小？">
+              The above experiment is carried out to verify the equation <em>T</em> = <em>mω</em>²<em>L</em> where <em>T</em> is the tension in the string.<br/>
+              (a) By considering the centripetal force acting on the rubber bung, show that <em>T</em> = <em>mω</em>²<em>L</em>.<br/>
+              (b) How is the tension <em>T</em> measured in the experiment?
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 如图所示，sin <em>θ</em> = {{b2c9_qc7a1}}。<br/><em>T</em> 的水平分量提供向心力：<em>T</em> sin <em>θ</em> = <em>mrω</em>² ⇒ <em>T</em> (<em>r</em> / <em>L</em>) = <em>mrω</em>² ⇒ {{b2c9_qc7a2}}">
+                (a) As shown in the figure, sin <em>θ</em> = <span class="blank-wrap"><input class="blank" data-id="b2c9_qc7a1" data-ans="r/L|r / L" style="width:65px;" /><span class="teacher-ans">r / L</span></span>.<br/>
+                The horizontal component of <em>T</em> provides the centripetal force:<br/>
+                <em>T</em> sin <em>θ</em> = <em>mrω</em>² &nbsp;⇒&nbsp; <em>T</em> <span class="frac"><span class="num"><em>r</em></span><span class="den"><em>L</em></span></span> = <em>mrω</em>² &nbsp;⇒&nbsp; <span class="blank-wrap"><input class="blank" data-id="b2c9_qc7a2" data-ans="T = mω²L|T = mω^2L|T = mw^2L|T=mω²L" style="width:110px;" /><span class="teacher-ans">T = mω²L</span></span>
+              </div>
+              <div style="margin-top:7px;" data-zh="(b) 由于纸条标记维持在固定位置，螺丝帽可当作 {{b2c9_qc7b1}}，即作用于螺丝帽的净力为 {{b2c9_qc7b2}}。因此，<em>T</em> 等于 {{b2c9_qc7b3}}。">
+                (b) As the paper marker stays at a fixed position, the screw nuts can be regarded as <span class="blank-wrap"><input class="blank" data-id="b2c9_qc7b1" data-ans="stationary|at rest|静止" style="width:95px;" /><span class="teacher-ans">stationary</span></span>, i.e. the net force acting on the screw nuts is <span class="blank-wrap"><input class="blank" data-id="b2c9_qc7b2" data-ans="zero|0|零" style="width:70px;" /><span class="teacher-ans">zero</span></span>. Therefore, <em>T</em> is equal to the <span class="blank-wrap"><input class="blank" data-id="b2c9_qc7b3" data-ans="weight of the screw nuts|total weight of the screw nuts|Mg|螺丝帽的总重量" style="width:185px;" /><span class="teacher-ans">weight of the screw nuts</span></span>.
+              </div>
+              <div id="c9-qc7-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) sin θ = r/L；水平方向 T sin θ = mrω² ⇒ T(r/L) = mrω² ⇒ T = mω²L。(b) 纸标记静止，说明螺丝帽静止（净力为零），故张力 T = 螺丝帽的总重量 Mg。">
+                (a) sin θ = r/L; T sin θ = mrω² ⇒ T(r/L) = mrω² ⇒ T = mω²L. (b) Paper marker stays fixed → screw nuts are stationary (net force = 0) → T = weight of the screw nuts (Mg).
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="b2_ch8_projectile_motion.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一课：第 8 课" data-i18n-mode="inline">← Prev: Chapter 8</a>
+        <span data-zh="牛津 HKDSE 物理 · 第二册 第 9 课" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book 2 Chapter 9</span>
+        <a href="b2_ch10_gravitation.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="下一课：第 10 课 →" data-i18n-mode="inline">Next: Chapter 10 →</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

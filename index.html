@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HKDSE 牛津物理 · 课堂工作纸 × 题库一体化平台</title>
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body class="lang1">
+<div class="home">
+  <div class="hero">
+    <div class="book-kicker" style="--bk:#2563eb;--bk-soft:#eaf1ff">HKDSE Physics · 必修 1–5 + 选修 E1–E4 · 学练一体化总控台</div>
+    <h1>HKDSE 牛津物理 · 课堂工作纸 × 题库</h1>
+    <p>整合牛津 HKDSE 物理全部 9 册学习资料：<strong>46 章互动课堂工作纸</strong>（概念填空、教师红字答案、高清 SVG 图解与画板）与 <strong>47 章 3,911 道中英对照题库</strong>（四级阅读过渡、点词查义与参考答案），同站记录双轨进度，每章均可一键双向切换。</p>
+    <div class="kpis">
+      <div class="kpi"><b id="kpi-total">3911</b><span>全库题目总数</span></div>
+      <div class="kpi"><b id="kpi-done">0</b><span>题库已练（会做 <em id="kpi-ok" style="font-style:normal">0</em>）</span></div>
+      <a class="kpi kpi-link" href="worksheets/index.html"><b id="kpi-ws">0 / 46</b><span>工作纸已开章节 →</span></a>
+      <a class="kpi kpi-link" href="report.html"><b id="kpi-study">0 分钟</b><span id="kpi-streak">今日学习 · 查看日报 →</span></a>
+      <a class="kpi kpi-link" href="vocab.html?tab=wb"><b id="kpi-wb">0</b><span>我的生词本 →</span></a>
+    </div>
+    <div class="toolrow">
+      <a class="btn ws-primary" href="worksheets/index.html">📝 课堂工作纸总控台 (46章)</a>
+      <button class="btn primary" id="random">🎯 全库随机抽一题</button>
+      <a class="btn rep-btn" href="StarInk_Physics.html">✦ 星墨旅人 · 学习领券</a>
+      <a class="btn rep-btn" href="report.html">📊 鼓励式日报 / 周报</a>
+      <a class="btn" href="vocab.html">📖 全册词汇表</a>
+      <div class="seg" aria-label="默认阅读难度">
+        <button data-lang="0">中文优先</button>
+        <button data-lang="1">中英对照</button>
+        <button data-lang="2">关键词</button>
+        <button data-lang="3">全英文</button>
+      </div>
+      <button class="btn" id="reset">清空题库记录</button>
+    </div>
+  </div>
+
+  <section style="background:linear-gradient(115deg,#112c4d,#155c72);border-radius:16px;color:white;padding:22px;margin:20px 0"><div style="letter-spacing:2px;color:#ffe1a1;font-size:13px">F5　 /　 TERM 1 FINAL　 ·　 PAPER 1</div>
+<h2 style="color:white;margin:8px 0">期末物理 · 双语真题冲刺</h2>
+<div>33 道选择题 · 15 道长答题 · 8 组特训 · 4 个互动实验</div>
+<p id="fprogress" style="color:#bde8ec"></p>
+<div class="toolrow"><a class="btn primary" style="background:#ffdf9c;color:#19304a;border:none" href="final.html">进入期末复习 →</a><a class="btn" href="final.html#mock">45 分钟模考</a><a class="btn" href="final.html#mistakes">错题与打印</a><a class="btn" href="final.html#plan">冲刺计划</a></div></section>
+<script>addEventListener('pageshow',()=>{try{
+let m=Object.values(JSON.parse(localStorage.getItem('f5_phy_p1_mastery_v2')||'{}')),r=JSON.parse(localStorage.getItem('f5_phy_exam22')||'{}')
+document.getElementById('fprogress').textContent='自评掌握 '+m.filter(x=>x==='ok').length+'/48　需重做 '+m.filter(x=>x==='err'||x==='warn').length+'　'+(r.attempts?'最近模考 '+r.last+'/33　最佳 '+r.best+'/33':'尚未提交模考')
+}catch{}})</script><div class="home-search-bar">
+    <input id="homesearch" type="search" placeholder="快速搜索全 9 册任意章节，直达工作纸或题库，例如：潜热 / 动量 / 透镜 / 电磁感应 / 内窥镜 / 视差…">
+    <button class="btn" id="toggle-all-chs" type="button">展开全部章节</button>
+  </div>
+  <div class="search-results hidden" id="search-results"></div>
+
+  <div class="section-head">
+    <h2>必修部分 · Compulsory Part</h2>
+    <span>第 1–5 册（33 章工作纸 · 34 章题库 3,060 题）</span>
+  </div>
+  <div class="book-grid" id="grid-compulsory"></div>
+
+  <div class="section-head">
+    <h2>选修部分 · Elective Part</h2>
+    <span>选修 E1–E4（13 章工作纸 · 13 章题库 851 题）</span>
+  </div>
+  <div class="book-grid" id="grid-elective"></div>
+
+  <div class="panel">
+    <h2>学 + 练双轨怎么用</h2>
+    <div class="howto">
+      <div><b>① 先填工作纸打底</b><span>点任意书册的「📝 工作纸」或章节旁的「📝」，用概念填空、矢量图解和教师红字答案把知识点理顺。</span></div>
+      <div><b>② 一键跳题库刷题</b><span>每章工作纸右上角和文末都有「🎯 本章题库」，学完直接刷对应章节选择题与长短答题。</span></div>
+      <div><b>③ 卡壳随时回查</b><span>做题页左侧栏和顶部都有「📝 本章工作纸」，忘了公式或概念点一下就回到对应工作纸。</span></div>
+      <div><b>④ 键盘与查词提速</b><span>做题页按 ← → 切题、按 A 展开答案；正文虚线生词悬停查义、点击收入全站生词本。</span></div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>题库阅读难度：四级过渡</h2>
+    <p>同一道题，四种看法。建议从「中文优先」或「中英对照」起步，熟悉英文物理表达后逐步切到「关键词」和「全英文」自测。</p>
+    <div class="lvdesc">
+      <div class="lvrow"><b>中文优先</b><span>中文译文用大字显示，英文变灰色小字——先弄懂题意，再看英文怎么表达。</span></div>
+      <div class="lvrow"><b>中英对照</b><span>英文正常大小，下方给出逐句中文——最适合积累物理词汇。</span></div>
+      <div class="lvrow"><b>关键词</b><span>只保留英文，但生词后面自动跟一个中文小标签，读不下去就瞄一眼。</span></div>
+      <div class="lvrow"><b>全英文</b><span>纯英文阅读。生词鼠标悬停或点击可查中文，练的是真实考试状态。</span></div>
+    </div>
+  </div>
+</div>
+<script src="assets/glossary.js"></script>
+<script src="assets/common.js"></script>
+<script src="assets/books.js"></script>
+<script src="assets/tracker.js"></script>
+<script src="assets/home.js"></script>
+</body>
+</html>

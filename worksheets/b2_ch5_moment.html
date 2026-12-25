@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ch 5 Moment of a Force · HKDSE Book 2 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body data-chapter="b2ch5">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="b2_ch1_motion.html">C1</a>
+        <a class="nav-link" href="b2_ch2_straight_line_motion.html">C2</a>
+        <a class="nav-link" href="b2_ch3_force_motion_1.html">C3</a>
+        <a class="nav-link" href="b2_ch4_force_motion_2.html">C4</a>
+        <a class="nav-link active" href="b2_ch5_moment.html">C5</a>
+        <a class="nav-link" href="b2_ch6_work_energy_power.html">C6</a>
+        <a class="nav-link" href="b2_ch7_momentum.html">C7</a>
+        <a class="nav-link" href="b2_ch8_projectile_motion.html">C8</a>
+        <a class="nav-link" href="b2_ch9_circular_motion.html">C9</a>
+        <a class="nav-link" href="b2_ch10_gravitation.html">C10</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 第二册课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book 2 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 5 课 · 力矩" data-i18n-mode="inline">Chapter 5 · Moment of a Force</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s5-1" data-zh="5.1 力的转动效应" data-i18n-mode="inline">5.1 The turning effect of a force</a>
+        <a href="#s5-2" data-zh="5.2 刚体的平衡" data-i18n-mode="inline">5.2 Equilibrium of a rigid body</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 5.1 THE TURNING EFFECT OF A FORCE                    -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s5-1">
+        <div class="sec-banner"><span class="sec-num">5.1</span><h2 class="sec-name" data-zh="力的转动效应" data-i18n-mode="inline">The turning effect of a force</h2></div>
+
+        <!-- PART A: MOMENTS -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="力矩" data-i18n-mode="inline">Moments</h3></div>
+          <ol class="ws-list">
+            <li data-zh="有固定形状和大小的物体称为 {{b2c5_51a1}}。">A <span class="blank-wrap"><input class="blank" data-id="b2c5_51a1" data-ans="rigid|刚体|剛體" style="width:90px;" /><span class="teacher-ans">rigid</span></span> body has a fixed shape and size.</li>
+            <li data-zh="力可以令刚体围绕一点转动，该点称为 {{b2c5_51a2}}。">A force may turn a rigid body about a point called the <span class="blank-wrap"><input class="blank" data-id="b2c5_51a2" data-ans="pivot|支点|支點" style="width:90px;" /><span class="teacher-ans">pivot</span></span>.</li>
+            <li data-zh="{{b2c5_51a3}}（或转矩）量度力所产生的转动效应。">The <span class="blank-wrap"><input class="blank" data-id="b2c5_51a3" data-ans="moment|力矩" style="width:95px;" /><span class="teacher-ans">moment</span></span> (or torque) of a force measures how large the turning effect of a force is.</li>
+            <li data-zh="力矩的量值定义如下：<br/>力对某一点的力矩 = {{b2c5_51a4a}} × 力至该点的 {{b2c5_51a4b}} 距离 = <em>Fd</em><sub>⊥</sub><br/>力矩的单位是牛顿米（{{b2c5_51a4c}}）。">
+              The magnitude of the moment of force is defined as<br/>
+              moment about a point = <span class="blank-wrap"><input class="blank" data-id="b2c5_51a4a" data-ans="force|力" style="width:85px;" /><span class="teacher-ans">force</span></span> &times; <span class="blank-wrap"><input class="blank" data-id="b2c5_51a4b" data-ans="perpendicular|垂直" style="width:125px;" /><span class="teacher-ans">perpendicular</span></span> distance of the force from the point = <em>Fd</em><sub>&perp;</sub><br/>
+              The unit of moment is the newton-metre (<span class="blank-wrap"><input class="blank" data-id="b2c5_51a4c" data-ans="N m|Nm" style="width:65px;" /><span class="teacher-ans">N m</span></span>).
+            </li>
+            <li data-zh="找出力 <em>F</em> 对 <em>P</em> 点的力矩（参考下方三步图示）：<br/><em>&tau;</em> = <em>Fd</em><sub>⊥</sub> = {{b2c5_51a5}}">
+              Method to find the moment of a force <em>F</em> about a point <em>P</em> (see the 3-step diagram below):<br/>
+              <em>&tau;</em> = <em>Fd</em><sub>&perp;</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c5_51a5" data-ans="Fd sin θ|Fd sin theta|Fd sinθ|Fdsinθ|F d sin θ" style="width:110px;" /><span class="teacher-ans">Fd sin &theta;</span></span>
+            </li>
+          </ol>
+
+          <!-- 3-step SVG diagram for Item 5 (placed OUTSIDE data-zh) -->
+          <div class="diagram-card" style="margin:10px 0 12px;">
+            <svg viewBox="0 0 680 185" style="max-width:660px;">
+              <defs>
+                <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                </marker>
+                <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+                </marker>
+              </defs>
+              <!-- Panel 1 -->
+              <rect x="6" y="6" width="212" height="173" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3" />
+              <circle cx="22" cy="22" r="10" fill="#0f3d7a" />
+              <text x="22" y="26" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">1</text>
+              <text x="38" y="26" font-size="11" font-weight="700" fill="#0f3d7a">Draw line along F</text>
+              <!-- Dashed line of action -->
+              <line x1="78" y1="158" x2="188" y2="42" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 4" />
+              <!-- Pivot P -->
+              <circle cx="52" cy="112" r="4" fill="#0f172a" />
+              <text x="40" y="116" font-size="13" font-weight="800" font-style="italic" fill="#0f172a">P</text>
+              <!-- Force F -->
+              <line x1="122" y1="112" x2="168" y2="63" stroke="#dc2626" stroke-width="2.8" marker-end="url(#arr-red)" />
+              <text x="172" y="62" font-size="13" font-weight="800" font-style="italic" fill="#dc2626">F</text>
+              <text x="112" y="170" text-anchor="middle" font-size="10.5" fill="#475569">沿 F 的方向绘画直线</text>
+
+              <!-- Panel 2 -->
+              <rect x="234" y="6" width="212" height="173" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3" />
+              <circle cx="250" cy="22" r="10" fill="#0f3d7a" />
+              <text x="250" y="26" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">2</text>
+              <text x="266" y="26" font-size="11" font-weight="700" fill="#0f3d7a">Drop perpendicular d⊥</text>
+              <!-- Dashed line of action -->
+              <line x1="306" y1="158" x2="416" y2="42" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 4" />
+              <!-- Pivot P -->
+              <circle cx="280" cy="112" r="4" fill="#0f172a" />
+              <text x="268" y="116" font-size="13" font-weight="800" font-style="italic" fill="#0f172a">P</text>
+              <!-- Perpendicular line from P to line of action -->
+              <line x1="280" y1="112" x2="316" y2="147" stroke="#2563eb" stroke-width="2.2" />
+              <!-- Right angle mark -->
+              <polyline points="310,141 316,135 322,141" fill="none" stroke="#2563eb" stroke-width="1.5" />
+              <text x="284" y="142" font-size="12.5" font-weight="800" font-style="italic" fill="#2563eb">d⊥</text>
+              <!-- Force F -->
+              <line x1="350" y1="112" x2="396" y2="63" stroke="#dc2626" stroke-width="2.8" marker-end="url(#arr-red)" />
+              <text x="400" y="62" font-size="13" font-weight="800" font-style="italic" fill="#dc2626">F</text>
+              <text x="340" y="170" text-anchor="middle" font-size="10.5" fill="#475569">由 P 点作垂线得垂直距离 d⊥</text>
+
+              <!-- Panel 3 -->
+              <rect x="462" y="6" width="212" height="173" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3" />
+              <circle cx="478" cy="22" r="10" fill="#0f3d7a" />
+              <text x="478" y="26" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">3</text>
+              <text x="494" y="26" font-size="11" font-weight="700" fill="#0f3d7a">Right-angled triangle</text>
+              <!-- Dashed line of action -->
+              <line x1="534" y1="158" x2="644" y2="42" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 4" />
+              <!-- Hypotenuse d from P to point of application -->
+              <line x1="508" y1="112" x2="578" y2="112" stroke="#0f172a" stroke-width="2" />
+              <text x="542" y="106" text-anchor="middle" font-size="12.5" font-weight="800" font-style="italic" fill="#0f172a">d</text>
+              <!-- Angle theta arc -->
+              <path d="M 562 112 A 16 16 0 0 0 568 123" fill="none" stroke="#15803d" stroke-width="1.8" />
+              <text x="553" y="128" font-size="12" font-weight="700" font-style="italic" fill="#15803d">&theta;</text>
+              <!-- Pivot P -->
+              <circle cx="508" cy="112" r="4" fill="#0f172a" />
+              <text x="496" y="116" font-size="13" font-weight="800" font-style="italic" fill="#0f172a">P</text>
+              <!-- Perpendicular d_perp -->
+              <line x1="508" y1="112" x2="544" y2="147" stroke="#2563eb" stroke-width="2.2" />
+              <polyline points="538,141 544,135 550,141" fill="none" stroke="#2563eb" stroke-width="1.5" />
+              <text x="512" y="142" font-size="12.5" font-weight="800" font-style="italic" fill="#2563eb">d⊥</text>
+              <!-- Force F -->
+              <line x1="578" y1="112" x2="624" y2="63" stroke="#dc2626" stroke-width="2.8" marker-end="url(#arr-red)" />
+              <text x="628" y="62" font-size="13" font-weight="800" font-style="italic" fill="#dc2626">F</text>
+              <text x="568" y="170" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">d⊥ = d sin &theta;</text>
+            </svg>
+            <div class="diagram-caption" data-zh="① 沿 F 方向画直线 → ② 由 P 点作垂线得垂直距离 d⊥ → ③ 由直角三角形得 d⊥ = d sin θ" data-i18n-mode="inline">① Draw a straight line along <em>F</em> &rarr; ② Draw a perpendicular from <em>P</em> to obtain <em>d</em><sub>&perp;</sub> &rarr; ③ By the right-angled triangle, <em>d</em><sub>&perp;</sub> = <em>d</em> sin &theta;</div>
+          </div>
+
+          <ol class="ws-list" start="6">
+            <li data-zh="力矩是矢量，它的方向可以是 {{b2c5_51a6a}} 或 {{b2c5_51a6b}}。">The moment is a vector. Its direction is either <span class="blank-wrap"><input class="blank" data-id="b2c5_51a6a" data-ans="clockwise|顺时针|順時針" style="width:105px;" /><span class="teacher-ans">clockwise</span></span> or <span class="blank-wrap"><input class="blank" data-id="b2c5_51a6b" data-ans="anticlockwise|counterclockwise|逆时针|逆時針" style="width:120px;" /><span class="teacher-ans">anticlockwise</span></span>.</li>
+          </ol>
+
+          <!-- QUICK CHECK 1 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 1</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c5-qc1-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="在下列各图中，找出力 <em>F</em> 对 <em>P</em> 点产生的力矩。">In each case below, find the moment of force <em>F</em> about point <em>P</em>.</div>
+
+            <div class="diagram-row" style="margin-top:10px;">
+              <!-- QC1 (a) -->
+              <div class="diagram-card">
+                <svg viewBox="0 0 260 120" style="max-width:250px;">
+                  <defs>
+                    <marker id="q1a-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                    </marker>
+                  </defs>
+                  <text x="12" y="18" font-size="12" font-weight="800" fill="#0f3d7a">(a)</text>
+                  <rect x="42" y="76" width="160" height="10" rx="3" fill="#e2e8f0" stroke="#334155" stroke-width="1.6" />
+                  <circle cx="48" cy="81" r="4.5" fill="#0f172a" />
+                  <text x="48" y="104" text-anchor="middle" font-size="13" font-weight="800" font-style="italic" fill="#0f172a">P</text>
+                  <!-- Force F = 30 N upwards -->
+                  <line x1="196" y1="76" x2="196" y2="24" stroke="#dc2626" stroke-width="2.8" marker-end="url(#q1a-arr)" />
+                  <text x="206" y="42" font-size="12" font-weight="700" fill="#dc2626">F = 30 N</text>
+                  <!-- Right angle -->
+                  <polyline points="188,76 188,68 196,68" fill="none" stroke="#334155" stroke-width="1.3" />
+                  <!-- Dimension 40 cm -->
+                  <line x1="48" y1="108" x2="196" y2="108" stroke="#475569" stroke-width="1.2" stroke-dasharray="3 3" />
+                  <text x="122" y="103" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">40 cm</text>
+                </svg>
+              </div>
+              <!-- QC1 (b) -->
+              <div class="diagram-card">
+                <svg viewBox="0 0 260 120" style="max-width:250px;">
+                  <defs>
+                    <marker id="q1b-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                    </marker>
+                  </defs>
+                  <text x="12" y="18" font-size="12" font-weight="800" fill="#0f3d7a">(b)</text>
+                  <!-- Rod -->
+                  <rect x="38" y="34" width="150" height="10" rx="3" fill="#e2e8f0" stroke="#334155" stroke-width="1.6" />
+                  <circle cx="44" cy="39" r="4.5" fill="#0f172a" />
+                  <text x="32" y="43" font-size="13" font-weight="800" font-style="italic" fill="#0f172a">P</text>
+                  <text x="115" y="28" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">40 cm</text>
+                  <!-- Line of action at 60 deg down-left -->
+                  <line x1="184" y1="44" x2="144" y2="112" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3" />
+                  <!-- Force F = 30 N downwards at 60 deg -->
+                  <line x1="184" y1="44" x2="154" y2="96" stroke="#dc2626" stroke-width="2.8" marker-end="url(#q1b-arr)" />
+                  <text x="192" y="88" font-size="12" font-weight="700" fill="#dc2626">F = 30 N</text>
+                  <!-- 60 deg arc -->
+                  <path d="M 164 44 A 20 20 0 0 0 174 61" fill="none" stroke="#15803d" stroke-width="1.5" />
+                  <text x="150" y="61" font-size="11" font-weight="700" fill="#15803d">60&deg;</text>
+                  <!-- Perpendicular d_perp from P -->
+                  <line x1="44" y1="39" x2="148" y2="102" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="4 3" />
+                  <text x="86" y="85" font-size="12" font-weight="700" font-style="italic" fill="#2563eb">d⊥</text>
+                </svg>
+              </div>
+              <!-- QC1 (c) -->
+              <div class="diagram-card">
+                <svg viewBox="0 0 260 120" style="max-width:250px;">
+                  <defs>
+                    <marker id="q1c-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                    </marker>
+                  </defs>
+                  <text x="12" y="18" font-size="12" font-weight="800" fill="#0f3d7a">(c)</text>
+                  <rect x="34" y="42" width="144" height="10" rx="3" fill="#e2e8f0" stroke="#334155" stroke-width="1.6" />
+                  <circle cx="40" cy="47" r="4.5" fill="#0f172a" />
+                  <text x="26" y="51" font-size="13" font-weight="800" font-style="italic" fill="#0f172a">P</text>
+                  <text x="108" y="34" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">1.5 m</text>
+                  <!-- Force F = 120 N downwards-right at 130 deg from rod -->
+                  <line x1="174" y1="52" x2="212" y2="98" stroke="#dc2626" stroke-width="2.8" marker-end="url(#q1c-arr)" />
+                  <text x="174" y="113" font-size="12" font-weight="700" fill="#dc2626">F = 120 N</text>
+                  <!-- 130 deg obtuse arc -->
+                  <path d="M 152 52 A 22 22 0 0 0 188 69" fill="none" stroke="#15803d" stroke-width="1.5" />
+                  <text x="140" y="76" font-size="11" font-weight="700" fill="#15803d">130&deg;</text>
+                </svg>
+              </div>
+              <!-- QC1 (d) -->
+              <div class="diagram-card">
+                <svg viewBox="0 0 260 120" style="max-width:250px;">
+                  <defs>
+                    <marker id="q1d-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                    </marker>
+                  </defs>
+                  <text x="12" y="18" font-size="12" font-weight="800" fill="#0f3d7a">(d)</text>
+                  <rect x="78" y="56" width="136" height="10" rx="3" fill="#e2e8f0" stroke="#334155" stroke-width="1.6" />
+                  <circle cx="208" cy="61" r="4.5" fill="#0f172a" />
+                  <text x="220" y="65" font-size="13" font-weight="800" font-style="italic" fill="#0f172a">P</text>
+                  <text x="145" y="48" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">1 m</text>
+                  <!-- Force F = 50 N along the rod towards P -->
+                  <line x1="28" y1="61" x2="78" y2="61" stroke="#dc2626" stroke-width="2.8" marker-end="url(#q1d-arr)" />
+                  <text x="52" y="45" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">F = 50 N</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解 · 应用 τ = Fd⊥ = Fd sin θ。" data-i18n-mode="inline">Solution &middot; Apply &tau; = Fd⊥ = Fd sin &theta;.</div>
+              <div data-zh="(a) <em>&tau;</em> = 30 × 0.4 = {{b2c5_qc1a_val}}（{{b2c5_qc1a_dir}}）">
+                (a) <em>&tau;</em> = 30 &times; 0.4 = <span class="blank-wrap"><input class="blank" data-id="b2c5_qc1a_val" data-ans="12 N m|12 Nm|12" style="width:80px;" /><span class="teacher-ans">12 N m</span></span> (<span class="blank-wrap"><input class="blank" data-id="b2c5_qc1a_dir" data-ans="anticlockwise|counterclockwise|逆时针|逆時針" style="width:110px;" /><span class="teacher-ans">anticlockwise</span></span>)
+              </div>
+              <div style="margin-top:5px;" data-zh="(b) <em>&tau;</em> = 30 × 0.4 sin 60&deg; = {{b2c5_qc1b_val}}（{{b2c5_qc1b_dir}}）">
+                (b) <em>&tau;</em> = 30 &times; 0.4 sin 60&deg; = <span class="blank-wrap"><input class="blank" data-id="b2c5_qc1b_val" data-ans="10.4 N m|10.4 Nm|10.4" style="width:80px;" /><span class="teacher-ans">10.4 N m</span></span> (<span class="blank-wrap"><input class="blank" data-id="b2c5_qc1b_dir" data-ans="clockwise|顺时针|順時針" style="width:100px;" /><span class="teacher-ans">clockwise</span></span>)
+              </div>
+              <div style="margin-top:5px;" data-zh="(c) <em>&tau;</em> = 120 × 1.5 sin 130&deg; = {{b2c5_qc1c_val}}（{{b2c5_qc1c_dir}}）">
+                (c) <em>&tau;</em> = 120 &times; 1.5 sin 130&deg; = <span class="blank-wrap"><input class="blank" data-id="b2c5_qc1c_val" data-ans="138 N m|138 Nm|138" style="width:80px;" /><span class="teacher-ans">138 N m</span></span> (<span class="blank-wrap"><input class="blank" data-id="b2c5_qc1c_dir" data-ans="clockwise|顺时针|順時針" style="width:100px;" /><span class="teacher-ans">clockwise</span></span>)
+              </div>
+              <div style="margin-top:5px;" data-zh="(d) <em>&tau;</em> = 50 × 1 sin 0&deg; = {{b2c5_qc1d_val}}">
+                (d) <em>&tau;</em> = 50 &times; 1 sin 0&deg; = <span class="blank-wrap"><input class="blank" data-id="b2c5_qc1d_val" data-ans="0|0 N m|0 Nm" style="width:65px;" /><span class="teacher-ans">0</span></span>
+              </div>
+              <div id="b2c5-qc1-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) τ = 30 × 0.4 = 12 N m（逆时针）；(b) τ = 30 × 0.4 sin 60° = 10.4 N m（顺时针）；(c) τ = 120 × 1.5 sin 130° = 138 N m（顺时针）；(d) 力的作用线通过 P 点，d⊥ = 0，故 τ = 50 × 1 sin 0° = 0。">
+                (a) &tau; = 30 &times; 0.4 = 12 N m (anticlockwise); (b) &tau; = 30 &times; 0.4 sin 60&deg; = 10.4 N m (clockwise); (c) &tau; = 120 &times; 1.5 sin 130&deg; = 138 N m (clockwise); (d) Line of action passes through P, so &tau; = 50 &times; 1 sin 0&deg; = 0.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART B: ADDITION OF MOMENTS -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="力矩相加" data-i18n-mode="inline">Addition of moments</h3></div>
+          <ol class="ws-list">
+            <li data-zh="先指定一个转动方向为正，再把所有力对某一点产生的力矩相加起来，就可找出对该点的 {{b2c5_51b1}} 力矩。">When the positive turning direction is assigned, the <span class="blank-wrap"><input class="blank" data-id="b2c5_51b1" data-ans="net|净|淨" style="width:75px;" /><span class="teacher-ans">net</span></span> moment about a certain point can be found by adding all moments about that point.</li>
+          </ol>
+
+          <!-- QUICK CHECK 2 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 2</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c5-qc2-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="在下列各图中，找出力对 <em>P</em> 点的净力矩。">In each case below, find the net moment about point <em>P</em>.</div>
+
+            <div class="diagram-row" style="margin-top:10px;">
+              <!-- QC2 (a) -->
+              <div class="diagram-card">
+                <svg viewBox="0 0 260 120" style="max-width:250px;">
+                  <defs>
+                    <marker id="q2a-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                    </marker>
+                  </defs>
+                  <text x="10" y="18" font-size="12" font-weight="800" fill="#0f3d7a">(a)</text>
+                  <rect x="30" y="70" width="200" height="10" rx="3" fill="#e2e8f0" stroke="#334155" stroke-width="1.6" />
+                  <circle cx="110" cy="75" r="4.5" fill="#0f172a" />
+                  <text x="110" y="96" text-anchor="middle" font-size="13" font-weight="800" font-style="italic" fill="#0f172a">P</text>
+                  <!-- Left 12 N upwards at 12 cm -> clockwise -->
+                  <line x1="36" y1="70" x2="36" y2="22" stroke="#dc2626" stroke-width="2.8" marker-end="url(#q2a-arr)" />
+                  <text x="44" y="34" font-size="11.5" font-weight="700" fill="#dc2626">12 N</text>
+                  <!-- Right 6 N upwards at 18 cm -> anticlockwise -->
+                  <line x1="224" y1="70" x2="224" y2="34" stroke="#dc2626" stroke-width="2.6" marker-end="url(#q2a-arr)" />
+                  <text x="200" y="32" font-size="11.5" font-weight="700" fill="#dc2626">6 N</text>
+                  <!-- Distances -->
+                  <text x="73" y="102" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">12 cm</text>
+                  <text x="167" y="102" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">18 cm</text>
+                </svg>
+              </div>
+              <!-- QC2 (b) -->
+              <div class="diagram-card">
+                <svg viewBox="0 0 260 120" style="max-width:250px;">
+                  <defs>
+                    <marker id="q2b-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                    </marker>
+                  </defs>
+                  <text x="10" y="18" font-size="12" font-weight="800" fill="#0f3d7a">(b)</text>
+                  <rect x="30" y="56" width="200" height="10" rx="3" fill="#e2e8f0" stroke="#334155" stroke-width="1.6" />
+                  <circle cx="96" cy="61" r="4.5" fill="#0f172a" />
+                  <text x="96" y="84" text-anchor="middle" font-size="13" font-weight="800" font-style="italic" fill="#0f172a">P</text>
+                  <!-- Left 12 N upwards at 10 cm -> clockwise -->
+                  <line x1="36" y1="56" x2="36" y2="14" stroke="#dc2626" stroke-width="2.8" marker-end="url(#q2b-arr)" />
+                  <text x="44" y="26" font-size="11.5" font-weight="700" fill="#dc2626">12 N</text>
+                  <!-- Right 6 N downwards at 20 cm -> clockwise -->
+                  <line x1="224" y1="66" x2="224" y2="108" stroke="#dc2626" stroke-width="2.6" marker-end="url(#q2b-arr)" />
+                  <text x="196" y="104" font-size="11.5" font-weight="700" fill="#dc2626">6 N</text>
+                  <!-- Distances -->
+                  <text x="66" y="82" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">10 cm</text>
+                  <text x="160" y="50" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">20 cm</text>
+                </svg>
+              </div>
+            </div>
+            <!-- QC2 (c) full width card -->
+            <div class="diagram-card" style="margin-bottom:10px;">
+              <svg viewBox="0 0 380 120" style="max-width:360px;">
+                <defs>
+                  <marker id="q2c-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                  </marker>
+                </defs>
+                <text x="10" y="18" font-size="12" font-weight="800" fill="#0f3d7a">(c)</text>
+                <rect x="40" y="82" width="286" height="10" rx="3" fill="#e2e8f0" stroke="#334155" stroke-width="1.6" />
+                <circle cx="46" cy="87" r="4.5" fill="#0f172a" />
+                <text x="32" y="91" font-size="13" font-weight="800" font-style="italic" fill="#0f172a">P</text>
+                <!-- 15 N at 3 m from P, 60 deg up-right (anticlockwise) -->
+                <line x1="130" y1="82" x2="156" y2="36" stroke="#dc2626" stroke-width="2.6" marker-end="url(#q2c-arr)" />
+                <text x="158" y="34" font-size="11.5" font-weight="700" fill="#dc2626">15 N</text>
+                <path d="M 150 82 A 20 20 0 0 0 140 65" fill="none" stroke="#15803d" stroke-width="1.5" />
+                <text x="154" y="75" font-size="10.5" font-weight="700" fill="#15803d">60&deg;</text>
+                <!-- 20 N at 3+7=10 m from P, 70 deg up-right (anticlockwise) -->
+                <line x1="320" y1="82" x2="340" y2="24" stroke="#dc2626" stroke-width="2.8" marker-end="url(#q2c-arr)" />
+                <text x="342" y="28" font-size="11.5" font-weight="700" fill="#dc2626">20 N</text>
+                <path d="M 300 82 A 20 20 0 0 1 327 63" fill="none" stroke="#15803d" stroke-width="1.5" />
+                <text x="296" y="71" font-size="10.5" font-weight="700" fill="#15803d">70&deg;</text>
+                <!-- Distances -->
+                <text x="88" y="109" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">3 m</text>
+                <text x="225" y="109" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">7 m</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解 · 取顺时针方向为正。应用 τ = Fd⊥ = Fd sin θ。" data-i18n-mode="inline">Solution &middot; Take the clockwise direction as positive. Apply &tau; = Fd⊥ = Fd sin &theta;.</div>
+              <div data-zh="(a) 对 <em>P</em> 点的净力矩 = 12 × 0.12 − 6 × 0.18 = {{b2c5_qc2a_calc}}<br/>对 <em>P</em> 点的净力矩是 {{b2c5_qc2a_val}}（{{b2c5_qc2a_dir}}）。">
+                (a) Net moment about <em>P</em> = 12 &times; 0.12 &minus; 6 &times; 0.18 = <span class="blank-wrap"><input class="blank" data-id="b2c5_qc2a_calc" data-ans="0.36 N m|0.36 Nm|0.36" style="width:85px;" /><span class="teacher-ans">0.36 N m</span></span><br/>
+                The net moment about <em>P</em> is <span class="blank-wrap"><input class="blank" data-id="b2c5_qc2a_val" data-ans="0.36 N m|0.36 Nm|0.36" style="width:85px;" /><span class="teacher-ans">0.36 N m</span></span> in a <span class="blank-wrap"><input class="blank" data-id="b2c5_qc2a_dir" data-ans="clockwise|顺时针|順時針" style="width:95px;" /><span class="teacher-ans">clockwise</span></span> direction.
+              </div>
+              <div style="margin-top:7px;" data-zh="(b) 对 <em>P</em> 点的净力矩 = {{b2c5_qc2b_calc}}<br/>对 <em>P</em> 点的净力矩是 {{b2c5_qc2b_val}}（{{b2c5_qc2b_dir}}）。">
+                (b) Net moment about <em>P</em> = <span class="blank-wrap"><input class="blank" data-id="b2c5_qc2b_calc" data-ans="2.4 N m|2.4 Nm|2.4" style="width:85px;" /><span class="teacher-ans">2.4 N m</span></span><br/>
+                The net moment about <em>P</em> is <span class="blank-wrap"><input class="blank" data-id="b2c5_qc2b_val" data-ans="2.4 N m|2.4 Nm|2.4" style="width:85px;" /><span class="teacher-ans">2.4 N m</span></span> in a <span class="blank-wrap"><input class="blank" data-id="b2c5_qc2b_dir" data-ans="clockwise|顺时针|順時針" style="width:95px;" /><span class="teacher-ans">clockwise</span></span> direction.
+              </div>
+              <div style="margin-top:7px;" data-zh="(c) 对 <em>P</em> 点的净力矩 = {{b2c5_qc2c_calc}}<br/>对 <em>P</em> 点的净力矩是 {{b2c5_qc2c_val}}（{{b2c5_qc2c_dir}}）。">
+                (c) Net moment about <em>P</em> = <span class="blank-wrap"><input class="blank" data-id="b2c5_qc2c_calc" data-ans="-227 N m|-227 Nm|-227" style="width:90px;" /><span class="teacher-ans">&minus;227 N m</span></span><br/>
+                The net moment about <em>P</em> is <span class="blank-wrap"><input class="blank" data-id="b2c5_qc2c_val" data-ans="227 N m|227 Nm|227" style="width:85px;" /><span class="teacher-ans">227 N m</span></span> in an <span class="blank-wrap"><input class="blank" data-id="b2c5_qc2c_dir" data-ans="anticlockwise|counterclockwise|逆时针|逆時針" style="width:110px;" /><span class="teacher-ans">anticlockwise</span></span> direction.
+              </div>
+              <div id="b2c5-qc2-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤（取顺时针为正）：(a) 12 × 0.12 − 6 × 0.18 = +0.36 N m（顺时针）；(b) 12 × 0.1 + 6 × 0.2 = +2.4 N m（顺时针）；(c) −20 × (7 + 3) sin 70° − 15 × 3 sin 60° = −187.9 − 39.0 = −227 N m（即 227 N m，逆时针）。">
+                Take clockwise as positive: (a) 12 &times; 0.12 &minus; 6 &times; 0.18 = 0.36 N m (clockwise); (b) 12 &times; 0.1 + 6 &times; 0.2 = 2.4 N m (clockwise); (c) &minus;20 &times; (7 + 3) sin 70&deg; &minus; 15 &times; 3 sin 60&deg; = &minus;227 N m (i.e. 227 N m anticlockwise).
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="两道量值 {{b2c5_51b2a}} 但方向 {{b2c5_51b2b}} 的平行力沿 {{b2c5_51b2c}} 直线作用在同一物体时，便构成一对力偶。">
+              A couple forms when two <span class="blank-wrap"><input class="blank" data-id="b2c5_51b2a" data-ans="equal|相同|相等" style="width:80px;" /><span class="teacher-ans">equal</span></span> and <span class="blank-wrap"><input class="blank" data-id="b2c5_51b2b" data-ans="opposite|相反" style="width:90px;" /><span class="teacher-ans">opposite</span></span> forces apply simultaneously to the same body and
+              <span class="blank-wrap">
+                <select class="blank-select" data-id="b2c5_51b2c" data-ans="do not act">
+                  <option value="">--</option>
+                  <option value="act">act / 同一</option>
+                  <option value="do not act">do not act / 不同</option>
+                </select>
+                <span class="teacher-ans">do not act</span>
+              </span> in the same line.
+            </li>
+          </ol>
+
+          <!-- Couple SVG Diagram -->
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 320 120" style="max-width:300px;">
+              <defs>
+                <marker id="cpl-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                </marker>
+              </defs>
+              <!-- Steering wheel / bar -->
+              <circle cx="160" cy="60" r="42" fill="none" stroke="#334155" stroke-width="5" />
+              <circle cx="160" cy="60" r="6" fill="#0f3d7a" />
+              <line x1="118" y1="60" x2="202" y2="60" stroke="#64748b" stroke-width="2" stroke-dasharray="4 3" />
+              <!-- Left force F upwards -->
+              <line x1="118" y1="60" x2="118" y2="14" stroke="#dc2626" stroke-width="3" marker-end="url(#cpl-arr)" />
+              <text x="102" y="26" font-size="13" font-weight="800" font-style="italic" fill="#dc2626">F</text>
+              <!-- Right force F downwards -->
+              <line x1="202" y1="60" x2="202" y2="106" stroke="#dc2626" stroke-width="3" marker-end="url(#cpl-arr)" />
+              <text x="212" y="102" font-size="13" font-weight="800" font-style="italic" fill="#dc2626">F</text>
+              <!-- Turning indicator -->
+              <text x="160" y="116" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">a couple (力偶 · net force = 0, net moment &ne; 0)</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 5.2 EQUILIBRIUM OF A RIGID BODY                      -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s5-2">
+        <div class="sec-banner"><span class="sec-num">5.2</span><h2 class="sec-name" data-zh="刚体的平衡" data-i18n-mode="inline">Equilibrium of a rigid body</h2></div>
+
+        <!-- PART A: CONDITIONS FOR EQUILIBRIUM -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="平衡的条件" data-i18n-mode="inline">Conditions for equilibrium</h3></div>
+
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：作用于平衡直尺上的力矩" data-i18n-mode="inline">Experiment: Equilibrium of a rigid body</div>
+            <ol class="ws-list" style="margin-top:4px;">
+              <li data-zh="让一把直尺在支点上保持平衡。">Balance a ruler on a pivot.</li>
+              <li data-zh="把两个不同的砝码放在直尺上，并保持直尺平衡。">Put two different masses on the ruler such that the ruler is balanced.</li>
+              <li data-zh="计算对支点的顺时针力矩和逆时针力矩。">Calculate the clockwise and anticlockwise moments about the pivot.</li>
+              <li data-zh="用不同砝码重复步骤 ② 至 ③。">Repeat steps ② to ③ using different masses.</li>
+            </ol>
+          </div>
+
+          <div class="diagram-card" style="margin:10px 0 12px;">
+            <svg viewBox="0 0 380 125" style="max-width:360px;">
+              <!-- Pivot triangle -->
+              <polygon points="190,66 176,102 204,102" fill="#cbd5e1" stroke="#334155" stroke-width="1.8" />
+              <line x1="150" y1="102" x2="230" y2="102" stroke="#334155" stroke-width="2" />
+              <text x="190" y="118" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">pivot (支点)</text>
+              <!-- Balanced ruler -->
+              <rect x="44" y="56" width="292" height="10" rx="2" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" />
+              <!-- Left mass m1 (heavier, closer) -->
+              <rect x="108" y="28" width="32" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8" />
+              <text x="124" y="46" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1d4ed8">m₁</text>
+              <!-- Right mass m2 (lighter, further) -->
+              <rect x="282" y="34" width="24" height="22" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.8" />
+              <text x="294" y="49" text-anchor="middle" font-size="11.5" font-weight="800" fill="#15803d">m₂</text>
+              <!-- Distance labels -->
+              <line x1="124" y1="78" x2="184" y2="78" stroke="#1d4ed8" stroke-width="1.4" stroke-dasharray="3 2" />
+              <text x="154" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">d₁</text>
+              <line x1="196" y1="78" x2="294" y2="78" stroke="#15803d" stroke-width="1.4" stroke-dasharray="3 2" />
+              <text x="245" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">d₂</text>
+            </svg>
+          </div>
+
+          <ol class="ws-list">
+            <li data-zh="刚体同时符合以下两个条件时，就处于 {{b2c5_52a1}} 状态。<br/>(a) 作用于刚体的净力 = {{b2c5_52a1a}}<br/>(b) 对任何一点的净力矩 = {{b2c5_52a1b}}，即<br/><strong>顺时针力矩之和 = 逆时针力矩之和</strong>">
+              A rigid body is in <span class="blank-wrap"><input class="blank" data-id="b2c5_52a1" data-ans="equilibrium|平衡" style="width:110px;" /><span class="teacher-ans">equilibrium</span></span> when the following two conditions are both satisfied.<br/>
+              (a) Net force acting on the object = <span class="blank-wrap"><input class="blank" data-id="b2c5_52a1a" data-ans="0|zero|零" style="width:65px;" /><span class="teacher-ans">0</span></span><br/>
+              (b) Net moment about any point = <span class="blank-wrap"><input class="blank" data-id="b2c5_52a1b" data-ans="0|zero|零" style="width:65px;" /><span class="teacher-ans">0</span></span>, i.e.<br/>
+              <strong>sum of clockwise moments = sum of anticlockwise moments</strong>
+            </li>
+          </ol>
+
+          <!-- QUICK CHECK 3 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 3</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c5-qc3-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="下图是某物体的隔离体图，这物体处于平衡状态。<br/>(a) 求 <em>F</em><sub>1</sub>。<br/>(b) 求 <em>B</em> 点和 <em>C</em> 点之间的距离 <em>d</em>。">
+              The figure shows the free-body diagram of an object in equilibrium.<br/>
+              (a) Find <em>F</em><sub>1</sub>.<br/>
+              (b) Find the distance <em>d</em> between <em>B</em> and <em>C</em>.
+            </div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 380 165" style="max-width:360px;">
+                <defs>
+                  <marker id="q3-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                  </marker>
+                </defs>
+                <!-- Horizontal object -->
+                <rect x="64" y="84" width="246" height="12" rx="3" fill="#e2e8f0" stroke="#334155" stroke-width="1.8" />
+                <!-- Points A, B, C -->
+                <circle cx="70" cy="90" r="3.5" fill="#0f172a" />
+                <text x="58" y="108" font-size="12.5" font-weight="800" fill="#0f172a">A</text>
+                <circle cx="195" cy="90" r="3.5" fill="#0f172a" />
+                <text x="182" y="108" font-size="12.5" font-weight="800" fill="#0f172a">B</text>
+                <circle cx="304" cy="90" r="3.5" fill="#0f172a" />
+                <text x="314" y="108" font-size="12.5" font-weight="800" fill="#0f172a">C</text>
+
+                <!-- F1 at A: 65 deg above horizontal to the right -->
+                <line x1="70" y1="84" x2="104" y2="18" stroke="#dc2626" stroke-width="2.8" marker-end="url(#q3-arr)" />
+                <text x="110" y="26" font-size="12.5" font-weight="800" font-style="italic" fill="#dc2626">F₁</text>
+                <path d="M 96 84 A 26 26 0 0 0 82 61" fill="none" stroke="#15803d" stroke-width="1.5" />
+                <text x="98" y="72" font-size="11" font-weight="700" fill="#15803d">65&deg;</text>
+
+                <!-- 50 N at B: vertically downwards -->
+                <line x1="195" y1="96" x2="195" y2="152" stroke="#dc2626" stroke-width="2.8" marker-end="url(#q3-arr)" />
+                <text x="204" y="148" font-size="12" font-weight="700" fill="#dc2626">50 N</text>
+
+                <!-- 30 N at C: 20 deg left of vertical upwards -->
+                <line x1="304" y1="84" x2="304" y2="20" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3" />
+                <line x1="304" y1="84" x2="282" y2="24" stroke="#dc2626" stroke-width="2.8" marker-end="url(#q3-arr)" />
+                <text x="246" y="30" font-size="12" font-weight="700" fill="#dc2626">30 N</text>
+                <path d="M 304 54 A 30 30 0 0 0 294 56" fill="none" stroke="#15803d" stroke-width="1.5" />
+                <text x="310" y="54" font-size="11" font-weight="700" fill="#15803d">20&deg;</text>
+
+                <!-- Distance labels -->
+                <line x1="70" y1="118" x2="195" y2="118" stroke="#475569" stroke-width="1.3" stroke-dasharray="3 2" />
+                <text x="132" y="132" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">1.2 m</text>
+                <line x1="195" y1="118" x2="304" y2="118" stroke="#475569" stroke-width="1.3" stroke-dasharray="3 2" />
+                <text x="250" y="132" text-anchor="middle" font-size="11.5" font-weight="700" font-style="italic" fill="#334155">d</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div data-zh="(a) 考虑水平方向。净力 = 0 &rArr; <em>F</em><sub>1</sub> cos 65&deg; &minus; 30 sin 20&deg; = 0 &rArr; <em>F</em><sub>1</sub> = {{b2c5_qc3a}}">
+                (a) Consider the horizontal direction. Net force = 0 &rArr; <em>F</em><sub>1</sub> cos 65&deg; &minus; 30 sin 20&deg; = 0 &rArr; <em>F</em><sub>1</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c5_qc3a" data-ans="24.3 N|24.3N|24.3" style="width:85px;" /><span class="teacher-ans">24.3 N</span></span>
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 对 <em>A</em> 点计算力矩。顺时针力矩之和 = 逆时针力矩之和 &rArr; 50 × 1.2 = 30 × (1.2 + <em>d</em>) sin (90&deg; &minus; 20&deg;) &rArr; <em>d</em> = {{b2c5_qc3b}}">
+                (b) Take moment about <em>A</em>. Sum of clockwise moments = sum of anticlockwise moments &rArr; 50 &times; 1.2 = 30 &times; (1.2 + <em>d</em>) sin (90&deg; &minus; 20&deg;) &rArr; <em>d</em> = <span class="blank-wrap"><input class="blank" data-id="b2c5_qc3b" data-ans="0.928 m|0.928m|0.928" style="width:90px;" /><span class="teacher-ans">0.928 m</span></span>
+              </div>
+              <div id="b2c5-qc3-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) F₁ cos 65° − 30 sin 20° = 0 ⇒ F₁ = 30 sin 20° / cos 65° = 24.3 N；(b) 对 A 点取矩：50 × 1.2 = 30 × (1.2 + d) sin 70° ⇒ 1.2 + d = 2.128 ⇒ d = 0.928 m。">
+                (a) F₁ cos 65&deg; &minus; 30 sin 20&deg; = 0 &rArr; F₁ = 24.3 N; (b) Take moment about A: 50 &times; 1.2 = 30 &times; (1.2 + d) sin(90&deg; &minus; 20&deg;) &rArr; d = 0.928 m.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART B: CENTRE OF GRAVITY -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="重心" data-i18n-mode="inline">Centre of gravity</h3></div>
+          <ol class="ws-list">
+            <li data-zh="刚体的重量好像都作用于它的 {{b2c5_52b1}}（简称 c.g.）。">The <span class="blank-wrap"><input class="blank" data-id="b2c5_52b1" data-ans="centre of gravity|center of gravity|重心" style="width:140px;" /><span class="teacher-ans">centre of gravity</span></span> (c.g.) of a rigid body is the point at which the weight of the body seems to act.</li>
+            <li data-zh="如果物体均匀而对称，重心便位于物体的 {{b2c5_52b2}}。">The c.g. of a uniform symmetrical object is located at the <span class="blank-wrap"><input class="blank" data-id="b2c5_52b2" data-ans="centre|center|中心" style="width:85px;" /><span class="teacher-ans">centre</span></span> of the object.</li>
+          </ol>
+
+          <!-- Uniform rod & rectangular block c.g. diagram -->
+          <div class="diagram-row" style="margin:10px 0 12px;">
+            <div class="diagram-card">
+              <svg viewBox="0 0 240 85" style="max-width:230px;">
+                <rect x="24" y="34" width="192" height="14" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8" />
+                <circle cx="120" cy="41" r="4.5" fill="#dc2626" />
+                <text x="120" y="24" text-anchor="middle" font-size="11.5" font-weight="800" fill="#dc2626">c.g.</text>
+                <text x="120" y="72" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">uniform rod (均匀直棒)</text>
+              </svg>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 240 85" style="max-width:230px;">
+                <rect x="52" y="14" width="136" height="44" rx="2" fill="#fef3c7" stroke="#b45309" stroke-width="1.8" />
+                <line x1="52" y1="14" x2="188" y2="58" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3" />
+                <line x1="188" y1="14" x2="52" y2="58" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3" />
+                <circle cx="120" cy="36" r="4.5" fill="#dc2626" />
+                <text x="137" y="39" font-size="11.5" font-weight="800" fill="#dc2626">c.g.</text>
+                <text x="120" y="75" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">uniform rectangular block (均匀长方形木块)</text>
+              </svg>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="3">
+            <li data-zh="形状不规则的刚体，它的重心可用以下方法找出：<br/>① 刚体悬于一点时，只有一道向上的力与重量作用于刚体。让刚体自由转动，直至它处于平衡状态。<br/>② 这时，刚体的重心必定在悬挂点的正下方。绘画通过悬挂点的垂直线，物体的重心就在这条线上。<br/>③ 把物体悬于另一点，重复以上步骤以绘画另一条直线。两条直线的 {{b2c5_52b3}} 就是物体重心的位置。">
+              For a rigid object of random shape, its c.g. could be located by the following way:<br/>
+              ① When a rigid body is hung freely from a point, only an upward force and its weight act on it. Let it rotate freely until it is in equilibrium.<br/>
+              ② At this instant, the c.g. of the rigid body must be directly below the point of suspension. Draw a vertical line passing through the point of suspension. The c.g. lies on this line.<br/>
+              ③ Repeat by hanging the body from another point. The c.g. of the body is at the <span class="blank-wrap"><input class="blank" data-id="b2c5_52b3" data-ans="intersection|交点|交點" style="width:115px;" /><span class="teacher-ans">intersection</span></span> of the two lines drawn.
+            </li>
+          </ol>
+
+          <!-- Plumb-line 3-step SVG diagram -->
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 660 175" style="max-width:640px;">
+              <defs>
+                <marker id="cg-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                </marker>
+                <marker id="cg-up" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+                </marker>
+              </defs>
+              <!-- Step 1 -->
+              <rect x="6" y="6" width="206" height="163" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3" />
+              <text x="18" y="24" font-size="11.5" font-weight="800" fill="#0f3d7a">① Hang freely (自由悬挂)</text>
+              <path d="M 75 56 C 110 42, 165 55, 168 92 C 170 128, 130 144, 96 135 C 62 126, 52 80, 75 56 Z" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8" />
+              <!-- Point of suspension -->
+              <circle cx="88" cy="60" r="4" fill="#0f172a" />
+              <line x1="88" y1="60" x2="88" y2="30" stroke="#2563eb" stroke-width="2.2" marker-end="url(#cg-up)" />
+              <text x="100" y="42" font-size="10" font-weight="700" fill="#2563eb">upward force</text>
+              <!-- c.g. offset to right -> rotates -->
+              <circle cx="122" cy="98" r="4" fill="#dc2626" />
+              <line x1="122" y1="98" x2="122" y2="148" stroke="#dc2626" stroke-width="2.2" marker-end="url(#cg-arr)" />
+              <text x="128" y="145" font-size="10" font-weight="700" fill="#dc2626">weight</text>
+              <text x="130" y="96" font-size="10" font-weight="700" fill="#dc2626">c.g.</text>
+              <text x="109" y="162" text-anchor="middle" font-size="10" fill="#475569">rotates until in equilibrium</text>
+
+              <!-- Step 2 -->
+              <rect x="227" y="6" width="206" height="163" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3" />
+              <text x="239" y="24" font-size="11.5" font-weight="800" fill="#0f3d7a">② Vertical line 1 (画垂线 1)</text>
+              <path d="M 306 50 C 344 48, 378 78, 368 112 C 358 144, 312 150, 290 124 C 268 98, 276 52, 306 50 Z" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8" />
+              <circle cx="322" cy="56" r="4" fill="#0f172a" />
+              <line x1="322" y1="56" x2="322" y2="30" stroke="#2563eb" stroke-width="2.2" marker-end="url(#cg-up)" />
+              <!-- Plumb line vertical -->
+              <line x1="322" y1="56" x2="322" y2="146" stroke="#15803d" stroke-width="1.8" stroke-dasharray="5 3" />
+              <circle cx="322" cy="100" r="4" fill="#dc2626" />
+              <line x1="322" y1="100" x2="322" y2="148" stroke="#dc2626" stroke-width="2.2" marker-end="url(#cg-arr)" />
+              <text x="330" y="103" font-size="10.5" font-weight="700" fill="#dc2626">c.g.</text>
+              <text x="330" y="162" text-anchor="middle" font-size="10" fill="#475569">c.g. directly below suspension point</text>
+
+              <!-- Step 3 -->
+              <rect x="448" y="6" width="206" height="163" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3" />
+              <text x="460" y="24" font-size="11.5" font-weight="800" fill="#0f3d7a">③ Repeat &amp; intersect (交点)</text>
+              <path d="M 527 50 C 565 48, 599 78, 589 112 C 579 144, 533 150, 511 124 C 489 98, 497 52, 527 50 Z" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8" />
+              <!-- Line 1 (tilted now) -->
+              <line x1="510" y1="68" x2="574" y2="130" stroke="#15803d" stroke-width="1.8" stroke-dasharray="5 3" />
+              <!-- Line 2 (vertical from new suspension point) -->
+              <circle cx="543" cy="54" r="4" fill="#0f172a" />
+              <line x1="543" y1="54" x2="543" y2="144" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="5 3" />
+              <!-- Intersection = c.g. -->
+              <circle cx="543" cy="100" r="5" fill="#dc2626" />
+              <text x="553" y="96" font-size="11" font-weight="800" fill="#dc2626">c.g.</text>
+              <text x="551" y="162" text-anchor="middle" font-size="10" fill="#475569">intersection of the 2 lines</text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- PART C: ANALYSING OBJECTS IN EQUILIBRIUM -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="分析处于平衡状态的物体" data-i18n-mode="inline">Analysing objects in equilibrium</h3></div>
+          <ol class="ws-list">
+            <li data-zh="我们可以应用平衡状态的条件，分析物体处于平衡状态时作用于它的力。">We can apply the conditions for equilibrium and analyse the forces acting on an object in equilibrium.</li>
+          </ol>
+
+          <!-- QUICK CHECK 4 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c5-qc4-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="如下图所示，支撑架 <em>A</em> 和 <em>B</em> 固定在墙上，储物用的层板放在两个支撑架上。三本相同的书叠起，放在层板上，这时层板仍保持静止。层板的质量为 <strong>5 kg</strong>，每本书的质量为 <strong>1.2 kg</strong>。<br/>(a) 绘画层板的隔离体图。<br/>(b) 计算每个支撑架施于层板的法向力。<br/>(c) 若把质量相同的书不断叠高，层板最多能够承托多少本书而不会翻倒？">
+              A simple wall shelf consists of a plank placed on two fixed supports <em>A</em> and <em>B</em>. Three identical books are stacked up on the plank as shown and the plank remains stationary. The mass of the plank is <strong>5 kg</strong> and the mass of each book is <strong>1.2 kg</strong>.<br/>
+              (a) Draw the free-body diagram for the plank.<br/>
+              (b) Find the normal force acting on the plank by each support.<br/>
+              (c) At most how many books of the same mass can be put into a stack without making the plank topple?
+            </div>
+
+            <!-- Shelf SVG Diagram -->
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 420 145" style="max-width:400px;">
+                <!-- Plank -->
+                <rect x="30" y="76" width="350" height="12" rx="2" fill="#fde68a" stroke="#b45309" stroke-width="1.8" />
+                <text x="64" y="70" font-size="11" font-weight="700" fill="#92400e">plank (层板)</text>
+                <!-- Support A -->
+                <polygon points="56,88 46,110 66,110" fill="#94a3b8" stroke="#334155" stroke-width="1.6" />
+                <text x="56" y="125" text-anchor="middle" font-size="12" font-weight="800" fill="#0f172a">A</text>
+                <!-- c.g. of plank -->
+                <circle cx="166" cy="82" r="4" fill="#dc2626" />
+                <text x="166" y="68" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">c.g. of plank</text>
+                <!-- Support B -->
+                <polygon points="276,88 266,110 286,110" fill="#94a3b8" stroke="#334155" stroke-width="1.6" />
+                <text x="276" y="125" text-anchor="middle" font-size="12" font-weight="800" fill="#0f172a">B</text>
+                <!-- Stack of 3 books centred at x = 358 (0.3 m right of B) -->
+                <rect x="334" y="62" width="48" height="14" rx="2" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.4" />
+                <rect x="334" y="48" width="48" height="14" rx="2" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.4" />
+                <rect x="334" y="34" width="48" height="14" rx="2" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.4" />
+                <circle cx="358" cy="55" r="3.5" fill="#dc2626" />
+                <text x="358" y="25" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">c.g. of books</text>
+                <!-- Distances -->
+                <line x1="56" y1="136" x2="166" y2="136" stroke="#475569" stroke-width="1.2" stroke-dasharray="3 2" />
+                <text x="111" y="133" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">0.4 m</text>
+                <line x1="166" y1="136" x2="276" y2="136" stroke="#475569" stroke-width="1.2" stroke-dasharray="3 2" />
+                <text x="221" y="133" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">0.4 m</text>
+                <line x1="276" y1="136" x2="358" y2="136" stroke="#475569" stroke-width="1.2" stroke-dasharray="3 2" />
+                <text x="317" y="133" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">0.3 m</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div data-zh="(a) 在下方画板绘制层板的隔离体图（标出 <em>R</em><sub>A</sub>、<em>R</em><sub>B</sub>、层板重量 <em>W</em> 和书本施于层板的力 <em>W</em><sub>B</sub>）：">
+                (a) Sketch the free-body diagram of the plank below (label <em>R</em><sub>A</sub>, <em>R</em><sub>B</sub>, weight <em>W</em>, and force acted by the books <em>W</em><sub>B</sub>):
+              </div>
+
+              <!-- Student Drawing Canvas (OUTSIDE data-zh) -->
+              <div class="canvas-shell">
+                <div class="canvas-bar">
+                  <span>✏️ Sketch FBD for the plank</span>
+                  <div class="pen-group">
+                    <button type="button" class="pen-dot active" data-color="#0f172a" style="background:#0f172a;" title="Black"></button>
+                    <button type="button" class="pen-dot" data-color="#dc2626" style="background:#dc2626;" title="Red"></button>
+                    <button type="button" class="pen-dot" data-color="#2563eb" style="background:#2563eb;" title="Blue"></button>
+                    <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+                  </div>
+                </div>
+                <canvas class="draw-pad" width="760" height="190"></canvas>
+              </div>
+
+              <!-- Model FBD (revealed in Teacher Key or via button) -->
+              <div style="margin-bottom:8px;">
+                <button class="btn btn-sm no-print" data-toggle="b2c5-qc4a-fbd" data-zh="👁️ 查看 (a) 标准隔离体图" data-i18n-mode="inline">👁️ Show Model FBD (a)</button>
+              </div>
+              <div id="b2c5-qc4a-fbd" class="diagram-card teacher-reveal hidden" style="margin-bottom:10px; border-color:#fca5a5;">
+                <svg viewBox="0 0 420 145" style="max-width:400px;">
+                  <defs>
+                    <marker id="fbd-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                    </marker>
+                    <marker id="fbd-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+                    </marker>
+                  </defs>
+                  <rect x="30" y="66" width="350" height="12" rx="2" fill="#fde68a" stroke="#b45309" stroke-width="1.8" />
+                  <!-- R_A upwards at A -->
+                  <line x1="56" y1="66" x2="56" y2="20" stroke="#2563eb" stroke-width="2.6" marker-end="url(#fbd-blue)" />
+                  <text x="64" y="30" font-size="11" font-weight="700" fill="#2563eb">normal force R_A</text>
+                  <!-- Weight W downwards at c.g. -->
+                  <line x1="166" y1="78" x2="166" y2="128" stroke="#dc2626" stroke-width="2.6" marker-end="url(#fbd-red)" />
+                  <text x="166" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">weight W</text>
+                  <!-- R_B upwards at B -->
+                  <line x1="276" y1="66" x2="276" y2="16" stroke="#2563eb" stroke-width="2.8" marker-end="url(#fbd-blue)" />
+                  <text x="284" y="28" font-size="11" font-weight="700" fill="#2563eb">normal force R_B</text>
+                  <!-- Force by books W_B downwards at 0.3 m right of B -->
+                  <line x1="358" y1="78" x2="358" y2="128" stroke="#dc2626" stroke-width="2.6" marker-end="url(#fbd-red)" />
+                  <text x="342" y="140" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">force by books W_B</text>
+                </svg>
+                <div class="diagram-caption" data-zh="标准答案：层板受四个力——支撑架 A 法向力 R_A（向上）、层板重量 W（向下）、支撑架 B 法向力 R_B（向上）、书本施于层板的力 W_B（向下）。" data-i18n-mode="inline">Model FBD: normal force <em>R</em><sub>A</sub> (up), weight <em>W</em> (down), normal force <em>R</em><sub>B</sub> (up), force acted by the books <em>W</em><sub>B</sub> (down).</div>
+              </div>
+
+              <div data-zh="(b) 对 <em>B</em> 点计算力矩。由于层板处于平衡，顺时针力矩之和 = 逆时针力矩之和。沿垂直方向的净力为零。<br/>支撑架 <em>A</em> 和 <em>B</em> 施于层板的法向力分别是 {{b2c5_qc4b1}} 和 {{b2c5_qc4b2}}。">
+                (b) Take moment about <em>B</em>. Since the plank is in equilibrium, total clockwise moment = total anticlockwise moment. The net force in the vertical direction is zero.<br/>
+                The normal forces by supports <em>A</em> and <em>B</em> are <span class="blank-wrap"><input class="blank" data-id="b2c5_qc4b1" data-ans="11.3 N|11.3N|11.3" style="width:85px;" /><span class="teacher-ans">11.3 N</span></span> and <span class="blank-wrap"><input class="blank" data-id="b2c5_qc4b2" data-ans="73.1 N|73.1N|73.1" style="width:85px;" /><span class="teacher-ans">73.1 N</span></span> respectively.
+              </div>
+              <div style="margin-top:6px;" data-zh="(c) 层板将要翻倒时，支撑架 {{b2c5_qc4c1}} 施于层板的法向力是零。对 {{b2c5_qc4c2}} 点计算力矩。<br/>层板最多能够承托 {{b2c5_qc4c3}} 本书而不会翻倒。">
+                (c) When the plank is about to topple, the normal force acted by support <span class="blank-wrap"><input class="blank" data-id="b2c5_qc4c1" data-ans="A" style="width:48px;" /><span class="teacher-ans">A</span></span> is zero. Take moment about <span class="blank-wrap"><input class="blank" data-id="b2c5_qc4c2" data-ans="B" style="width:48px;" /><span class="teacher-ans">B</span></span>.<br/>
+                At most <span class="blank-wrap"><input class="blank" data-id="b2c5_qc4c3" data-ans="5" style="width:55px;" /><span class="teacher-ans">5</span></span> books can be put into a stack without making the plank topple.
+              </div>
+              <div id="b2c5-qc4-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(b) 对 B 点取矩：R_A × 0.8 + 3 × 1.2 × 9.81 × 0.3 = 5 × 9.81 × 0.4 ⇒ R_A = 11.3 N；垂直方向净力为零：R_A + R_B − W − W_B = 0 ⇒ 11.3 + R_B − 5 × 9.81 − 3 × 1.2 × 9.81 = 0 ⇒ R_B = 73.1 N。(c) 将翻倒时 R_A = 0，对 B 点取矩：n × (1.2 × 9.81) × 0.3 = 5 × 9.81 × 0.4 ⇒ n = 5.6，故最多承托 5 本书。">
+                (b) Moment about B: R_A &times; 0.8 + 3 &times; 1.2 &times; 9.81 &times; 0.3 = 5 &times; 9.81 &times; 0.4 &rArr; R_A = 11.3 N; Vertical net force = 0: 11.3 + R_B &minus; 5 &times; 9.81 &minus; 3 &times; 1.2 &times; 9.81 = 0 &rArr; R_B = 73.1 N. (c) At toppling, R_A = 0. Moment about B: n(1.2 &times; 9.81)(0.3) = 5 &times; 9.81 &times; 0.4 &rArr; n = 5.6 &rArr; at most 5 books.
+              </div>
+            </div>
+          </div>
+
+          <!-- QUICK CHECK 5 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 5</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c5-qc5-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="一支均匀的棒安装在墙壁上的 <em>A</em> 点，并可以沿这点自由转动。一根绳把棒的末端 <em>B</em> 系于墙壁上，令棒保持静止。棒长 <strong>0.5 m</strong>，质量为 <strong>2 kg</strong>。求绳的张力。">
+              A uniform rod of mass <strong>2 kg</strong> is attached to a wall at point <em>A</em> and is free to rotate about this point. A string ties the other end of the rod to the wall so that the rod remains stationary. The rod is <strong>0.5 m</strong> long. Find the tension in the string.
+            </div>
+
+            <div class="diagram-row" style="margin:10px 0;">
+              <!-- Setup diagram -->
+              <div class="diagram-card">
+                <svg viewBox="0 0 240 155" style="max-width:230px;">
+                  <!-- Wall -->
+                  <rect x="28" y="16" width="14" height="126" fill="#cbd5e1" stroke="#334155" stroke-width="1.6" />
+                  <text x="16" y="84" text-anchor="middle" font-size="11" font-weight="700" fill="#475569" transform="rotate(-90 16 84)">wall (墙壁)</text>
+                  <!-- Horizontal string from wall to B -->
+                  <line x1="42" y1="36" x2="182" y2="36" stroke="#2563eb" stroke-width="2" />
+                  <text x="112" y="28" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">string (绳)</text>
+                  <!-- Uniform rod from A(42,126) to B(182,36) -->
+                  <line x1="42" y1="126" x2="182" y2="36" stroke="#b45309" stroke-width="6" stroke-linecap="round" />
+                  <circle cx="42" cy="126" r="4" fill="#0f172a" />
+                  <text x="52" y="138" font-size="12" font-weight="800" fill="#0f172a">A</text>
+                  <circle cx="182" cy="36" r="3.5" fill="#0f172a" />
+                  <text x="192" y="40" font-size="12" font-weight="800" fill="#0f172a">B</text>
+                  <text x="134" y="96" font-size="11.5" font-weight="700" fill="#92400e">rod (0.5 m)</text>
+                  <!-- Vertical distance 0.3 m -->
+                  <text x="58" y="84" font-size="11" font-weight="700" fill="#334155">0.3 m</text>
+                </svg>
+              </div>
+              <!-- Force diagram -->
+              <div class="diagram-card">
+                <svg viewBox="0 0 240 155" style="max-width:230px;">
+                  <defs>
+                    <marker id="q5-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                    </marker>
+                  </defs>
+                  <!-- Wall reference line -->
+                  <line x1="42" y1="16" x2="42" y2="142" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4 3" />
+                  <!-- Rod -->
+                  <line x1="42" y1="126" x2="182" y2="36" stroke="#b45309" stroke-width="5" stroke-linecap="round" />
+                  <circle cx="42" cy="126" r="4" fill="#0f172a" />
+                  <text x="30" y="132" font-size="12" font-weight="800" fill="#0f172a">A</text>
+                  <circle cx="182" cy="36" r="3.5" fill="#0f172a" />
+                  <text x="192" y="40" font-size="12" font-weight="800" fill="#0f172a">B</text>
+                  <!-- Tension T pulling left at B -->
+                  <line x1="182" y1="36" x2="118" y2="36" stroke="#dc2626" stroke-width="2.8" marker-end="url(#q5-arr)" />
+                  <text x="138" y="26" font-size="12.5" font-weight="800" font-style="italic" fill="#dc2626">T</text>
+                  <!-- Weight mg pulling down at midpoint (112, 81) -->
+                  <circle cx="112" cy="81" r="3.5" fill="#dc2626" />
+                  <line x1="112" y1="81" x2="112" y2="138" stroke="#dc2626" stroke-width="2.8" marker-end="url(#q5-arr)" />
+                  <text x="120" y="134" font-size="12" font-weight="800" font-style="italic" fill="#dc2626">mg</text>
+                  <!-- Vertical distance 0.3 m -->
+                  <text x="58" y="84" font-size="11" font-weight="700" fill="#334155">0.3 m</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="qc-solution">
+              <div data-zh="<em>B</em> 点与墙壁的水平距离 = &radic;(0.5&sup2; &minus; 0.3&sup2;) = {{b2c5_qc5_1}}">
+                Horizontal distance of point <em>B</em> from wall = &radic;(0.5<sup>2</sup> &minus; 0.3<sup>2</sup>) = <span class="blank-wrap"><input class="blank" data-id="b2c5_qc5_1" data-ans="0.4 m|0.4m|0.4" style="width:75px;" /><span class="teacher-ans">0.4 m</span></span>
+              </div>
+              <div style="margin-top:5px;" data-zh="棒的重心与墙壁的水平距离 = 0.4 / 2 = {{b2c5_qc5_2}}">
+                Horizontal distance of c.g. of rod from wall = 0.4 / 2 = <span class="blank-wrap"><input class="blank" data-id="b2c5_qc5_2" data-ans="0.2 m|0.2m|0.2" style="width:75px;" /><span class="teacher-ans">0.2 m</span></span>
+              </div>
+              <div style="margin-top:5px;" data-zh="对 <em>A</em> 点计算力矩。应用 <em>&tau;</em> = <em>Fd</em><sub>⊥</sub>。顺时针力矩之和 = 逆时针力矩之和。<br/>绳的张力是 {{b2c5_qc5_3}}。">
+                Take moment about <em>A</em>. Apply <em>&tau;</em> = <em>Fd</em><sub>&perp;</sub>. Total clockwise moment = total anticlockwise moment.<br/>
+                The tension in the string is <span class="blank-wrap"><input class="blank" data-id="b2c5_qc5_3" data-ans="13.1 N|13.1N|13.1" style="width:85px;" /><span class="teacher-ans">13.1 N</span></span>.
+              </div>
+              <div id="b2c5-qc5-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：B 点与墙壁水平距离 = √(0.5² − 0.3²) = 0.4 m；重心与墙壁水平距离 = 0.4 / 2 = 0.2 m；对 A 点取矩：2 × 9.81 × 0.2 = T × 0.3 ⇒ T = 13.1 N。">
+                Horizontal distance of B = &radic;(0.5&sup2; &minus; 0.3&sup2;) = 0.4 m; Horizontal distance of c.g. = 0.4 / 2 = 0.2 m; Take moment about A: 2 &times; 9.81 &times; 0.2 = T &times; 0.3 &rArr; T = 13.1 N.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="b2_ch4_force_motion_2.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一课：第 4 课" data-i18n-mode="inline">← Prev: Chapter 4</a>
+        <span data-zh="牛津 HKDSE 物理 · 第二册 第 5 课" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book 2 Chapter 5</span>
+        <a href="b2_ch6_work_energy_power.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="下一课：第 6 课 →" data-i18n-mode="inline">Next: Chapter 6 →</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ch 1 Motion · HKDSE Book 2 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body data-chapter="b2ch1">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link active" href="b2_ch1_motion.html">C1</a>
+        <a class="nav-link" href="b2_ch2_straight_line_motion.html">C2</a>
+        <a class="nav-link" href="b2_ch3_force_motion_1.html">C3</a>
+        <a class="nav-link" href="b2_ch4_force_motion_2.html">C4</a>
+        <a class="nav-link" href="b2_ch5_moment.html">C5</a>
+        <a class="nav-link" href="b2_ch6_work_energy_power.html">C6</a>
+        <a class="nav-link" href="b2_ch7_momentum.html">C7</a>
+        <a class="nav-link" href="b2_ch8_projectile_motion.html">C8</a>
+        <a class="nav-link" href="b2_ch9_circular_motion.html">C9</a>
+        <a class="nav-link" href="b2_ch10_gravitation.html">C10</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 第二册课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book 2 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 1 课 · 运动" data-i18n-mode="inline">Chapter 1 · Motion</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s1-1" data-zh="1.1 时间和长度" data-i18n-mode="inline">1.1 Time and length</a>
+        <a href="#s1-2" data-zh="1.2 距离和位移" data-i18n-mode="inline">1.2 Distance and displacement</a>
+        <a href="#s1-3" data-zh="1.3 速率、速度和加速度" data-i18n-mode="inline">1.3 Speed, velocity and acceleration</a>
+        <a href="#s1-4" data-zh="1.4 误差估算" data-i18n-mode="inline">1.4 Error estimation</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 1.1 TIME AND LENGTH                                  -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s1-1">
+        <div class="sec-banner"><span class="sec-num">1.1</span><h2 class="sec-name" data-zh="时间和长度" data-i18n-mode="inline">Time and length</h2></div>
+
+        <!-- Part A: Time -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="时间" data-i18n-mode="inline">Time</h3></div>
+          <ol class="ws-list">
+            <li data-zh="在国际单位制中，时间的单位是 {{b2c1_11a1}}，英文简写为 {{b2c1_11a2}}。">The SI unit of time is <span class="blank-wrap"><input class="blank" data-id="b2c1_11a1" data-ans="second|seconds|秒" style="width:95px;" /><span class="teacher-ans">second</span></span>, written as <span class="blank-wrap"><input class="blank" data-id="b2c1_11a2" data-ans="s" style="width:50px;" /><span class="teacher-ans">s</span></span>.</li>
+            <li data-zh="不同尺度的时间单位：">Some units for time:</li>
+          </ol>
+
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th data-zh="单位" data-i18n-mode="inline">Name of unit</th>
+                <th data-zh="换算方法" data-i18n-mode="inline">Conversion</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-zh="小时" data-i18n-mode="inline">hour</td>
+                <td>1 h = 3600 s</td>
+              </tr>
+              <tr>
+                <td data-zh="{{b2c1_11a3}}" data-i18n-mode="inline"><span class="blank-wrap"><input class="blank" data-id="b2c1_11a3" data-ans="minute|minutes|分钟" style="width:95px;" /><span class="teacher-ans">minute</span></span></td>
+                <td>1 min = 60 s</td>
+              </tr>
+              <tr>
+                <td data-zh="毫秒" data-i18n-mode="inline">millisecond</td>
+                <td data-zh="1 ms = 0.001 s = {{b2c1_11a4}} s" data-i18n-mode="inline">1 ms = 0.001 s = <span class="blank-wrap"><input class="blank" data-id="b2c1_11a4" data-ans="10^-3|10-3|10⁻³|10–3" style="width:70px;" /><span class="teacher-ans">10⁻³</span></span> s</td>
+              </tr>
+              <tr>
+                <td data-zh="微秒" data-i18n-mode="inline">microsecond</td>
+                <td data-zh="1 μs = 0.000 001 s = {{b2c1_11a5}} s" data-i18n-mode="inline">1 &mu;s = 0.000 001 s = <span class="blank-wrap"><input class="blank" data-id="b2c1_11a5" data-ans="10^-6|10-6|10⁻⁶|10–6" style="width:70px;" /><span class="teacher-ans">10⁻⁶</span></span> s</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Part B: Length -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="长度" data-i18n-mode="inline">Length</h3></div>
+          <ol class="ws-list">
+            <li data-zh="在国际单位制中，长度的单位是 {{b2c1_11b1}}，英文简写为 {{b2c1_11b2}}。">The SI unit of length is <span class="blank-wrap"><input class="blank" data-id="b2c1_11b1" data-ans="metre|meter|米" style="width:95px;" /><span class="teacher-ans">metre</span></span>, written as <span class="blank-wrap"><input class="blank" data-id="b2c1_11b2" data-ans="m" style="width:50px;" /><span class="teacher-ans">m</span></span>.</li>
+            <li data-zh="不同尺度的长度公制单位：">Some metric units for different length scales:</li>
+          </ol>
+
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th data-zh="单位" data-i18n-mode="inline">Name of unit</th>
+                <th data-zh="换算方法" data-i18n-mode="inline">Conversion</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-zh="千米 / 公里" data-i18n-mode="inline">kilometre</td>
+                <td>1 km = 1000 m = 10<sup>3</sup> m</td>
+              </tr>
+              <tr>
+                <td data-zh="{{b2c1_11b3}}" data-i18n-mode="inline"><span class="blank-wrap"><input class="blank" data-id="b2c1_11b3" data-ans="centimetre|centimeter|厘米" style="width:105px;" /><span class="teacher-ans">centimetre</span></span></td>
+                <td>1 cm = 0.01 m = 10<sup>&minus;2</sup> m</td>
+              </tr>
+              <tr>
+                <td data-zh="毫米" data-i18n-mode="inline">millimetre</td>
+                <td data-zh="1 mm = 0.001 m = {{b2c1_11b4}} m" data-i18n-mode="inline">1 mm = 0.001 m = <span class="blank-wrap"><input class="blank" data-id="b2c1_11b4" data-ans="10^-3|10-3|10⁻³|10–3" style="width:70px;" /><span class="teacher-ans">10⁻³</span></span> m</td>
+              </tr>
+              <tr>
+                <td data-zh="微米" data-i18n-mode="inline">micrometre</td>
+                <td data-zh="1 {{b2c1_11b5}} = 0.000 001 m = 10⁻⁶ m" data-i18n-mode="inline">1 <span class="blank-wrap"><input class="blank" data-id="b2c1_11b5" data-ans="μm|um|µm" style="width:65px;" /><span class="teacher-ans">&mu;m</span></span> = 0.000 001 m = 10<sup>&minus;6</sup> m</td>
+              </tr>
+              <tr>
+                <td data-zh="纳米" data-i18n-mode="inline">nanometre</td>
+                <td data-zh="1 nm = 0.000 000 001 m = {{b2c1_11b6}} m" data-i18n-mode="inline">1 nm = 0.000 000 001 m = <span class="blank-wrap"><input class="blank" data-id="b2c1_11b6" data-ans="10^-9|10-9|10⁻⁹|10–9" style="width:70px;" /><span class="teacher-ans">10⁻⁹</span></span> m</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <!-- Quick Check 1 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 1</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c1-qc1-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="转换以下时间和长度的单位。">Convert the units of the following times and lengths.</div>
+            <div class="qc-solution">
+              <div style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px;">
+                <div data-zh="(a) 24 h = {{b2c1_qc1a}} s">(a) 24 h = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc1a" data-ans="86 400|86400" style="width:85px;" /><span class="teacher-ans">86 400</span></span> s</div>
+                <div data-zh="(b) 7200 s = {{b2c1_qc1b}} h">(b) 7200 s = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc1b" data-ans="2" style="width:70px;" /><span class="teacher-ans">2</span></span> h</div>
+                <div data-zh="(c) 2940 cm = {{b2c1_qc1c}} m">(c) 2940 cm = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc1c" data-ans="29.4" style="width:80px;" /><span class="teacher-ans">29.4</span></span> m</div>
+                <div data-zh="(d) 6 700 000 m = {{b2c1_qc1d}} km">(d) 6 700 000 m = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc1d" data-ans="6700|6 700" style="width:85px;" /><span class="teacher-ans">6700</span></span> km</div>
+              </div>
+              <div id="b2c1-qc1-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 24 × 3600 = 86 400 s；(b) 7200 ÷ 3600 = 2 h；(c) 2940 × 10⁻² = 29.4 m；(d) 6 700 000 ÷ 1000 = 6700 km。">
+                (a) 24 × 3600 = 86 400 s; (b) 7200 ÷ 3600 = 2 h; (c) 2940 × 10⁻² = 29.4 m; (d) 6 700 000 ÷ 1000 = 6700 km.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 1.2 DISTANCE AND DISPLACEMENT                        -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s1-2">
+        <div class="sec-banner"><span class="sec-num">1.2</span><h2 class="sec-name" data-zh="距离和位移" data-i18n-mode="inline">Distance and displacement</h2></div>
+
+        <!-- Part A: Displacement -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="位移" data-i18n-mode="inline">Displacement</h3></div>
+          <ol class="ws-list">
+            <li data-zh="假设我们从 A 点跑到 B 点，再跑到 C 点，最后到达 D 点。">Suppose you jog from point A to B, then C, and then D.</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 420 175" style="max-width:410px;">
+              <defs>
+                <marker id="b2c1-arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+                </marker>
+                <marker id="b2c1-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                </marker>
+                <marker id="b2c1-arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+                </marker>
+              </defs>
+              <!-- North Compass -->
+              <line x1="42" y1="62" x2="42" y2="26" stroke="#334155" stroke-width="2" marker-end="url(#b2c1-arr-ink)" />
+              <text x="42" y="19" text-anchor="middle" font-size="13" font-weight="800" fill="#334155">N</text>
+              <!-- Jogging path A -> B -> C -> D -->
+              <path d="M 145 36 L 285 36 L 325 102 L 145 142" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" marker-mid="url(#b2c1-arr-blue)" />
+              <!-- Displacement vector A -> D (45 m due south) -->
+              <line x1="145" y1="36" x2="145" y2="136" stroke="#dc2626" stroke-width="3.2" stroke-dasharray="6 4" marker-end="url(#b2c1-arr-red)" />
+              <!-- Points -->
+              <circle cx="145" cy="36" r="5" fill="#0f3d7a" />
+              <circle cx="285" cy="36" r="4.5" fill="#2563eb" />
+              <circle cx="325" cy="102" r="4.5" fill="#2563eb" />
+              <circle cx="145" cy="142" r="5" fill="#dc2626" />
+              <!-- Labels -->
+              <text x="132" y="34" text-anchor="end" font-size="13" font-weight="800" fill="#0f3d7a">A</text>
+              <text x="295" y="32" font-size="13" font-weight="800" fill="#2563eb">B</text>
+              <text x="336" y="106" font-size="13" font-weight="800" fill="#2563eb">C</text>
+              <text x="132" y="148" text-anchor="end" font-size="13" font-weight="800" fill="#dc2626">D</text>
+              <text x="245" y="25" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">Path (AB + BC + CD)</text>
+              <text x="135" y="92" text-anchor="end" font-size="12" font-weight="800" fill="#dc2626">45 m due south</text>
+              <text x="225" y="164" text-anchor="middle" font-size="11" fill="#475569">Displacement (red) vs Distance (blue)</text>
+            </svg>
+          </div>
+
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th data-zh="(a) 位移" data-i18n-mode="inline">(a) Displacement</th>
+                <th data-zh="(b) 距离" data-i18n-mode="inline">(b) Distance</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td style="text-align:left;" data-zh="• 物体 {{b2c1_12a1}} 的改变<br/>• 矢量，以 {{b2c1_12a2}} 和 {{b2c1_12a3}} 描述<br/>• （从 A 点到 D 点的）位移是向南 45 m">
+                  &bull; the change in <span class="blank-wrap"><input class="blank" data-id="b2c1_12a1" data-ans="position|位置" style="width:90px;" /><span class="teacher-ans">position</span></span> of the object<br/>
+                  &bull; a <strong>vector</strong> quantity, described by both <span class="blank-wrap"><input class="blank" data-id="b2c1_12a2" data-ans="magnitude|量值" style="width:95px;" /><span class="teacher-ans">magnitude</span></span> and <span class="blank-wrap"><input class="blank" data-id="b2c1_12a3" data-ans="direction|方向" style="width:90px;" /><span class="teacher-ans">direction</span></span><br/>
+                  &bull; displacement (from A to D) is 45 m due south
+                </td>
+                <td style="text-align:left;" data-zh="• {{b2c1_12a4}} 的长短<br/>• 标量，只以 {{b2c1_12a5}} 描述<br/>• 移动的距离 = AB + BC + CD">
+                  &bull; the actual length of the <span class="blank-wrap"><input class="blank" data-id="b2c1_12a4" data-ans="path|路径" style="width:80px;" /><span class="teacher-ans">path</span></span><br/>
+                  &bull; a <strong>scalar</strong> quantity, described by <span class="blank-wrap"><input class="blank" data-id="b2c1_12a5" data-ans="magnitude|量值" style="width:95px;" /><span class="teacher-ans">magnitude</span></span> only<br/>
+                  &bull; distance travelled by you = AB + BC + CD
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Part B: Calculating displacement -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="计算位移" data-i18n-mode="inline">Calculating displacement</h3></div>
+          <ol class="ws-list">
+            <li data-zh="计算位移时，要先辨别出从 {{b2c1_12b1}} 指向 {{b2c1_12b2}} 的向量，再找出它的量值和方向。">We need the magnitude and direction of the vector pointing from the <span class="blank-wrap"><input class="blank" data-id="b2c1_12b1" data-ans="initial|起點|起点" style="width:85px;" /><span class="teacher-ans">initial</span></span> position to the <span class="blank-wrap"><input class="blank" data-id="b2c1_12b2" data-ans="final|終點|终点" style="width:85px;" /><span class="teacher-ans">final</span></span> position.</li>
+          </ol>
+
+          <div style="margin:10px 0 6px; font-weight:700; color:var(--oxford);" data-zh="(a) 沿直线的位移" data-i18n-mode="inline">(a) Displacement along a straight line</div>
+          <div data-zh="我们沿直线从 B 点移至 A 点，再移至 C 点。总位移是向西 40 m。">Suppose you move along a straight line from B to A and then to C. Displacement is <strong>40 m (towards west)</strong>.</div>
+
+          <div class="diagram-row">
+            <div class="diagram-card">
+              <svg viewBox="0 0 340 120" style="max-width:330px;">
+                <line x1="28" y1="45" x2="28" y2="16" stroke="#334155" stroke-width="2" marker-end="url(#b2c1-arr-ink)" />
+                <text x="28" y="12" text-anchor="middle" font-size="11" font-weight="800" fill="#334155">N</text>
+                <!-- Line C - B - A -->
+                <line x1="65" y1="68" x2="300" y2="68" stroke="#64748b" stroke-width="2.2" />
+                <circle cx="80" cy="68" r="5" fill="#dc2626" />
+                <circle cx="240" cy="68" r="5" fill="#0f3d7a" />
+                <circle cx="280" cy="68" r="5" fill="#2563eb" />
+                <text x="80" y="92" text-anchor="middle" font-size="13" font-weight="800" fill="#dc2626">C</text>
+                <text x="240" y="92" text-anchor="middle" font-size="13" font-weight="800" fill="#0f3d7a">B</text>
+                <text x="280" y="92" text-anchor="middle" font-size="13" font-weight="800" fill="#2563eb">A</text>
+                <!-- Dimensions -->
+                <line x1="80" y1="54" x2="240" y2="54" stroke="#475569" stroke-width="1.3" stroke-dasharray="3 3" />
+                <text x="160" y="48" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">40 m</text>
+                <line x1="240" y1="54" x2="280" y2="54" stroke="#475569" stroke-width="1.3" stroke-dasharray="3 3" />
+                <text x="260" y="48" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">10 m</text>
+              </svg>
+              <div class="diagram-caption" data-zh="位置关系：C 在 B 以西 40 m，A 在 B 以东 10 m" data-i18n-mode="inline">Positions: C is 40 m west of B; A is 10 m east of B</div>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 340 120" style="max-width:330px;">
+                <line x1="28" y1="45" x2="28" y2="16" stroke="#334155" stroke-width="2" marker-end="url(#b2c1-arr-ink)" />
+                <text x="28" y="12" text-anchor="middle" font-size="11" font-weight="800" fill="#334155">N</text>
+                <!-- Path B -> A -> C -->
+                <path d="M 240 50 L 280 50 L 280 34 L 84 34" fill="none" stroke="#2563eb" stroke-width="2.2" marker-end="url(#b2c1-arr-blue)" />
+                <text x="180" y="26" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">Path: B → A → C (60 m)</text>
+                <!-- Total displacement B -> C -->
+                <line x1="240" y1="70" x2="86" y2="70" stroke="#dc2626" stroke-width="3.2" marker-end="url(#b2c1-arr-red)" />
+                <circle cx="80" cy="70" r="4.5" fill="#dc2626" />
+                <circle cx="240" cy="70" r="4.5" fill="#0f3d7a" />
+                <circle cx="280" cy="70" r="4" fill="#94a3b8" />
+                <text x="80" y="92" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">C (Final)</text>
+                <text x="240" y="92" text-anchor="middle" font-size="11" font-weight="800" fill="#0f3d7a">B (Initial)</text>
+                <text x="280" y="92" text-anchor="middle" font-size="11" fill="#64748b">A</text>
+                <text x="160" y="110" text-anchor="middle" font-size="12" font-weight="800" fill="#dc2626">Total displacement = 40 m (west)</text>
+              </svg>
+              <div class="diagram-caption" data-zh="总位移由起点 B 指向终点 C：向西 40 m" data-i18n-mode="inline">Total displacement from initial B to final C: 40 m west</div>
+            </div>
+          </div>
+
+          <div style="margin:12px 0 6px; font-weight:700; color:var(--oxford);" data-zh="(b) 平面上的位移" data-i18n-mode="inline">(b) Displacement on a plane</div>
+          <div data-zh="假设我们从 D 点向北移至 E 点，再向东移至 F 点。位移的量值和方向可以用毕氏定理和三角比求得。">Suppose you move towards the north from D to E and then towards the east to F. The magnitude and direction of displacement can be found by using Pythagoras' theorem and trigonometric ratios.</div>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 380 185" style="max-width:365px;">
+              <!-- North arrow -->
+              <line x1="42" y1="68" x2="42" y2="28" stroke="#334155" stroke-width="2" marker-end="url(#b2c1-arr-ink)" />
+              <text x="42" y="21" text-anchor="middle" font-size="13" font-weight="800" fill="#334155">N</text>
+              <!-- Triangle D(120,150) -> E(120,45) -> F(260,45) -->
+              <line x1="120" y1="150" x2="120" y2="51" stroke="#2563eb" stroke-width="2.8" marker-end="url(#b2c1-arr-blue)" />
+              <line x1="120" y1="45" x2="254" y2="45" stroke="#2563eb" stroke-width="2.8" marker-end="url(#b2c1-arr-blue)" />
+              <!-- Right angle box at E -->
+              <polyline points="120,58 133,58 133,45" fill="none" stroke="#475569" stroke-width="1.5" />
+              <!-- Hypotenuse DF -->
+              <line x1="120" y1="150" x2="255" y2="49" stroke="#dc2626" stroke-width="3.2" marker-end="url(#b2c1-arr-red)" />
+              <!-- Angle arc theta at D -->
+              <path d="M 120 118 A 32 32 0 0 1 146 131" fill="none" stroke="#b45309" stroke-width="2" />
+              <text x="136" y="114" font-size="13" font-weight="800" fill="#b45309">&theta;</text>
+              <!-- Points -->
+              <circle cx="120" cy="150" r="5" fill="#0f3d7a" />
+              <circle cx="120" cy="45" r="4.5" fill="#2563eb" />
+              <circle cx="260" cy="45" r="5" fill="#dc2626" />
+              <!-- Labels -->
+              <text x="120" y="170" text-anchor="middle" font-size="12" font-weight="800" fill="#0f3d7a">D (initial position)</text>
+              <text x="108" y="42" text-anchor="end" font-size="13" font-weight="800" fill="#2563eb">E</text>
+              <text x="272" y="49" font-size="12" font-weight="800" fill="#dc2626">F (final position)</text>
+              <text x="108" y="102" text-anchor="end" font-size="12.5" font-weight="700" fill="#2563eb">30 m</text>
+              <text x="190" y="34" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb">40 m</text>
+              <text x="215" y="114" font-size="12.5" font-weight="800" fill="#dc2626">Total displacement</text>
+              <text x="215" y="130" font-size="12" font-weight="700" fill="#dc2626">(DF = 50 m)</text>
+            </svg>
+          </div>
+
+          <div class="math-box" data-zh="DF 的量值 = √(30² + 40²) = 50 m &nbsp;｜&nbsp; 方向：tan θ = 40 / 30 ⇒ θ = 53.1° &nbsp;｜&nbsp; 位移是 50 m，向 N53.1°E。">
+            Magnitude of DF = &radic;(30<sup>2</sup> + 40<sup>2</sup>) = 50 m &nbsp;|&nbsp; tan &theta; = <span class="frac"><span class="num">40</span><span class="den">30</span></span> &rArr; &theta; = 53.1&deg; &nbsp;|&nbsp; Displacement is <strong>50 m (N53.1&deg;E)</strong>.
+          </div>
+
+          <!-- Quick Check 2 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 2</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c1-qc2-sol" data-zh="👁️ 查看示范步骤与矢量图" data-i18n-mode="inline">👁️ Show Model Steps &amp; Vector</button>
+            </div>
+            <div data-zh="物体沿下图所示的路线移动。在图中绘画箭号来表示物体的总位移，然后找出该位移。">The figure below shows the paths travelled by an object. Draw the displacement vector and hence find the total displacement.</div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 360 185" style="max-width:345px;">
+                <line x1="36" y1="62" x2="36" y2="24" stroke="#334155" stroke-width="2" marker-end="url(#b2c1-arr-ink)" />
+                <text x="36" y="17" text-anchor="middle" font-size="13" font-weight="800" fill="#334155">N</text>
+                <!-- Path: (130,155) -> 3m N (130,75) -> 3m E (210,75) -> 1m N (210,48) -->
+                <path d="M 130 155 L 130 75 L 210 75 L 210 48" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" />
+                <circle cx="130" cy="155" r="5" fill="#0f3d7a" />
+                <circle cx="210" cy="48" r="5" fill="#dc2626" />
+                <text x="130" y="174" text-anchor="middle" font-size="12" font-weight="700" fill="#0f3d7a">initial position</text>
+                <text x="210" y="36" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">final position</text>
+                <text x="118" y="118" text-anchor="end" font-size="12.5" font-weight="700" fill="#2563eb">3 m</text>
+                <text x="170" y="66" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb">3 m</text>
+                <text x="222" y="66" font-size="12.5" font-weight="700" fill="#2563eb">1 m</text>
+              </svg>
+            </div>
+
+            <div class="canvas-shell">
+              <div class="canvas-bar">
+                <span data-zh="✏️ 绘图区：由起点至终点画出总位移矢量与直角三角形" data-i18n-mode="inline">✏️ Sketch pad: Draw the displacement vector from initial to final position</span>
+                <div class="pen-group">
+                  <button type="button" class="pen-dot active" data-color="#0f172a" style="background:#0f172a;" title="Black"></button>
+                  <button type="button" class="pen-dot" data-color="#dc2626" style="background:#dc2626;" title="Red"></button>
+                  <button type="button" class="pen-dot" data-color="#2563eb" style="background:#2563eb;" title="Blue"></button>
+                  <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+                </div>
+              </div>
+              <canvas class="draw-pad" width="760" height="195"></canvas>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="根据毕氏定理，位移的量值 = √[3² + (3 + 1)²] = {{b2c1_qc2a}} m">
+                By Pythagoras' theorem, magnitude of the displacement = &radic;[3<sup>2</sup> + (3 + 1)<sup>2</sup>] = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc2a" data-ans="5" style="width:65px;" /><span class="teacher-ans">5</span></span> m
+              </div>
+              <div style="margin-top:5px;" data-zh="利用三角比找出位移的方向：tan θ = {{b2c1_qc2b}} ⇒ θ = {{b2c1_qc2c}}°">
+                Using trigonometric ratio to find the direction of the displacement: tan &theta; = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc2b" data-ans="3/4|0.75|3/(3+1)" style="width:75px;" /><span class="teacher-ans">3/4</span></span> &rArr; &theta; = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc2c" data-ans="36.9" style="width:70px;" /><span class="teacher-ans">36.9</span></span>&deg;
+              </div>
+              <div style="margin-top:5px;" data-zh="物体的总位移是 {{b2c1_qc2d}}，向 {{b2c1_qc2e}}。">
+                The total displacement is <span class="blank-wrap"><input class="blank" data-id="b2c1_qc2d" data-ans="5 m|5m" style="width:75px;" /><span class="teacher-ans">5 m</span></span> (<span class="blank-wrap"><input class="blank" data-id="b2c1_qc2e" data-ans="N36.9°E|N36.9E|N 36.9° E" style="width:95px;" /><span class="teacher-ans">N36.9°E</span></span>).
+              </div>
+              <div id="b2c1-qc2-sol" class="model-sol teacher-reveal hidden">
+                <div data-zh="示范步骤：向北净位移 = 3 + 1 = 4 m，向东净位移 = 3 m；量值 = √(3² + 4²) = 5 m；tan θ = 3 / 4 ⇒ θ = 36.9°，故总位移 = 5 m（向 N36.9°E）。">
+                  Net north = 3 + 1 = 4 m, net east = 3 m; magnitude = &radic;(3² + 4²) = 5 m; tan &theta; = 3/4 &rArr; &theta; = 36.9°; total displacement = 5 m (N36.9°E).
+                </div>
+                <div class="diagram-card" style="margin-top:8px;">
+                  <svg viewBox="0 0 340 165" style="max-width:310px;">
+                    <path d="M 110 140 L 110 70 L 190 70 L 190 46" fill="none" stroke="#2563eb" stroke-width="2.4" />
+                    <line x1="110" y1="70" x2="110" y2="46" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="4 3" />
+                    <line x1="110" y1="46" x2="190" y2="46" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="4 3" />
+                    <line x1="110" y1="140" x2="186" y2="50" stroke="#dc2626" stroke-width="3" marker-end="url(#b2c1-arr-red)" />
+                    <path d="M 110 112 A 28 28 0 0 1 128 118" fill="none" stroke="#b45309" stroke-width="2" />
+                    <text x="122" y="108" font-size="12" font-weight="800" fill="#b45309">&theta;</text>
+                    <text x="98" y="96" text-anchor="end" font-size="11.5" font-weight="700" fill="#334155">3 + 1 = 4 m</text>
+                    <text x="150" y="38" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">3 m</text>
+                    <text x="172" y="112" font-size="12" font-weight="800" fill="#dc2626">5 m (N36.9°E)</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Check 3 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 3</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c1-qc3-sol" data-zh="👁️ 查看示范步骤与路径图" data-i18n-mode="inline">👁️ Show Model Steps &amp; Sketch</button>
+            </div>
+            <div data-zh="汽车向南行驶 150 m 后，改为向西行驶 220 m，最后向北行驶 50 m。<br/>(a) 求汽车行驶的总距离。<br/>(b) 求汽车的总位移。">
+              A car travels 150 m due south. Then it travels 220 m due west and finally travels 50 m due north.<br/>
+              (a) Find the total distance travelled by the car.<br/>
+              (b) Find the total displacement.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 汽车行驶的总距离 = 150 + 220 + 50 = {{b2c1_qc3a}} m">
+                (a) Total distance travelled = 150 + 220 + 50 = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc3a" data-ans="420" style="width:75px;" /><span class="teacher-ans">420</span></span> m
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 在下图中草绘汽车行驶的路径，并标示每一段行驶的距离，最后绘画箭号来表示汽车的总位移。">
+                (b) In the figure below, sketch the path of the car and label the distance in each part of it. Hence sketch the displacement vector.
+              </div>
+
+              <div class="canvas-shell">
+                <div class="canvas-bar">
+                  <span data-zh="✏️ 绘图区（北 ↑，起点在右上方）：绘出 150 m 向南 → 220 m 向西 → 50 m 向北 及总位移箭号" data-i18n-mode="inline">✏️ Sketch pad (North ↑, initial position top-right): 150 m S → 220 m W → 50 m N &amp; displacement</span>
+                  <div class="pen-group">
+                    <button type="button" class="pen-dot active" data-color="#0f172a" style="background:#0f172a;" title="Black"></button>
+                    <button type="button" class="pen-dot" data-color="#dc2626" style="background:#dc2626;" title="Red"></button>
+                    <button type="button" class="pen-dot" data-color="#2563eb" style="background:#2563eb;" title="Blue"></button>
+                    <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+                  </div>
+                </div>
+                <canvas class="draw-pad" width="760" height="195"></canvas>
+              </div>
+
+              <div data-zh="根据毕氏定理，位移的量值 = √[(150 − 50)² + 220²] = {{b2c1_qc3b}} m">
+                By Pythagoras' theorem, magnitude of the displacement = &radic;[(150 &minus; 50)<sup>2</sup> + 220<sup>2</sup>] = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc3b" data-ans="242" style="width:75px;" /><span class="teacher-ans">242</span></span> m
+              </div>
+              <div style="margin-top:5px;" data-zh="利用三角比：tan θ = {{b2c1_qc3c}} ⇒ θ = {{b2c1_qc3d}}°">
+                Using trigonometric ratio: tan &theta; = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc3c" data-ans="220/100|2.2|220/(150-50)|11/5" style="width:85px;" /><span class="teacher-ans">220/100</span></span> &rArr; &theta; = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc3d" data-ans="65.6" style="width:70px;" /><span class="teacher-ans">65.6</span></span>&deg;
+              </div>
+              <div style="margin-top:5px;" data-zh="汽车的总位移是 {{b2c1_qc3e}}，向 {{b2c1_qc3f}}。">
+                The total displacement of the car is <span class="blank-wrap"><input class="blank" data-id="b2c1_qc3e" data-ans="242 m|242m" style="width:80px;" /><span class="teacher-ans">242 m</span></span> (<span class="blank-wrap"><input class="blank" data-id="b2c1_qc3f" data-ans="S65.6°W|S65.6W|S 65.6° W" style="width:95px;" /><span class="teacher-ans">S65.6°W</span></span>).
+              </div>
+
+              <div id="b2c1-qc3-sol" class="model-sol teacher-reveal hidden">
+                <div data-zh="示范步骤：向南净位移 = 150 − 50 = 100 m，向西位移 = 220 m；量值 = √(100² + 220²) = 242 m；tan θ = 220 / 100 ⇒ θ = 65.6°，故总位移 = 242 m（向 S65.6°W）。">
+                  Net south = 150 − 50 = 100 m, west = 220 m; magnitude = &radic;(100² + 220²) = 242 m; tan &theta; = 220/100 &rArr; &theta; = 65.6°; displacement = 242 m (S65.6°W).
+                </div>
+                <div class="diagram-card" style="margin-top:8px;">
+                  <svg viewBox="0 0 380 185" style="max-width:360px;">
+                    <line x1="34" y1="58" x2="34" y2="22" stroke="#334155" stroke-width="2" marker-end="url(#b2c1-arr-ink)" />
+                    <text x="34" y="15" text-anchor="middle" font-size="12" font-weight="800" fill="#334155">N</text>
+                    <!-- Start at (300,32) -> S 150m to (300,152) -> W 220m to (124,152) -> N 50m to (124,112) -->
+                    <path d="M 300 32 L 300 152 L 124 152 L 124 112" fill="none" stroke="#2563eb" stroke-width="2.8" stroke-linejoin="round" />
+                    <!-- Dashed net triangle -->
+                    <line x1="124" y1="112" x2="300" y2="112" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4 3" />
+                    <!-- Displacement vector (300,32) -> (124,112) -->
+                    <line x1="300" y1="32" x2="129" y2="110" stroke="#dc2626" stroke-width="3" marker-end="url(#b2c1-arr-red)" />
+                    <!-- Angle theta from South at (300,32) -->
+                    <path d="M 300 66 A 34 34 0 0 1 269 46" fill="none" stroke="#b45309" stroke-width="2" />
+                    <text x="278" y="68" font-size="12" font-weight="800" fill="#b45309">&theta;</text>
+                    <circle cx="300" cy="32" r="4.5" fill="#0f3d7a" />
+                    <circle cx="124" cy="112" r="4.5" fill="#dc2626" />
+                    <text x="300" y="22" text-anchor="middle" font-size="11" font-weight="800" fill="#0f3d7a">initial position</text>
+                    <text x="312" y="95" font-size="11.5" font-weight="700" fill="#2563eb">150 m</text>
+                    <text x="212" y="168" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">220 m</text>
+                    <text x="114" y="136" text-anchor="end" font-size="11.5" font-weight="700" fill="#2563eb">50 m</text>
+                    <text x="195" y="65" text-anchor="middle" font-size="12" font-weight="800" fill="#dc2626">displacement (242 m)</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 1.3 SPEED, VELOCITY AND ACCELERATION                 -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s1-3">
+        <div class="sec-banner"><span class="sec-num">1.3</span><h2 class="sec-name" data-zh="速率、速度和加速度" data-i18n-mode="inline">Speed, velocity and acceleration</h2></div>
+
+        <!-- Part A: Speed -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="速率" data-i18n-mode="inline">Speed</h3></div>
+          <ol class="ws-list">
+            <li data-zh="速率 = 每单位时间内物体 {{b2c1_13a1}}。">Speed = <span class="blank-wrap"><input class="blank" data-id="b2c1_13a1" data-ans="distance travelled|distance|移动的距离" style="width:140px;" /><span class="teacher-ans">distance travelled</span></span> per unit time</li>
+            <li data-zh="速率是 {{b2c1_13a2}}，不会显示物体的移动方向。">Speed is a <span class="blank-wrap"><input class="blank" data-id="b2c1_13a2" data-ans="scalar|scalar quantity|标量" style="width:85px;" /><span class="teacher-ans">scalar</span></span> and does not tell us the travelling direction of an object.</li>
+            <li data-zh="在国际单位制中，速率的单位是 {{b2c1_13a3}}，英文简写为 {{b2c1_13a4}}。">The SI unit of speed is <span class="blank-wrap"><input class="blank" data-id="b2c1_13a3" data-ans="metre per second|meter per second|米/秒|米 / 秒" style="width:145px;" /><span class="teacher-ans">metre per second</span></span>, written as <span class="blank-wrap"><input class="blank" data-id="b2c1_13a4" data-ans="m s^-1|m s-1|m s⁻¹|m s–1|m/s" style="width:75px;" /><span class="teacher-ans">m s⁻¹</span></span>.</li>
+            <li data-zh="另一个常用的速率单位是千米 / 小时，英文简写为 {{b2c1_13a5}}。">Another common unit of speed is kilometre per hour, written as <span class="blank-wrap"><input class="blank" data-id="b2c1_13a5" data-ans="km h^-1|km h-1|km h⁻¹|km h–1|km/h" style="width:75px;" /><span class="teacher-ans">km h⁻¹</span></span>.</li>
+            <li data-zh="物体在某一瞬间的速率称为 {{b2c1_13a6}} 速率。">The speed of an object at an instant is called the <span class="blank-wrap"><input class="blank" data-id="b2c1_13a6" data-ans="instantaneous|瞬时" style="width:120px;" /><span class="teacher-ans">instantaneous</span></span> speed.</li>
+            <li data-zh="物体在一段时距内移动的速率称为 {{b2c1_13a7}} 速率。<br/>平均速率 = 移动的距离 / 所需时间">
+              The speed of an object moves over a period of time is called the <span class="blank-wrap"><input class="blank" data-id="b2c1_13a7" data-ans="average|平均" style="width:95px;" /><span class="teacher-ans">average</span></span> speed.<br/>
+              <div class="math-box">Average speed = <span class="frac"><span class="num">distance travelled</span><span class="den">time taken</span></span></div>
+            </li>
+            <li data-zh="如果瞬时速率保持不变，它就会等于平均速率。">Note that if the instantaneous speed remains the same, it will be equal to the average speed.</li>
+          </ol>
+        </div>
+
+        <!-- Part B: Velocity -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="速度" data-i18n-mode="inline">Velocity</h3></div>
+          <ol class="ws-list">
+            <li data-zh="速度 = 每单位时间内物体的 {{b2c1_13b1}}。">Velocity = <span class="blank-wrap"><input class="blank" data-id="b2c1_13b1" data-ans="displacement|位移" style="width:115px;" /><span class="teacher-ans">displacement</span></span> per unit time</li>
+            <li data-zh="速度是 {{b2c1_13b2}}，包含量值和方向。">Velocity is a <span class="blank-wrap"><input class="blank" data-id="b2c1_13b2" data-ans="vector|vector quantity|矢量" style="width:85px;" /><span class="teacher-ans">vector</span></span> which includes both magnitude and direction.</li>
+            <li data-zh="在国际单位制中，速度的单位是 {{b2c1_13b3}}，英文简写为 {{b2c1_13b4}}。">The SI unit of velocity is <span class="blank-wrap"><input class="blank" data-id="b2c1_13b3" data-ans="metre per second|meter per second|米/秒|米 / 秒" style="width:145px;" /><span class="teacher-ans">metre per second</span></span>, written as <span class="blank-wrap"><input class="blank" data-id="b2c1_13b4" data-ans="m s^-1|m s-1|m s⁻¹|m s–1|m/s" style="width:75px;" /><span class="teacher-ans">m s⁻¹</span></span>.</li>
+            <li data-zh="物体在某一瞬间的速度称为 {{b2c1_13b5}} 速度。瞬时速度的量值与瞬时速率相同，它的方向就是物体在该瞬间的运动方向。">The velocity of an object at an instant is called the <span class="blank-wrap"><input class="blank" data-id="b2c1_13b5" data-ans="instantaneous|瞬时" style="width:120px;" /><span class="teacher-ans">instantaneous</span></span> velocity. Its magnitude is the same as the instantaneous speed and its direction is the direction of motion of the object at that instant.</li>
+            <li data-zh="{{b2c1_13b6}} 速度显示在一段时距内，物体的位置改变得有多快，以及它沿哪个方向改变。<br/>平均速度 = 位移 / 所需时间">
+              The <span class="blank-wrap"><input class="blank" data-id="b2c1_13b6" data-ans="average|平均" style="width:95px;" /><span class="teacher-ans">average</span></span> velocity tells us how fast and in what direction the position of an object changes over a period of time.<br/>
+              <div class="math-box">Average velocity = <span class="frac"><span class="num">displacement</span><span class="den">time taken</span></span></div>
+            </li>
+            <li data-zh="量度物体在极短时距内的平均速度，便可估算出它的瞬时速度。">Note that the instantaneous velocity can be estimated by measuring the average velocity over an extremely short time interval.</li>
+          </ol>
+
+          <!-- Quick Check 4 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c1-qc4-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="逸明在时间 <em>t</em> = 0 时从 A 点开始向东行走。他以恒速率 5 km h⁻¹ 走了 1 小时，便到达 B 点，然后折返以恒速率 3 km h⁻¹ 走了 2 小时，最后到达 C 点。完成下表，如有需要请写出计算步骤。">
+              Johnny starts walking towards the east from A at time <em>t</em> = 0. He first walks at a constant speed of 5 km h<sup>&minus;1</sup> for 1 h to reach B, and then walks back towards the west at a constant speed of 3 km h<sup>&minus;1</sup> for 2 h to reach C. Complete the table below. Write your steps if necessary.
+            </div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 420 115" style="max-width:410px;">
+                <!-- East indicator -->
+                <line x1="335" y1="22" x2="385" y2="22" stroke="#334155" stroke-width="2" marker-end="url(#b2c1-arr-ink)" />
+                <text x="360" y="15" text-anchor="middle" font-size="11.5" font-weight="800" fill="#334155">east</text>
+                <!-- Baseline C - A - B -->
+                <line x1="40" y1="86" x2="365" y2="86" stroke="#64748b" stroke-width="2" />
+                <circle cx="70" cy="86" r="5" fill="#dc2626" />
+                <circle cx="115" cy="86" r="5" fill="#0f3d7a" />
+                <circle cx="340" cy="86" r="5" fill="#2563eb" />
+                <text x="70" y="106" text-anchor="middle" font-size="13" font-weight="800" fill="#dc2626">C</text>
+                <text x="115" y="106" text-anchor="middle" font-size="13" font-weight="800" fill="#0f3d7a">A</text>
+                <text x="340" y="106" text-anchor="middle" font-size="13" font-weight="800" fill="#2563eb">B</text>
+                <!-- A -> B (5 km h^-1, 1 h) -->
+                <line x1="115" y1="68" x2="334" y2="68" stroke="#2563eb" stroke-width="2.6" marker-end="url(#b2c1-arr-blue)" />
+                <text x="225" y="61" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">5 km h⁻¹ (1 h)</text>
+                <!-- B -> C (3 km h^-1, 2 h) -->
+                <path d="M 340 62 L 340 42 L 76 42" fill="none" stroke="#dc2626" stroke-width="2.6" marker-end="url(#b2c1-arr-red)" />
+                <text x="208" y="34" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">3 km h⁻¹ (2 h)</text>
+              </svg>
+            </div>
+
+            <table class="ws-table">
+              <tbody>
+                <tr>
+                  <td style="text-align:left; width:52%;" data-zh="(a) 在 <em>t</em> = 30 min 的瞬时速率" data-i18n-mode="inline">(a) Instantaneous speed at <em>t</em> = 30 min</td>
+                  <td data-zh="{{b2c1_qc4a}}" data-i18n-mode="inline"><span class="blank-wrap"><input class="blank" data-id="b2c1_qc4a" data-ans="5 km h^-1|5 km h-1|5 km h⁻¹|5 km/h" style="width:140px;" /><span class="teacher-ans">5 km h⁻¹</span></span></td>
+                </tr>
+                <tr>
+                  <td style="text-align:left;" data-zh="(b) 在 <em>t</em> = 30 min 的瞬时速度" data-i18n-mode="inline">(b) Instantaneous velocity at <em>t</em> = 30 min</td>
+                  <td data-zh="{{b2c1_qc4b}}" data-i18n-mode="inline"><span class="blank-wrap"><input class="blank" data-id="b2c1_qc4b" data-ans="5 km h^-1 due east|5 km h-1 due east|5 km h⁻¹ due east|5 km/h due east|5 km h⁻¹（向东）|向东 5 km h⁻¹" style="width:180px;" /><span class="teacher-ans">5 km h⁻¹ due east</span></span></td>
+                </tr>
+                <tr>
+                  <td style="text-align:left;" data-zh="(c) 在 <em>t</em> = 2 h 的瞬时速率" data-i18n-mode="inline">(c) Instantaneous speed at <em>t</em> = 2 h</td>
+                  <td data-zh="{{b2c1_qc4c}}" data-i18n-mode="inline"><span class="blank-wrap"><input class="blank" data-id="b2c1_qc4c" data-ans="3 km h^-1|3 km h-1|3 km h⁻¹|3 km/h" style="width:140px;" /><span class="teacher-ans">3 km h⁻¹</span></span></td>
+                </tr>
+                <tr>
+                  <td style="text-align:left;" data-zh="(d) 在 <em>t</em> = 2 h 的瞬时速度" data-i18n-mode="inline">(d) Instantaneous velocity at <em>t</em> = 2 h</td>
+                  <td data-zh="{{b2c1_qc4d}}" data-i18n-mode="inline"><span class="blank-wrap"><input class="blank" data-id="b2c1_qc4d" data-ans="3 km h^-1 due west|3 km h-1 due west|3 km h⁻¹ due west|3 km/h due west|3 km h⁻¹（向西）|向西 3 km h⁻¹" style="width:180px;" /><span class="teacher-ans">3 km h⁻¹ due west</span></span></td>
+                </tr>
+                <tr>
+                  <td style="text-align:left;" data-zh="(e) 由 <em>t</em> = 0 至 <em>t</em> = 3 h 的平均速率" data-i18n-mode="inline">(e) Average speed from <em>t</em> = 0 to <em>t</em> = 3 h</td>
+                  <td data-zh="{{b2c1_qc4e}}" data-i18n-mode="inline"><span class="blank-wrap"><input class="blank" data-id="b2c1_qc4e" data-ans="3.67 km h^-1|3.67 km h-1|3.67 km h⁻¹|3.67 km/h|3.67" style="width:140px;" /><span class="teacher-ans">3.67 km h⁻¹</span></span></td>
+                </tr>
+                <tr>
+                  <td style="text-align:left;" data-zh="(f) 由 <em>t</em> = 0 至 <em>t</em> = 3 h 的平均速度" data-i18n-mode="inline">(f) Average velocity from <em>t</em> = 0 to <em>t</em> = 3 h</td>
+                  <td data-zh="{{b2c1_qc4f}}" data-i18n-mode="inline"><span class="blank-wrap"><input class="blank" data-id="b2c1_qc4f" data-ans="0.333 km h^-1 due west|0.333 km h-1 due west|0.333 km h⁻¹ due west|0.333 km/h due west|0.333 km h⁻¹（向西）|向西 0.333 km h⁻¹" style="width:195px;" /><span class="teacher-ans">0.333 km h⁻¹ due west</span></span></td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div id="b2c1-qc4-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(e) 平均速率 = (5 × 1 + 3 × 2) / (1 + 2) = 11 / 3 = 3.67 km h⁻¹；(f) 总位移 = 3 × 2 − 5 × 1 = 1 km（向西），平均速度 = 1 / 3 = 0.333 km h⁻¹（向西）。">
+              (e) Average speed = (5 × 1 + 3 × 2) / (1 + 2) = 11 / 3 = 3.67 km h⁻¹;<br/>
+              (f) Total displacement = 6 − 5 = 1 km due west &rArr; Average velocity = 1 / 3 = 0.333 km h⁻¹ due west.
+            </div>
+          </div>
+
+          <!-- Quick Check 5 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 5</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c1-qc5-sol" data-zh="👁️ 查看示范解析" data-i18n-mode="inline">👁️ Show Explanation</button>
+            </div>
+            <div data-zh="汽车在时间 <em>t</em> = 0 时从 P 点进入回旋处，然后在回旋处以恒速率 8 m s⁻¹ 行驶，在 <em>t</em> = 10 s 时回到 P 点。<br/>(a) 比较在 <em>t</em> = 2.5 s 和 <em>t</em> = 7.5 s 的瞬时速度。<br/>(b) 由 <em>t</em> = 0 至 <em>t</em> = 10 s 的平均速率和平均速度是多少？">
+              A car enters a roundabout at P at time <em>t</em> = 0. It then travels in the roundabout at a constant speed of 8 m s<sup>&minus;1</sup> and back to P at <em>t</em> = 10 s.<br/>
+              (a) Compare the instantaneous velocity at <em>t</em> = 2.5 s and <em>t</em> = 7.5 s.<br/>
+              (b) Find the average speed and average velocity from <em>t</em> = 0 to <em>t</em> = 10 s.
+            </div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 320 155" style="max-width:305px;">
+                <!-- Roundabout ring -->
+                <circle cx="160" cy="78" r="52" fill="none" stroke="#cbd5e1" stroke-width="18" />
+                <circle cx="160" cy="78" r="52" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4" />
+                <circle cx="160" cy="78" r="24" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8" />
+                <!-- Point P at bottom -->
+                <circle cx="160" cy="130" r="5" fill="#0f3d7a" />
+                <text x="160" y="149" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0f3d7a">P (t = 0, 10 s)</text>
+                <!-- t = 2.5 s at left, moving up -->
+                <circle cx="108" cy="78" r="4.5" fill="#dc2626" />
+                <line x1="108" y1="78" x2="108" y2="42" stroke="#dc2626" stroke-width="2.6" marker-end="url(#b2c1-arr-red)" />
+                <text x="96" y="82" text-anchor="end" font-size="11.5" font-weight="700" fill="#dc2626">t = 2.5 s</text>
+                <!-- t = 7.5 s at right, moving down -->
+                <circle cx="212" cy="78" r="4.5" fill="#dc2626" />
+                <line x1="212" y1="78" x2="212" y2="114" stroke="#dc2626" stroke-width="2.6" marker-end="url(#b2c1-arr-red)" />
+                <text x="224" y="82" font-size="11.5" font-weight="700" fill="#dc2626">t = 7.5 s</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 在 <em>t</em> = 2.5 s 和 <em>t</em> = 7.5 s，瞬时速度的量值 {{b2c1_qc5a1}}，但方向 {{b2c1_qc5a2}}。">
+                (a) The instantaneous velocities at <em>t</em> = 2.5 s and <em>t</em> = 7.5 s have
+                <span class="blank-wrap">
+                  <select class="blank-select" data-id="b2c1_qc5a1" data-ans="the same|same|相同">
+                    <option value="">--</option>
+                    <option value="the same">the same</option>
+                    <option value="different">different</option>
+                  </select>
+                  <span class="teacher-ans">the same</span>
+                </span>
+                magnitudes but
+                <span class="blank-wrap">
+                  <select class="blank-select" data-id="b2c1_qc5a2" data-ans="different|不同">
+                    <option value="">--</option>
+                    <option value="the same">the same</option>
+                    <option value="different">different</option>
+                  </select>
+                  <span class="teacher-ans">different</span>
+                </span>
+                directions.
+              </div>
+              <div style="margin-top:5px;" data-zh="(b) 由 <em>t</em> = 0 至 <em>t</em> = 10 s 的平均速率是 {{b2c1_qc5b1}}。<br/>由 <em>t</em> = 0 至 <em>t</em> = 10 s 的平均速度是 {{b2c1_qc5b2}}。">
+                (b) The average speed from <em>t</em> = 0 to <em>t</em> = 10 s is <span class="blank-wrap"><input class="blank" data-id="b2c1_qc5b1" data-ans="8 m s^-1|8 m s-1|8 m s⁻¹|8 m/s" style="width:95px;" /><span class="teacher-ans">8 m s⁻¹</span></span>.<br/>
+                The average velocity from <em>t</em> = 0 to <em>t</em> = 10 s is <span class="blank-wrap"><input class="blank" data-id="b2c1_qc5b2" data-ans="zero|0|0 m s^-1|0 m s-1|0 m s⁻¹|0 m/s|零" style="width:95px;" /><span class="teacher-ans">zero</span></span>.
+              </div>
+              <div id="b2c1-qc5-sol" class="model-sol teacher-reveal hidden" data-zh="解析：(a) 速率恒为 8 m s⁻¹（量值相同），但在 t = 2.5 s 与 t = 7.5 s 处于圆周相对两侧，切线方向相反（不同）；(b) 回到起点 P，总位移 = 0 ⇒ 平均速度 = 0。">
+                (a) Speed is constant (8 m s⁻¹), so magnitudes are the same, while tangent directions at opposite sides are opposite (different). (b) Car returns to P, so total displacement = 0 &rArr; average velocity = zero.
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Check 6 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 6</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c1-qc6-sol" data-zh="👁️ 查看示范步骤与路径图" data-i18n-mode="inline">👁️ Show Model Steps &amp; Sketch</button>
+            </div>
+            <div data-zh="汽车向南以 50 km h⁻¹ 行驶 30 分钟，再向东以 30 km h⁻¹ 行驶 20 分钟。求整个行程的平均速率和平均速度，答案以 km h⁻¹ 表示。">
+              Paul drives at 50 km h<sup>&minus;1</sup> due south for 30 min and then at 30 km h<sup>&minus;1</sup> due east for 20 min. Find the average speed and the average velocity during the journey in km h<sup>&minus;1</sup>.
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="在下图中草绘汽车的行驶路径。">Sketch the path of the journey in the space below.</div>
+
+              <div class="canvas-shell">
+                <div class="canvas-bar">
+                  <span data-zh="✏️ 绘图区（北 ↑，起点在左上方）：绘出向南 25 km → 向东 10 km 及总位移箭号" data-i18n-mode="inline">✏️ Sketch pad (North ↑, initial position top-left): 25 km S → 10 km E &amp; displacement</span>
+                  <div class="pen-group">
+                    <button type="button" class="pen-dot active" data-color="#0f172a" style="background:#0f172a;" title="Black"></button>
+                    <button type="button" class="pen-dot" data-color="#dc2626" style="background:#dc2626;" title="Red"></button>
+                    <button type="button" class="pen-dot" data-color="#2563eb" style="background:#2563eb;" title="Blue"></button>
+                    <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+                  </div>
+                </div>
+                <canvas class="draw-pad" width="760" height="195"></canvas>
+              </div>
+
+              <div data-zh="首 30 分钟的行驶距离 = 50 × (30 / 60) = {{b2c1_qc6a}} km">
+                Distance travelled in the first 30 min = 50 &times; (30/60) = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc6a" data-ans="25" style="width:65px;" /><span class="teacher-ans">25</span></span> km
+              </div>
+              <div style="margin-top:5px;" data-zh="随后 20 分钟的行驶距离 = 30 × (20 / 60) = {{b2c1_qc6b}} km">
+                Distance travelled in the next 20 min = 30 &times; (20/60) = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc6b" data-ans="10" style="width:65px;" /><span class="teacher-ans">10</span></span> km
+              </div>
+              <div style="margin-top:5px;" data-zh="整个行程所需时间 = (30/60 + 20/60) h = {{b2c1_qc6c}} h">
+                Total time of travel = (30/60 + 20/60) h = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc6c" data-ans="5/6|0.833|50/60" style="width:70px;" /><span class="teacher-ans">5/6</span></span> h
+              </div>
+              <div style="margin-top:5px;" data-zh="平均速率 = (25 + 10) / (5/6) = {{b2c1_qc6d}} km h⁻¹">
+                Average speed = (25 + 10) / (5/6) = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc6d" data-ans="42" style="width:70px;" /><span class="teacher-ans">42</span></span> km h<sup>&minus;1</sup>
+              </div>
+              <div style="margin-top:5px;" data-zh="平均速度的量值 = √(25² + 10²) / (5/6) = {{b2c1_qc6e}} km h⁻¹">
+                Magnitude of the average velocity = &radic;(25<sup>2</sup> + 10<sup>2</sup>) / (5/6) = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc6e" data-ans="32.3" style="width:75px;" /><span class="teacher-ans">32.3</span></span> km h<sup>&minus;1</sup>
+              </div>
+              <div style="margin-top:5px;" data-zh="方向：tan θ = 10 / 25 ⇒ θ = {{b2c1_qc6f}}°；平均速度是 {{b2c1_qc6g}}，向 {{b2c1_qc6h}}。">
+                Direction: tan &theta; = 10/25 &rArr; &theta; = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc6f" data-ans="21.8" style="width:70px;" /><span class="teacher-ans">21.8</span></span>&deg;; The average velocity is <span class="blank-wrap"><input class="blank" data-id="b2c1_qc6g" data-ans="32.3 km h^-1|32.3 km h-1|32.3 km h⁻¹|32.3 km/h" style="width:110px;" /><span class="teacher-ans">32.3 km h⁻¹</span></span> (<span class="blank-wrap"><input class="blank" data-id="b2c1_qc6h" data-ans="S21.8°E|S21.8E|S 21.8° E" style="width:90px;" /><span class="teacher-ans">S21.8°E</span></span>).
+              </div>
+
+              <div id="b2c1-qc6-sol" class="model-sol teacher-reveal hidden">
+                <div data-zh="示范步骤：d₁ = 25 km（南），d₂ = 10 km（东），总时间 = 5/6 h；平均速率 = 35 ÷ (5/6) = 42 km h⁻¹；总位移量值 = √(25² + 10²) = 26.93 km，平均速度量值 = 26.93 ÷ (5/6) = 32.3 km h⁻¹，tan θ = 10/25 ⇒ θ = 21.8°，即 32.3 km h⁻¹（向 S21.8°E）。">
+                  d₁ = 25 km (S), d₂ = 10 km (E), total time = 5/6 h; avg speed = 35 / (5/6) = 42 km h⁻¹; displacement = &radic;(25² + 10²) = 26.93 km &rArr; avg velocity = 26.93 / (5/6) = 32.3 km h⁻¹ (S21.8°E).
+                </div>
+                <div class="diagram-card" style="margin-top:8px;">
+                  <svg viewBox="0 0 320 170" style="max-width:300px;">
+                    <line x1="36" y1="54" x2="36" y2="20" stroke="#334155" stroke-width="2" marker-end="url(#b2c1-arr-ink)" />
+                    <text x="36" y="13" text-anchor="middle" font-size="12" font-weight="800" fill="#334155">N</text>
+                    <line x1="125" y1="28" x2="125" y2="138" stroke="#2563eb" stroke-width="2.6" marker-end="url(#b2c1-arr-blue)" />
+                    <line x1="125" y1="142" x2="188" y2="142" stroke="#2563eb" stroke-width="2.6" marker-end="url(#b2c1-arr-blue)" />
+                    <line x1="125" y1="28" x2="189" y2="137" stroke="#dc2626" stroke-width="3" marker-end="url(#b2c1-arr-red)" />
+                    <path d="M 125 64 A 36 36 0 0 0 144 59" fill="none" stroke="#b45309" stroke-width="2" />
+                    <text x="136" y="80" font-size="12" font-weight="800" fill="#b45309">&theta;</text>
+                    <text x="125" y="19" text-anchor="middle" font-size="11" font-weight="800" fill="#0f3d7a">initial position</text>
+                    <text x="114" y="88" text-anchor="end" font-size="12" font-weight="700" fill="#2563eb">25 km</text>
+                    <text x="160" y="158" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">10 km</text>
+                    <text x="172" y="82" font-size="12" font-weight="800" fill="#dc2626">26.9 km (S21.8°E)</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part C: Acceleration -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="加速度" data-i18n-mode="inline">Acceleration</h3></div>
+          <ol class="ws-list">
+            <li data-zh="加速度 = 每单位时间内物体 {{b2c1_13c1}}。">Acceleration = <span class="blank-wrap"><input class="blank" data-id="b2c1_13c1" data-ans="change in velocity|速度的改变" style="width:145px;" /><span class="teacher-ans">change in velocity</span></span> per unit time</li>
+            <li data-zh="加速度是 {{b2c1_13c2}}。加速度与速度改变的方向相同。">Acceleration is a <span class="blank-wrap"><input class="blank" data-id="b2c1_13c2" data-ans="vector|vector quantity|矢量" style="width:85px;" /><span class="teacher-ans">vector</span></span>. It is in the same direction as the change in velocity.</li>
+            <li data-zh="在国际单位制中，加速度的单位是米 / 平方秒，简写是 {{b2c1_13c3}}。">The SI unit of acceleration is metre per second squared, written as <span class="blank-wrap"><input class="blank" data-id="b2c1_13c3" data-ans="m s^-2|m s-2|m s⁻²|m s–2|m/s^2|m/s2|ms-2|ms^-2|ms⁻²" style="width:80px;" /><span class="teacher-ans">m s⁻²</span></span>.</li>
+            <li data-zh="只要物体的 {{b2c1_13c4}} 出现变化，它便具有加速度：<br/>(a) 加快移动；<br/>(b) 减慢移动（具有减速度）；<br/>(c) 改变方向。">
+              An object accelerates whenever its <span class="blank-wrap"><input class="blank" data-id="b2c1_13c4" data-ans="velocity|速度" style="width:95px;" /><span class="teacher-ans">velocity</span></span> changes:<br/>
+              (a) Speed up;<br/>
+              (b) Slow down (deceleration);<br/>
+              (c) Change direction.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 540 120" style="max-width:530px;">
+              <!-- Panel (a) Speed up -->
+              <rect x="8" y="8" width="166" height="104" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+              <text x="91" y="26" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f3d7a">(a) Speed up</text>
+              <rect x="40" y="54" width="44" height="22" rx="5" fill="#2563eb" />
+              <line x1="90" y1="60" x2="136" y2="60" stroke="#2563eb" stroke-width="2.6" marker-end="url(#b2c1-arr-blue)" />
+              <text x="148" y="64" font-size="11.5" font-weight="800" fill="#2563eb">v</text>
+              <line x1="90" y1="74" x2="128" y2="74" stroke="#dc2626" stroke-width="2.6" marker-end="url(#b2c1-arr-red)" />
+              <text x="140" y="78" font-size="11.5" font-weight="800" fill="#dc2626">a</text>
+              <text x="91" y="102" text-anchor="middle" font-size="10.5" fill="#475569">v and a same direction</text>
+              <!-- Panel (b) Slow down -->
+              <rect x="187" y="8" width="166" height="104" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+              <text x="270" y="26" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f3d7a">(b) Slow down</text>
+              <rect x="248" y="54" width="44" height="22" rx="5" fill="#2563eb" />
+              <line x1="298" y1="65" x2="334" y2="65" stroke="#2563eb" stroke-width="2.6" marker-end="url(#b2c1-arr-blue)" />
+              <text x="342" y="69" font-size="11.5" font-weight="800" fill="#2563eb">v</text>
+              <line x1="242" y1="65" x2="206" y2="65" stroke="#dc2626" stroke-width="2.6" marker-end="url(#b2c1-arr-red)" />
+              <text x="196" y="69" font-size="11.5" font-weight="800" fill="#dc2626">a</text>
+              <text x="270" y="102" text-anchor="middle" font-size="10.5" fill="#475569">v and a opposite</text>
+              <!-- Panel (c) Change direction -->
+              <rect x="366" y="8" width="166" height="104" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+              <text x="449" y="26" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f3d7a">(c) Change direction</text>
+              <path d="M 388 86 Q 445 38 510 56" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-dasharray="4 3" />
+              <circle cx="448" cy="54" r="6" fill="#2563eb" />
+              <line x1="448" y1="54" x2="486" y2="47" stroke="#2563eb" stroke-width="2.4" marker-end="url(#b2c1-arr-blue)" />
+              <text x="494" y="48" font-size="11.5" font-weight="800" fill="#2563eb">v</text>
+              <line x1="448" y1="54" x2="454" y2="84" stroke="#dc2626" stroke-width="2.4" marker-end="url(#b2c1-arr-red)" />
+              <text x="466" y="86" font-size="11.5" font-weight="800" fill="#dc2626">a &ne; 0</text>
+              <text x="449" y="102" text-anchor="middle" font-size="10.5" fill="#475569">Constant speed, turning</text>
+            </svg>
+          </div>
+
+          <div class="caution-note" data-zh="⚠️ 注意：即使汽车以恒速率移动，只要运动方向改变，它的加速度也不是零。">
+            ⚠️ Note: The acceleration of the car is not zero even if it moves with a constant speed (when changing direction).
+          </div>
+        </div>
+
+        <!-- Part D: Uniform motion -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">D</span><h3 class="part-title" data-zh="匀速运动" data-i18n-mode="inline">Uniform motion</h3></div>
+          <ol class="ws-list">
+            <li data-zh="物体以匀速运动时：<br/>(a) 速度 = {{b2c1_13d1}}，即速率是恒定的，而且移动方向不变。<br/>(b) 加速度是 {{b2c1_13d2}}。">
+              In uniform motion,<br/>
+              (a) velocity = <span class="blank-wrap"><input class="blank" data-id="b2c1_13d1" data-ans="constant|恒定|恆定" style="width:95px;" /><span class="teacher-ans">constant</span></span>, i.e. speed is constant and the moving direction unchanged.<br/>
+              (b) acceleration is <span class="blank-wrap"><input class="blank" data-id="b2c1_13d2" data-ans="zero|0|零" style="width:75px;" /><span class="teacher-ans">zero</span></span>.
+            </li>
+            <li data-zh="以恒速率移动的物体 {{b2c1_13d3}} 作匀速运动。">
+              An object moving at a constant speed
+              <span class="blank-wrap">
+                <select class="blank-select" data-id="b2c1_13d3" data-ans="is not|不一定">
+                  <option value="">--</option>
+                  <option value="is">is</option>
+                  <option value="is not">is not</option>
+                </select>
+                <span class="teacher-ans">is not</span>
+              </span>
+              necessarily in uniform motion.
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 1.4 ERROR ESTIMATION                                 -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s1-4">
+        <div class="sec-banner"><span class="sec-num">1.4</span><h2 class="sec-name" data-zh="误差估算" data-i18n-mode="inline">Error estimation</h2></div>
+
+        <!-- Part A: Reaction time -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="反应时间" data-i18n-mode="inline">Reaction time</h3></div>
+          <ol class="ws-list">
+            <li data-zh="从我们看到事件发生到作出反应，两者之间会出现时差，这种时差称为 {{b2c1_14a1}} 时间。">There is a time lapse between seeing an event and taking action to respond. This time lapse is called the <span class="blank-wrap"><input class="blank" data-id="b2c1_14a1" data-ans="reaction|反应" style="width:95px;" /><span class="teacher-ans">reaction</span></span> time.</li>
+            <li data-zh="{{b2c1_14a2}} 可以显示误差对量度结果的影响有多大。<br/>百分误差 = (误差 / 量度结果) × 100%">
+              We use the <span class="blank-wrap"><input class="blank" data-id="b2c1_14a2" data-ans="percentage error|百分误差" style="width:140px;" /><span class="teacher-ans">percentage error</span></span> to show how significant an error is in measurement.<br/>
+              <div class="math-box">Percentage error = <span class="frac"><span class="num">error</span><span class="den">measured value</span></span> &times; 100%</div>
+            </li>
+            <li data-zh="要减小因反应时间引致的误差，可使用能自动开关的计时器，例如光闸 (light gate)。">To reduce errors due to reaction time, we can use automatic timing devices. For example: <strong>light gate</strong>.</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 420 120" style="max-width:405px;">
+              <!-- Track -->
+              <line x1="25" y1="95" x2="310" y2="95" stroke="#475569" stroke-width="3" />
+              <!-- Trolley with interrupter card -->
+              <rect x="60" y="70" width="60" height="18" rx="4" fill="#2563eb" />
+              <circle cx="74" cy="91" r="5" fill="#1e293b" />
+              <circle cx="106" cy="91" r="5" fill="#1e293b" />
+              <rect x="82" y="44" width="16" height="26" fill="#0f3d7a" />
+              <line x1="125" y1="79" x2="158" y2="79" stroke="#2563eb" stroke-width="2.2" marker-end="url(#b2c1-arr-blue)" />
+              <text x="90" y="38" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f3d7a">interrupter card</text>
+              <!-- Light gate U-frame -->
+              <rect x="200" y="28" width="14" height="67" rx="2" fill="#334155" />
+              <rect x="242" y="28" width="14" height="67" rx="2" fill="#334155" />
+              <line x1="214" y1="54" x2="242" y2="54" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="4 2" />
+              <text x="228" y="20" text-anchor="middle" font-size="11.5" font-weight="800" fill="#334155">Light gate</text>
+              <text x="228" y="48" text-anchor="middle" font-size="9.5" font-weight="700" fill="#dc2626">IR beam</text>
+              <!-- Wire to digital timer -->
+              <path d="M 256 62 L 295 62" fill="none" stroke="#475569" stroke-width="2" />
+              <rect x="295" y="42" width="102" height="44" rx="6" fill="#0f172a" stroke="#334155" stroke-width="2" />
+              <text x="346" y="61" text-anchor="middle" font-size="11" font-weight="700" fill="#94a3b8">Timer / Logger</text>
+              <text x="346" y="77" text-anchor="middle" font-size="13" font-family="monospace" font-weight="800" fill="#4ade80">0.042 s</text>
+            </svg>
+          </div>
+
+          <!-- Quick Check 7 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 7</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c1-qc7-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="家熙用秒表量度亦琛完成 100 m 赛跑的时间，得出的结果是 14.5 s。<br/>(a) 如果由反应时间引致的误差是 0.3 s，由反应时间引致的百分误差是多少？<br/>(b) 家熙再用秒表量度洛瞳完成 400 m 赛跑的时间，得出的结果是 59.8 s。反应时间引致的误差依然是 0.3 s。这次，由反应时间引致的百分误差是多少？">
+              John uses a stop-watch to measure the time of Sam to finish a 100 m race. His result is 14.5 s.<br/>
+              (a) If the error due to reaction time is 0.3 s, what is the percentage error due to reaction time?<br/>
+              (b) John uses the stop-watch to measure the time of Mary to finish a 400 m race and the result is 59.8 s. The error due to reaction time is still 0.3 s. What is the percentage error due to reaction time?
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 百分误差 = (0.3 / 14.5) × 100% = {{b2c1_qc7a}}%">
+                (a) Percentage error = (0.3 / 14.5) &times; 100% = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc7a" data-ans="2.07|2.07%" style="width:75px;" /><span class="teacher-ans">2.07</span></span>%
+              </div>
+              <div style="margin-top:5px;" data-zh="(b) 百分误差 = (0.3 / 59.8) × 100% = {{b2c1_qc7b}}%">
+                (b) Percentage error = (0.3 / 59.8) &times; 100% = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc7b" data-ans="0.502|0.502%" style="width:75px;" /><span class="teacher-ans">0.502</span></span>%
+              </div>
+              <div id="b2c1-qc7-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) (0.3 / 14.5) × 100% = 2.07%；(b) (0.3 / 59.8) × 100% = 0.502%（量度时间越长，相同反应时间误差所占的百分误差越小）。">
+                (a) (0.3 / 14.5) × 100% = 2.07%; (b) (0.3 / 59.8) × 100% = 0.502%. (Longer measured time reduces the percentage error.)
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part B: Error in measurement -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="量度结果的误差" data-i18n-mode="inline">Error in measurement</h3></div>
+          <ol class="ws-list">
+            <li data-zh="用直尺量度长度时，直尺刻度的最小间距通常是 0.1 cm。我们说量度结果有 ±0.05 cm 的 {{b2c1_14b1}}。">
+              When we measure lengths using rulers, the finest gradation of the ruler is usually 0.1 cm. We say that the measured length has an <span class="blank-wrap"><input class="blank" data-id="b2c1_14b1" data-ans="uncertainty|不确定度|不確定度" style="width:115px;" /><span class="teacher-ans">uncertainty</span></span> of &plusmn;0.05 cm.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 380 90" style="max-width:365px;">
+              <!-- Ruler bar -->
+              <rect x="20" y="34" width="340" height="38" rx="3" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.8" />
+              <!-- Major cm ticks -->
+              <line x1="60" y1="34" x2="60" y2="56" stroke="#1e293b" stroke-width="2" />
+              <line x1="160" y1="34" x2="160" y2="56" stroke="#1e293b" stroke-width="2" />
+              <line x1="260" y1="34" x2="260" y2="56" stroke="#1e293b" stroke-width="2" />
+              <!-- 0.1 cm ticks between 0 and 2 cm -->
+              <g stroke="#475569" stroke-width="1.2">
+                <line x1="70" y1="34" x2="70" y2="46" /><line x1="80" y1="34" x2="80" y2="46" />
+                <line x1="90" y1="34" x2="90" y2="46" /><line x1="100" y1="34" x2="100" y2="46" />
+                <line x1="110" y1="34" x2="110" y2="50" /><line x1="120" y1="34" x2="120" y2="46" />
+                <line x1="130" y1="34" x2="130" y2="46" /><line x1="140" y1="34" x2="140" y2="46" />
+                <line x1="150" y1="34" x2="150" y2="46" />
+                <line x1="170" y1="34" x2="170" y2="46" /><line x1="180" y1="34" x2="180" y2="46" />
+                <line x1="190" y1="34" x2="190" y2="46" /><line x1="200" y1="34" x2="200" y2="46" />
+                <line x1="210" y1="34" x2="210" y2="50" /><line x1="220" y1="34" x2="220" y2="46" />
+                <line x1="230" y1="34" x2="230" y2="46" /><line x1="240" y1="34" x2="240" y2="46" />
+                <line x1="250" y1="34" x2="250" y2="46" />
+              </g>
+              <text x="60" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">0</text>
+              <text x="160" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">1 cm</text>
+              <text x="260" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">2 cm</text>
+              <!-- Bracket for 0.1 cm -->
+              <path d="M 160 28 L 160 22 L 170 22 L 170 28" fill="none" stroke="#dc2626" stroke-width="1.6" />
+              <text x="242" y="20" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">Finest gradation = 0.1 cm (±0.05 cm)</text>
+            </svg>
+          </div>
+
+          <!-- Quick Check 8 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 8</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c1-qc8-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="轩用卷尺量度物体的长度，得出的结果为 32.7 cm，不确定度为 ±0.05 cm。这个量度结果的最大百分误差是多少？">
+              Billy uses a measuring tape to measure the length of an object. His result is 32.7 cm, with an uncertainty of &plusmn;0.05 cm. What is the maximum percentage error in Billy's measurement?
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="最大百分误差 = (0.05 / 32.7) × 100% = {{b2c1_qc8}}%">
+                Maximum percentage error = (0.05 / 32.7) &times; 100% = <span class="blank-wrap"><input class="blank" data-id="b2c1_qc8" data-ans="0.153|0.153%" style="width:75px;" /><span class="teacher-ans">0.153</span></span>%
+              </div>
+              <div id="b2c1-qc8-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：最大百分误差 = (0.05 / 32.7) × 100% = 0.153%。">
+                Maximum percentage error = (0.05 / 32.7) × 100% = 0.153%.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="index.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 返回目录" data-i18n-mode="inline">← Back to Hub</a>
+        <span data-zh="牛津 HKDSE 物理 · 第二册 第 1 课" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book 2 Chapter 1</span>
+        <a href="b2_ch2_straight_line_motion.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="下一课：第 2 课 →" data-i18n-mode="inline">Next: Chapter 2 →</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ch 4 Force and Motion (II) · HKDSE Book 2 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body data-chapter="b2ch4">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="b2_ch1_motion.html">C1</a>
+        <a class="nav-link" href="b2_ch2_straight_line_motion.html">C2</a>
+        <a class="nav-link" href="b2_ch3_force_motion_1.html">C3</a>
+        <a class="nav-link active" href="b2_ch4_force_motion_2.html">C4</a>
+        <a class="nav-link" href="b2_ch5_moment.html">C5</a>
+        <a class="nav-link" href="b2_ch6_work_energy_power.html">C6</a>
+        <a class="nav-link" href="b2_ch7_momentum.html">C7</a>
+        <a class="nav-link" href="b2_ch8_projectile_motion.html">C8</a>
+        <a class="nav-link" href="b2_ch9_circular_motion.html">C9</a>
+        <a class="nav-link" href="b2_ch10_gravitation.html">C10</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 第二册课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book 2 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 4 课 · 力与运动 (II)" data-i18n-mode="inline">Chapter 4 · Force and Motion (II)</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s4-1" data-zh="4.1 物体组成的系统" data-i18n-mode="inline">4.1 System of objects</a>
+        <a href="#s4-2" data-zh="4.2 力的合成和分解" data-i18n-mode="inline">4.2 Addition and resolution of forces</a>
+        <a href="#s4-3" data-zh="4.3 共面力与牛顿运动定律" data-i18n-mode="inline">4.3 Forces in a plane and Newton’s laws</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 4.1 SYSTEM OF OBJECTS                                -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s4-1">
+        <div class="sec-banner"><span class="sec-num">4.1</span><h2 class="sec-name" data-zh="物体组成的系统" data-i18n-mode="inline">System of objects</h2></div>
+
+        <!-- PART A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="一并移动的物体" data-i18n-mode="inline">Objects moving as a whole</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="物体一并移动时（具有相同 {{b2c4_41a1}} 和相同 {{b2c4_41a2}}），可被视为一个系统。">
+              Objects moving as a whole (with the same <span class="blank-wrap"><input class="blank" data-id="b2c4_41a1" data-ans="velocity|速度" style="width:95px;" /><span class="teacher-ans">velocity</span></span> and the same <span class="blank-wrap"><input class="blank" data-id="b2c4_41a2" data-ans="acceleration|加速度" style="width:115px;" /><span class="teacher-ans">acceleration</span></span>) can be treated as a system of objects.
+            </li>
+            <li data-zh="假设某人在光滑的水平面上一同推动箱子 A 和 B：<br/>(a) 两种情况的隔离体图：<br/>(b) 箱子 A 和 B 施于对方的力称为 {{b2c4_41a3}}。研究一个系统的运动时，无须考虑该系统的内力。">
+              Consider a man is pushing boxes A and B together on a smooth horizontal surface:<br/>
+              (a) Free-body diagram of two cases:<br/>
+              (b) The forces between objects A and B are <span class="blank-wrap"><input class="blank" data-id="b2c4_41a3" data-ans="internal|internal forces|内力" style="width:95px;" /><span class="teacher-ans">internal</span></span> forces. When we study the motion of a system, we can neglect the internal forces.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 600 135" style="max-width:580px;">
+              <defs>
+                <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/></marker>
+                <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/></marker>
+                <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/></marker>
+              </defs>
+              <!-- Left: System of A and B -->
+              <text x="145" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">Case 1: System of A and B (整体系统)</text>
+              <line x1="30" y1="102" x2="260" y2="102" stroke="#64748b" stroke-width="2" />
+              <rect x="95" y="48" width="110" height="54" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="2" stroke-dasharray="5 3" />
+              <text x="150" y="79" text-anchor="middle" font-size="13" font-weight="800" fill="#0369a1">A + B</text>
+              <line x1="45" y1="75" x2="92" y2="75" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-b)" />
+              <text x="68" y="67" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">F (push)</text>
+              <text x="145" y="122" text-anchor="middle" font-size="10.5" fill="#475569">Internal forces cancel out (内力互相抵消)</text>
+
+              <!-- Divider -->
+              <line x1="295" y1="12" x2="295" y2="124" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4" />
+
+              <!-- Right: Separate FBDs -->
+              <text x="450" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">Case 2: Separate FBDs (分别隔离)</text>
+              <line x1="320" y1="102" x2="575" y2="102" stroke="#64748b" stroke-width="2" />
+              <!-- Box A -->
+              <rect x="365" y="52" width="52" height="50" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+              <text x="391" y="81" text-anchor="middle" font-size="13" font-weight="800" fill="#92400e">A</text>
+              <line x1="322" y1="77" x2="362" y2="77" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-b)" />
+              <text x="342" y="69" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">F</text>
+              <line x1="448" y1="77" x2="420" y2="77" stroke="#dc2626" stroke-width="2.3" marker-end="url(#arr-r)" />
+              <text x="436" y="68" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">F_BA</text>
+              <!-- Box B -->
+              <rect x="500" y="52" width="52" height="50" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="2" />
+              <text x="526" y="81" text-anchor="middle" font-size="13" font-weight="800" fill="#166534">B</text>
+              <line x1="466" y1="77" x2="497" y2="77" stroke="#dc2626" stroke-width="2.3" marker-end="url(#arr-r)" />
+              <text x="480" y="68" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">F_AB</text>
+              <text x="450" y="122" text-anchor="middle" font-size="10.5" fill="#dc2626">F_AB &amp; F_BA: action-reaction internal pair (内力)</text>
+            </svg>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 1</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c4-qc1-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="箱子 A 和 B 在光滑的水平表面上放在一起，A 和 B 的质量分别是 1 kg 和 2 kg，一道 6 N 水平力推向方块 B，使两个方块一起向左移动。<br/>(a) 求两个方块的加速度。<br/>(b) 求 B 施于 A 的力。">
+              Two blocks A and B are placed in contact on a smooth horizontal surface. The masses of A and B are 1 kg and 2 kg respectively. A horizontal force of 6 N acts on B so that the two blocks move to the left together.<br/>
+              (a) Find the acceleration of the two blocks.<br/>
+              (b) Find the force acting on A by B.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 380 95" style="max-width:350px;">
+                <line x1="30" y1="74" x2="350" y2="74" stroke="#64748b" stroke-width="2" />
+                <text x="190" y="89" text-anchor="middle" font-size="10.5" fill="#475569">smooth horizontal surface (光滑的水平面)</text>
+                <rect x="120" y="34" width="52" height="40" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+                <text x="146" y="54" text-anchor="middle" font-size="12.5" font-weight="800" fill="#92400e">A</text>
+                <text x="146" y="67" text-anchor="middle" font-size="10" fill="#92400e">1 kg</text>
+                <rect x="172" y="24" width="68" height="50" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+                <text x="206" y="48" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1e40af">B</text>
+                <text x="206" y="62" text-anchor="middle" font-size="10" fill="#1e40af">2 kg</text>
+                <line x1="308" y1="49" x2="244" y2="49" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arr-r)" />
+                <text x="278" y="41" text-anchor="middle" font-size="12" font-weight="800" fill="#dc2626">6 N</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="取向左为正。<br/>(a) 考虑由 A 和 B 组成的系统。根据 <em>F</em><sub>net</sub> = <em>ma</em>，两个方块的加速度是 {{b2c4_qc1a}}（向左）。">
+                Take the direction to the left as positive.<br/>
+                (a) Consider the system of A and B. By <em>F</em><sub>net</sub> = <em>ma</em>, the acceleration of the two blocks is <span class="blank-wrap"><input class="blank" data-id="b2c4_qc1a" data-ans="2 m s^-2|2 m s-2|2 m/s^2|2 m/s2|2 m s–2|2 m s⁻²" style="width:95px;" /><span class="teacher-ans">2 m s⁻²</span></span> (towards left).
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 考虑 A，设 B 施于 A 的力量值为 <em>P</em>。根据 <em>F</em><sub>net</sub> = <em>ma</em>，B 施于 A 的力是 {{b2c4_qc1b}}（向左）。">
+                (b) Consider block A. Let <em>P</em> be the magnitude of the force acting on A by B. By <em>F</em><sub>net</sub> = <em>ma</em>, the force acting on A by B is <span class="blank-wrap"><input class="blank" data-id="b2c4_qc1b" data-ans="2 N|2N" style="width:80px;" /><span class="teacher-ans">2 N</span></span> (towards left).
+              </div>
+              <div id="b2c4-qc1-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 6 = (1 + 2) × a ⇒ a = 2 m s⁻²（向左）；(b) P = 1 × 2 = 2 N（向左）。">
+                (a) System of A and B: 6 = (1 + 2) × a ⇒ a = 2 m s⁻² (towards left).<br/>
+                (b) Block A: P = 1 × 2 = 2 N (towards left).
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="3">
+            <li data-zh="假设某人在粗糙的水平面移动两个叠放的箱子 A 和 B：<br/>(a) 两种情况的隔离体图：<br/>(b) 箱子之间的两道摩擦力是系统的内力。">
+              Consider two stacked boxes are moved by a man on a rough horizontal surface:<br/>
+              (a) Free-body diagram of two cases:<br/>
+              (b) The frictions between the two boxes are internal forces of this system.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 600 140" style="max-width:580px;">
+              <!-- Left: System -->
+              <text x="145" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">System of A &amp; B (整体系统)</text>
+              <line x1="30" y1="114" x2="260" y2="114" stroke="#64748b" stroke-width="2.2" />
+              <rect x="108" y="36" width="74" height="78" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="2" stroke-dasharray="5 3" />
+              <text x="145" y="79" text-anchor="middle" font-size="13" font-weight="800" fill="#0369a1">A + B</text>
+              <line x1="184" y1="88" x2="236" y2="88" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-b)" />
+              <text x="212" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">F</text>
+              <line x1="108" y1="108" x2="58" y2="108" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-r)" />
+              <text x="80" y="100" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">f₁ (ground)</text>
+
+              <line x1="295" y1="12" x2="295" y2="130" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4" />
+
+              <!-- Right: Separate -->
+              <text x="450" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">Separate FBDs (分别隔离)</text>
+              <!-- Top box A -->
+              <rect x="415" y="26" width="66" height="32" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+              <text x="448" y="46" text-anchor="middle" font-size="12" font-weight="800" fill="#92400e">A</text>
+              <line x1="482" y1="54" x2="530" y2="54" stroke="#16a34a" stroke-width="2.3" marker-end="url(#arr-g)" />
+              <text x="515" y="46" text-anchor="middle" font-size="10.5" font-weight="700" fill="#16a34a">f₂ (by B)</text>
+              <!-- Bottom box B -->
+              <line x1="330" y1="114" x2="570" y2="114" stroke="#64748b" stroke-width="2.2" />
+              <rect x="410" y="74" width="76" height="40" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+              <text x="448" y="98" text-anchor="middle" font-size="12" font-weight="800" fill="#1e40af">B</text>
+              <line x1="488" y1="94" x2="540" y2="94" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-b)" />
+              <text x="516" y="86" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">F</text>
+              <line x1="410" y1="80" x2="362" y2="80" stroke="#16a34a" stroke-width="2.3" marker-end="url(#arr-g)" />
+              <text x="382" y="73" text-anchor="middle" font-size="10.5" font-weight="700" fill="#16a34a">f₂ (by A)</text>
+              <line x1="410" y1="108" x2="362" y2="108" stroke="#dc2626" stroke-width="2.3" marker-end="url(#arr-r)" />
+              <text x="382" y="102" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">f₁</text>
+              <text x="450" y="132" text-anchor="middle" font-size="10.5" fill="#15803d">f₂ forms an internal action-reaction pair (内力)</text>
+            </svg>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 2</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c4-qc2-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="方块 X 和 Y 放在粗糙的水平面上，质量分别是 2 kg 和 10 kg。当 Y 被 30 N 的力拉向右时，两个方块都以 2 m s⁻² 向右加速。<br/>(a) 求粗糙水平面作用于 Y 的摩擦力。<br/>(b) 求 X 作用于 Y 的摩擦力。">
+              Blocks X and Y are placed on a rough horizontal surface. The masses of X and Y are 2 kg and 10 kg respectively. When block Y is pulled by a 30-N force to the right, both blocks accelerate at 2 m s⁻² to the right.<br/>
+              (a) Find the friction acting on Y by the horizontal surface.<br/>
+              (b) Find the friction acting on Y by X.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 380 105" style="max-width:350px;">
+                <line x1="30" y1="84" x2="350" y2="84" stroke="#64748b" stroke-width="2.2" />
+                <text x="190" y="99" text-anchor="middle" font-size="10.5" fill="#475569">rough horizontal surface (粗糙的水平面)</text>
+                <rect x="135" y="14" width="60" height="30" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+                <text x="165" y="33" text-anchor="middle" font-size="12" font-weight="800" fill="#92400e">X (2 kg)</text>
+                <rect x="115" y="44" width="100" height="40" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+                <text x="165" y="68" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1e40af">Y (10 kg)</text>
+                <line x1="217" y1="64" x2="290" y2="64" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arr-r)" />
+                <text x="256" y="56" text-anchor="middle" font-size="12" font-weight="800" fill="#dc2626">30 N</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="考虑水平方向，并取向右为正。<br/>(a) 考虑由 X 和 Y 组成的系统。根据 <em>F</em><sub>net</sub> = <em>ma</em>，粗糙水平面作用于 Y 的摩擦力是 {{b2c4_qc2a}}，指向左方。">
+                Consider the horizontal direction. Take the direction to the right as positive.<br/>
+                (a) Consider the system of X and Y. By <em>F</em><sub>net</sub> = <em>ma</em>, the friction acting on Y by the horizontal surface is <span class="blank-wrap"><input class="blank" data-id="b2c4_qc2a" data-ans="6 N|6N" style="width:80px;" /><span class="teacher-ans">6 N</span></span> (towards the left).
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) X 作用于 Y 的摩擦力与 Y 作用于 X 的摩擦力是作用力—反作用力对。考虑 X，根据 <em>F</em><sub>net</sub> = <em>ma</em>，X 作用于 Y 的摩擦力是 {{b2c4_qc2b1}}，指向 {{b2c4_qc2b2}} 方。">
+                (b) The friction acting on Y by X and the friction acting on X by Y form an action-and-reaction pair. For X, by <em>F</em><sub>net</sub> = <em>ma</em>, the friction acting on Y by X is <span class="blank-wrap"><input class="blank" data-id="b2c4_qc2b1" data-ans="4 N|4N" style="width:80px;" /><span class="teacher-ans">4 N</span></span> (towards the <span class="blank-wrap"><input class="blank" data-id="b2c4_qc2b2" data-ans="left|左" style="width:70px;" /><span class="teacher-ans">left</span></span>).
+              </div>
+              <div id="b2c4-qc2-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 30 − f₁ = (2 + 10) × 2 ⇒ f₁ = 6 N（向左）；(b) 对 X：f₂ = 2 × 2 = 4 N（向右），故 X 作用于 Y 的摩擦力为 4 N（向左）。">
+                (a) System of X and Y: 30 − f₁ = (2 + 10) × 2 ⇒ f₁ = 6 N (towards the left).<br/>
+                (b) For X: f₂ = 2 × 2 = 4 N (to the right). By Newton’s 3rd law, friction on Y by X = 4 N (towards the left).
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="张力与相连的物体" data-i18n-mode="inline">Tension and connected objects</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="假设两个物件由一条轻绳连接，我们可以把相连的物体视为一个系统。隔离体图如下：">
+              Consider two objects connected by a string. We can treat these connected objects as a system of objects. Free-body diagram:
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 580 110" style="max-width:560px;">
+              <!-- System -->
+              <text x="135" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">System of A &amp; B (整体)</text>
+              <line x1="25" y1="88" x2="245" y2="88" stroke="#64748b" stroke-width="2" />
+              <rect x="60" y="42" width="120" height="46" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="2" stroke-dasharray="5 3" />
+              <text x="120" y="69" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0369a1">A + string + B</text>
+              <line x1="182" y1="65" x2="232" y2="65" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-b)" />
+              <text x="208" y="57" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">F</text>
+
+              <line x1="275" y1="12" x2="275" y2="100" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4" />
+
+              <!-- Separate -->
+              <text x="425" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">Separate FBDs (张力 T 为内力)</text>
+              <line x1="295" y1="88" x2="555" y2="88" stroke="#64748b" stroke-width="2" />
+              <rect x="315" y="46" width="52" height="42" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+              <text x="341" y="71" text-anchor="middle" font-size="12.5" font-weight="800" fill="#92400e">A</text>
+              <line x1="368" y1="67" x2="405" y2="67" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-r)" />
+              <text x="388" y="59" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">T</text>
+
+              <rect x="455" y="46" width="52" height="42" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+              <text x="481" y="71" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1e40af">B</text>
+              <line x1="454" y1="67" x2="417" y2="67" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-r)" />
+              <text x="434" y="59" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">T</text>
+              <line x1="509" y1="67" x2="550" y2="67" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-b)" />
+              <text x="530" y="59" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">F</text>
+            </svg>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 3</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c4-qc3-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="两个质量都是 4 kg 的方块 A 和 B 位于光滑的水平面上，以不可延伸的轻绳相连。一道 2 N 的水平力作用于 A，另一道 10 N 的水平力作用于 B，求绳子的张力。">
+              Two blocks A and B of the same mass 4 kg are connected by a light inextensible string and placed on a smooth horizontal surface. Two horizontal forces of 2 N and 10 N act on A and B respectively. Find the tension in the string.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 420 92" style="max-width:390px;">
+                <line x1="25" y1="72" x2="395" y2="72" stroke="#64748b" stroke-width="2" />
+                <text x="210" y="87" text-anchor="middle" font-size="10.5" fill="#475569">smooth horizontal surface (光滑的水平面)</text>
+                <rect x="115" y="32" width="56" height="40" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+                <text x="143" y="51" text-anchor="middle" font-size="12" font-weight="800" fill="#92400e">A</text>
+                <text x="143" y="64" text-anchor="middle" font-size="10" fill="#92400e">4 kg</text>
+                <line x1="171" y1="52" x2="245" y2="52" stroke="#334155" stroke-width="2.2" />
+                <rect x="245" y="32" width="56" height="40" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+                <text x="273" y="51" text-anchor="middle" font-size="12" font-weight="800" fill="#1e40af">B</text>
+                <text x="273" y="64" text-anchor="middle" font-size="10" fill="#1e40af">4 kg</text>
+                <line x1="113" y1="52" x2="55" y2="52" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-b)" />
+                <text x="84" y="44" text-anchor="middle" font-size="11.5" font-weight="800" fill="#2563eb">2 N</text>
+                <line x1="303" y1="52" x2="375" y2="52" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arr-r)" />
+                <text x="340" y="44" text-anchor="middle" font-size="11.5" font-weight="800" fill="#dc2626">10 N</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="取向右为正。考虑由 A 和 B 组成的系统，根据 <em>F</em><sub>net</sub> = <em>ma</em> 求得加速度；再考虑 A，根据 <em>F</em><sub>net</sub> = <em>ma</em>，绳子的张力是 {{b2c4_qc3}}。">
+                Take the direction to the right as positive. Consider the system of A and B, by <em>F</em><sub>net</sub> = <em>ma</em> find <em>a</em>; then consider block A, by <em>F</em><sub>net</sub> = <em>ma</em>, the tension in the string is <span class="blank-wrap"><input class="blank" data-id="b2c4_qc3" data-ans="6 N|6N" style="width:80px;" /><span class="teacher-ans">6 N</span></span>.
+              </div>
+              <div id="b2c4-qc3-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：系统 A 和 B：10 − 2 = (4 + 4) × a ⇒ a = 1 m s⁻²；考虑 A：T − 2 = 4 × 1 ⇒ T = 6 N。">
+                System of A and B: 10 − 2 = (4 + 4) × a ⇒ a = 1 m s⁻².<br/>
+                Consider block A: T − 2 = 4 × 1 ⇒ T = 6 N.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 4.2 ADDITION AND RESOLUTION OF FORCES                -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s4-2">
+        <div class="sec-banner"><span class="sec-num">4.2</span><h2 class="sec-name" data-zh="力的合成和分解" data-i18n-mode="inline">Addition and resolution of forces</h2></div>
+
+        <!-- PART A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="用矢量图把力相加" data-i18n-mode="inline">Adding forces using vector diagram</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="力是矢量。绘画 {{b2c4_42a1}} 可以找出力的矢量和。">
+              Forces are vectors. The vector sum of forces can be found graphically using a <span class="blank-wrap"><input class="blank" data-id="b2c4_42a1" data-ans="vector diagram|矢量图" style="width:125px;" /><span class="teacher-ans">vector diagram</span></span>.
+            </li>
+            <li data-zh="利用以下两种绘图法，画出 <strong>F₁</strong> 和 <strong>F₂</strong> 的合矢量：<br/>(a) <strong>力的平行四边形法则</strong>：根据以下方式绘画平行四边形：以 <strong>F₁</strong> 和 <strong>F₂</strong> 为邻边；<strong>F₁</strong> 和 <strong>F₂</strong> 的尾端相连于一点。从 <strong>F₁</strong> 和 <strong>F₂</strong> 的尾端绘画箭号至四边形的对角，这个箭号就代表合力。<br/>(b) <strong>首尾连接法</strong>：把 <strong>F₂</strong> 平移，尾端接到 <strong>F₁</strong> 的首端。从 <strong>F₁</strong> 的尾端绘画箭号至 <strong>F₂</strong> 的首端，这个箭号就代表合力。">
+              Draw the resultant vector of <strong>F₁</strong> and <strong>F₂</strong> using the following methods.<br/>
+              (a) <strong>Parallelogram of forces method</strong>: Draw a parallelogram so that <strong>F₁</strong> and <strong>F₂</strong> are adjacent sides and the tails of <strong>F₁</strong> and <strong>F₂</strong> meet at one point. Arrow pointing diagonally from the tails of <strong>F₁</strong> and <strong>F₂</strong> represents the resultant force.<br/>
+              (b) <strong>Tip-to-tail method</strong>: Shift <strong>F₂</strong> so that its tail is at the tip of <strong>F₁</strong>. Arrow from the tail of <strong>F₁</strong> to the tip of <strong>F₂</strong> represents the resultant force.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 580 155" style="max-width:560px;">
+              <!-- Parallelogram method -->
+              <text x="140" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">(a) Parallelogram Method (平行四边形法则)</text>
+              <line x1="60" y1="125" x2="175" y2="125" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-b)" />
+              <text x="118" y="143" text-anchor="middle" font-size="12" font-weight="800" fill="#2563eb">F₁</text>
+              <line x1="60" y1="125" x2="108" y2="42" stroke="#16a34a" stroke-width="2.6" marker-end="url(#arr-g)" />
+              <text x="72" y="78" text-anchor="middle" font-size="12" font-weight="800" fill="#16a34a">F₂</text>
+              <!-- Dashed parallelogram sides -->
+              <line x1="108" y1="42" x2="225" y2="42" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 4" />
+              <line x1="177" y1="125" x2="225" y2="42" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 4" />
+              <!-- Resultant -->
+              <line x1="60" y1="125" x2="222" y2="44" stroke="#dc2626" stroke-width="3" marker-end="url(#arr-r)" />
+              <text x="155" y="73" text-anchor="middle" font-size="12" font-weight="800" fill="#dc2626">F₁ + F₂</text>
+
+              <line x1="285" y1="12" x2="285" y2="146" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4" />
+
+              <!-- Tip-to-tail method -->
+              <text x="435" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">(b) Tip-to-tail Method (首尾连接法)</text>
+              <line x1="340" y1="125" x2="455" y2="125" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-b)" />
+              <text x="398" y="143" text-anchor="middle" font-size="12" font-weight="800" fill="#2563eb">F₁</text>
+              <line x1="457" y1="125" x2="505" y2="42" stroke="#16a34a" stroke-width="2.6" marker-end="url(#arr-g)" />
+              <text x="498" y="92" text-anchor="middle" font-size="12" font-weight="800" fill="#16a34a">F₂</text>
+              <line x1="340" y1="125" x2="502" y2="44" stroke="#dc2626" stroke-width="3" marker-end="url(#arr-r)" />
+              <text x="415" y="72" text-anchor="middle" font-size="12" font-weight="800" fill="#dc2626">F₁ + F₂</text>
+            </svg>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c4-qc4-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="在下列情况中，绘画合力 <em>F</em><sub>R</sub>，并找出合力的量值。">
+              In each of the following cases, draw the resultant force <em>F</em><sub>R</sub> in the figure and find the magnitude of the resultant force.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 580 125" style="max-width:560px;">
+                <!-- (a) 10 N left, 14 N right -->
+                <text x="95" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">(a)</text>
+                <circle cx="95" cy="68" r="4" fill="#334155" />
+                <line x1="95" y1="68" x2="40" y2="68" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-b)" />
+                <text x="64" y="58" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">10 N</text>
+                <line x1="95" y1="68" x2="172" y2="68" stroke="#16a34a" stroke-width="2.6" marker-end="url(#arr-g)" />
+                <text x="136" y="58" text-anchor="middle" font-size="11" font-weight="700" fill="#16a34a">14 N</text>
+
+                <!-- (b) 10 N up, 20 N right -->
+                <text x="290" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">(b)</text>
+                <circle cx="245" cy="96" r="4" fill="#334155" />
+                <line x1="245" y1="96" x2="245" y2="44" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-b)" />
+                <text x="223" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">10 N</text>
+                <line x1="245" y1="96" x2="345" y2="96" stroke="#16a34a" stroke-width="2.6" marker-end="url(#arr-g)" />
+                <text x="295" y="114" text-anchor="middle" font-size="11" font-weight="700" fill="#16a34a">20 N</text>
+                <rect x="245" y="86" width="10" height="10" fill="none" stroke="#64748b" stroke-width="1.4" />
+
+                <!-- (c) 10 N & 10 N at 112 deg -->
+                <text x="480" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">(c)</text>
+                <circle cx="470" cy="96" r="4" fill="#334155" />
+                <line x1="470" y1="96" x2="540" y2="96" stroke="#16a34a" stroke-width="2.6" marker-end="url(#arr-g)" />
+                <text x="508" y="114" text-anchor="middle" font-size="11" font-weight="700" fill="#16a34a">10 N</text>
+                <line x1="470" y1="96" x2="444" y2="31" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-b)" />
+                <text x="432" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">10 N</text>
+              </svg>
+            </div>
+            <div class="canvas-shell no-print" style="margin:8px 0;">
+              <div class="canvas-bar">
+                <span style="font-size:12px; font-weight:700; color:var(--muted);">✏️ Sketchpad — Draw resultant forces for (a), (b), (c)</span>
+                <div style="display:flex; align-items:center; gap:6px;">
+                  <span class="pen-dot active" data-color="#dc2626" style="background:#dc2626;"></span>
+                  <span class="pen-dot" data-color="#2563eb" style="background:#2563eb;"></span>
+                  <span class="pen-dot" data-color="#0f172a" style="background:#0f172a;"></span>
+                  <button class="btn btn-sm btn-canvas-clear">Clear</button>
+                </div>
+              </div>
+              <canvas class="draw-pad" width="560" height="120"></canvas>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) <em>F</em><sub>R</sub> = {{b2c4_qc4a}} &nbsp;&nbsp;|&nbsp;&nbsp; (b) <em>F</em><sub>R</sub> = {{b2c4_qc4b}} &nbsp;&nbsp;|&nbsp;&nbsp; (c) <em>F</em><sub>R</sub> = {{b2c4_qc4c}}">
+                (a) <em>F</em><sub>R</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c4_qc4a" data-ans="4 N|4N" style="width:75px;" /><span class="teacher-ans">4 N</span></span> &nbsp;&nbsp;|&nbsp;&nbsp;
+                (b) <em>F</em><sub>R</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c4_qc4b" data-ans="22.4 N|22.4N" style="width:85px;" /><span class="teacher-ans">22.4 N</span></span> &nbsp;&nbsp;|&nbsp;&nbsp;
+                (c) <em>F</em><sub>R</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c4_qc4c" data-ans="11.2 N|11.2N" style="width:85px;" /><span class="teacher-ans">11.2 N</span></span>
+              </div>
+              <div id="b2c4-qc4-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) F_R = 14 − 10 = 4 N（向右）；(b) F_R = √(10² + 20²) = 22.4 N；(c) 利用矢量图（平行四边形/首尾连接法）量度及计算得 F_R = 11.2 N。">
+                (a) F_R = 14 − 10 = 4 N.<br/>
+                (b) F_R = √(10² + 20²) = 22.4 N.<br/>
+                (c) From the vector diagram (parallelogram / tip-to-tail construction), F_R = 11.2 N.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="把力分解成分量" data-i18n-mode="inline">Resolving forces into components</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="一道力可分解成两个分量。我们通常会把一道力分解成一对相互 {{b2c4_42b1}} 的分量。<br/><em>F</em><sub>x</sub> = {{b2c4_42b2}} &nbsp;&nbsp;；&nbsp;&nbsp; <em>F</em><sub>y</sub> = {{b2c4_42b3}}">
+              A force can be resolved into two components. Usually we choose a pair of components that are <span class="blank-wrap"><input class="blank" data-id="b2c4_42b1" data-ans="perpendicular|垂直" style="width:120px;" /><span class="teacher-ans">perpendicular</span></span> to each other.<br/>
+              <em>F</em><sub>x</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c4_42b2" data-ans="F cos θ|F cos theta|Fcosθ|F cosθ" style="width:95px;" /><span class="teacher-ans">F cos θ</span></span> &nbsp;&nbsp;;&nbsp;&nbsp;
+              <em>F</em><sub>y</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c4_42b3" data-ans="F sin θ|F sin theta|Fsinθ|F sinθ" style="width:95px;" /><span class="teacher-ans">F sin θ</span></span>
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 320 145" style="max-width:300px;">
+              <!-- Axes -->
+              <line x1="55" y1="120" x2="270" y2="120" stroke="#94a3b8" stroke-width="1.5" />
+              <line x1="55" y1="120" x2="55" y2="20" stroke="#94a3b8" stroke-width="1.5" />
+              <text x="278" y="124" font-size="11" fill="#64748b">x</text>
+              <text x="51" y="14" font-size="11" fill="#64748b">y</text>
+              <!-- Dashed projections -->
+              <line x1="215" y1="40" x2="215" y2="120" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4" />
+              <line x1="215" y1="40" x2="55" y2="40" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4" />
+              <!-- Components -->
+              <line x1="55" y1="120" x2="212" y2="120" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-b)" />
+              <text x="135" y="138" text-anchor="middle" font-size="12" font-weight="800" fill="#2563eb">F_x = F cos θ</text>
+              <line x1="55" y1="120" x2="55" y2="43" stroke="#16a34a" stroke-width="2.6" marker-end="url(#arr-g)" />
+              <text x="28" y="82" text-anchor="middle" font-size="11.5" font-weight="800" fill="#16a34a">F_y</text>
+              <!-- Main force F -->
+              <line x1="55" y1="120" x2="212" y2="42" stroke="#dc2626" stroke-width="3" marker-end="url(#arr-r)" />
+              <text x="148" y="65" text-anchor="middle" font-size="13" font-weight="800" fill="#dc2626">F</text>
+              <!-- Angle arc -->
+              <path d="M 95 120 A 40 40 0 0 0 91 102" fill="none" stroke="#334155" stroke-width="1.6" />
+              <text x="103" y="112" font-size="12" font-weight="700" fill="#334155">θ</text>
+            </svg>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 5</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c4-qc5-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="图中显示方块在粗糙的水平面上，学生以绳子拉着方块，绳子的张力 <em>T</em> 是 50 N，作用于方块的摩擦力 <em>f</em> 是 8 N。<br/>(a) 把 <em>T</em> 分解成与水平面平行和垂直的两个分量，并计算它们的量值。<br/>(b) 计算方块沿水平方向所受的合力。">
+              A block on a rough horizontal surface is pulled by a string as shown. The tension <em>T</em> in the string is 50 N and the friction <em>f</em> acting on the block is 8 N.<br/>
+              (a) Resolve <em>T</em> into components parallel and perpendicular to the horizontal surface. Find the magnitudes of the components.<br/>
+              (b) Find the resultant force acting on the block along the horizontal direction.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 400 110" style="max-width:380px;">
+                <line x1="25" y1="88" x2="375" y2="88" stroke="#64748b" stroke-width="2.2" />
+                <text x="200" y="103" text-anchor="middle" font-size="10.5" fill="#475569">rough horizontal surface (粗糙的水平面)</text>
+                <rect x="145" y="42" width="76" height="46" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+                <!-- Friction f -->
+                <line x1="145" y1="82" x2="72" y2="82" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-b)" />
+                <text x="106" y="74" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">friction f = 8 N</text>
+                <!-- Horizontal reference line -->
+                <line x1="221" y1="54" x2="335" y2="54" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3" />
+                <!-- Tension T at 20 deg -->
+                <line x1="221" y1="54" x2="330" y2="14" stroke="#dc2626" stroke-width="2.8" marker-end="url(#arr-r)" />
+                <text x="285" y="22" text-anchor="middle" font-size="11.5" font-weight="800" fill="#dc2626">T = 50 N</text>
+                <path d="M 262 54 A 41 41 0 0 0 259 40" fill="none" stroke="#334155" stroke-width="1.5" />
+                <text x="275" y="48" font-size="11" font-weight="700" fill="#334155">20°</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 与水平面平行的分量 <em>T</em><sub>∥</sub> = {{b2c4_qc5a1}} &nbsp;&nbsp;|&nbsp;&nbsp; 与水平面垂直的分量 <em>T</em><sub>⊥</sub> = {{b2c4_qc5a2}}">
+                (a) Component parallel to the surface <em>T</em><sub>∥</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c4_qc5a1" data-ans="47.0 N|47 N|47.0N|47N" style="width:85px;" /><span class="teacher-ans">47.0 N</span></span> &nbsp;&nbsp;|&nbsp;&nbsp;
+                Component perpendicular to the surface <em>T</em><sub>⊥</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c4_qc5a2" data-ans="17.1 N|17.1N" style="width:85px;" /><span class="teacher-ans">17.1 N</span></span>
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 取向右为正。合力 = {{b2c4_qc5b}}（指向右方）。">
+                (b) Take the direction to the right as positive. Resultant force = <span class="blank-wrap"><input class="blank" data-id="b2c4_qc5b" data-ans="39.0 N|39 N|39.0N|39N" style="width:85px;" /><span class="teacher-ans">39.0 N</span></span> (towards the right).
+              </div>
+              <div id="b2c4-qc5-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) T_∥ = 50 cos 20° = 47.0 N；T_⊥ = 50 sin 20° = 17.1 N；(b) 合力 = 47.0 − 8 = 39.0 N（指向右方）。">
+                (a) T_∥ = 50 cos 20° = 47.0 N; T_⊥ = 50 sin 20° = 17.1 N.<br/>
+                (b) Resultant force = 47.0 − 8 = 39.0 N (towards the right).
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 6</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c4-qc6-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="用代数法找出 <em>F</em>₁ 和 <em>F</em>₂ 作用于 P 点的合力。">
+              Use the algebraic method, find the resultant force of <em>F</em>₁ and <em>F</em>₂ acting on point P.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 460 135" style="max-width:440px;">
+                <!-- Given diagram -->
+                <line x1="35" y1="55" x2="245" y2="55" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3" />
+                <text x="58" y="45" font-size="10.5" fill="#64748b">horizontal (水平线)</text>
+                <circle cx="135" cy="55" r="4" fill="#0f172a" />
+                <text x="135" y="42" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f172a">P</text>
+                <!-- F1 = 25 N right -->
+                <line x1="135" y1="55" x2="232" y2="55" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arr-b)" />
+                <text x="186" y="44" text-anchor="middle" font-size="11.5" font-weight="800" fill="#2563eb">F₁ = 25 N</text>
+                <!-- F2 = 20 N down-left at 28 deg -->
+                <line x1="135" y1="55" x2="58" y2="96" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arr-r)" />
+                <text x="86" y="109" text-anchor="middle" font-size="11.5" font-weight="800" fill="#dc2626">F₂ = 20 N</text>
+                <path d="M 96 55 A 39 39 0 0 0 100 73" fill="none" stroke="#334155" stroke-width="1.5" />
+                <text x="82" y="70" font-size="10.5" font-weight="700" fill="#334155">28°</text>
+
+                <!-- Divider -->
+                <line x1="270" y1="15" x2="270" y2="125" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4" />
+
+                <!-- Equivalent perpendicular forces -->
+                <text x="365" y="18" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">Equivalent F_x &amp; F_y</text>
+                <circle cx="325" cy="45" r="3.5" fill="#0f172a" />
+                <text x="315" y="40" font-size="11" font-weight="700" fill="#0f172a">P</text>
+                <line x1="325" y1="45" x2="390" y2="45" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arr-b)" />
+                <text x="360" y="37" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">F_x</text>
+                <line x1="325" y1="45" x2="325" y2="112" stroke="#16a34a" stroke-width="2.4" marker-end="url(#arr-g)" />
+                <text x="309" y="84" text-anchor="middle" font-size="11" font-weight="700" fill="#16a34a">F_y</text>
+                <line x1="325" y1="45" x2="388" y2="110" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arr-r)" />
+                <text x="372" y="82" font-size="12" font-weight="800" fill="#dc2626">F</text>
+                <path d="M 356 45 A 31 31 0 0 1 347 67" fill="none" stroke="#334155" stroke-width="1.4" />
+                <text x="362" y="62" font-size="11" font-weight="700" fill="#334155">θ</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="如题把 <em>F</em>₂ 分解：<br/>沿垂直方向，取向下为正，合力 <em>F</em><sub>y</sub> = {{b2c4_qc6y}}<br/>沿水平方向，取向右为正，合力 <em>F</em><sub>x</sub> = {{b2c4_qc6x}}<br/>因此，题目的情况等同有两道互相垂直的力 <em>F</em><sub>x</sub> 和 <em>F</em><sub>y</sub> 作用于 P 点。<br/>合力是 {{b2c4_qc6f}}（指向右下方，与水平线成 {{b2c4_qc6ang}} 角）。">
+                Resolve <em>F</em>₂:<br/>
+                In the vertical direction, taking the downward direction as positive, resultant force <em>F</em><sub>y</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c4_qc6y" data-ans="9.39 N|9.39N" style="width:85px;" /><span class="teacher-ans">9.39 N</span></span><br/>
+                In the horizontal direction, taking the direction to the right as positive, resultant force <em>F</em><sub>x</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c4_qc6x" data-ans="7.34 N|7.34N" style="width:85px;" /><span class="teacher-ans">7.34 N</span></span><br/>
+                Therefore, the given situation is equivalent to two perpendicular forces <em>F</em><sub>x</sub> and <em>F</em><sub>y</sub> acting on point P.<br/>
+                The resultant force is <span class="blank-wrap"><input class="blank" data-id="b2c4_qc6f" data-ans="11.9 N|11.9N" style="width:85px;" /><span class="teacher-ans">11.9 N</span></span> (to the right at <span class="blank-wrap"><input class="blank" data-id="b2c4_qc6ang" data-ans="52.0°|52.0 deg|52°|52.0" style="width:75px;" /><span class="teacher-ans">52.0°</span></span> below the horizontal).
+              </div>
+              <div id="b2c4-qc6-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：F_y = 20 sin 28° = 9.39 N；F_x = 25 − 20 cos 28° = 7.34 N；F = √(7.34² + 9.39²) = 11.9 N；tan θ = 9.39 / 7.34 ⇒ θ = 52.0°。">
+                F_y = 20 sin 28° = 9.39 N; F_x = 25 − 20 cos 28° = 7.34 N.<br/>
+                F = √(7.34² + 9.39²) = 11.9 N; tan θ = 9.39 / 7.34 ⇒ θ = 52.0°.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 4.3 FORCES IN A PLANE AND NEWTON'S LAWS OF MOTION    -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s4-3">
+        <div class="sec-banner"><span class="sec-num">4.3</span><h2 class="sec-name" data-zh="共面力与牛顿运动定律" data-i18n-mode="inline">Forces in a plane and Newton’s laws of motion</h2></div>
+
+        <!-- PART A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="静止或以匀速运动的物体" data-i18n-mode="inline">Objects at rest or in uniform motion</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="物体静止不动或作匀速运动时，沿任何一个方向作用于物体的净力都是 {{b2c4_43a1}}。">
+              When an object remains at rest or in uniform motion, the net force acting on the object along any direction is <span class="blank-wrap"><input class="blank" data-id="b2c4_43a1" data-ans="zero|0|零" style="width:75px;" /><span class="teacher-ans">zero</span></span>.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 7</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c4-qc7-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="小球以一轻绳悬挂于天花板，绳子的张力是 40 N（情况 1）。小球受一道 30 N 的水平力作用时便移往一边，绳子与垂直线形成夹角 <em>θ</em> 后小球便静止（情况 2）。求 <em>T</em> 和 <em>θ</em>。">
+              A ball is suspended by a light string from the ceiling and the tension in the string is 40 N (Case 1). When the ball is acted by a horizontal force of 30 N, it shifts sideways. It stops moving when the string makes an angle <em>θ</em> with the vertical (Case 2). Find <em>T</em> and <em>θ</em>.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 540 140" style="max-width:520px;">
+                <!-- Case 1 -->
+                <text x="80" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">Case 1 (情况 1)</text>
+                <line x1="35" y1="26" x2="125" y2="26" stroke="#334155" stroke-width="3" />
+                <line x1="80" y1="26" x2="80" y2="92" stroke="#475569" stroke-width="2" />
+                <circle cx="80" cy="104" r="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+                <text x="115" y="64" font-size="10.5" font-weight="700" fill="#dc2626">T = 40 N</text>
+
+                <!-- Case 2 -->
+                <text x="260" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">Case 2 (情况 2)</text>
+                <line x1="200" y1="26" x2="310" y2="26" stroke="#334155" stroke-width="3" />
+                <line x1="245" y1="26" x2="245" y2="115" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3" />
+                <line x1="245" y1="26" x2="292" y2="94" stroke="#dc2626" stroke-width="2.2" />
+                <circle cx="298" cy="103" r="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+                <path d="M 245 64 A 38 38 0 0 0 266 57" fill="none" stroke="#334155" stroke-width="1.4" />
+                <text x="256" y="74" font-size="11" font-weight="700" fill="#334155">θ</text>
+                <text x="282" y="58" font-size="12" font-weight="800" fill="#dc2626">T</text>
+                <line x1="311" y1="103" x2="358" y2="103" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-b)" />
+                <text x="336" y="95" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">30 N</text>
+
+                <!-- Vector triangle -->
+                <text x="455" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">Vector Triangle (矢量三角形)</text>
+                <line x1="425" y1="36" x2="425" y2="112" stroke="#16a34a" stroke-width="2.5" marker-end="url(#arr-g)" />
+                <text x="411" y="78" font-size="11.5" font-weight="800" fill="#16a34a">W</text>
+                <line x1="425" y1="115" x2="485" y2="115" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-b)" />
+                <text x="455" y="131" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">30 N</text>
+                <line x1="425" y1="36" x2="486" y2="113" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arr-r)" />
+                <text x="470" y="72" font-size="12" font-weight="800" fill="#dc2626">F = T</text>
+                <text x="433" y="66" font-size="10.5" font-weight="700" fill="#334155">θ</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="考虑情况 1，小球的重量 <em>W</em> = {{b2c4_qc7w}}。<br/>在情况 2 中，因为小球保持静止，作用小球的净力是零。这表示 30 N 力和 <em>W</em> 的合力 <em>F</em> 与 <em>T</em> 互相抵消。<br/><em>T</em> 是 {{b2c4_qc7t}}，<em>θ</em> 是 {{b2c4_qc7ang}}。">
+                Consider case 1: Weight <em>W</em> of the ball = <span class="blank-wrap"><input class="blank" data-id="b2c4_qc7w" data-ans="40 N|40N" style="width:75px;" /><span class="teacher-ans">40 N</span></span>.<br/>
+                In case 2, since the ball is stationary, the net force acting on it is zero. This means that <em>T</em> balances the resultant force <em>F</em> of the 30-N force and <em>W</em>.<br/>
+                <em>T</em> is <span class="blank-wrap"><input class="blank" data-id="b2c4_qc7t" data-ans="50 N|50N" style="width:75px;" /><span class="teacher-ans">50 N</span></span> and <em>θ</em> is <span class="blank-wrap"><input class="blank" data-id="b2c4_qc7ang" data-ans="36.9°|36.9 deg|36.9" style="width:75px;" /><span class="teacher-ans">36.9°</span></span>.
+              </div>
+              <div id="b2c4-qc7-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：W = 张力 = 40 N；T = F = √(30² + 40²) = 50 N；tan θ = 30 / 40 ⇒ θ = 36.9°。">
+                W = tension = 40 N; T = F = √(30² + 40²) = 50 N; tan θ = 30 / 40 ⇒ θ = 36.9°.
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 8</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c4-qc8-sol" data-zh="👁️ 查看示范步骤及隔离体图" data-i18n-mode="inline">👁️ Show Model FBDs &amp; Steps</button>
+            </div>
+            <div data-zh="志明用绳子在水平的粗糙地面上拉一箱货物，但他和货物却一动也不动。已知志明和货物的质量分别是 60 kg 和 100 kg，绳子的张力是 500 N。地面作用于志明和货物的法向力，量值分别是多少？">
+              Tony pulls a cargo on a rough horizontal floor with a string but both the cargo and himself remain stationary. The masses of Tony and the cargo are 60 kg and 100 kg respectively. The tension in the string is 500 N. Find the magnitudes of the normal forces acting on Tony and on the cargo by the ground.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 420 110" style="max-width:400px;">
+                <line x1="25" y1="88" x2="395" y2="88" stroke="#64748b" stroke-width="2.2" />
+                <text x="210" y="103" text-anchor="middle" font-size="10.5" fill="#475569">rough horizontal floor (水平的粗糙地面)</text>
+                <!-- Tony (left) -->
+                <circle cx="95" cy="28" r="9" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+                <line x1="95" y1="37" x2="95" y2="66" stroke="#b45309" stroke-width="2.5" />
+                <line x1="95" y1="66" x2="82" y2="88" stroke="#b45309" stroke-width="2.5" />
+                <line x1="95" y1="66" x2="108" y2="88" stroke="#b45309" stroke-width="2.5" />
+                <line x1="95" y1="48" x2="118" y2="48" stroke="#b45309" stroke-width="2.3" />
+                <text x="60" y="58" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">Tony</text>
+                <text x="60" y="71" text-anchor="middle" font-size="10" fill="#92400e">60 kg</text>
+                <!-- String at 30 deg down to cargo -->
+                <line x1="118" y1="48" x2="262" y2="70" stroke="#dc2626" stroke-width="2.2" />
+                <line x1="185" y1="70" x2="262" y2="70" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3" />
+                <text x="215" y="65" font-size="10.5" font-weight="700" fill="#334155">30°</text>
+                <text x="190" y="47" font-size="11" font-weight="700" fill="#dc2626">T = 500 N</text>
+                <!-- Cargo (right) -->
+                <rect x="262" y="42" width="84" height="46" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+                <text x="304" y="64" text-anchor="middle" font-size="12" font-weight="800" fill="#1e40af">Cargo</text>
+                <text x="304" y="78" text-anchor="middle" font-size="10" fill="#1e40af">100 kg</text>
+              </svg>
+            </div>
+            <div class="canvas-shell no-print" style="margin:8px 0;">
+              <div class="canvas-bar">
+                <span style="font-size:12px; font-weight:700; color:var(--muted);">✏️ Draw the free-body diagrams for Tony and the cargo (绘画志明和货物的隔离体图)</span>
+                <div style="display:flex; align-items:center; gap:6px;">
+                  <span class="pen-dot active" data-color="#dc2626" style="background:#dc2626;"></span>
+                  <span class="pen-dot" data-color="#2563eb" style="background:#2563eb;"></span>
+                  <span class="pen-dot" data-color="#0f172a" style="background:#0f172a;"></span>
+                  <button class="btn btn-sm btn-canvas-clear">Clear</button>
+                </div>
+              </div>
+              <canvas class="draw-pad" width="560" height="125"></canvas>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="考虑垂直方向，取向上为正。因为志明和货物均保持静止，作用于两者的净力都是零。<br/>地面作用于志明和货物的法向力，量值分别是 {{b2c4_qc8a}} 和 {{b2c4_qc8b}}。">
+                Consider the vertical direction. Take the upward direction as positive. Since Tony and the cargo are stationary, the net force acting on each is zero.<br/>
+                The magnitudes of the normal forces acting on Tony and the cargo are <span class="blank-wrap"><input class="blank" data-id="b2c4_qc8a" data-ans="839 N|839N" style="width:85px;" /><span class="teacher-ans">839 N</span></span> and <span class="blank-wrap"><input class="blank" data-id="b2c4_qc8b" data-ans="731 N|731N" style="width:85px;" /><span class="teacher-ans">731 N</span></span> respectively.
+              </div>
+              <div id="b2c4-qc8-sol" class="model-sol teacher-reveal hidden">
+                <div data-zh="示范步骤：对志明：R₁ = W₁ + T sin 30° = 60 × 9.81 + 500 sin 30° = 839 N；对货物：R₂ = W₂ − T sin 30° = 100 × 9.81 − 500 sin 30° = 731 N。">
+                  For Tony: R₁ = W₁ + T sin 30° = 60 × 9.81 + 500 sin 30° = 839 N.<br/>
+                  For Cargo: R₂ = W₂ − T sin 30° = 100 × 9.81 − 500 sin 30° = 731 N.
+                </div>
+                <svg viewBox="0 0 480 130" style="max-width:450px; display:block; margin:8px auto 0;">
+                  <!-- Tony FBD -->
+                  <text x="110" y="15" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">FBD: Tony (志明)</text>
+                  <circle cx="110" cy="68" r="5" fill="#0f172a" />
+                  <line x1="110" y1="68" x2="110" y2="24" stroke="#2563eb" stroke-width="2.3" marker-end="url(#arr-b)" />
+                  <text x="126" y="34" font-size="10.5" font-weight="700" fill="#2563eb">R₁</text>
+                  <line x1="110" y1="68" x2="110" y2="116" stroke="#16a34a" stroke-width="2.3" marker-end="url(#arr-g)" />
+                  <text x="128" y="114" font-size="10.5" font-weight="700" fill="#16a34a">W₁</text>
+                  <line x1="110" y1="68" x2="55" y2="68" stroke="#64748b" stroke-width="2.2" marker-end="url(#arr-b)" />
+                  <text x="72" y="60" font-size="10.5" font-weight="700" fill="#475569">f₁</text>
+                  <line x1="110" y1="68" x2="165" y2="98" stroke="#dc2626" stroke-width="2.3" marker-end="url(#arr-r)" />
+                  <text x="166" y="88" font-size="10.5" font-weight="700" fill="#dc2626">T (30°)</text>
+
+                  <!-- Cargo FBD -->
+                  <text x="355" y="15" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">FBD: Cargo (货物)</text>
+                  <circle cx="355" cy="68" r="5" fill="#0f172a" />
+                  <line x1="355" y1="68" x2="355" y2="24" stroke="#2563eb" stroke-width="2.3" marker-end="url(#arr-b)" />
+                  <text x="371" y="34" font-size="10.5" font-weight="700" fill="#2563eb">R₂</text>
+                  <line x1="355" y1="68" x2="355" y2="116" stroke="#16a34a" stroke-width="2.3" marker-end="url(#arr-g)" />
+                  <text x="373" y="114" font-size="10.5" font-weight="700" fill="#16a34a">W₂</text>
+                  <line x1="355" y1="68" x2="412" y2="68" stroke="#64748b" stroke-width="2.2" marker-end="url(#arr-b)" />
+                  <text x="394" y="60" font-size="10.5" font-weight="700" fill="#475569">f₂</text>
+                  <line x1="355" y1="68" x2="300" y2="38" stroke="#dc2626" stroke-width="2.3" marker-end="url(#arr-r)" />
+                  <text x="292" y="54" font-size="10.5" font-weight="700" fill="#dc2626">T (30°)</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="受净力作用的物体" data-i18n-mode="inline">Objects moving under a net force</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="物体会沿作用于它的净力的方向 {{b2c4_43b1}}。解题时，可把作用力分解，而当中的一个分量应平行于物体的运动方向。">
+              An object <span class="blank-wrap"><input class="blank" data-id="b2c4_43b1" data-ans="accelerates|加速" style="width:105px;" /><span class="teacher-ans">accelerates</span></span> along the direction of the net force acting on it. We resolve forces in a way that one of their components is along the moving direction of the object.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 9</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c4-qc9-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="质量为 3.5 × 10⁵ kg 的飞机沿水平方向飞行。下图显示所有作用于飞机的力。<br/>(a) 求力 <em>F</em> 的量值。<br/>(b) 求飞机的加速度。">
+              An aircraft of mass 3.5 × 10⁵ kg flies horizontally. The figure below shows all the forces acting on it.<br/>
+              (a) Find the magnitude of force <em>F</em>.<br/>
+              (b) Find the acceleration of the aircraft.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 320 140" style="max-width:300px;">
+                <!-- Vertical reference -->
+                <line x1="170" y1="15" x2="170" y2="128" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3" />
+                <!-- Aircraft body -->
+                <ellipse cx="170" cy="76" rx="28" ry="11" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+                <text x="230" y="80" font-size="11" font-weight="700" fill="#1e40af">aircraft (飞机)</text>
+                <!-- Weight W -->
+                <line x1="170" y1="87" x2="170" y2="132" stroke="#16a34a" stroke-width="2.6" marker-end="url(#arr-g)" />
+                <text x="206" y="122" font-size="11.5" font-weight="700" fill="#16a34a">weight W</text>
+                <!-- Force F at 30 deg left of vertical -->
+                <line x1="170" y1="68" x2="132" y2="18" stroke="#dc2626" stroke-width="2.8" marker-end="url(#arr-r)" />
+                <text x="108" y="34" font-size="12" font-weight="800" fill="#dc2626">force F</text>
+                <path d="M 170 36 A 32 32 0 0 0 151 42" fill="none" stroke="#334155" stroke-width="1.5" />
+                <text x="155" y="32" font-size="11" font-weight="700" fill="#334155">30°</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 取向上为正。因为飞机沿水平方向飞行，所以沿垂直方向的净力是零。力 <em>F</em> 的量值是 {{b2c4_qc9a}}。">
+                (a) Take the upward direction as positive. Since the aircraft flies horizontally, the net force along the vertical direction is zero. The magnitude of force <em>F</em> is <span class="blank-wrap"><input class="blank" data-id="b2c4_qc9a" data-ans="3.96 × 10^6 N|3.96*10^6 N|3.96e6 N|3.96 × 10⁶ N|3.96x10^6 N" style="width:120px;" /><span class="teacher-ans">3.96 × 10⁶ N</span></span>.
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 考虑水平方向，取向左为正。根据 <em>F</em><sub>net</sub> = <em>ma</em>，飞机的加速度是 {{b2c4_qc9b1}}（向 {{b2c4_qc9b2}}）。">
+                (b) Consider the horizontal direction. Take the direction to the left as positive. By <em>F</em><sub>net</sub> = <em>ma</em>, the acceleration of the aircraft is <span class="blank-wrap"><input class="blank" data-id="b2c4_qc9b1" data-ans="5.66 m s^-2|5.66 m s-2|5.66 m/s^2|5.66 m/s2|5.66 m s⁻²" style="width:105px;" /><span class="teacher-ans">5.66 m s⁻²</span></span> (to the <span class="blank-wrap"><input class="blank" data-id="b2c4_qc9b2" data-ans="left|左" style="width:70px;" /><span class="teacher-ans">left</span></span>).
+              </div>
+              <div id="b2c4-qc9-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) F cos 30° = W = 3.5 × 10⁵ × 9.81 ⇒ F = 3.96 × 10⁶ N；(b) F sin 30° = ma ⇒ (3.96 × 10⁶) sin 30° = (3.5 × 10⁵) a ⇒ a = 5.66 m s⁻²（向左）。">
+                (a) F cos 30° = W = 3.5 × 10⁵ × 9.81 ⇒ F = 3.96 × 10⁶ N.<br/>
+                (b) (3.96 × 10⁶) sin 30° = (3.5 × 10⁵) a ⇒ a = 5.66 m s⁻² (to the left).
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="沿斜面移动的物体" data-i18n-mode="inline">Objects moving on an inclined plane</h3></div>
+
+          <ol class="ws-list">
+            <li data-zh="力可以沿任何方向分解为两个互相垂直的分量。">
+              A force can be resolved into two perpendicular components along any direction.
+            </li>
+            <li data-zh="研究在斜面上移动的物体时，通常会把力分解成与斜面 {{b2c4_43c1}} 和 {{b2c4_43c2}} 的两个分量。<br/><em>W</em><sub>∥</sub> = {{b2c4_43c3}} &nbsp;&nbsp;；&nbsp;&nbsp; <em>W</em><sub>⊥</sub> = {{b2c4_43c4}}">
+              When we deal with motions on an inclined plane, we usually resolve the forces into components <span class="blank-wrap"><input class="blank" data-id="b2c4_43c1" data-ans="parallel|平行" style="width:90px;" /><span class="teacher-ans">parallel</span></span> and <span class="blank-wrap"><input class="blank" data-id="b2c4_43c2" data-ans="perpendicular|垂直" style="width:115px;" /><span class="teacher-ans">perpendicular</span></span> to the inclined plane.<br/>
+              <em>W</em><sub>∥</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c4_43c3" data-ans="W sin θ|W sin theta|Wsinθ|mg sin θ|mg sin theta" style="width:95px;" /><span class="teacher-ans">W sin θ</span></span> &nbsp;&nbsp;;&nbsp;&nbsp;
+              <em>W</em><sub>⊥</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c4_43c4" data-ans="W cos θ|W cos theta|Wcosθ|mg cos θ|mg cos theta" style="width:95px;" /><span class="teacher-ans">W cos θ</span></span>
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 360 155" style="max-width:340px;">
+              <!-- Inclined plane -->
+              <polygon points="40,138 310,138 310,38" fill="#f1f5f9" stroke="#475569" stroke-width="2" />
+              <path d="M 92 138 A 52 52 0 0 0 88 120" fill="none" stroke="#334155" stroke-width="1.5" />
+              <text x="102" y="131" font-size="12" font-weight="700" fill="#334155">θ</text>
+              <!-- Block on incline (rotated -20.3 deg) -->
+              <g transform="translate(195,80) rotate(-20.3)">
+                <rect x="-26" y="-30" width="52" height="30" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+              </g>
+              <!-- Center of block approx (190, 66) -->
+              <circle cx="190" cy="66" r="3" fill="#0f172a" />
+              <!-- Weight W straight down -->
+              <line x1="190" y1="66" x2="190" y2="132" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arr-r)" />
+              <text x="178" y="122" font-size="12" font-weight="800" fill="#dc2626">W</text>
+              <!-- W_perp perpendicular into slope -->
+              <line x1="190" y1="66" x2="212" y2="125" stroke="#16a34a" stroke-width="2.4" marker-end="url(#arr-g)" />
+              <text x="242" y="114" font-size="11.5" font-weight="700" fill="#16a34a">W_⊥ = W cos θ</text>
+              <!-- W_parallel down the slope -->
+              <line x1="190" y1="66" x2="145" y2="83" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arr-b)" />
+              <text x="115" y="64" font-size="11.5" font-weight="700" fill="#2563eb">W_∥ = W sin θ</text>
+              <!-- Angle θ between W and W_perp -->
+              <text x="197" y="102" font-size="10.5" font-weight="700" fill="#334155">θ</text>
+            </svg>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 10</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c4-qc10-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="质量为 10 kg 的方块如图所示停在斜面上（倾角 40°）。试把方块的重量分解成与斜面平行和垂直的两个分量，并计算它们的量值。">
+              A block of mass 10 kg is resting on a slope (inclined at 40°) as shown. Resolve its weight into components parallel and perpendicular to the slope. Find the magnitudes of the components.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 280 120" style="max-width:260px;">
+                <polygon points="35,108 245,108 245,22" fill="#f1f5f9" stroke="#475569" stroke-width="2" />
+                <path d="M 85 108 A 50 50 0 0 0 77 91" fill="none" stroke="#334155" stroke-width="1.5" />
+                <text x="93" y="102" font-size="11.5" font-weight="700" fill="#334155">40°</text>
+                <g transform="translate(152,60) rotate(-22.3)">
+                  <rect x="-24" y="-28" width="48" height="28" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+                  <text x="0" y="-10" text-anchor="middle" font-size="11" font-weight="800" fill="#92400e">10 kg</text>
+                </g>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="与斜面平行的分量 <em>W</em><sub>∥</sub> = {{b2c4_qc10a}} &nbsp;&nbsp;|&nbsp;&nbsp; 与斜面垂直的分量 <em>W</em><sub>⊥</sub> = {{b2c4_qc10b}}">
+                Component parallel to the slope <em>W</em><sub>∥</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c4_qc10a" data-ans="63.1 N|63.1N" style="width:85px;" /><span class="teacher-ans">63.1 N</span></span> &nbsp;&nbsp;|&nbsp;&nbsp;
+                Component perpendicular to the slope <em>W</em><sub>⊥</sub> = <span class="blank-wrap"><input class="blank" data-id="b2c4_qc10b" data-ans="75.1 N|75.1N" style="width:85px;" /><span class="teacher-ans">75.1 N</span></span>
+              </div>
+              <div id="b2c4-qc10-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：W_∥ = W sin 40° = 10 × 9.81 × sin 40° = 63.1 N；W_⊥ = W cos 40° = 10 × 9.81 × cos 40° = 75.1 N。">
+                W_∥ = W sin 40° = 10 × 9.81 × sin 40° = 63.1 N.<br/>
+                W_⊥ = W cos 40° = 10 × 9.81 × cos 40° = 75.1 N.
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 11</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c4-qc11-sol" data-zh="👁️ 查看示范步骤及隔离体图" data-i18n-mode="inline">👁️ Show Model FBDs &amp; Steps</button>
+            </div>
+            <div data-zh="粗糙的水平面上有一个三角形木块，一个盒子在木块的斜面上（倾角 35°）从静止开始下滑，过程中木块保持静止。已知木块和盒子的质量分别是 20 kg 和 4 kg，且两个物体之间没有摩擦力。<br/>(a) 绘画盒子和木块的隔离体图。<br/>(b) 求盒子加速度的量值。<br/>(c) 盒子作用于木块的力，量值是多少？<br/>(d) 求木块和粗糙水平面之间的摩擦力。<br/>(e) 粗糙水平面作用于木块的力，量值是多少？">
+              A wedge is placed on a rough horizontal surface. A box is released from rest on the inclined surface (35°) of the wedge and moves down the surface. The wedge remains stationary throughout the process. The masses of the wedge and the box are 20 kg and 4 kg respectively. There is no friction between the wedge and the box.<br/>
+              (a) Draw the free-body diagrams for the box and the wedge.<br/>
+              (b) Find the magnitude of the acceleration of the box.<br/>
+              (c) Find the magnitude of the force acting on the wedge by the box.<br/>
+              (d) Find the friction between the wedge and the rough surface.<br/>
+              (e) Find the magnitude of the force acting on the wedge by the rough surface.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 360 130" style="max-width:340px;">
+                <line x1="25" y1="112" x2="335" y2="112" stroke="#64748b" stroke-width="2.2" />
+                <text x="180" y="126" text-anchor="middle" font-size="10.5" fill="#475569">rough horizontal surface (粗糙的水平面)</text>
+                <!-- Wedge -->
+                <polygon points="80,112 275,112 80,26" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+                <text x="135" y="96" text-anchor="middle" font-size="11.5" font-weight="800" fill="#334155">wedge (20 kg)</text>
+                <path d="M 225 112 A 50 50 0 0 1 232 93" fill="none" stroke="#334155" stroke-width="1.5" />
+                <text x="206" y="105" font-size="11" font-weight="700" fill="#334155">35°</text>
+                <!-- Box on slope -->
+                <g transform="translate(152,58) rotate(23.8)">
+                  <rect x="-22" y="-26" width="44" height="26" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+                  <text x="0" y="-9" text-anchor="middle" font-size="10.5" font-weight="800" fill="#92400e">box 4 kg</text>
+                </g>
+              </svg>
+            </div>
+            <div class="canvas-shell no-print" style="margin:8px 0;">
+              <div class="canvas-bar">
+                <span style="font-size:12px; font-weight:700; color:var(--muted);">✏️ (a) Draw the free-body diagrams for the box and the wedge (绘画盒子和木块的隔离体图)</span>
+                <div style="display:flex; align-items:center; gap:6px;">
+                  <span class="pen-dot active" data-color="#dc2626" style="background:#dc2626;"></span>
+                  <span class="pen-dot" data-color="#2563eb" style="background:#2563eb;"></span>
+                  <span class="pen-dot" data-color="#0f172a" style="background:#0f172a;"></span>
+                  <button class="btn btn-sm btn-canvas-clear">Clear</button>
+                </div>
+              </div>
+              <canvas class="draw-pad" width="560" height="125"></canvas>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(b) 考虑平行于斜面的方向，取沿斜面向下为正。根据 <em>F</em><sub>net</sub> = <em>ma</em>，盒子加速度的量值是 {{b2c4_qc11b}}。">
+                (b) Consider the direction along the inclined surface. Take the direction down the surface as positive. By <em>F</em><sub>net</sub> = <em>ma</em>, the magnitude of the acceleration of the box is <span class="blank-wrap"><input class="blank" data-id="b2c4_qc11b" data-ans="5.63 m s^-2|5.63 m s-2|5.63 m/s^2|5.63 m/s2|5.63 m s⁻²" style="width:105px;" /><span class="teacher-ans">5.63 m s⁻²</span></span>.
+              </div>
+              <div style="margin-top:6px;" data-zh="(c) 考虑与斜面垂直的方向，沿这方向作用于盒子的净力是零。根据牛顿运动第三定律，盒子作用于木块的力量值是 {{b2c4_qc11c}}。">
+                (c) The net force acting on the box is zero in the direction perpendicular to the inclined surface. By Newton’s third law, the magnitude of the force acting on the wedge by the box is <span class="blank-wrap"><input class="blank" data-id="b2c4_qc11c" data-ans="32.1 N|32.1N" style="width:85px;" /><span class="teacher-ans">32.1 N</span></span>.
+              </div>
+              <div style="margin-top:6px;" data-zh="(d) 沿水平方向作用于木块的净力是零。木块和粗糙面之间的摩擦力是 {{b2c4_qc11d1}}（向 {{b2c4_qc11d2}}）。">
+                (d) The net force acting on the wedge is zero in the horizontal direction. The friction between the wedge and the rough surface is <span class="blank-wrap"><input class="blank" data-id="b2c4_qc11d1" data-ans="18.4 N|18.4N" style="width:85px;" /><span class="teacher-ans">18.4 N</span></span> (to the <span class="blank-wrap"><input class="blank" data-id="b2c4_qc11d2" data-ans="left|左" style="width:70px;" /><span class="teacher-ans">left</span></span>).
+              </div>
+              <div style="margin-top:6px;" data-zh="(e) 沿垂直方向作用于木块的净力是零（<em>R</em>₂ = {{b2c4_qc11e1}}）。粗糙水平面作用于木块的力的量值 = {{b2c4_qc11e2}}。">
+                (e) The net force acting on the wedge is zero in the vertical direction (<em>R</em>₂ = <span class="blank-wrap"><input class="blank" data-id="b2c4_qc11e1" data-ans="222 N|222N" style="width:80px;" /><span class="teacher-ans">222 N</span></span>). Magnitude of the force acting on the wedge by the rough surface = <span class="blank-wrap"><input class="blank" data-id="b2c4_qc11e2" data-ans="223 N|223N" style="width:80px;" /><span class="teacher-ans">223 N</span></span>.
+              </div>
+              <div id="b2c4-qc11-sol" class="model-sol teacher-reveal hidden">
+                <div data-zh="示范步骤：(b) m₁g sin 35° = m₁a ⇒ a = 9.81 sin 35° = 5.63 m s⁻²；(c) R₁ = W₁ cos 35° = 4 × 9.81 cos 35° = 32.1 N，故 F₁ = R₁ = 32.1 N；(d) f = F₁ sin 35° = 32.1 sin 35° = 18.4 N（向左）；(e) R₂ = F₁ cos 35° + W₂ = 32.1 cos 35° + 20 × 9.81 = 222 N；地面作用力 = √(222² + 18.4²) = 223 N。">
+                  (b) m₁g sin 35° = m₁a ⇒ a = 5.63 m s⁻².<br/>
+                  (c) R₁ = W₁ cos 35° = 4 × 9.81 cos 35° = 32.1 N ⇒ F₁ = 32.1 N.<br/>
+                  (d) f = F₁ sin 35° = 32.1 sin 35° = 18.4 N (to the left).<br/>
+                  (e) R₂ = F₁ cos 35° + W₂ = 32.1 cos 35° + 20 × 9.81 = 222 N; Force by rough surface = √(222² + 18.4²) = 223 N.
+                </div>
+                <svg viewBox="0 0 480 135" style="max-width:460px; display:block; margin:8px auto 0;">
+                  <!-- Box FBD -->
+                  <text x="105" y="15" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">FBD: Box (盒子)</text>
+                  <circle cx="105" cy="70" r="5" fill="#0f172a" />
+                  <line x1="105" y1="70" x2="105" y2="122" stroke="#16a34a" stroke-width="2.4" marker-end="url(#arr-g)" />
+                  <text x="122" y="118" font-size="10.5" font-weight="700" fill="#16a34a">W₁</text>
+                  <line x1="105" y1="70" x2="142" y2="26" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arr-b)" />
+                  <text x="155" y="34" font-size="10.5" font-weight="700" fill="#2563eb">R₁</text>
+                  <line x1="105" y1="70" x2="105" y2="25" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="3 3" />
+                  <text x="115" y="42" font-size="10" fill="#475569">35°</text>
+
+                  <!-- Wedge FBD -->
+                  <text x="345" y="15" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">FBD: Wedge (木块)</text>
+                  <circle cx="345" cy="70" r="5" fill="#0f172a" />
+                  <line x1="345" y1="70" x2="345" y2="22" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arr-b)" />
+                  <text x="362" y="32" font-size="10.5" font-weight="700" fill="#2563eb">R₂</text>
+                  <line x1="345" y1="70" x2="345" y2="124" stroke="#16a34a" stroke-width="2.4" marker-end="url(#arr-g)" />
+                  <text x="362" y="120" font-size="10.5" font-weight="700" fill="#16a34a">W₂</text>
+                  <line x1="345" y1="70" x2="288" y2="70" stroke="#64748b" stroke-width="2.2" marker-end="url(#arr-b)" />
+                  <text x="306" y="62" font-size="10.5" font-weight="700" fill="#475569">f</text>
+                  <line x1="345" y1="70" x2="308" y2="114" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-r)" />
+                  <text x="288" y="114" font-size="10.5" font-weight="700" fill="#dc2626">F₁ (35°)</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="b2_ch3_force_motion_1.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一章：第 3 课" data-i18n-mode="inline">← Prev: Chapter 3</a>
+        <span data-zh="牛津 HKDSE 物理 · 第二册 第 4 课" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book 2 Chapter 4</span>
+        <a href="b2_ch5_moment.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="下一章：第 5 课 →" data-i18n-mode="inline">Next: Chapter 5 →</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

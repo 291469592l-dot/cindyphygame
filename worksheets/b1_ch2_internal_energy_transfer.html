@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B1 Ch 2 Internal Energy, Heat and Transfer Processes · HKDSE Book 1 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body data-chapter="b1ch2">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="b1_ch1_temperature_thermometers.html">B1 Ch 1</a>
+        <a class="nav-link active" href="b1_ch2_internal_energy_transfer.html">B1 Ch 2</a>
+        <a class="nav-link" href="b1_ch3_heat_capacity.html">B1 Ch 3</a>
+        <a class="nav-link" href="b1_ch4_change_of_state.html">B1 Ch 4</a>
+        <a class="nav-link" href="b1_ch5_gases.html">B1 Ch 5</a>
+        <a class="nav-link" href="index.html#book4" style="opacity:0.85;">⚡ Book 4</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 第一册课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book 1 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 2 课 · 内能、热与热传递" data-i18n-mode="inline">Chapter 2 · Internal Energy, Heat and Transfer Processes</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s2-1" data-zh="2.1 内能与能量转移" data-i18n-mode="inline">2.1 Internal energy and energy transfer</a>
+        <a href="#s2-2" data-zh="2.2 热传递方式" data-i18n-mode="inline">2.2 Heat transfer processes</a>
+        <a href="#p2-2a" data-zh="A 传导" data-i18n-mode="inline">A Conduction</a>
+        <a href="#p2-2b" data-zh="B 对流" data-i18n-mode="inline">B Convection</a>
+        <a href="#p2-2c" data-zh="C 辐射" data-i18n-mode="inline">C Radiation</a>
+        <a href="#p2-2d" data-zh="D 多种方式控制热传递" data-i18n-mode="inline">D Multiple ways of controlling heat transfer</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.1 INTERNAL ENERGY AND ENERGY TRANSFER              -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-1">
+        <div class="sec-banner">
+          <span class="sec-num">2.1</span>
+          <h2 class="sec-name" data-zh="内能与能量转移" data-i18n-mode="inline">Internal energy and energy transfer</h2>
+        </div>
+
+        <!-- Part A: Internal energy -->
+        <div class="part-block">
+          <div class="part-head">
+            <span class="part-badge">A</span>
+            <h3 class="part-title" data-zh="内能" data-i18n-mode="inline">Internal energy</h3>
+          </div>
+
+          <ol class="ws-list">
+            <li data-zh="物体中的分子具有 {{b1c2_21a1}}，因此会不停地运动。">
+              The molecules in a body possess <span class="blank-wrap"><input class="blank" data-id="b1c2_21a1" data-ans="kinetic energy|动能|動能" style="width:130px;" /><span class="teacher-ans">kinetic energy</span></span> (KE), so they are constantly in motion.
+            </li>
+            <li data-zh="物体的温度显示该物体内的分子因随机运动而具有多少 {{b1c2_21a2}} 动能。<br/>分子的动能 ↑ &nbsp;⇒&nbsp; 分子移动得愈 {{b1c2_21a3}} &nbsp;⇒&nbsp; <em>T</em> {{b1c2_21a4}}">
+              The temperature of a body is a measure of the <span class="blank-wrap"><input class="blank" data-id="b1c2_21a2" data-ans="average|平均" style="width:90px;" /><span class="teacher-ans">average</span></span> kinetic energy due to the random motion of the molecules in a body.<br/>
+              KE of molecules ↑ &nbsp;⇒&nbsp; molecules move more <span class="blank-wrap"><input class="blank" data-id="b1c2_21a3" data-ans="rapidly|fast|quickly|快" style="width:90px;" /><span class="teacher-ans">rapidly</span></span> &nbsp;⇒&nbsp; <em>T</em> <span class="blank-wrap"><select class="blank-select" data-id="b1c2_21a4" data-ans="↑"><option value="">--</option><option value="↑">↑</option><option value="↓">↓</option></select><span class="teacher-ans">↑</span></span>
+            </li>
+            <li data-zh="物体的温度不会低于 {{b1c2_21a5}} (~ –273 °C)。">
+              The temperature of a body cannot be lower than <span class="blank-wrap"><input class="blank" data-id="b1c2_21a5" data-ans="absolute zero|绝对零度|絕對零度" style="width:125px;" /><span class="teacher-ans">absolute zero</span></span> (~ –273 °C).
+            </li>
+            <li data-zh="物体的内能是指该物体内所有 {{b1c2_21a6}} 储存的总能量，这些总动能只是内能的 {{b1c2_21a7}}。">
+              The internal energy of a body is the total amount of the <span class="blank-wrap"><input class="blank" data-id="b1c2_21a6" data-ans="molecular|分子" style="width:105px;" /><span class="teacher-ans">molecular</span></span> energy stored in the body. The total kinetic energy of all the molecules is a <span class="blank-wrap"><input class="blank" data-id="b1c2_21a7" data-ans="part|一部分" style="width:80px;" /><span class="teacher-ans">part</span></span> of the internal energy.
+            </li>
+            <li data-zh="内能的单位：{{b1c2_21a8}} (J)">
+              Unit of internal energy: <span class="blank-wrap"><input class="blank" data-id="b1c2_21a8" data-ans="joules|joule|焦耳" style="width:90px;" /><span class="teacher-ans">joules</span></span> (J)
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 1</span>
+              <button class="btn btn-sm no-print" data-toggle="b1c2-qc1-sol" data-zh="👁️ 查看解析" data-i18n-mode="inline">👁️ Show Explanation</button>
+            </div>
+            <div data-zh="物体的温度上升时，下列哪项必然增加？<br/>(a) 物体的内能<br/>(b) 物体的动能<br/>(c) 分子的总动能<br/>(d) 分子的平均动能">
+              Which of the following must increase when the temperature of a body increases?<br/>
+              (a) Internal energy of the body<br/>
+              (b) Kinetic energy of the body<br/>
+              (c) Total kinetic energy of the molecules of the body<br/>
+              (d) Average kinetic energy of the molecules of the body
+            </div>
+            <div class="qc-solution">
+              <div data-zh="答案：{{b1c2_qc1}}">
+                Answer: <span class="blank-wrap"><input class="blank" data-id="b1c2_qc1" data-ans="(a), (c), (d)|(a),(c),(d)|a, c, d|a,c,d|(a)、(c)、(d)" style="width:130px;" /><span class="teacher-ans">(a), (c), (d)</span></span>
+              </div>
+              <div id="b1c2-qc1-sol" class="model-sol teacher-reveal hidden" data-zh="解析：温度上升代表分子的平均动能 (d) 必然增加；对于同一物体（分子数目不变），分子的总动能 (c) 也随之增加，而总分子动能是内能的一部分，因此内能 (a) 也必然增加。(b) 是物体整体的宏观机械动能，与温度无关。">
+                Explanation: Higher temperature means higher average molecular KE (d), hence higher total molecular KE (c) and higher internal energy (a). Macroscopic KE of the body as a whole (b) does not depend on temperature.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part B: Energy transfer by heating -->
+        <div class="part-block">
+          <div class="part-head">
+            <span class="part-badge">B</span>
+            <h3 class="part-title" data-zh="以加热转移能量" data-i18n-mode="inline">Energy transfer by heating</h3>
+          </div>
+
+          <ol class="ws-list">
+            <li data-zh="热是因 {{b1c2_21b1}} 而转移的能量，会由一个物体转移至另一个物体。">
+              Heat is the energy transferred from one body to another as a result of <span class="blank-wrap"><input class="blank" data-id="b1c2_21b1" data-ans="temperature|温差|溫差|温度差" style="width:115px;" /><span class="teacher-ans">temperature</span></span> difference.
+            </li>
+            <li data-zh="热由 {{b1c2_21b2}} 温物体自然传递至 {{b1c2_21b3}} 温物体。温差愈大，转移率愈 {{b1c2_21b4}}。">
+              Heat flows from <span class="blank-wrap"><input class="blank" data-id="b1c2_21b2" data-ans="high|高" style="width:70px;" /><span class="teacher-ans">high</span></span>-temperature bodies to <span class="blank-wrap"><input class="blank" data-id="b1c2_21b3" data-ans="low|低" style="width:70px;" /><span class="teacher-ans">low</span></span>-temperature ones. The larger the temperature difference, the <span class="blank-wrap"><input class="blank" data-id="b1c2_21b4" data-ans="higher|greater|faster|高|快" style="width:80px;" /><span class="teacher-ans">higher</span></span> the rate.
+            </li>
+            <li data-zh="当两者达到相同 {{b1c2_21b5}}，能量转移便停止。这时，两者达到热平衡。">
+              The energy transfer stops when two bodies reach the same <span class="blank-wrap"><input class="blank" data-id="b1c2_21b5" data-ans="temperature|温度|溫度" style="width:115px;" /><span class="teacher-ans">temperature</span></span>, i.e. become thermal equilibrium.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 460 110" style="max-width:450px;">
+              <defs>
+                <marker id="arr-heat" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                </marker>
+              </defs>
+              <rect x="20" y="20" width="120" height="62" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2" />
+              <text x="80" y="47" text-anchor="middle" font-size="13" font-weight="800" fill="#991b1b">Hot Body</text>
+              <text x="80" y="66" text-anchor="middle" font-size="11.5" fill="#b91c1c">High T₁ (高温)</text>
+
+              <line x1="150" y1="51" x2="298" y2="51" stroke="#dc2626" stroke-width="3.5" class="flow-dash" marker-end="url(#arr-heat)" />
+              <text x="224" y="38" text-anchor="middle" font-size="12" font-weight="800" fill="#dc2626">Heat Flow (热传递)</text>
+              <text x="224" y="72" text-anchor="middle" font-size="11" fill="#475569">Stops when T₁ = T₂ (热平衡)</text>
+
+              <rect x="315" y="20" width="125" height="62" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+              <text x="377" y="47" text-anchor="middle" font-size="13" font-weight="800" fill="#1e40af">Cold Body</text>
+              <text x="377" y="66" text-anchor="middle" font-size="11.5" fill="#1d4ed8">Low T₂ (低温)</text>
+            </svg>
+            <div class="diagram-caption" data-zh="热由高温物体自然流向低温物体，直至两者温度相等（热平衡）。" data-i18n-mode="inline">Heat flows spontaneously from high-T to low-T body until thermal equilibrium (T₁ = T₂).</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.2 HEAT TRANSFER PROCESSES                          -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-2">
+        <div class="sec-banner">
+          <span class="sec-num">2.2</span>
+          <h2 class="sec-name" data-zh="热传递方式" data-i18n-mode="inline">Heat transfer processes</h2>
+        </div>
+
+        <!-- Part A: Conduction -->
+        <div class="part-block" id="p2-2a">
+          <div class="part-head">
+            <span class="part-badge">A</span>
+            <h3 class="part-title" data-zh="传导" data-i18n-mode="inline">Conduction</h3>
+          </div>
+
+          <ol class="ws-list">
+            <li data-zh="传导是热从物体的 {{b1c2_22a1}} 部分传递到 {{b1c2_22a2}} 部分的过程，也可以是热从 {{b1c2_22a3}} 物体通过 {{b1c2_22a5}} 而传递到 {{b1c2_22a4}} 物体的过程。整个过程会传递 {{b1c2_22a6}}。">
+              Conduction is the transfer of heat from the <span class="blank-wrap"><input class="blank" data-id="b1c2_22a1" data-ans="hot|高温|高溫" style="width:70px;" /><span class="teacher-ans">hot</span></span> part to the <span class="blank-wrap"><input class="blank" data-id="b1c2_22a2" data-ans="cold|低温|低溫" style="width:70px;" /><span class="teacher-ans">cold</span></span> part of an object, or from a <span class="blank-wrap"><input class="blank" data-id="b1c2_22a3" data-ans="hot|高温|高溫" style="width:70px;" /><span class="teacher-ans">hot</span></span> object to a <span class="blank-wrap"><input class="blank" data-id="b1c2_22a4" data-ans="cold|低温|低溫" style="width:70px;" /><span class="teacher-ans">cold</span></span> object in <span class="blank-wrap"><input class="blank" data-id="b1c2_22a5" data-ans="physical|接触|接觸" style="width:85px;" /><span class="teacher-ans">physical</span></span> contact. <span class="blank-wrap"><input class="blank" data-id="b1c2_22a6" data-ans="Energy|能量" style="width:80px;" /><span class="teacher-ans">Energy</span></span> is transferred in the process.
+            </li>
+            <li data-zh="相比非金属，金属是较好的传热 {{b1c2_22a7}}。非金属固体、液体和气体通常是不良导体，亦即良好的 {{b1c2_22a8}}。">
+              Metals are generally better <span class="blank-wrap"><input class="blank" data-id="b1c2_22a7" data-ans="conductors|conductor|导体|導體" style="width:105px;" /><span class="teacher-ans">conductors</span></span> of heat than non-metals. Non-metallic solid, liquids and gases are generally poor conductors, or good <span class="blank-wrap"><input class="blank" data-id="b1c2_22a8" data-ans="insulators|insulator|绝缘体|絕緣體" style="width:100px;" /><span class="teacher-ans">insulators</span></span>.
+            </li>
+            <li data-zh="热在导体中 {{b1c2_22a9}} 传递，适合用来 {{b1c2_22a10}} 或 {{b1c2_22a11}} 物体。">
+              A conductor allows heat to flow through it <span class="blank-wrap"><input class="blank" data-id="b1c2_22a9" data-ans="quickly|fast|rapidly|迅速" style="width:85px;" /><span class="teacher-ans">quickly</span></span>. It can be used in <span class="blank-wrap"><input class="blank" data-id="b1c2_22a10" data-ans="heating|加热|加熱" style="width:80px;" /><span class="teacher-ans">heating</span></span> up or <span class="blank-wrap"><input class="blank" data-id="b1c2_22a11" data-ans="cooling|冷却|冷卻" style="width:80px;" /><span class="teacher-ans">cooling</span></span> down an object.
+            </li>
+            <li data-zh="热在绝缘体中传递得很 {{b1c2_22a12}}，可以用来减少物体的 {{b1c2_22a13}} 变化。">
+              Heat flows <span class="blank-wrap"><input class="blank" data-id="b1c2_22a12" data-ans="slowly|慢|缓慢" style="width:80px;" /><span class="teacher-ans">slowly</span></span> through an insulator. It can be used to reduce the <span class="blank-wrap"><input class="blank" data-id="b1c2_22a13" data-ans="temperature|温度|溫度" style="width:110px;" /><span class="teacher-ans">temperature</span></span> change of an object.
+            </li>
+            <li data-zh="传导和绝缘的例子：">Examples of conduction and insulation:</li>
+          </ol>
+
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th style="width:50%;" data-zh="加强传导的效能" data-i18n-mode="inline">Enhancing conduction</th>
+                <th style="width:50%;" data-zh="减弱传导的效能" data-i18n-mode="inline">Reducing conduction</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td style="text-align:left;" data-zh="<strong>(a) 平底锅</strong><br/>加快食物 {{b1c2_22a14}} 热<br/>以金属（良好导体）制成，热可迅速传导到食物">
+                  <strong>(a) Frying pan</strong><br/>
+                  enhancing heat <span class="blank-wrap"><input class="blank" data-id="b1c2_22a14" data-ans="gain|获得|獲得" style="width:70px;" /><span class="teacher-ans">gain</span></span> by the food<br/>
+                  made of metal (good conductor) so that heat is conducted to the food quickly
+                </td>
+                <td style="text-align:left;" data-zh="<strong>(b) 焗炉手套</strong><br/>减慢戴着手套的手 {{b1c2_22a15}} 热<br/>以隔热物料（不良导体）制成，热只会缓慢地传导到手">
+                  <strong>(b) Oven glove</strong><br/>
+                  reducing heat <span class="blank-wrap"><input class="blank" data-id="b1c2_22a15" data-ans="gain|获得|獲得" style="width:70px;" /><span class="teacher-ans">gain</span></span> by the hand wearing<br/>
+                  consists of heat-insulating material (poor conductor) so that heat is conducted to the hand slowly
+                </td>
+              </tr>
+              <tr>
+                <td style="text-align:left;" data-zh="<strong>(c) 散热器</strong><br/>加快处理器 {{b1c2_22a16}} 热<br/>以金属（良好导体）制成，热可迅速传导到空气，冷却后面的处理器">
+                  <strong>(c) Heat sink</strong><br/>
+                  enhancing heat <span class="blank-wrap"><input class="blank" data-id="b1c2_22a16" data-ans="loss|散失" style="width:70px;" /><span class="teacher-ans">loss</span></span> of the processor<br/>
+                  made of metal (good conductor) so that heat is conducted to air quickly to cool down the processor behind
+                </td>
+                <td style="text-align:left;" data-zh="<strong>(d) 北极熊的毛发</strong><br/>减慢北极熊身体 {{b1c2_22a17}} 热<br/>空气（不良导体）困在毛发之间和毛发中，热只会缓慢地从北极熊身体传导到周围环境，有助保暖">
+                  <strong>(d) Polar bear’s hair</strong><br/>
+                  reducing heat <span class="blank-wrap"><input class="blank" data-id="b1c2_22a17" data-ans="loss|散失" style="width:70px;" /><span class="teacher-ans">loss</span></span> of the bear’s body<br/>
+                  air (poor conductor) is trapped between and inside the hair so that heat is conducted away from the body slowly to keep the bear warm
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <ol class="ws-list" start="6">
+            <li data-zh="金属有 {{b1c2_22a18}}，可以轻易脱离所属原子，并在不同原子之间自由移动。<br/>金属的一端受热时，那处的自由电子会加快移动，并碰撞其他原子和电子。因此，能量可以快速地传递到金属其他部分。">
+              Metals contain <span class="blank-wrap"><input class="blank" data-id="b1c2_22a18" data-ans="free electrons|自由电子|自由電子" style="width:120px;" /><span class="teacher-ans">free electrons</span></span> which are loosely held and can move freely among the atoms.<br/>
+              When one part of a metal is heated, the free electrons there speed up and collide with other atoms and electrons. Therefore, energy can be passed on to other parts very quickly.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 480 140" style="max-width:460px;">
+              <defs>
+                <linearGradient id="metalGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#fecaca" />
+                  <stop offset="50%" stop-color="#fef3c7" />
+                  <stop offset="100%" stop-color="#dbeafe" />
+                </linearGradient>
+                <marker id="arr-e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8" />
+                </marker>
+              </defs>
+              <!-- Metal rod -->
+              <rect x="65" y="24" width="380" height="74" rx="8" fill="url(#metalGrad)" stroke="#475569" stroke-width="2" />
+              <!-- Heating flame -->
+              <path d="M 32 108 Q 20 88 34 72 Q 36 86 42 64 Q 52 84 44 108 Z" fill="#f97316" stroke="#dc2626" stroke-width="1.5" />
+              <text x="36" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">Heating (加热)</text>
+
+              <!-- Lattice atoms (2 rows x 6 cols) -->
+              <g fill="#f59e0b" stroke="#92400e" stroke-width="1.5">
+                <circle cx="95" cy="44" r="10" /><circle cx="155" cy="44" r="10" /><circle cx="215" cy="44" r="10" />
+                <circle cx="275" cy="44" r="10" /><circle cx="335" cy="44" r="10" /><circle cx="395" cy="44" r="10" />
+                <circle cx="95" cy="78" r="10" /><circle cx="155" cy="78" r="10" /><circle cx="215" cy="78" r="10" />
+                <circle cx="275" cy="78" r="10" /><circle cx="335" cy="78" r="10" /><circle cx="395" cy="78" r="10" />
+              </g>
+              <!-- Vibration arcs on hot end -->
+              <path d="M 81 36 Q 76 44 81 52 M 109 36 Q 114 44 109 52" fill="none" stroke="#dc2626" stroke-width="1.5" />
+              <path d="M 81 70 Q 76 78 81 86 M 109 70 Q 114 78 109 86" fill="none" stroke="#dc2626" stroke-width="1.5" />
+
+              <!-- Free electrons & fast paths -->
+              <g fill="#2563eb">
+                <circle cx="122" cy="60" r="4" /><circle cx="182" cy="56" r="4" /><circle cx="245" cy="64" r="4" />
+                <circle cx="305" cy="58" r="4" /><circle cx="368" cy="62" r="4" />
+              </g>
+              <path d="M 126 60 Q 154 68 176 58" fill="none" stroke="#1d4ed8" stroke-width="1.6" stroke-dasharray="3 2" marker-end="url(#arr-e)" />
+              <path d="M 188 56 Q 216 48 239 62" fill="none" stroke="#1d4ed8" stroke-width="1.6" stroke-dasharray="3 2" marker-end="url(#arr-e)" />
+              <path d="M 251 64 Q 278 72 299 60" fill="none" stroke="#1d4ed8" stroke-width="1.6" stroke-dasharray="3 2" marker-end="url(#arr-e)" />
+              <path d="M 311 58 Q 338 50 362 60" fill="none" stroke="#1d4ed8" stroke-width="1.6" stroke-dasharray="3 2" marker-end="url(#arr-e)" />
+
+              <!-- Legend -->
+              <circle cx="140" cy="123" r="6" fill="#f59e0b" stroke="#92400e" stroke-width="1.2" />
+              <text x="152" y="127" font-size="11" fill="#334155">Atom (原子)</text>
+              <circle cx="255" cy="123" r="4" fill="#2563eb" />
+              <text x="265" y="127" font-size="11" fill="#1d4ed8">Free electron (自由电子)</text>
+              <text x="415" y="127" text-anchor="middle" font-size="11" font-weight="700" fill="#1e40af">Cold end (冷端)</text>
+            </svg>
+            <div class="diagram-caption" data-zh="金属受热端原子剧烈振动，且自由电子高速移动并碰撞其他原子与电子，快速传递能量。" data-i18n-mode="inline">In metals, both vibrating atoms and fast-moving free electrons transfer energy rapidly from the hot end to the cold end.</div>
+          </div>
+
+          <ol class="ws-list" start="7">
+            <li data-zh="气体分子相距较远，{{b1c2_22a19}} 碰撞其他分子。因此，气体是 {{b1c2_22a20}} 的导体（即最好的绝缘体）。">
+              Gas molecules are much further apart and therefore <span class="blank-wrap"><input class="blank" data-id="b1c2_22a19" data-ans="less|较难|較難" style="width:70px;" /><span class="teacher-ans">less</span></span> likely to collide with other molecules. As a result, gases are the <span class="blank-wrap"><input class="blank" data-id="b1c2_22a20" data-ans="poorest|worst|最差" style="width:85px;" /><span class="teacher-ans">poorest</span></span> conductors (i.e. the best insulators).
+            </li>
+          </ol>
+        </div>
+
+        <!-- Part B: Convection -->
+        <div class="part-block" id="p2-2b">
+          <div class="part-head">
+            <span class="part-badge">B</span>
+            <h3 class="part-title" data-zh="对流" data-i18n-mode="inline">Convection</h3>
+          </div>
+
+          <ol class="ws-list">
+            <li data-zh="流体（{{b1c2_22b1}} 或 {{b1c2_22b2}}）可以藉着本身的流动传递热，这个热传递过程称为对流。流体因对流而出现的流动，也称为 {{b1c2_22b3}}。">
+              Convection is the process of heat transfer in a fluid (a <span class="blank-wrap"><input class="blank" data-id="b1c2_22b1" data-ans="liquid|液体|液體" style="width:75px;" /><span class="teacher-ans">liquid</span></span> or a <span class="blank-wrap"><input class="blank" data-id="b1c2_22b2" data-ans="gas|气体|氣體" style="width:70px;" /><span class="teacher-ans">gas</span></span>) by the actual movement of the fluid itself. The flow of fluid is called the <span class="blank-wrap"><input class="blank" data-id="b1c2_22b3" data-ans="convection current|对流|對流" style="width:140px;" /><span class="teacher-ans">convection current</span></span>.
+            </li>
+            <li data-zh="对流的例子：">Examples of convection:</li>
+          </ol>
+
+          <div style="padding-left:22px;">
+            <div style="margin-bottom:8px;" data-zh="<strong>(a) 电水煲：</strong>发热元件通常都安装在电水煲 {{b1c2_22b4}}，这样便可把整壶水经对流快速加热。">
+              <strong>(a) Electric kettle:</strong> The heating element is always fixed near the <span class="blank-wrap"><input class="blank" data-id="b1c2_22b4" data-ans="bottom|底部" style="width:85px;" /><span class="teacher-ans">bottom</span></span> so that all the water in the kettle can be heated up quickly by convection.
+            </div>
+            <div style="margin-bottom:8px;" data-zh="<strong>(b) 空调机：</strong>空调机通常安装在 {{b1c2_22b5}}，对流会使房间内所有空气都变冷。">
+              <strong>(b) Air conditioner:</strong> An air conditioner installed <span class="blank-wrap"><select class="blank-select" data-id="b1c2_22b5" data-ans="high|高处|高處"><option value="">--</option><option value="high">high</option><option value="low">low</option></select><span class="teacher-ans">high</span></span> on the wall can cool the whole room by convection.
+            </div>
+          </div>
+
+          <div class="diagram-row">
+            <div class="diagram-card">
+              <svg viewBox="0 0 260 175" style="max-width:255px;">
+                <defs>
+                  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                  </marker>
+                  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+                  </marker>
+                </defs>
+                <!-- Kettle body -->
+                <path d="M 62 34 L 182 34 L 194 148 L 50 148 Z" fill="#eff6ff" stroke="#334155" stroke-width="2.2" />
+                <path d="M 55 56 L 188 56 L 194 148 L 50 148 Z" fill="#dbeafe" stroke="none" />
+                <line x1="56" y1="56" x2="188" y2="56" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="4 3" />
+                <!-- Handle -->
+                <path d="M 185 52 Q 222 52 222 96 Q 222 132 192 132" fill="none" stroke="#334155" stroke-width="5" stroke-linecap="round" />
+                <!-- Heating element at bottom -->
+                <rect x="78" y="130" width="88" height="10" rx="5" fill="#ef4444" stroke="#991b1b" stroke-width="1.5" />
+                <!-- Convection currents -->
+                <path d="M 122 124 L 122 68" fill="none" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-red)" />
+                <path d="M 112 66 Q 76 66 76 96 L 76 122" fill="none" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-blue)" />
+                <path d="M 132 66 Q 168 66 168 96 L 168 122" fill="none" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-blue)" />
+                <text x="122" y="22" text-anchor="middle" font-size="12" font-weight="800" fill="#0f3d7a">(a) Electric kettle (电水煲)</text>
+                <text x="122" y="165" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c">Heating element at bottom (发热元件在底部)</text>
+              </svg>
+            </div>
+
+            <div class="diagram-card">
+              <svg viewBox="0 0 260 175" style="max-width:255px;">
+                <!-- Room side view -->
+                <rect x="26" y="30" width="208" height="122" fill="#f8fafc" stroke="#334155" stroke-width="2.2" />
+                <!-- Air conditioner high on wall -->
+                <rect x="30" y="40" width="54" height="22" rx="4" fill="#cbd5e1" stroke="#334155" stroke-width="1.8" />
+                <line x1="36" y1="57" x2="78" y2="57" stroke="#2563eb" stroke-width="2" />
+                <text x="57" y="53" text-anchor="middle" font-size="9.5" font-weight="800" fill="#0f172a">A/C</text>
+                <!-- Cold air sinks, warm air rises -->
+                <path d="M 88 54 Q 112 64 112 110 Q 112 138 158 138" fill="none" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arr-blue)" />
+                <path d="M 172 136 Q 210 132 210 88 Q 210 48 118 48" fill="none" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-red)" />
+                <text x="108" y="128" text-anchor="end" font-size="10.5" font-weight="700" fill="#1d4ed8">Cool air sinks</text>
+                <text x="204" y="88" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">Warm air rises</text>
+                <text x="130" y="21" text-anchor="middle" font-size="12" font-weight="800" fill="#0f3d7a">(b) Air conditioner (空调机)</text>
+                <text x="130" y="167" text-anchor="middle" font-size="11" fill="#475569">Floor · Side view of a room (地板 · 房间侧面)</text>
+              </svg>
+            </div>
+          </div>
+
+          <div style="padding-left:22px; margin-top:6px;">
+            <div style="margin-bottom:8px;" data-zh="<strong>(c) 海风与陆风：</strong>日间，陆地升温较海洋 {{b1c2_22b6}}，陆地上的暖空气 {{b1c2_22b7}}。因此，冷空气从海面流入，{{b1c2_22b8}} 暖空气原来的空间，形成海风。">
+              <strong>(c) Sea breezes and land breezes:</strong> During the day, the land is heated up <span class="blank-wrap"><input class="blank" data-id="b1c2_22b6" data-ans="faster|quicker|快|较快" style="width:75px;" /><span class="teacher-ans">faster</span></span> and the warm air above the land <span class="blank-wrap"><input class="blank" data-id="b1c2_22b7" data-ans="rises|上升" style="width:70px;" /><span class="teacher-ans">rises</span></span>. As a result, the cool air above the sea moves in to <span class="blank-wrap"><input class="blank" data-id="b1c2_22b8" data-ans="replace|fill|填补|填補" style="width:80px;" /><span class="teacher-ans">replace</span></span> the warm air. This results in sea breezes.
+            </div>
+            <div style="margin-bottom:8px;" data-zh="<strong>(d) 盖子：</strong>要减慢热经对流在空气中快速传递，可以限制空气流动的空间。">
+              <strong>(d) Lid / dish cover:</strong> The heat transfer by convection can be slowed down by limiting the space in which air flows.
+            </div>
+          </div>
+
+          <div class="diagram-row">
+            <div class="diagram-card">
+              <svg viewBox="0 0 280 155" style="max-width:275px;">
+                <!-- Sun -->
+                <circle cx="48" cy="30" r="14" fill="#fbbf24" stroke="#d97706" stroke-width="1.5" />
+                <text x="48" y="56" text-anchor="middle" font-size="10" font-weight="700" fill="#b45309">Daytime (日间)</text>
+                <!-- Land & Sea -->
+                <rect x="10" y="114" width="130" height="28" fill="#d97706" opacity="0.75" />
+                <rect x="140" y="114" width="130" height="28" fill="#3b82f6" opacity="0.75" />
+                <text x="75" y="132" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ffffff">Land (陆地 · 较暖)</text>
+                <text x="205" y="132" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ffffff">Sea (海洋 · 较凉)</text>
+                <!-- Convection loop -->
+                <path d="M 80 108 L 80 42" fill="none" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arr-red)" />
+                <path d="M 90 36 L 200 36 Q 214 36 214 54 L 214 96" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-red)" />
+                <path d="M 205 104 L 100 104" fill="none" stroke="#1d4ed8" stroke-width="2.8" marker-end="url(#arr-blue)" />
+                <text x="108" y="68" font-size="10.5" font-weight="700" fill="#dc2626">Warm air rises</text>
+                <text x="160" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">Cool sea breeze (海风)</text>
+              </svg>
+            </div>
+
+            <div class="diagram-card">
+              <svg viewBox="0 0 260 155" style="max-width:255px;">
+                <!-- Bowl with hot soup and lid -->
+                <path d="M 55 86 L 205 86 Q 196 136 130 136 Q 64 136 55 86 Z" fill="#fed7aa" stroke="#9a3412" stroke-width="2.2" />
+                <!-- Lid -->
+                <path d="M 48 80 Q 130 40 212 80 Z" fill="#e2e8f0" stroke="#334155" stroke-width="2.2" />
+                <circle cx="130" cy="54" r="6" fill="#64748b" />
+                <!-- Trapped warm air arrows -->
+                <path d="M 102 82 Q 102 68 118 68" fill="none" stroke="#dc2626" stroke-width="1.8" />
+                <path d="M 158 82 Q 158 68 142 68" fill="none" stroke="#dc2626" stroke-width="1.8" />
+                <text x="130" y="26" text-anchor="middle" font-size="12" font-weight="800" fill="#0f3d7a">(d) Lid / dish cover (盖子)</text>
+                <text x="130" y="150" text-anchor="middle" font-size="10.5" fill="#475569">Limits air flow → slows convection (限制空气流动)</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header"><span class="qc-badge">⚡ Quick Check 2</span></div>
+            <div data-zh="烟雾探测器能够探测在火警时产生的浓烟，并启动警报系统。它应该安装在房间的哪个位置？试解释答案。">
+              A smoke detector can sense smoke from a fire and trigger an alarm. Where should a smoke detector be fixed in a room? Explain your answer.
+            </div>
+            <div class="qc-solution">
+              <div data-zh="烟雾探测器应该安装在 {{b1c2_qc2_1}} 上。大火产生的灼热浓烟会 {{b1c2_qc2_2}}，在房间的 {{b1c2_qc2_3}} 积聚。">
+                The smoke detector should be fixed to the <span class="blank-wrap"><select class="blank-select" data-id="b1c2_qc2_1" data-ans="ceiling|天花|天花板"><option value="">--</option><option value="floor">floor</option><option value="wall">wall</option><option value="ceiling">ceiling</option></select><span class="teacher-ans">ceiling</span></span> as hot smoke produced by a fire <span class="blank-wrap"><input class="blank" data-id="b1c2_qc2_2" data-ans="rises|上升" style="width:75px;" /><span class="teacher-ans">rises</span></span> and accumulates at the <span class="blank-wrap"><input class="blank" data-id="b1c2_qc2_3" data-ans="top|高处|高處|顶部" style="width:75px;" /><span class="teacher-ans">top</span></span> of a room.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part C: Radiation -->
+        <div class="part-block" id="p2-2c">
+          <div class="part-head">
+            <span class="part-badge">C</span>
+            <h3 class="part-title" data-zh="辐射" data-i18n-mode="inline">Radiation</h3>
+          </div>
+
+          <ol class="ws-list">
+            <li data-zh="辐射是不需要 {{b1c2_22c1}} 或 {{b1c2_22c2}} 的热传递过程，会向 {{b1c2_22c3}} 方向发射。">
+              Radiation is a process of heat transfer which does not require any <span class="blank-wrap"><input class="blank" data-id="b1c2_22c1" data-ans="medium|介质|介質" style="width:85px;" /><span class="teacher-ans">medium</span></span> or <span class="blank-wrap"><input class="blank" data-id="b1c2_22c2" data-ans="particles|particle|粒子" style="width:85px;" /><span class="teacher-ans">particles</span></span>. It takes place in <span class="blank-wrap"><input class="blank" data-id="b1c2_22c3" data-ans="all|所有" style="width:65px;" /><span class="teacher-ans">all</span></span> directions.
+            </li>
+            <li data-zh="物体发射辐射的种类取决于物体的 {{b1c2_22c4}}。">
+              The type of radiation emitted by an object depends on its <span class="blank-wrap"><input class="blank" data-id="b1c2_22c4" data-ans="temperature|温度|溫度" style="width:110px;" /><span class="teacher-ans">temperature</span></span>.
+            </li>
+            <li data-zh="每个物体都是 {{b1c2_22c5}} 和 {{b1c2_22c6}}。">
+              Every object is both a <span class="blank-wrap"><input class="blank" data-id="b1c2_22c5" data-ans="radiator|emitter|辐射体|輻射體" style="width:90px;" /><span class="teacher-ans">radiator</span></span> and an <span class="blank-wrap"><input class="blank" data-id="b1c2_22c6" data-ans="absorber|吸收体|吸收體" style="width:90px;" /><span class="teacher-ans">absorber</span></span> of radiation.
+            </li>
+            <li data-zh="考虑温度为 <em>T</em> 的物体放在温度为 <em>T</em><sub>s</sub> 的环境中：">
+              Consider an object at temperature <em>T</em> being put in surroundings at temperature <em>T</em><sub>s</sub>:
+            </li>
+          </ol>
+
+          <table class="ws-table" style="max-width:480px;">
+            <thead>
+              <tr>
+                <th data-zh="比较 <em>T</em> 和 <em>T</em><sub>s</sub>" data-i18n-mode="inline">Comparing <em>T</em> and <em>T</em><sub>s</sub></th>
+                <th data-zh="物体的净能量传递" data-i18n-mode="inline">Net flow of energy of the object</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><em>T</em> &gt; <em>T</em><sub>s</sub></td>
+                <td data-zh="净 {{b1c2_22c7}}">net <span class="blank-wrap"><input class="blank" data-id="b1c2_22c7" data-ans="loss|能量损失|能量損失" style="width:85px;" /><span class="teacher-ans">loss</span></span></td>
+              </tr>
+              <tr>
+                <td><em>T</em> = <em>T</em><sub>s</sub></td>
+                <td data-zh="净能量传递 = {{b1c2_22c8}}">net flow = <span class="blank-wrap"><input class="blank" data-id="b1c2_22c8" data-ans="0|zero|零" style="width:60px;" /><span class="teacher-ans">0</span></span></td>
+              </tr>
+              <tr>
+                <td data-zh="<em>T</em> {{b1c2_22c9}} <em>T</em><sub>s</sub>"><em>T</em> <span class="blank-wrap"><select class="blank-select" data-id="b1c2_22c9" data-ans="<"><option value="">--</option><option value="<">&lt;</option><option value=">">&gt;</option></select><span class="teacher-ans">&lt;</span></span> <em>T</em><sub>s</sub></td>
+                <td data-zh="净能量吸收" data-i18n-mode="inline">net gain</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：不同颜色的表面吸收辐射的能力" data-i18n-mode="inline">Experiment: Absorption of radiation by surfaces in different colours</div>
+            <div data-zh="① 把两个空的烧瓶密封，烧瓶一个涂上哑黑色，另一个涂上银色。<br/>② 量度两个烧瓶内的空气初温度。<br/>③ 辐射器运作 10 分钟后，量度烧瓶内的空气温度。">
+              ① Seal an empty dull black flask and an empty silvery flask.<br/>
+              ② Record the initial temperature of air in the two flasks.<br/>
+              ③ Turn on the radiator. Record the temperature after 10 minutes.
+            </div>
+          </div>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 460 135" style="max-width:450px;">
+              <!-- Silvery flask (left) -->
+              <path d="M 78 36 L 78 58 L 48 112 L 118 112 L 88 58 L 88 36 Z" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+              <rect x="76" y="30" width="14" height="10" rx="2" fill="#94a3b8" />
+              <line x1="83" y1="14" x2="83" y2="95" stroke="#0284c7" stroke-width="2.5" />
+              <text x="83" y="128" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">Empty silvery flask (空银色烧瓶)</text>
+
+              <!-- Radiator (center) -->
+              <rect x="198" y="42" width="64" height="68" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2.2" />
+              <line x1="210" y1="54" x2="250" y2="54" stroke="#ef4444" stroke-width="3" />
+              <line x1="210" y1="70" x2="250" y2="70" stroke="#ef4444" stroke-width="3" />
+              <line x1="210" y1="86" x2="250" y2="86" stroke="#ef4444" stroke-width="3" />
+              <text x="230" y="128" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">Radiator (辐射器)</text>
+              <!-- Radiation wavy arrows -->
+              <path d="M 190 66 Q 170 60 155 66 Q 140 72 126 66" fill="none" stroke="#dc2626" stroke-width="1.8" />
+              <path d="M 190 86 Q 170 80 155 86 Q 140 92 126 86" fill="none" stroke="#dc2626" stroke-width="1.8" />
+              <path d="M 270 66 Q 290 60 305 66 Q 320 72 334 66" fill="none" stroke="#dc2626" stroke-width="1.8" />
+              <path d="M 270 86 Q 290 80 305 86 Q 320 92 334 86" fill="none" stroke="#dc2626" stroke-width="1.8" />
+
+              <!-- Dull black flask (right) -->
+              <path d="M 372 36 L 372 58 L 342 112 L 412 112 L 382 58 L 382 36 Z" fill="#1e293b" stroke="#0f172a" stroke-width="2" />
+              <rect x="370" y="30" width="14" height="10" rx="2" fill="#94a3b8" />
+              <line x1="377" y1="14" x2="377" y2="95" stroke="#0284c7" stroke-width="2.5" />
+              <text x="377" y="128" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">Empty dull black flask (空哑黑色烧瓶)</text>
+              <text x="230" y="18" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0284c7">Temperature sensors (温度感应器)</text>
+            </svg>
+          </div>
+
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：影响发射辐射的因素" data-i18n-mode="inline">Experiment: Factors affecting emission of radiation</div>
+            <div data-zh="<strong>甲部 · 颜色：</strong>把相等分量的沸水注入两个烧瓶，烧瓶一个涂上哑黑色，另一个涂上银色。把烧瓶密封。10 分钟后，记录两个烧瓶的水温。<br/><strong>乙部 · 物体与周围环境的温差：</strong>把相等分量的水注入两个哑黑色的烧瓶，一个瓶子的水是 50 °C，另一个是 80 °C。把烧瓶密封。10 分钟后，记录两个烧瓶的水温。">
+              <strong>Part I · Colour:</strong> Pour the same amount of boiling water into a dull black flask and a silvery flask. Seal the flasks. Record the temperature of water in the two flasks after 10 minutes.<br/>
+              <strong>Part II · Temperature difference between an object and its surroundings:</strong> Pour the same amount of water into two dull black flasks, one at 50 °C and the other at 80 °C. Seal the flasks. Record the temperature of water in the two flasks after 10 minutes.
+            </div>
+          </div>
+
+          <ol class="ws-list" start="5">
+            <li data-zh="黑色暗哑的表面是 {{b1c2_22c10}} 的吸收体，也是 {{b1c2_22c11}} 的辐射体；<br/>浅色光亮的表面是 {{b1c2_22c12}} 的吸收体，也是 {{b1c2_22c13}} 的辐射体。">
+              Dull black surfaces are <span class="blank-wrap"><input class="blank" data-id="b1c2_22c10" data-ans="good|良好" style="width:70px;" /><span class="teacher-ans">good</span></span> absorbers and <span class="blank-wrap"><input class="blank" data-id="b1c2_22c11" data-ans="good|良好" style="width:70px;" /><span class="teacher-ans">good</span></span> radiators of radiation;<br/>
+              Shiny and light-coloured surfaces are <span class="blank-wrap"><input class="blank" data-id="b1c2_22c12" data-ans="poor|不良" style="width:70px;" /><span class="teacher-ans">poor</span></span> absorbers and <span class="blank-wrap"><input class="blank" data-id="b1c2_22c13" data-ans="poor|不良" style="width:70px;" /><span class="teacher-ans">poor</span></span> radiators of radiation.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header"><span class="qc-badge">⚡ Quick Check 3</span></div>
+            <div data-zh="以下两个烧瓶起初盛载了相同分量的沸水，一个涂上哑黑色，另一个涂上银色。<br/>(a) 10 分钟后，哪一支温度计所量度到的温度较低？试解释答案。<br/>(b) 如果把水倒去，再把两颗相同的冰块分别放入烧瓶，哪一颗冰块会先熔解？">
+              The following flasks contain the same amount of boiling water initially. One of the flasks is painted dull black and the other silvery.<br/>
+              (a) Explain which thermometer measures a lower temperature after 10 minutes.<br/>
+              (b) If the water is removed and two identical ice cubes are put into the flasks, which ice cube will melt first?
+            </div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 380 135" style="max-width:365px;">
+                <!-- Flask A: dull black -->
+                <path d="M 92 42 L 92 60 L 64 108 L 130 108 L 102 60 L 102 42 Z" fill="#1e293b" stroke="#0f172a" stroke-width="2" />
+                <rect x="90" y="34" width="14" height="10" rx="2" fill="#94a3b8" />
+                <line x1="97" y1="14" x2="97" y2="96" stroke="#ef4444" stroke-width="3" />
+                <circle cx="97" cy="96" r="4.5" fill="#ef4444" />
+                <text x="97" y="124" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Thermometer A · Dull black</text>
+                <!-- Flask B: silvery -->
+                <path d="M 272 42 L 272 60 L 244 108 L 310 108 L 282 60 L 282 42 Z" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+                <rect x="270" y="34" width="14" height="10" rx="2" fill="#94a3b8" />
+                <line x1="277" y1="14" x2="277" y2="96" stroke="#ef4444" stroke-width="3" />
+                <circle cx="277" cy="96" r="4.5" fill="#ef4444" />
+                <text x="277" y="124" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">Thermometer B · Silvery</text>
+                <text x="190" y="74" text-anchor="middle" font-size="10.5" fill="#475569">Boiling water</text>
+                <text x="190" y="88" text-anchor="middle" font-size="10.5" fill="#475569">(沸水 + 瓶塞)</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div data-zh="(a) 温度计 {{b1c2_qc3_1}} 所量度到的温度较低。{{b1c2_qc3_2}} 表面比 {{b1c2_qc3_4}} 表面能更有效地 {{b1c2_qc3_3}} 辐射，所以涂上 {{b1c2_qc3_5}} 烧瓶内的水在 10 分钟内散失较多能量。">
+                (a) Thermometer <span class="blank-wrap"><input class="blank" data-id="b1c2_qc3_1" data-ans="A" style="width:45px;" /><span class="teacher-ans">A</span></span>. This is because <span class="blank-wrap"><input class="blank" data-id="b1c2_qc3_2" data-ans="dull black|哑黑色|啞黑色" style="width:95px;" /><span class="teacher-ans">dull black</span></span> surface <span class="blank-wrap"><input class="blank" data-id="b1c2_qc3_3" data-ans="emits|radiates|发射|發射" style="width:70px;" /><span class="teacher-ans">emits</span></span> radiation more effectively than <span class="blank-wrap"><input class="blank" data-id="b1c2_qc3_4" data-ans="silvery|shiny|银色|銀色" style="width:75px;" /><span class="teacher-ans">silvery</span></span> surface. As a result, the water in the flask painted <span class="blank-wrap"><input class="blank" data-id="b1c2_qc3_5" data-ans="dull black|哑黑色|啞黑色" style="width:95px;" /><span class="teacher-ans">dull black</span></span> loses more energy during the time period.
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 涂上 {{b1c2_qc3_6}} 烧瓶内的冰块会先熔解。">
+                (b) The ice cube in the flask painted <span class="blank-wrap"><input class="blank" data-id="b1c2_qc3_6" data-ans="dull black|哑黑色|啞黑色" style="width:95px;" /><span class="teacher-ans">dull black</span></span> will melt first.
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="6">
+            <li data-zh="物体与周围环境的温差愈大，物体的净辐射发射率或吸收率也愈 {{b1c2_22c14}}。">
+              The net rate of radiation emission or absorption <span class="blank-wrap"><input class="blank" data-id="b1c2_22c14" data-ans="increases|快|高|增大|增加" style="width:90px;" /><span class="teacher-ans">increases</span></span> when the temperature difference between the object and its surroundings increases.
+            </li>
+            <li data-zh="物体的表面面积愈大，辐射的发射率和吸收率便愈 {{b1c2_22c15}}。">
+              The rate of radiation emission or absorption <span class="blank-wrap"><input class="blank" data-id="b1c2_22c15" data-ans="increases|高|快|增大|增加" style="width:90px;" /><span class="teacher-ans">increases</span></span> when the surface area of the object increases.
+            </li>
+            <li data-zh="以辐射方式传递热的例子：">Examples of heat transfer by radiation:</li>
+          </ol>
+
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th style="width:50%;" data-zh="加强辐射的效能" data-i18n-mode="inline">Enhancing radiation</th>
+                <th style="width:50%;" data-zh="减弱辐射的效能" data-i18n-mode="inline">Reducing radiation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td style="text-align:left;" data-zh="<strong>(a) 太阳能热水器</strong><br/>加快 {{b1c2_22c16}} 辐射<br/>有着大量黑色长水管，加大表面面积，使水管内的水能迅速变暖">
+                  <strong>(a) Solar water heater</strong><br/>
+                  enhancing radiation <span class="blank-wrap"><input class="blank" data-id="b1c2_22c16" data-ans="absorption|吸收" style="width:95px;" /><span class="teacher-ans">absorption</span></span><br/>
+                  numerous long black tubes provide large surface area so that water inside the tubes can be heated up quickly
+                </td>
+                <td style="text-align:left;" data-zh="<strong>(b) 燃料储存缸</strong><br/>减慢 {{b1c2_22c17}} 辐射<br/>涂成银白色，避免因太阳的辐射而造成过热">
+                  <strong>(b) Fuel storage tank</strong><br/>
+                  reducing radiation <span class="blank-wrap"><input class="blank" data-id="b1c2_22c17" data-ans="absorption|吸收" style="width:95px;" /><span class="teacher-ans">absorption</span></span><br/>
+                  painted silvery white to avoid overheating by the radiation from the Sun
+                </td>
+              </tr>
+              <tr>
+                <td style="text-align:left;" data-zh="<strong>(c) 汽车散热器</strong><br/>加快 {{b1c2_22c18}} 辐射<br/>涂成黑色，能迅速散失能量，加快引擎冷却">
+                  <strong>(c) Car radiator</strong><br/>
+                  enhancing radiation <span class="blank-wrap"><input class="blank" data-id="b1c2_22c18" data-ans="emission|发射|發射" style="width:90px;" /><span class="teacher-ans">emission</span></span><br/>
+                  painted in black so that it can lose energy and cool the engine quickly
+                </td>
+                <td style="text-align:left;" data-zh="<strong>(d) 马拉松跑手用的铝箔毡</strong><br/>减慢 {{b1c2_22c19}} 辐射<br/>银色光亮表面可减少跑手的能量散失">
+                  <strong>(d) Foil blanket for marathon runner</strong><br/>
+                  reducing radiation <span class="blank-wrap"><input class="blank" data-id="b1c2_22c19" data-ans="emission|发射|發射" style="width:90px;" /><span class="teacher-ans">emission</span></span><br/>
+                  shiny silvery surface to reduce energy loss by the runners
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Part D: Examples with multiple ways of controlling heat transfer -->
+        <div class="part-block" id="p2-2d">
+          <div class="part-head">
+            <span class="part-badge">D</span>
+            <h3 class="part-title" data-zh="利用多种方式控制热传递的例子" data-i18n-mode="inline">Examples with multiple ways of controlling heat transfer</h3>
+          </div>
+
+          <ol class="ws-list">
+            <li data-zh="保温瓶能保暖和保冷，因为它能减低饮品与环境之间因传导、对流及辐射而产生的热传递。">
+              A vacuum flask keeps drink at a stable temperature. It has different components which reduce heat transfer by conduction, convection and radiation.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 420 200" style="max-width:410px;">
+              <!-- Outer case -->
+              <rect x="130" y="34" width="110" height="150" rx="14" fill="#f1f5f9" stroke="#334155" stroke-width="2.2" />
+              <!-- Double wall (silvery) with vacuum gap -->
+              <path d="M 164 42 L 164 56 L 146 66 L 146 164 L 224 164 L 224 66 L 206 56 L 206 42" fill="#e2e8f0" stroke="#64748b" stroke-width="2" />
+              <path d="M 170 42 L 170 60 L 154 70 L 154 156 L 216 156 L 216 70 L 200 60 L 200 42" fill="#ffffff" stroke="#94a3b8" stroke-width="2" />
+              <!-- Hot drink inside -->
+              <rect x="156" y="96" width="58" height="58" fill="#fed7aa" />
+              <!-- (a) Plastic or cork stopper -->
+              <path d="M 166 20 L 204 20 L 198 44 L 172 44 Z" fill="#b45309" stroke="#78350f" stroke-width="1.8" />
+              <!-- (d) Insulated support -->
+              <rect x="166" y="164" width="38" height="18" rx="3" fill="#94a3b8" stroke="#475569" stroke-width="1.5" />
+
+              <!-- Callout lines & labels -->
+              <line x1="203" y1="30" x2="275" y2="30" stroke="#0f3d7a" stroke-width="1.4" />
+              <text x="280" y="34" font-size="11.5" font-weight="800" fill="#0f3d7a">(a) Stopper (瓶塞)</text>
+
+              <line x1="216" y1="86" x2="275" y2="86" stroke="#0f3d7a" stroke-width="1.4" />
+              <text x="280" y="90" font-size="11.5" font-weight="800" fill="#0f3d7a">(b) Silvery walls (银色内壁)</text>
+
+              <line x1="150" y1="115" x2="96" y2="115" stroke="#0f3d7a" stroke-width="1.4" />
+              <text x="92" y="119" text-anchor="end" font-size="11.5" font-weight="800" fill="#0f3d7a">(c) Vacuum (真空)</text>
+
+              <line x1="204" y1="173" x2="275" y2="173" stroke="#0f3d7a" stroke-width="1.4" />
+              <text x="280" y="177" font-size="11.5" font-weight="800" fill="#0f3d7a">(d) Insulated support (绝缘支架)</text>
+            </svg>
+          </div>
+
+          <div style="padding-left:22px; margin-bottom:12px;">
+            <div style="margin-bottom:6px;" data-zh="<strong>(a) 塑胶塞或木塞</strong> — 减少经 {{b1c2_22d1}} 而产生的热传递">
+              <strong>(a) Plastic or cork stopper</strong> — reduces heat transfer by <span class="blank-wrap"><input class="blank" data-id="b1c2_22d1" data-ans="conduction and convection|convection and conduction|传导和对流|傳導和對流" style="width:185px;" /><span class="teacher-ans">conduction and convection</span></span>
+            </div>
+            <div style="margin-bottom:6px;" data-zh="<strong>(b) 银色的玻璃或不锈钢壁</strong> — 减少经 {{b1c2_22d2}} 而产生的热传递">
+              <strong>(b) Silvery glass or stainless steel walls</strong> — reduce heat transfer by <span class="blank-wrap"><input class="blank" data-id="b1c2_22d2" data-ans="radiation|辐射|輻射" style="width:105px;" /><span class="teacher-ans">radiation</span></span>
+            </div>
+            <div style="margin-bottom:6px;" data-zh="<strong>(c) 两层内壁之间是真空的</strong> — 避免经 {{b1c2_22d3}} 而产生的热传递">
+              <strong>(c) Vacuum between double walls</strong> — prevent heat transfer by <span class="blank-wrap"><input class="blank" data-id="b1c2_22d3" data-ans="conduction and convection|convection and conduction|传导和对流|傳導和對流" style="width:185px;" /><span class="teacher-ans">conduction and convection</span></span>
+            </div>
+            <div style="margin-bottom:6px;" data-zh="<strong>(d) 绝缘支架</strong> — 减少经 {{b1c2_22d4}} 而产生的热传递">
+              <strong>(d) Insulated support</strong> — reduce heat transfer by <span class="blank-wrap"><input class="blank" data-id="b1c2_22d4" data-ans="conduction|传导|傳導" style="width:105px;" /><span class="teacher-ans">conduction</span></span>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="温室营造温暖的环境供植物生长。">
+              A greenhouse provides a warm environment for growing plants.
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 460 155" style="max-width:450px;">
+              <!-- Sun -->
+              <circle cx="52" cy="34" r="16" fill="#fbbf24" stroke="#d97706" stroke-width="1.6" />
+              <text x="52" y="62" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">Sun (太阳)</text>
+              <!-- Greenhouse structure -->
+              <polygon points="150,72 280,26 410,72 410,140 150,140" fill="#ecfdf5" fill-opacity="0.7" stroke="#0284c7" stroke-width="2.4" />
+              <!-- Ground & plants -->
+              <rect x="152" y="124" width="256" height="15" fill="#92400e" opacity="0.7" />
+              <circle cx="220" cy="116" r="10" fill="#16a34a" />
+              <circle cx="280" cy="114" r="12" fill="#15803d" />
+              <circle cx="340" cy="116" r="10" fill="#16a34a" />
+              <!-- Incoming solar radiation -->
+              <line x1="74" y1="42" x2="212" y2="108" stroke="#f59e0b" stroke-width="2.6" marker-end="url(#arr-red)" />
+              <line x1="76" y1="34" x2="270" y2="106" stroke="#f59e0b" stroke-width="2.6" marker-end="url(#arr-red)" />
+              <!-- Trapped infra-red radiation -->
+              <path d="M 285 104 L 315 62 L 348 102" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="4 3" marker-end="url(#arr-red)" />
+              <text x="348" y="54" font-size="10.5" font-weight="700" fill="#dc2626">IR trapped inside</text>
+              <text x="348" y="66" font-size="10" fill="#dc2626">(红外辐射被困)</text>
+              <text x="128" y="26" font-size="10.5" font-weight="700" fill="#b45309">Solar radiation enters</text>
+              <text x="280" y="152" text-anchor="middle" font-size="10.5" fill="#0369a1">Glass walls (玻璃壁)</text>
+            </svg>
+          </div>
+
+          <div style="padding-left:22px; margin-bottom:12px;">
+            <div style="margin-bottom:5px;" data-zh="• 来自太阳的 {{b1c2_22d5}} 进入温室。">
+              • The <span class="blank-wrap"><input class="blank" data-id="b1c2_22d5" data-ans="radiation|辐射|輻射" style="width:95px;" /><span class="teacher-ans">radiation</span></span> from the sun enters the greenhouse.
+            </div>
+            <div style="margin-bottom:5px;" data-zh="• 温室内的物体 {{b1c2_22d6}} 了辐射，变得较暖。">
+              • The contents inside greenhouse <span class="blank-wrap"><input class="blank" data-id="b1c2_22d6" data-ans="absorb|吸收" style="width:80px;" /><span class="teacher-ans">absorb</span></span> the radiation and become warm.
+            </div>
+            <div style="margin-bottom:5px;" data-zh="• 温暖的物体发射辐射，当中以 {{b1c2_22d7}} 为主。">
+              • Warm objects in turn emit radiation, mostly in form of <span class="blank-wrap"><input class="blank" data-id="b1c2_22d7" data-ans="infra-red radiation|infrared radiation|红外辐射|紅外輻射|红外线" style="width:155px;" /><span class="teacher-ans">infra-red radiation</span></span>.
+            </div>
+            <div style="margin-bottom:5px;" data-zh="• 红外辐射 {{b1c2_22d8}} 穿越玻璃，被困在 {{b1c2_22d9}}。">
+              • The infra-red radiation <span class="blank-wrap"><select class="blank-select" data-id="b1c2_22d8" data-ans="cannot|无法|無法|不能"><option value="">--</option><option value="can">can</option><option value="cannot">cannot</option></select><span class="teacher-ans">cannot</span></span> pass through the glass and is trapped <span class="blank-wrap"><input class="blank" data-id="b1c2_22d9" data-ans="inside|温室之内|溫室之內|温室内|里面" style="width:90px;" /><span class="teacher-ans">inside</span></span>.
+            </div>
+          </div>
+
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：加热和冷却玻璃容器内的空气" data-i18n-mode="inline">Experiment: Heating and cooling of trapped air</div>
+            <div data-zh="① 记录三支温度感应器的读数（A 外露在空气中；B 置于大试管内；C 置于以试管塞密封的大试管内）。<br/>② 亮着白炽灯，10 分钟后再读取温度。<br/>③ 让温度感应器冷却。把所有温度感应器分别插入以试管塞密封的大试管，并把它们放在跟白炽灯距离相同的位置。<br/>④ 再次亮着白炽灯，10 分钟后读取三支温度感应器的读数。<br/>⑤ 关掉白炽灯，移除温度感应器 A 的大试管和试管塞，也移除温度感应器 B 的试管塞，5 分钟后再读取温度。">
+              ① Take the readings of the three temperature sensors (A bared in the air; B fitted in boiling tube; C fitted in boiling tube with stopper).<br/>
+              ② Switch on the lamp and take the readings again after 10 minutes.<br/>
+              ③ Allow the temperature sensors to cool down. Insert each temperature sensor into a boiling tube with a stopper and put them at equal distance from the lamp again.<br/>
+              ④ Switch on the lamp again. Record the readings of the three temperature sensors after 10 minutes.<br/>
+              ⑤ Switch off the lamp. Remove the boiling tube and the stopper from temperature sensor A and remove the stopper from temperature sensor B. Take the readings again after 5 minutes.
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button class="btn btn-sm no-print" data-toggle="b1c2-qc4-sol" data-zh="👁️ 查看解析" data-i18n-mode="inline">👁️ Show Explanation</button>
+            </div>
+            <div data-zh="图中显示的太阳灶能够利用太阳光把食物加热。太阳灶的上盖和外壳应该用什么物料制造？应该涂上什么颜色？">
+              The figure shows a solar cooker. It is designed to heat up food by sunlight. What kind of material should the cover and the case be made of? What should be the colours of the cover and the outer wall of the case?
+            </div>
+
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 340 130" style="max-width:325px;">
+                <!-- Outer case -->
+                <rect x="75" y="46" width="190" height="68" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2.4" />
+                <rect x="86" y="54" width="168" height="50" rx="3" fill="#1e293b" />
+                <!-- Transparent glass cover -->
+                <line x1="72" y1="42" x2="268" y2="42" stroke="#0284c7" stroke-width="4" />
+                <!-- Food pot inside -->
+                <rect x="132" y="74" width="76" height="28" rx="4" fill="#d97706" stroke="#f59e0b" stroke-width="1.5" />
+                <text x="170" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">Food (食物)</text>
+                <!-- Sunlight rays -->
+                <line x1="120" y1="12" x2="152" y2="66" stroke="#f59e0b" stroke-width="2.2" marker-end="url(#arr-red)" />
+                <line x1="170" y1="12" x2="170" y2="66" stroke="#f59e0b" stroke-width="2.2" marker-end="url(#arr-red)" />
+                <line x1="220" y1="12" x2="188" y2="66" stroke="#f59e0b" stroke-width="2.2" marker-end="url(#arr-red)" />
+                <text x="275" y="46" font-size="11" font-weight="700" fill="#0284c7">Cover (上盖)</text>
+                <text x="275" y="90" font-size="11" font-weight="700" fill="#334155">Case (外壳)</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <table class="ws-table" style="margin-top:4px;">
+                <thead>
+                  <tr>
+                    <th style="width:22%;"></th>
+                    <th style="width:42%;" data-zh="物料" data-i18n-mode="inline">Material</th>
+                    <th style="width:36%;" data-zh="颜色" data-i18n-mode="inline">Colour</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th data-zh="上盖" data-i18n-mode="inline">Cover</th>
+                    <td data-zh="{{b1c2_qc4_1}}"><span class="blank-wrap"><input class="blank" data-id="b1c2_qc4_1" data-ans="glass|玻璃" style="width:110px;" /><span class="teacher-ans">glass</span></span></td>
+                    <td data-zh="{{b1c2_qc4_2}}"><span class="blank-wrap"><input class="blank" data-id="b1c2_qc4_2" data-ans="colourless|transparent|clear|透明|无色" style="width:115px;" /><span class="teacher-ans">colourless</span></span></td>
+                  </tr>
+                  <tr>
+                    <th data-zh="外壳" data-i18n-mode="inline">Case</th>
+                    <td data-zh="{{b1c2_qc4_3}}"><span class="blank-wrap"><input class="blank" data-id="b1c2_qc4_3" data-ans="foam / plastic (poor conductor)|foam|plastic|poor conductor|发泡胶 / 塑胶（不良导热体）|发泡胶|塑胶|不良导热体" style="width:200px;" /><span class="teacher-ans">foam / plastic (poor conductor)</span></span></td>
+                    <td data-zh="{{b1c2_qc4_4}}"><span class="blank-wrap"><input class="blank" data-id="b1c2_qc4_4" data-ans="white (light colour)|white|light colour|silvery|白色（浅色）|白色|浅色" style="width:140px;" /><span class="teacher-ans">white (light colour)</span></span></td>
+                  </tr>
+                </tbody>
+              </table>
+              <div id="b1c2-qc4-sol" class="model-sol teacher-reveal hidden" data-zh="解析：透明玻璃上盖让太阳辐射进入，同时把内部食物发出的红外辐射困住（温室效应）并减少对流散热；外壳用发泡胶/塑胶（不良导热体）减少传导散热，外表面涂白色/浅色减少辐射散热。">
+                Explanation: A colourless glass cover lets sunlight enter while trapping infra-red radiation (greenhouse effect) and reducing convection loss; a foam/plastic case (poor conductor) reduces conduction loss and a white/light-coloured outer wall reduces radiation loss.
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 5</span>
+              <button class="btn btn-sm no-print" data-toggle="b1c2-qc5-sol" data-zh="👁️ 查看完整示范答案" data-i18n-mode="inline">👁️ Show Model Answer</button>
+            </div>
+            <div data-zh="图中所示的袋子怎样保存冰皮月饼，使月饼在户外仍能保持冰冷？">
+              Explain how the bag shown in the figure helps keep ice-skin mooncakes (冰皮月饼) cool in the outdoors.
+            </div>
+            <div class="qc-solution">
+              <div data-zh="① 袋子用 {{b1c2_qc5_1}} 制成，可减少经 {{b1c2_qc5_2}} 而吸收能量。<br/>② 袋子的表面 {{b1c2_qc5_3}}，可减少经 {{b1c2_qc5_4}} 而吸收能量。">
+                ① The bag is made of <span class="blank-wrap"><input class="blank" data-id="b1c2_qc5_1" data-ans="poor conductor|insulator|不良导热体|不良导体|绝缘体" style="width:130px;" /><span class="teacher-ans">poor conductor</span></span>. This reduces heat gain by <span class="blank-wrap"><input class="blank" data-id="b1c2_qc5_2" data-ans="conduction|传导|傳導" style="width:95px;" /><span class="teacher-ans">conduction</span></span>.<br/>
+                ② The surface of the bag is <span class="blank-wrap"><input class="blank" data-id="b1c2_qc5_3" data-ans="shiny|silvery|光亮|银色" style="width:90px;" /><span class="teacher-ans">shiny</span></span>. This reduces heat gain by <span class="blank-wrap"><input class="blank" data-id="b1c2_qc5_4" data-ans="radiation|辐射|輻射" style="width:95px;" /><span class="teacher-ans">radiation</span></span>.
+              </div>
+              <div id="b1c2-qc5-sol" class="model-sol teacher-reveal hidden" data-zh="示范答案：袋子用不良导热体制成，可减少经传导而吸收能量。袋子的表面光亮，可减少经辐射而吸收能量。">
+                Model Answer: The bag is made of poor conductor. This reduces heat gain by conduction. The surface of the bag is shiny. This reduces heat gain by radiation.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="b1_ch1_temperature_thermometers.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一章：B1 第 1 课" data-i18n-mode="inline">← Prev: B1 Chapter 1</a>
+        <span data-zh="牛津 HKDSE 物理 · 第一册 第 2 课" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book 1 Chapter 2</span>
+        <a href="b1_ch3_heat_capacity.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="下一章：B1 第 3 课 →" data-i18n-mode="inline">Next: B1 Chapter 3 →</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E3 Ch 3 Energy Efficiency in Building and Transportation · HKDSE Book E3 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body data-chapter="e3ch3">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="e3_ch1_electricity_home.html">E3 Ch 1</a>
+        <a class="nav-link" href="e3_ch2_lighting.html">E3 Ch 2</a>
+        <a class="nav-link active" href="e3_ch3_building_transport.html">E3 Ch 3</a>
+        <a class="nav-link" href="e3_ch4_energy_sources.html">E3 Ch 4</a>
+        <a class="nav-link" href="index.html#booke2" style="opacity:0.85;">⚛️ E2</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 选修 E3 能量和能源的使用课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book E3 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 3 课 · 建筑和运输业的能源效益" data-i18n-mode="inline">Chapter 3 · Energy Efficiency in Building and Transportation</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s3-1" data-zh="3.1 楼宇的能源效益" data-i18n-mode="inline">3.1 Energy efficiency in buildings</a>
+        <a href="#s3-2" data-zh="3.2 交通工具的能源效益" data-i18n-mode="inline">3.2 Energy efficiency in transportation</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.1 ENERGY EFFICIENCY IN BUILDINGS                   -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-1">
+        <div class="sec-banner"><span class="sec-num">3.1</span><h2 class="sec-name" data-zh="楼宇的能源效益" data-i18n-mode="inline">Energy efficiency in buildings</h2></div>
+
+        <!-- PART A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="楼宇的热传递" data-i18n-mode="inline">Heat transfer in buildings</h3></div>
+          <ol class="ws-list">
+            <li data-zh="热主要以两种方式通过建筑物的外壳：<br/>(a) 以 {{e3c3_1a1}} 作用通过墙壁、屋顶和窗户；<br/>(b) 以 {{e3c3_1a2}} 作用通过窗户。">
+              Heat transfer through a building envelope occurs in two ways:<br/>
+              (a) <span class="blank-wrap"><input class="blank" data-id="e3c3_1a1" data-ans="conduction|传导|傳導" style="width:115px;" /><span class="teacher-ans">conduction</span></span> through the walls, roof and glass windows;<br/>
+              (b) <span class="blank-wrap"><input class="blank" data-id="e3c3_1a2" data-ans="radiation|辐射|輻射" style="width:115px;" /><span class="teacher-ans">radiation</span></span> through glass windows.
+            </li>
+            <li data-zh="热由墙较热那面传递到较冷那面的传导率可用下式计算：<br/><span class='math-var'>Q</span> / <span class='math-var'>t</span> = {{e3c3_1a3}}<br/>其中 <em>&kappa;</em> 是 {{e3c3_1a4}}（热导率），单位是 W m<sup>&minus;1</sup> K<sup>&minus;1</sup>，大小取决于物料的导热特性，<br/><em>A</em> 是墙的面积，<br/>(<em>T</em><sub>H</sub> &minus; <em>T</em><sub>C</sub>) 是墙两面的温差，<br/><em>d</em> 是墙的厚度。">
+              The rate of conduction from the hotter side of a wall to the colder side is given by:<br/>
+              <div class="math-box">
+                <span class="frac"><span class="num"><span class="math-var">Q</span></span><span class="den"><span class="math-var">t</span></span></span>
+                = <span class="blank-wrap"><input class="blank" data-id="e3c3_1a3" data-ans="κA(T_H - T_C)/d|kA(TH-TC)/d|κA(TH-TC)/d|kA(T_H-T_C)/d|κA(T_H-T_C)/d|kAΔT/d|κAΔT/d" style="width:165px;" /><span class="teacher-ans">&kappa;A(T<sub>H</sub> &minus; T<sub>C</sub>) / d</span></span>
+              </div><br/>
+              where <em>&kappa;</em> is the <span class="blank-wrap"><input class="blank" data-id="e3c3_1a4" data-ans="thermal conductivity|导热率|導熱率|热导率|熱導率" style="width:170px;" /><span class="teacher-ans">thermal conductivity</span></span> (in W m<sup>&minus;1</sup> K<sup>&minus;1</sup>) which depends on the conducting property of the material of the wall,<br/>
+              <em>A</em> is the area of the wall,<br/>
+              (<em>T</em><sub>H</sub> &minus; <em>T</em><sub>C</sub>) is the temperature difference between the two sides of the wall,<br/>
+              <em>d</em> is the thickness of the wall.
+            </li>
+          </ol>
+
+          <!-- SVG 1: Heat Conduction Through a Wall -->
+          <div class="diagram-card" style="margin:12px 0;">
+            <svg viewBox="0 0 580 185" style="max-width:560px;">
+              <defs>
+                <linearGradient id="wallGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#fecaca" />
+                  <stop offset="50%" stop-color="#fde68a" />
+                  <stop offset="100%" stop-color="#bfdbfe" />
+                </linearGradient>
+                <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                </marker>
+                <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+                </marker>
+              </defs>
+              <!-- Hotter side badge -->
+              <rect x="20" y="34" width="122" height="104" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5" />
+              <text x="81" y="64" text-anchor="middle" font-size="13" font-weight="800" fill="#b91c1c">Hotter side</text>
+              <text x="81" y="81" text-anchor="middle" font-size="11.5" fill="#dc2626">较热一面</text>
+              <text x="81" y="106" text-anchor="middle" font-size="16" font-weight="800" font-style="italic" fill="#991b1b">T_H</text>
+              <!-- 3D Wall Slab -->
+              <polygon points="185,42 355,42 395,20 225,20" fill="#e2e8f0" stroke="#334155" stroke-width="1.8" />
+              <rect x="185" y="42" width="170" height="104" fill="url(#wallGrad)" stroke="#334155" stroke-width="1.8" />
+              <polygon points="355,42 395,20 395,124 355,146" fill="#93c5fd" stroke="#334155" stroke-width="1.8" />
+              <!-- Area label on face -->
+              <text x="375" y="88" text-anchor="middle" font-size="13" font-weight="800" font-style="italic" fill="#1e3a8a">A</text>
+              <text x="270" y="35" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">Wall (κ) 墙壁</text>
+              <!-- Heat transfer arrows -->
+              <line x1="150" y1="74" x2="345" y2="74" stroke="#dc2626" stroke-width="3" marker-end="url(#arrRed)" class="flow-dash" />
+              <line x1="150" y1="108" x2="345" y2="108" stroke="#dc2626" stroke-width="3" marker-end="url(#arrRed)" class="flow-dash" />
+              <rect x="215" y="80" width="110" height="22" rx="5" fill="#ffffff" fill-opacity="0.9" stroke="#dc2626" stroke-width="1.2" />
+              <text x="270" y="95" text-anchor="middle" font-size="11.5" font-weight="800" fill="#b91c1c">Q/t = κA(T_H−T_C)/d</text>
+              <!-- Thickness dimension d -->
+              <line x1="185" y1="162" x2="355" y2="162" stroke="#334155" stroke-width="1.6" marker-start="url(#arrSlate)" marker-end="url(#arrSlate)" />
+              <text x="270" y="178" text-anchor="middle" font-size="12" font-weight="700" fill="#0f3d7a">Thickness d (厚度)</text>
+              <!-- Colder side badge -->
+              <rect x="434" y="34" width="126" height="104" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5" />
+              <text x="497" y="64" text-anchor="middle" font-size="13" font-weight="800" fill="#1d4ed8">Colder side</text>
+              <text x="497" y="81" text-anchor="middle" font-size="11.5" fill="#2563eb">较冷一面</text>
+              <text x="497" y="106" text-anchor="middle" font-size="16" font-weight="800" font-style="italic" fill="#1e3a8a">T_C</text>
+            </svg>
+            <div class="diagram-caption" data-zh="图 3.1a：热经墙壁从较热一面 (T_H) 传导至较冷一面 (T_C) 的热传递率公式与几何参数。" data-i18n-mode="inline">Fig. 3.1a: Rate of heat conduction through a wall of area A, thickness d and thermal conductivity &kappa;.</div>
+          </div>
+
+          <ol class="ws-list" start="3">
+            <li data-zh="在以下情况中，传导作用的热传递率下降 (↓)：<br/>(a) 墙的面积 {{e3c3_1a5}}<br/>(b) 墙两面的温差 {{e3c3_1a6}}<br/>(c) 墙的厚度 {{e3c3_1a7}}<br/>(d) 墙以导热率较 {{e3c3_1a8}} 的物料建造">
+              The rate of conduction through a wall decreases (<strong>&darr;</strong>) when:<br/>
+              (a) the area of the wall <span class="blank-wrap"><select class="blank-select" data-id="e3c3_1a5" data-ans="decreases|↓|减小|减少"><option value="">--</option><option>increases</option><option>decreases</option></select><span class="teacher-ans">decreases</span></span><br/>
+              (b) the temperature difference between the two sides of the wall <span class="blank-wrap"><select class="blank-select" data-id="e3c3_1a6" data-ans="decreases|↓|减小|减少"><option value="">--</option><option>increases</option><option>decreases</option></select><span class="teacher-ans">decreases</span></span><br/>
+              (c) the thickness of the wall <span class="blank-wrap"><select class="blank-select" data-id="e3c3_1a7" data-ans="increases|↑|增大|增加"><option value="">--</option><option>increases</option><option>decreases</option></select><span class="teacher-ans">increases</span></span><br/>
+              (d) material with <span class="blank-wrap"><input class="blank" data-id="e3c3_1a8" data-ans="lower|低|较低|較低" style="width:85px;" /><span class="teacher-ans">lower</span></span> thermal conductivity is used to make the wall.
+            </li>
+          </ol>
+
+          <!-- Quick Check 1 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 1</span>
+              <button class="btn btn-sm no-print" data-toggle="e3c3-qc1-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="温室的屋顶和墙壁由 3 cm 厚的玻璃建成，总面积为 140 m²。室内的温度是 30 °C，室外的温度是 12 °C。玻璃的导热率是 1.05 W m⁻¹ K⁻¹。<br/>(a) 写出热传导的方向。<br/>(b) 求热以传导作用通过建筑物外壳的传递率。">
+              The roof and walls of a greenhouse are made of 3-cm thick glass with a total area of 140 m<sup>2</sup>. The temperatures inside and outside the greenhouse are 30 &deg;C and 12 &deg;C respectively. The thermal conductivity of glass is 1.05 W m<sup>&minus;1</sup> K<sup>&minus;1</sup>.<br/>
+              (a) State the direction of heat transfer by conduction.<br/>
+              (b) Find the rate of conduction through the building envelope.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 热由 {{e3c3_qc1a1}}（室内／室外）传递至 {{e3c3_qc1a2}}（室内／室外）。">
+                (a) Heat is transferred from <span class="blank-wrap"><input class="blank" data-id="e3c3_qc1a1" data-ans="indoor|室内|室內" style="width:90px;" /><span class="teacher-ans">indoor</span></span> (indoor / outdoor) to <span class="blank-wrap"><input class="blank" data-id="e3c3_qc1a2" data-ans="outdoor|室外" style="width:90px;" /><span class="teacher-ans">outdoor</span></span> (indoor / outdoor).
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 传递率 = <em>Q</em> / <em>t</em> = {{e3c3_qc1b1}} = {{e3c3_qc1b2}} W">
+                (b) Rate of conduction = <span class="math-var">Q</span> / <span class="math-var">t</span> = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc1b1" data-ans="κA(T_H - T_C)/d|kA(TH-TC)/d|κA(TH-TC)/d|kA(T_H-T_C)/d|κA(T_H-T_C)/d" style="width:145px;" /><span class="teacher-ans">&kappa;A(T<sub>H</sub> &minus; T<sub>C</sub>) / d</span></span> = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc1b2" data-ans="88 200|88200|88 200 W|88200 W|88.2 kW" style="width:95px;" /><span class="teacher-ans">88 200</span></span> W
+              </div>
+              <div id="e3c3-qc1-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 因室内 (30 °C) 高于室外 (12 °C)，热由室内传导至室外。(b) Q/t = κA(T_H − T_C)/d = 1.05 × 140 × (30 − 12) / 0.03 = 88 200 W（注意把厚度 3 cm 换算为 0.03 m）。">
+                Model Steps: (a) Indoor (30 &deg;C) &gt; Outdoor (12 &deg;C), so heat flows from indoor to outdoor. (b) Q/t = &kappa;A(T<sub>H</sub> &minus; T<sub>C</sub>)/d = 1.05 &times; 140 &times; (30 &minus; 12) / 0.03 = 88 200 W (convert 3 cm = 0.03 m).
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="4">
+            <li data-zh="有些楼宇的外壳结构复杂，有些以多层不同物料组成，计算热传递时，用热传送系数（简称 {{e3c3_1a9}}，符号为 <em>U</em>）会较方便。">
+              Some building envelopes have complex structures or are made up of multiple layers of different materials. In this case, we would consider the thermal transmittance (also known as <span class="blank-wrap"><input class="blank" data-id="e3c3_1a9" data-ans="U-value|U value|U值|U 值" style="width:105px;" /><span class="teacher-ans">U-value</span></span>) when calculating the heat transfer. The symbol of U-value is <em>U</em>.
+            </li>
+            <li data-zh="如果楼宇外壳由单一物料建造，厚度为 <em>d</em>，导热率为 <em>&kappa;</em>，那么它的 U 值就是：<br/><em>U</em> = {{e3c3_1a10}}">
+              For a structure made of a single substance of thickness <em>d</em> and thermal conductivity <em>&kappa;</em>, its U-value can be expressed as:<br/>
+              <div class="math-box">
+                <span class="math-var">U</span> = <span class="blank-wrap"><input class="blank" data-id="e3c3_1a10" data-ans="κ/d|k/d|κ / d|k / d" style="width:85px;" /><span class="teacher-ans">&kappa; / d</span></span>
+              </div>
+            </li>
+            <li data-zh="热通过墙壁的传导率可以 U 值 (<em>U</em>) 表达：<br/><em>Q</em> / <em>t</em> = {{e3c3_1a11}}">
+              The rate of conduction through a wall can be expressed in terms of <em>U</em> as follows:<br/>
+              <div class="math-box">
+                <span class="frac"><span class="num"><span class="math-var">Q</span></span><span class="den"><span class="math-var">t</span></span></span>
+                = <span class="blank-wrap"><input class="blank" data-id="e3c3_1a11" data-ans="UA(T_H - T_C)|UA(TH-TC)|UA(T_H-T_C)|UAΔT" style="width:140px;" /><span class="teacher-ans">UA(T<sub>H</sub> &minus; T<sub>C</sub>)</span></span>
+              </div>
+            </li>
+          </ol>
+
+          <!-- Quick Check 2 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 2</span>
+              <button class="btn btn-sm no-print" data-toggle="e3c3-qc2-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="墙壁的面积是 6 m²，厚度是 20 cm，U 值是 2.6 W m⁻² K⁻¹。墙壁两面的温差是 12 °C。求热通过墙壁的传递率。">
+              A wall has an area of 6 m<sup>2</sup> and a thickness of 20 cm. The U-value of the wall is 2.6 W m<sup>&minus;2</sup> K<sup>&minus;1</sup>. The temperature difference between the two surfaces of the wall is 12 &deg;C. Find the rate of heat transfer through the wall.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="热传递率 = {{e3c3_qc2_1}} = 2.6 × 6 × 12 = {{e3c3_qc2_2}} W">
+                Rate of heat transfer = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc2_1" data-ans="UA(T_H - T_C)|UA(TH-TC)|UA(T_H-T_C)|UAΔT" style="width:130px;" /><span class="teacher-ans">UA(T<sub>H</sub> &minus; T<sub>C</sub>)</span></span> = 2.6 &times; 6 &times; 12 = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc2_2" data-ans="187|187 W|187.2|187.2 W" style="width:80px;" /><span class="teacher-ans">187</span></span> W
+              </div>
+              <div id="e3c3-qc2-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：热传递率 = UA(T_H − T_C) = 2.6 × 6 × 12 = 187.2 W ≈ 187 W（U 值本身已包含厚度 d，故 20 cm 为冗余条件）。">
+                Model Steps: Rate of heat transfer = UA(T<sub>H</sub> &minus; T<sub>C</sub>) = 2.6 &times; 6 &times; 12 = 187.2 W &approx; 187 W. (Thickness 20 cm is already incorporated in the U-value.)
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Check 3 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 3</span>
+              <button class="btn btn-sm no-print" data-toggle="e3c3-qc3-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="墙壁由一层混凝土和一层矿物棉组成，两层物料之间没有空隙。混凝土层的 U 值是 <em>U</em><sub>C</sub>，矿物棉层的 U 值是 <em>U</em><sub>M</sub>。把墙壁的 U 值 <em>U</em> 以 <em>U</em><sub>C</sub> 和 <em>U</em><sub>M</sub> 表达。">
+              A wall is composed of a concrete layer and a mineral wool layer. There is no air gap between them. The U-values of the concrete layer and the mineral wool layer are <em>U</em><sub>C</sub> and <em>U</em><sub>M</sub> respectively. Express the U-value of the wall <em>U</em> in terms of <em>U</em><sub>C</sub> and <em>U</em><sub>M</sub>.
+            </div>
+
+            <!-- SVG 2: Composite Wall -->
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 500 132" style="max-width:480px;">
+                <rect x="95" y="22" width="140" height="82" fill="#cbd5e1" stroke="#334155" stroke-width="1.8" />
+                <text x="165" y="55" text-anchor="middle" font-size="12" font-weight="800" fill="#1e293b">Concrete 混凝土</text>
+                <text x="165" y="73" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">U_C , ΔT_C</text>
+                <rect x="235" y="22" width="140" height="82" fill="#fef08a" stroke="#a16207" stroke-width="1.8" />
+                <text x="305" y="55" text-anchor="middle" font-size="12" font-weight="800" fill="#713f12">Mineral wool 矿物棉</text>
+                <text x="305" y="73" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400e">U_M , ΔT_M</text>
+                <line x1="30" y1="63" x2="88" y2="63" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arrRed)" />
+                <text x="56" y="52" text-anchor="middle" font-size="12" font-weight="800" fill="#b91c1c">r</text>
+                <line x1="382" y1="63" x2="455" y2="63" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arrRed)" />
+                <text x="418" y="52" text-anchor="middle" font-size="12" font-weight="800" fill="#b91c1c">r</text>
+                <line x1="95" y1="118" x2="375" y2="118" stroke="#0f3d7a" stroke-width="1.5" marker-start="url(#arrSlate)" marker-end="url(#arrSlate)" />
+                <text x="235" y="130" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f3d7a">Whole wall 整幅墙: U, ΔT = ΔT_C + ΔT_M</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="设 &Delta;<em>T</em><sub>C</sub>、&Delta;<em>T</em><sub>M</sub> 和 &Delta;<em>T</em> 分别为混凝土层、矿物棉层和整幅墙壁两面之间的温差。<br/>通过每层物料的热传递率与通过整幅墙的热传递率相同，设这热传递率为 <em>r</em>。">
+                Let &Delta;<em>T</em><sub>C</sub>, &Delta;<em>T</em><sub>M</sub> and &Delta;<em>T</em> be the temperature difference across the concrete layer, the mineral wool layer and the whole wall respectively.<br/>
+                The rate of heat transfer through each layer and through the whole wall should be the same. Let the rate be <em>r</em>.
+              </div>
+              <div style="margin-top:6px;" data-zh="考虑混凝土层：<em>r</em> = <em>U</em><sub>C</sub><em>A</em>&Delta;<em>T</em><sub>C</sub> &rArr; &Delta;<em>T</em><sub>C</sub> = {{e3c3_qc3_1}}">
+                For the concrete layer, <em>r</em> = <em>U</em><sub>C</sub><em>A</em>&Delta;<em>T</em><sub>C</sub> &rArr; &Delta;<em>T</em><sub>C</sub> = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc3_1" data-ans="r/(U_C A)|r/(UCA)|r/U_CA|r/UCA" style="width:105px;" /><span class="teacher-ans">r / (U<sub>C</sub>A)</span></span>
+              </div>
+              <div style="margin-top:5px;" data-zh="考虑矿物棉层：<em>r</em> = <em>U</em><sub>M</sub><em>A</em>&Delta;<em>T</em><sub>M</sub> &rArr; &Delta;<em>T</em><sub>M</sub> = {{e3c3_qc3_2}}">
+                For the mineral wool layer, <em>r</em> = <em>U</em><sub>M</sub><em>A</em>&Delta;<em>T</em><sub>M</sub> &rArr; &Delta;<em>T</em><sub>M</sub> = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc3_2" data-ans="r/(U_M A)|r/(UMA)|r/U_MA|r/UMA" style="width:105px;" /><span class="teacher-ans">r / (U<sub>M</sub>A)</span></span>
+              </div>
+              <div style="margin-top:5px;" data-zh="考虑整幅墙：<em>r</em> = {{e3c3_qc3_3}} &rArr; &Delta;<em>T</em> = {{e3c3_qc3_4}}">
+                For the whole wall, <em>r</em> = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc3_3" data-ans="UAΔT|U A ΔT|UA(ΔT)|UAdeltaT" style="width:90px;" /><span class="teacher-ans">UA&Delta;T</span></span> &rArr; &Delta;<em>T</em> = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc3_4" data-ans="r/(UA)|r/(U A)|r/UA" style="width:95px;" /><span class="teacher-ans">r / (UA)</span></span>
+              </div>
+              <div style="margin-top:5px;" data-zh="由于 &Delta;<em>T</em> = &Delta;<em>T</em><sub>C</sub> + &Delta;<em>T</em><sub>M</sub>，<br/>1 / <em>U</em> = {{e3c3_qc3_5}}<br/><em>U</em> = {{e3c3_qc3_6}}">
+                Since &Delta;<em>T</em> = &Delta;<em>T</em><sub>C</sub> + &Delta;<em>T</em><sub>M</sub>,<br/>
+                1 / <em>U</em> = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc3_5" data-ans="1/U_C + 1/U_M|1/UC + 1/UM|1/U_C+1/U_M|1/UC+1/UM" style="width:145px;" /><span class="teacher-ans">1/U<sub>C</sub> + 1/U<sub>M</sub></span></span><br/>
+                <em>U</em> = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc3_6" data-ans="U_C U_M / (U_C + U_M)|UCUM/(UC+UM)|U_CU_M/(U_C+U_M)|(U_C U_M)/(U_C + U_M)" style="width:175px;" /><span class="teacher-ans">U<sub>C</sub>U<sub>M</sub> / (U<sub>C</sub> + U<sub>M</sub>)</span></span>
+              </div>
+              <div id="e3c3-qc3-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：由 r/(UA) = r/(U_C A) + r/(U_M A)，两边约去 r/A 得 1/U = 1/U_C + 1/U_M = (U_C + U_M)/(U_C U_M)，因此 U = U_C U_M / (U_C + U_M)（类比电阻并联的公式形式）。">
+                Model Steps: r/(UA) = r/(U<sub>C</sub>A) + r/(U<sub>M</sub>A) &rArr; 1/U = 1/U<sub>C</sub> + 1/U<sub>M</sub> = (U<sub>C</sub> + U<sub>M</sub>)/(U<sub>C</sub>U<sub>M</sub>) &rArr; U = U<sub>C</sub>U<sub>M</sub> / (U<sub>C</sub> + U<sub>M</sub>).
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="总热传送值 / 总热转移值 (OTTV)" data-i18n-mode="inline">Overall Thermal Transfer Value (OTTV)</h3></div>
+          <ol class="ws-list">
+            <li data-zh="为了估算楼宇的能源效益，我们会采用总热传送值（又称总热转移值，简称 {{e3c3_1b1}}），它的定义为：热以 {{e3c3_1b3}} 作用和 {{e3c3_1b4}} 作用通过楼宇外壳每单位面积进入室内的 {{e3c3_1b2}} 传递率。<br/>OTTV = {{e3c3_1b5}}<br/>其中 (<em>Q</em>/<em>t</em>)<sub>c</sub> 为传导作用的平均热传递率，(<em>Q</em>/<em>t</em>)<sub>r</sub> 为辐射作用的平均热传递率，<em>A</em><sub>T</sub> 为楼宇外壳的总面积。">
+              In order to estimate the energy efficiency of a building, the Overall Thermal Transfer Value, or <span class="blank-wrap"><input class="blank" data-id="e3c3_1b1" data-ans="OTTV" style="width:80px;" /><span class="teacher-ans">OTTV</span></span> for short, is used. It is defined as the <span class="blank-wrap"><input class="blank" data-id="e3c3_1b2" data-ans="average|平均" style="width:95px;" /><span class="teacher-ans">average</span></span> rate of heat gain per unit area into a building through the building envelope by both <span class="blank-wrap"><input class="blank" data-id="e3c3_1b3" data-ans="conduction|传导|傳導" style="width:110px;" /><span class="teacher-ans">conduction</span></span> and <span class="blank-wrap"><input class="blank" data-id="e3c3_1b4" data-ans="radiation|辐射|輻射" style="width:105px;" /><span class="teacher-ans">radiation</span></span>.<br/>
+              <div class="math-box">
+                OTTV = <span class="blank-wrap"><input class="blank" data-id="e3c3_1b5" data-ans="((Q/t)_c + (Q/t)_r) / A_T|((Q/t)_c+(Q/t)_r)/A_T|(Q_c/t + Q_r/t)/A_T|(Qc/t+Qr/t)/AT|(P_c+P_r)/A_T" style="width:190px;" /><span class="teacher-ans">[(Q/t)<sub>c</sub> + (Q/t)<sub>r</sub>] / A<sub>T</sub></span></span>
+              </div><br/>
+              where (<em>Q</em>/<em>t</em>)<sub>c</sub> is the average rate of heat transfer due to conduction, (<em>Q</em>/<em>t</em>)<sub>r</sub> is the average rate of heat transfer due to radiation, and <em>A</em><sub>T</sub> is the total area of the building envelope.
+            </li>
+            <li data-zh="计算 OTTV 时，我们不会用 {{e3c3_1b6}} 的温差，而是用等效温差（又称有效温差）。这数值包含了不同季节的温度变化，以及其他影响热传递的因素（例如墙壁的座向）。">
+              In calculating OTTV, we do not use the <span class="blank-wrap"><input class="blank" data-id="e3c3_1b6" data-ans="instantaneous|某一时刻|某一時刻|瞬时|瞬時" style="width:130px;" /><span class="teacher-ans">instantaneous</span></span> value of the temperature difference, but a value called the equivalent temperature difference. This value accounts for the temperature variations across the seasons and other factors affecting heat transfer (e.g. the orientation of a wall).
+            </li>
+            <li data-zh="楼宇的 OTTV 愈小，通过外壳的热传递率便愈 {{e3c3_1b7}}，因此可 {{e3c3_1b8}} 空调机的用电量。">
+              The smaller the OTTV of a building, the <span class="blank-wrap"><input class="blank" data-id="e3c3_1b7" data-ans="lower|低|较低|較低|小" style="width:80px;" /><span class="teacher-ans">lower</span></span> the rate of heat transfer through the building envelope. Therefore, the electricity consumption for air conditioning can be <span class="blank-wrap"><input class="blank" data-id="e3c3_1b8" data-ans="reduced|减少|減少|降低" style="width:95px;" /><span class="teacher-ans">reduced</span></span>.
+            </li>
+          </ol>
+
+          <!-- SVG 3: Building Envelope Heat Gain & OTTV -->
+          <div class="diagram-card" style="margin:12px 0;">
+            <svg viewBox="0 0 600 205" style="max-width:580px;">
+              <defs>
+                <marker id="arrOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c" />
+                </marker>
+                <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706" />
+                </marker>
+              </defs>
+              <!-- Sky & Sun -->
+              <rect x="8" y="8" width="584" height="189" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+              <circle cx="72" cy="48" r="20" fill="#fde047" stroke="#eab308" stroke-width="2" />
+              <text x="72" y="52" text-anchor="middle" font-size="11" font-weight="800" fill="#854d0e">Sun</text>
+              <!-- Building Box -->
+              <rect x="175" y="58" width="235" height="122" fill="#e0f2fe" stroke="#0f3d7a" stroke-width="2.5" />
+              <!-- Roof slab -->
+              <rect x="168" y="48" width="249" height="12" rx="2" fill="#64748b" stroke="#334155" stroke-width="1.4" />
+              <!-- Glass Windows -->
+              <rect x="171" y="92" width="8" height="48" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5" />
+              <rect x="406" y="92" width="8" height="48" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5" />
+              <!-- Interior AC unit -->
+              <rect x="242" y="138" width="102" height="32" rx="5" fill="#ffffff" stroke="#0284c7" stroke-width="1.5" />
+              <text x="293" y="152" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0369a1">Air-conditioned</text>
+              <text x="293" y="164" text-anchor="middle" font-size="10" fill="#0284c7">空调室内空间</text>
+              <!-- Conduction through roof -->
+              <line x1="292" y1="16" x2="292" y2="74" stroke="#ea580c" stroke-width="2.6" marker-end="url(#arrOrange)" />
+              <text x="366" y="34" text-anchor="middle" font-size="10.5" font-weight="700" fill="#c2410c">Conduction (roof) 屋顶传导</text>
+              <!-- Radiation through window -->
+              <line x1="94" y1="62" x2="225" y2="112" stroke="#d97706" stroke-width="2.6" stroke-dasharray="5 3" marker-end="url(#arrAmber)" />
+              <text x="92" y="102" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">Solar radiation</text>
+              <text x="92" y="116" text-anchor="middle" font-size="10" fill="#b45309">太阳辐射 (Q/t)_r</text>
+              <!-- Conduction through wall -->
+              <line x1="125" y1="156" x2="205" y2="156" stroke="#ea580c" stroke-width="2.6" marker-end="url(#arrOrange)" />
+              <text x="92" y="152" text-anchor="middle" font-size="10.5" font-weight="700" fill="#c2410c">Wall conduction</text>
+              <text x="92" y="166" text-anchor="middle" font-size="10" fill="#c2410c">墙壁传导 (Q/t)_c</text>
+              <!-- OTTV summary box -->
+              <rect x="430" y="64" width="150" height="106" rx="8" fill="#ffffff" stroke="#0f3d7a" stroke-width="1.6" />
+              <text x="505" y="84" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f3d7a">OTTV Formula</text>
+              <text x="505" y="104" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">[(Q/t)_c + (Q/t)_r] / A_T</text>
+              <text x="505" y="124" text-anchor="middle" font-size="10" fill="#475569">Unit: W m⁻²</text>
+              <text x="505" y="142" text-anchor="middle" font-size="10" font-weight="700" fill="#15803d">Smaller OTTV →</text>
+              <text x="505" y="156" text-anchor="middle" font-size="10" fill="#15803d">Less AC electricity</text>
+            </svg>
+            <div class="diagram-caption" data-zh="图 3.1b：经屋顶、外墙传导与窗户太阳辐射进入楼宇外壳的总热转移值 (OTTV) 示意图。" data-i18n-mode="inline">Fig. 3.1b: Building envelope heat gain via conduction (walls, roof, windows) and solar radiation (windows).</div>
+          </div>
+
+          <!-- Quick Check 4 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button class="btn btn-sm no-print" data-toggle="e3c3-qc4-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="某大楼外墙和屋顶的 U 值都是 0.5 W m⁻² K⁻¹，总面积是 5000 m²，窗户的总面积则是 1000 m²。大楼内外的等效温差是 6 °C，热通过窗户每单位面积的传递率为 110 W m⁻²，求大楼的 OTTV。">
+              The walls and the roof of a building have the same U-value of 0.5 W m<sup>&minus;2</sup> K<sup>&minus;1</sup> and a total area of 5000 m<sup>2</sup>. The total area of the windows is 1000 m<sup>2</sup>. The equivalent temperature difference between the interior and the exterior of the building is 6 &deg;C. The rate of heat gain per unit area through the windows is 110 W m<sup>&minus;2</sup>. Find the OTTV of the building.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(<em>Q</em>/<em>t</em>)<sub>c</sub> = <em>UA</em>(<em>T</em><sub>H</sub> &minus; <em>T</em><sub>C</sub>) = 0.5 × 5000 × 6 = {{e3c3_qc4_1}} W">
+                (<em>Q</em>/<em>t</em>)<sub>c</sub> = <em>UA</em>(<em>T</em><sub>H</sub> &minus; <em>T</em><sub>C</sub>) = 0.5 &times; 5000 &times; 6 = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc4_1" data-ans="15 000|15000|15 000 W|15000 W" style="width:90px;" /><span class="teacher-ans">15 000</span></span> W
+              </div>
+              <div style="margin-top:5px;" data-zh="(<em>Q</em>/<em>t</em>)<sub>r</sub> = 110 × 1000 = {{e3c3_qc4_2}} W">
+                (<em>Q</em>/<em>t</em>)<sub>r</sub> = 110 &times; 1000 = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc4_2" data-ans="110 000|110000|110 000 W|110000 W" style="width:95px;" /><span class="teacher-ans">110 000</span></span> W
+              </div>
+              <div style="margin-top:5px;" data-zh="<em>A</em><sub>T</sub> = 5000 + 1000 = {{e3c3_qc4_3}} m²">
+                <em>A</em><sub>T</sub> = 5000 + 1000 = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc4_3" data-ans="6000|6 000|6000 m2|6000 m²" style="width:85px;" /><span class="teacher-ans">6000</span></span> m<sup>2</sup>
+              </div>
+              <div style="margin-top:5px;" data-zh="OTTV = [(<em>Q</em>/<em>t</em>)<sub>c</sub> + (<em>Q</em>/<em>t</em>)<sub>r</sub>] / <em>A</em><sub>T</sub> = (15 000 + 110 000) / 6000 = {{e3c3_qc4_4}} W m⁻²">
+                OTTV = [(<em>Q</em>/<em>t</em>)<sub>c</sub> + (<em>Q</em>/<em>t</em>)<sub>r</sub>] / <em>A</em><sub>T</sub> = (15 000 + 110 000) / 6000 = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc4_4" data-ans="20.8|20.8 W m-2|20.8 W m⁻²" style="width:85px;" /><span class="teacher-ans">20.8</span></span> W m<sup>&minus;2</sup>
+              </div>
+              <div id="e3c3-qc4-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(Q/t)_c = 0.5 × 5000 × 6 = 15 000 W；(Q/t)_r = 110 × 1000 = 110 000 W；A_T = 5000 + 1000 = 6000 m²；OTTV = (15 000 + 110 000) / 6000 = 20.83 ≈ 20.8 W m⁻²。">
+                Model Steps: (Q/t)<sub>c</sub> = 15 000 W; (Q/t)<sub>r</sub> = 110 000 W; A<sub>T</sub> = 6000 m<sup>2</sup>; OTTV = (15 000 + 110 000) / 6000 = 20.83 &approx; 20.8 W m<sup>&minus;2</sup>.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="改善楼宇的能源效益" data-i18n-mode="inline">Improving energy efficiency of buildings</h3></div>
+          <ol class="ws-list">
+            <li data-zh="设计精良的楼宇能 {{e3c3_1c1}} 隔热，并能充分利用 {{e3c3_1c2}} 作照明。">
+              A well-designed building should have a <span class="blank-wrap"><input class="blank" data-id="e3c3_1c1" data-ans="good|有效|良好" style="width:80px;" /><span class="teacher-ans">good</span></span> thermal insulation and allow suitable amount of <span class="blank-wrap"><input class="blank" data-id="e3c3_1c2" data-ans="daylight|天然光|自然光|日光" style="width:95px;" /><span class="teacher-ans">daylight</span></span> to enter the building for illumination.
+            </li>
+            <li data-zh="要减少通过外墙和屋顶的热传递，可以：<br/>(a) 安装 {{e3c3_1c3}} 物料以减少传导作用的热传递；<br/>(b) 把楼宇外壳涂成 {{e3c3_1c4}} 色，以降低外壳的温度。">
+              Methods to reduce heat transfer through walls and roofs:<br/>
+              (a) Adding <span class="blank-wrap"><input class="blank" data-id="e3c3_1c3" data-ans="insulating|隔热|隔熱|绝热|絕熱" style="width:105px;" /><span class="teacher-ans">insulating</span></span> materials to reduce heat transfer by conduction;<br/>
+              (b) Painting the outer surface with a <span class="blank-wrap"><input class="blank" data-id="e3c3_1c4" data-ans="light colour|light|浅|淺|浅色|淺色" style="width:85px;" /><span class="teacher-ans">light</span></span> colour to lower the temperature of the outer surface.
+            </li>
+            <li data-zh="要减少通过窗户的热传递，可以：<br/>(a) 使用双层玻璃窗以减少 {{e3c3_1c5}} 作用的热传递；<br/>(b) 在窗户上贴上太阳隔热膜，以减少 {{e3c3_1c6}} 作用的热传递；<br/>(c) 安装遮阳装置以减少 {{e3c3_1c7}} 直射入窗户。">
+              Methods to reduce heat transfer through windows:<br/>
+              (a) Using double-glazed window to reduce heat transfer by <span class="blank-wrap"><input class="blank" data-id="e3c3_1c5" data-ans="conduction|传导|傳導" style="width:110px;" /><span class="teacher-ans">conduction</span></span>;<br/>
+              (b) Installing solar control window films to reduce heat gain due to <span class="blank-wrap"><input class="blank" data-id="e3c3_1c6" data-ans="radiation|辐射|輻射" style="width:105px;" /><span class="teacher-ans">radiation</span></span>;<br/>
+              (c) Installing sun-shading devices to reduce the amount of <span class="blank-wrap"><input class="blank" data-id="e3c3_1c7" data-ans="sunlight|solar radiation|阳光|陽光|太阳光|太陽光" style="width:105px;" /><span class="teacher-ans">sunlight</span></span> falling directly on the windows.
+            </li>
+          </ol>
+
+          <!-- SVG 4: Double-glazed Window & Sun-shading -->
+          <div class="diagram-card" style="margin:12px 0;">
+            <svg viewBox="0 0 580 165" style="max-width:560px;">
+              <!-- Left Panel: Double-glazed window -->
+              <rect x="10" y="10" width="270" height="145" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+              <text x="145" y="29" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f3d7a">Double-glazed Window 双层玻璃窗</text>
+              <rect x="86" y="42" width="16" height="84" fill="#bae6fd" stroke="#0284c7" stroke-width="1.6" />
+              <rect x="102" y="42" width="38" height="84" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 2" />
+              <rect x="140" y="42" width="16" height="84" fill="#bae6fd" stroke="#0284c7" stroke-width="1.6" />
+              <!-- Solar control film line -->
+              <line x1="102" y1="42" x2="102" y2="126" stroke="#7c3aed" stroke-width="2.5" />
+              <text x="121" y="78" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">Air /</text>
+              <text x="121" y="90" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">Argon</text>
+              <text x="121" y="102" text-anchor="middle" font-size="9" fill="#64748b">空气层</text>
+              <text x="48" y="68" text-anchor="middle" font-size="10" font-weight="700" fill="#b91c1c">Outdoor</text>
+              <text x="48" y="81" text-anchor="middle" font-size="9.5" fill="#b91c1c">室外高温</text>
+              <text x="218" y="68" text-anchor="middle" font-size="10" font-weight="700" fill="#1d4ed8">Indoor</text>
+              <text x="218" y="81" text-anchor="middle" font-size="9.5" fill="#1d4ed8">室内低温</text>
+              <text x="145" y="144" text-anchor="middle" font-size="9.8" fill="#475569">Trapped gas cuts conduction; film reflects IR</text>
+
+              <!-- Right Panel: Sun-shading & Light Colour -->
+              <rect x="300" y="10" width="270" height="145" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+              <text x="435" y="29" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f3d7a">Sun-shading &amp; Light Paint 遮阳与浅色外墙</text>
+              <!-- Wall + Overhang -->
+              <rect x="445" y="42" width="22" height="90" fill="#f8fafc" stroke="#334155" stroke-width="1.8" />
+              <rect x="449" y="68" width="14" height="44" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.5" />
+              <rect x="405" y="60" width="42" height="8" rx="2" fill="#475569" />
+              <!-- Sun rays blocked -->
+              <circle cx="338" cy="48" r="11" fill="#fde047" stroke="#eab308" stroke-width="1.6" />
+              <line x1="351" y1="53" x2="404" y2="62" stroke="#f59e0b" stroke-width="2" />
+              <line x1="349" y1="59" x2="412" y2="66" stroke="#f59e0b" stroke-width="2" />
+              <text x="364" y="88" text-anchor="middle" font-size="9.8" font-weight="700" fill="#b45309">Shading device</text>
+              <text x="364" y="100" text-anchor="middle" font-size="9.5" fill="#b45309">遮阳板阻挡直射</text>
+              <text x="518" y="82" text-anchor="middle" font-size="9.8" font-weight="700" fill="#0f3d7a">Light outer</text>
+              <text x="518" y="94" text-anchor="middle" font-size="9.8" font-weight="700" fill="#0f3d7a">coat 浅色外墙</text>
+              <text x="435" y="144" text-anchor="middle" font-size="9.8" fill="#475569">Blocks direct sunlight &amp; lowers wall temperature</text>
+            </svg>
+          </div>
+
+          <!-- Student Sketch Pad -->
+          <div class="canvas-shell no-print">
+            <div class="canvas-bar">
+              <span data-zh="✏️ 随堂草图区：画出节能楼宇外壳（标注隔热层、双层玻璃窗、遮阳装置或双层墙温度分布）" data-i18n-mode="inline">✏️ Sketch Pad: Draw an energy-efficient building envelope or composite wall notes</span>
+              <div class="pen-group">
+                <button type="button" class="pen-dot active" data-color="#0f172a" style="background:#0f172a;" title="Black"></button>
+                <button type="button" class="pen-dot" data-color="#2563eb" style="background:#2563eb;" title="Blue"></button>
+                <button type="button" class="pen-dot" data-color="#dc2626" style="background:#dc2626;" title="Red"></button>
+                <button type="button" class="pen-dot" data-color="#16a34a" style="background:#16a34a;" title="Green"></button>
+                <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+              </div>
+            </div>
+            <canvas class="draw-pad" width="840" height="195"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 3.2 ENERGY EFFICIENCY IN TRANSPORTATION              -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s3-2">
+        <div class="sec-banner"><span class="sec-num">3.2</span><h2 class="sec-name" data-zh="交通工具的能源效益" data-i18n-mode="inline">Energy efficiency in transportation</h2></div>
+
+        <!-- PART A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="化石燃料车" data-i18n-mode="inline">Fossil-fuel vehicles</h3></div>
+          <ol class="ws-list">
+            <li data-zh="化石燃料车用 {{e3c3_2a1}} 燃机来提供动力，大部分能量都只是把汽车和周围的空气加热，变成废热（{{e3c3_2a2}} 能）。">
+              It uses an <span class="blank-wrap"><input class="blank" data-id="e3c3_2a1" data-ans="internal|内|內|内燃机|內燃機" style="width:90px;" /><span class="teacher-ans">internal</span></span> combustion engine for propulsion. Much of the energy is wasted in heating up the vehicle and the air around it (i.e. turned into <span class="blank-wrap"><input class="blank" data-id="e3c3_2a2" data-ans="internal|内|內" style="width:90px;" /><span class="teacher-ans">internal</span></span> energy).
+            </li>
+            <li data-zh="化石燃料车以 {{e3c3_2a3}} 来制动（即煞车），车子所有 {{e3c3_2a4}} 能都会消耗掉，变成内能和声能。<br/><strong>能量转换：</strong>化石燃料的 {{e3c3_2a5}} 能 &rarr;（内燃机）&rarr; 汽车的 {{e3c3_2a6}} 能（+ 废热 / 内能）">
+              It brakes by making use of <span class="blank-wrap"><input class="blank" data-id="e3c3_2a3" data-ans="friction|摩擦力|摩擦" style="width:95px;" /><span class="teacher-ans">friction</span></span>. All the <span class="blank-wrap"><input class="blank" data-id="e3c3_2a4" data-ans="kinetic|动|動" style="width:85px;" /><span class="teacher-ans">kinetic</span></span> energy of the vehicle is wasted and becomes internal energy and sound energy.<br/>
+              <strong>Energy conversion:</strong> <span class="blank-wrap"><input class="blank" data-id="e3c3_2a5" data-ans="chemical|chemical energy|化学|化學|化学能|化學能" style="width:95px;" /><span class="teacher-ans">chemical</span></span> energy (of fossil fuel) &rarr; (combustion engine) &rarr; <span class="blank-wrap"><input class="blank" data-id="e3c3_2a6" data-ans="kinetic|kinetic energy|动|動|动能|動能" style="width:90px;" /><span class="teacher-ans">kinetic</span></span> energy (of vehicle) (+ wasted internal energy).
+            </li>
+            <li data-zh="化石燃料车会排放 {{e3c3_2a7}} 气体和空气污染物。">
+              It produces <span class="blank-wrap"><input class="blank" data-id="e3c3_2a7" data-ans="greenhouse|温室|溫室" style="width:110px;" /><span class="teacher-ans">greenhouse</span></span> gases and air pollutants.
+            </li>
+          </ol>
+        </div>
+
+        <!-- PART B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="电动车 (EV)" data-i18n-mode="inline">Electric vehicles (EV)</h3></div>
+          <ol class="ws-list">
+            <li data-zh="在电动车中，可充电电池组把 {{e3c3_2b1}} 能转换为电能，然后 {{e3c3_2b2}} 把电能转换为汽车的动能，驱动汽车前进。">
+              Its rechargeable batteries convert <span class="blank-wrap"><input class="blank" data-id="e3c3_2b1" data-ans="chemical|化学|化學" style="width:95px;" /><span class="teacher-ans">chemical</span></span> energy into electrical energy. Then the electric <span class="blank-wrap"><input class="blank" data-id="e3c3_2b2" data-ans="motor|electric motor|电动机|電動機" style="width:90px;" /><span class="teacher-ans">motor</span></span> propels the vehicle by converting the electrical energy into the kinetic energy of the vehicle.
+            </li>
+            <li data-zh="电动车配备 {{e3c3_2b3}} 系统，制动时，电动机会变成 {{e3c3_2b4}}，把汽车的动能转换成 {{e3c3_2b5}} 能，{{e3c3_2b6}} 把这些电能储存起来（转化为化学能），而汽车则因动能减少而慢下来。">
+              It has a <span class="blank-wrap"><input class="blank" data-id="e3c3_2b3" data-ans="regenerative braking|再生制动|再生制動" style="width:155px;" /><span class="teacher-ans">regenerative braking</span></span> system. During braking, the motor acts as a <span class="blank-wrap"><input class="blank" data-id="e3c3_2b4" data-ans="generator|electric generator|发电机|發電機" style="width:105px;" /><span class="teacher-ans">generator</span></span>. The generator converts the kinetic energy into <span class="blank-wrap"><input class="blank" data-id="e3c3_2b5" data-ans="electrical|电|電" style="width:95px;" /><span class="teacher-ans">electrical</span></span> energy, which is then stored in the <span class="blank-wrap"><input class="blank" data-id="e3c3_2b6" data-ans="batteries|battery|battery pack|电池组|電池組|电池|電池" style="width:95px;" /><span class="teacher-ans">batteries</span></span> as chemical energy for later use. In this way, the vehicle loses kinetic energy and slows down.
+            </li>
+          </ol>
+
+          <!-- SVG 5: EV Powertrain & Regenerative Braking -->
+          <div class="diagram-card" style="margin:12px 0;">
+            <svg viewBox="0 0 600 175" style="max-width:580px;">
+              <defs>
+                <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+                </marker>
+                <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a" />
+                </marker>
+              </defs>
+              <!-- Chassis outline -->
+              <rect x="14" y="14" width="572" height="148" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+              <text x="300" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0f3d7a">Electric Vehicle (EV) Powertrain &amp; Regenerative Braking 电动车动力与再生制动</text>
+              <!-- Batteries -->
+              <rect x="34" y="54" width="132" height="66" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+              <text x="100" y="82" text-anchor="middle" font-size="12" font-weight="800" fill="#1e3a8a">Batteries</text>
+              <text x="100" y="99" text-anchor="middle" font-size="11" fill="#1d4ed8">电池组 (Chemical)</text>
+              <!-- Motor / Generator -->
+              <rect x="226" y="54" width="148" height="66" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+              <text x="300" y="80" text-anchor="middle" font-size="11.5" font-weight="800" fill="#312e81">Electric Motor /</text>
+              <text x="300" y="95" text-anchor="middle" font-size="11.5" font-weight="800" fill="#312e81">Generator</text>
+              <text x="300" y="110" text-anchor="middle" font-size="10" fill="#4338ca">电动机 / 发电机</text>
+              <!-- Wheels / Regenerative Braking -->
+              <rect x="434" y="54" width="132" height="66" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2" />
+              <text x="500" y="80" text-anchor="middle" font-size="11.5" font-weight="800" fill="#14532d">Wheels &amp; Regen</text>
+              <text x="500" y="95" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">Braking System</text>
+              <text x="500" y="110" text-anchor="middle" font-size="10" fill="#15803d">车轮 / 再生制动系统</text>
+              <!-- Travelling arrows (top, blue) -->
+              <line x1="168" y1="72" x2="222" y2="72" stroke="#2563eb" stroke-width="2.8" marker-end="url(#arrBlue)" />
+              <line x1="376" y1="72" x2="430" y2="72" stroke="#2563eb" stroke-width="2.8" marker-end="url(#arrBlue)" />
+              <!-- Braking arrows (bottom, green dashed) -->
+              <line x1="432" y1="102" x2="378" y2="102" stroke="#16a34a" stroke-width="2.8" stroke-dasharray="5 3" marker-end="url(#arrGreen)" />
+              <line x1="224" y1="102" x2="170" y2="102" stroke="#16a34a" stroke-width="2.8" stroke-dasharray="5 3" marker-end="url(#arrGreen)" />
+              <!-- Legend -->
+              <line x1="92" y1="142" x2="128" y2="142" stroke="#2563eb" stroke-width="2.8" marker-end="url(#arrBlue)" />
+              <text x="136" y="146" font-size="10.5" font-weight="700" fill="#1d4ed8">Blue: Travelling 行驶</text>
+              <line x1="330" y1="142" x2="366" y2="142" stroke="#16a34a" stroke-width="2.8" stroke-dasharray="5 3" marker-end="url(#arrGreen)" />
+              <text x="374" y="146" font-size="10.5" font-weight="700" fill="#15803d">Green: Braking 制动</text>
+            </svg>
+            <div style="width:100%; font-size:13.5px; padding:4px 8px;" data-zh="<strong>图例填空：</strong><br/>&bull; 蓝色实线箭头：{{e3c3_2b7}} 时的能量流动<br/>&bull; 绿色虚线箭头：{{e3c3_2b8}} 时的能量流动<br/>&bull; <strong>能量转换链：</strong>化学能（电池组）&rlhar; {{e3c3_2b9}} 能 &rlhar; 动能（汽车）">
+              <strong>Diagram labels:</strong><br/>
+              &bull; Blue solid arrow: energy flow in <span class="blank-wrap"><input class="blank" data-id="e3c3_2b7" data-ans="travelling|traveling|driving|行驶|行駛" style="width:100px;" /><span class="teacher-ans">travelling</span></span><br/>
+              &bull; Green dashed arrow: energy flow in <span class="blank-wrap"><input class="blank" data-id="e3c3_2b8" data-ans="braking|制动|制動|煞车|煞車" style="width:95px;" /><span class="teacher-ans">braking</span></span><br/>
+              &bull; <strong>Energy flow chain:</strong> chemical energy (batteries) &rlhar; <span class="blank-wrap"><input class="blank" data-id="e3c3_2b9" data-ans="electrical|电|電" style="width:95px;" /><span class="teacher-ans">electrical</span></span> energy &rlhar; kinetic energy (vehicle)
+            </div>
+          </div>
+
+          <ol class="ws-list" start="3">
+            <li data-zh="再生制动系统在 {{e3c3_2b10}} 速行驶时制动能力不强，也不能令汽车在斜坡上保持静止，所以电动车仍会使用 {{e3c3_2b11}} 制动。">
+              The regenerative braking system is not effective when the vehicle is moving at <span class="blank-wrap"><input class="blank" data-id="e3c3_2b10" data-ans="low|低" style="width:70px;" /><span class="teacher-ans">low</span></span> speeds. Also, it cannot lock the vehicle in position on a slope. Therefore, an electric vehicle still needs a <span class="blank-wrap"><input class="blank" data-id="e3c3_2b11" data-ans="frictional|friction|摩擦" style="width:95px;" /><span class="teacher-ans">frictional</span></span> braking system.
+            </li>
+            <li data-zh="与化石燃料车相比的优点：<br/>(a) 电动车不会直接排放 {{e3c3_2b12}} 和温室气体，可以改善市区的空气质素。<br/>(b) 电动车的能源效益较 {{e3c3_2b13}}，原因包括：<br/>&nbsp;&nbsp;(i) 电动机转换能量的效率 {{e3c3_2b14}} 于内燃机；<br/>&nbsp;&nbsp;(ii) 再生制动系统可回收部分 {{e3c3_2b15}} 能；<br/>&nbsp;&nbsp;(iii) 电动车短暂停下时，电动机不会消耗能量。<br/>(c) 行驶相同距离时，电动车的电费比化石燃料车的燃料费 {{e3c3_2b16}}。<br/>(d) 电动车很宁静。">
+              Advantages compared with a fossil-fuel vehicle:<br/>
+              (a) It does not directly emit <span class="blank-wrap"><input class="blank" data-id="e3c3_2b12" data-ans="air pollutants|pollutants|空气污染物|空氣污染物" style="width:125px;" /><span class="teacher-ans">air pollutants</span></span> and greenhouse gases, thereby improving the air quality in urban area.<br/>
+              (b) It is <span class="blank-wrap"><input class="blank" data-id="e3c3_2b13" data-ans="more|higher|高|较高|較高" style="width:75px;" /><span class="teacher-ans">more</span></span> energy efficient, because<br/>
+              &nbsp;&nbsp;(i) an electric motor is <span class="blank-wrap"><input class="blank" data-id="e3c3_2b14" data-ans="more|higher|高|较高|較高" style="width:75px;" /><span class="teacher-ans">more</span></span> efficient in energy conversion than a combustion engine;<br/>
+              &nbsp;&nbsp;(ii) some <span class="blank-wrap"><input class="blank" data-id="e3c3_2b15" data-ans="kinetic|动|動" style="width:85px;" /><span class="teacher-ans">kinetic</span></span> energy is recovered by the regenerative braking system;<br/>
+              &nbsp;&nbsp;(iii) the motor does not consume energy when the vehicle is stopped for a short time.<br/>
+              (c) The electricity cost is <span class="blank-wrap"><input class="blank" data-id="e3c3_2b16" data-ans="lower|less|低|较低|較低" style="width:80px;" /><span class="teacher-ans">lower</span></span> than the fuel cost per kilometre travelled.<br/>
+              (d) It is quieter.
+            </li>
+            <li data-zh="与化石燃料车相比的缺点：<br/>(a) 售价较高。<br/>(b) {{e3c3_2b17}} 很重，又会占用不少空间。<br/>(c) 充电所需的时间比补充燃料 {{e3c3_2b18}} 得多。<br/>(d) 香港的充电设施有限，充电不太方便。">
+              Disadvantages compared with a fossil-fuel vehicle:<br/>
+              (a) It is more expensive.<br/>
+              (b) The <span class="blank-wrap"><input class="blank" data-id="e3c3_2b17" data-ans="batteries|battery pack|电池组|電池組|电池|電池" style="width:95px;" /><span class="teacher-ans">batteries</span></span> are heavy and bulky.<br/>
+              (c) It takes <span class="blank-wrap"><input class="blank" data-id="e3c3_2b18" data-ans="longer|more|长|長|更长|更長" style="width:85px;" /><span class="teacher-ans">longer</span></span> time to charge the batteries than refilling petrol.<br/>
+              (d) The number of charging points in Hong Kong is limited.
+            </li>
+          </ol>
+
+          <!-- Quick Check 5 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 5</span>
+              <button class="btn btn-sm no-print" data-toggle="e3c3-qc5-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="质量为 1200 kg 的电动车沿倾斜角为 20° 的斜坡向下行驶了 75 m，从 8 m s⁻¹ 减速至静止。再生制动系统把汽车动能（与损失势能）的 30% 转化为电池组储存的化学能。在这减速过程中，电池储存了多少能量？">
+              An electric car of mass 1200 kg decelerates from 8 m s<sup>&minus;1</sup> to rest after travelling 75 m down a slope with an inclination of 20&deg;. The regenerative braking system converts 30% of the kinetic energy of the vehicle into the chemical energy in the batteries. What is the amount of energy stored in the battery during the deceleration?
+            </div>
+
+            <!-- SVG 6: Inclined Slope for QC5 -->
+            <div class="diagram-card" style="margin:10px 0;">
+              <svg viewBox="0 0 480 148" style="max-width:460px;">
+                <polygon points="65,30 415,126 65,126" fill="#f1f5f9" stroke="#334155" stroke-width="1.8" />
+                <!-- Angle arc -->
+                <path d="M 365 126 A 50 50 0 0 1 368 113" fill="none" stroke="#0f3d7a" stroke-width="1.6" />
+                <text x="348" y="121" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f3d7a">20°</text>
+                <!-- Car on slope -->
+                <g transform="translate(155,40) rotate(15.3)">
+                  <rect x="-24" y="-14" width="48" height="16" rx="4" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.5" />
+                  <circle cx="-14" cy="4" r="5" fill="#1e293b" />
+                  <circle cx="14" cy="4" r="5" fill="#1e293b" />
+                </g>
+                <!-- Motion arrow along slope -->
+                <line x1="185" y1="53" x2="295" y2="83" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arrRed)" />
+                <text x="268" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c">75 m (8 m s⁻¹ → 0)</text>
+                <!-- Vertical height h -->
+                <line x1="50" y1="30" x2="50" y2="126" stroke="#16a34a" stroke-width="1.6" stroke-dasharray="4 3" />
+                <text x="30" y="82" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d">h =</text>
+                <text x="30" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="#15803d">75sin20°</text>
+                <text x="145" y="18" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e3a8a">EV (m = 1200 kg)</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="汽车损失的势能 = <em>mgh</em> = 1200 × 9.81 × 75 sin 20° &approx; {{e3c3_qc5_1}} J<br/>汽车损失的动能 = &frac12;<em>mv</em>² = &frac12; × 1200 × 8² = {{e3c3_qc5_2}} J<br/>电池储存的能量 = 汽车损失的势能和动能 × 30% = {{e3c3_qc5_3}} J">
+                Loss in PE = <em>mgh</em> = 1200 &times; 9.81 &times; 75 sin 20&deg; &approx; <span class="blank-wrap"><input class="blank" data-id="e3c3_qc5_1" data-ans="302 000|302000|301 970|301970|3.02e5|3.02×10^5" style="width:95px;" /><span class="teacher-ans">301 970</span></span> J<br/>
+                Loss in KE = &frac12;<em>mv</em><sup>2</sup> = &frac12; &times; 1200 &times; 8<sup>2</sup> = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc5_2" data-ans="38 400|38400" style="width:85px;" /><span class="teacher-ans">38 400</span></span> J<br/>
+                Amount of energy stored in the battery = loss in PE and KE of the car &times; 30% = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc5_3" data-ans="102 000|102000|102 000 J|102000 J|1.02e5|1.02×10^5|102 kJ" style="width:95px;" /><span class="teacher-ans">102 000</span></span> J
+              </div>
+              <div id="e3c3-qc5-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：电池储存的能量 = (1200 × 9.81 × 75 sin 20° + ½ × 1200 × 8²) × 30% = (301 969.6 + 38 400) × 0.30 = 102 111 J ≈ 102 000 J（3 位有效数字）。">
+                Model Steps: Energy stored = (1200 &times; 9.81 &times; 75 sin 20&deg; + &frac12; &times; 1200 &times; 8<sup>2</sup>) &times; 30% = (301 969.6 + 38 400) &times; 0.30 = 102 111 J &approx; 102 000 J.
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Check 6 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 6</span>
+              <button class="btn btn-sm no-print" data-toggle="e3c3-qc6-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="一电动车的电池组容量为 50 kW h。如果电池已完全放电，用以下方法充电至 90% 总储存量，需要多少时间？假设充电过程中没有能量流失。<br/>(a) 标准充电：用 220 V 电压和 13 A 的平均电流充电<br/>(b) 中速充电：用 220 V 电压和 32 A 的平均电流充电">
+              The battery pack of an electric car has a capacity of 50 kW h. It is completely discharged. Find the time required to charge it to 90% of its full capacity using the methods below. Assume no energy is lost during the charging process.<br/>
+              (a) Standard charging with a terminal voltage of 220 V at an average current of 13 A<br/>
+              (b) Semi-quick charging with a terminal voltage of 220 V at an average current of 32 A
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="应用 <em>E</em> = <em>VIt</em> &rArr; <em>t</em> = {{e3c3_qc6_0}}。">
+                Apply <em>E</em> = <em>VIt</em> &rArr; <em>t</em> = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc6_0" data-ans="E/(VI)|E / (VI)|E/VI|E/(IV)" style="width:90px;" /><span class="teacher-ans">E / (VI)</span></span>.
+              </div>
+              <div style="margin-top:5px;" data-zh="(a) 标准充电所需的时间 = (50 × 1000 × 90%) / (220 × 13) = {{e3c3_qc6_a}} h">
+                (a) Time required for standard charging = (50 &times; 1000 &times; 90%) / (220 &times; 13) = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc6_a" data-ans="15.7|15.7 h|15.7h" style="width:80px;" /><span class="teacher-ans">15.7</span></span> h
+              </div>
+              <div style="margin-top:5px;" data-zh="(b) 中速充电所需的时间 = (50 × 1000 × 90%) / (220 × 32) = {{e3c3_qc6_b}} h">
+                (b) Time required for semi-quick charging = (50 &times; 1000 &times; 90%) / (220 &times; 32) = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc6_b" data-ans="6.39|6.39 h|6.39h" style="width:80px;" /><span class="teacher-ans">6.39</span></span> h
+              </div>
+              <div id="e3c3-qc6-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：所需电能 E = 50 kW h × 90% = 45 000 W h。(a) t = 45 000 / (220 × 13) = 15.73 h ≈ 15.7 h；(b) t = 45 000 / (220 × 32) = 6.392 h ≈ 6.39 h。">
+                Model Steps: Energy needed E = 50 &times; 90% = 45 kW h = 45 000 W h. (a) t = 45 000 / (220 &times; 13) = 15.7 h; (b) t = 45 000 / (220 &times; 32) = 6.39 h.
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Check 7 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 7</span>
+              <button class="btn btn-sm no-print" data-toggle="e3c3-qc7-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="电动车电池组的容量为 60 kW h，以 50 km h⁻¹ 的恒速率行驶时，电动机消耗的功率为 5 kW。电动机输出的总能量是电池组储存能量的 80%。<br/>(a) 求电动车的续行里程，即充满电后所能行驶的最长距离。<br/>(b) 为什么电动机输出的能量少于电池储存的能量？<br/>(c) 电动机的输出能量主要用在哪方面？">
+              The battery pack of an electric car has a capacity of 60 kW h. When it travels at 50 km h<sup>&minus;1</sup>, its power consumption is 5 kW. The total energy output of the motor is only 80% of the energy stored in the battery.<br/>
+              (a) Find the range of the car, i.e. the maximum distance the car can travel after fully charged.<br/>
+              (b) Why is the energy output of the motor lower than the energy stored in the battery pack?<br/>
+              (c) What is most of the energy output of the motor used for?
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 电动机输出的总能量 = 60 × 80% = {{e3c3_qc7_1}} kW h<br/>根据 <em>E</em> = <em>Pt</em>，<em>t</em> = {{e3c3_qc7_2}} = 48 / 5 = {{e3c3_qc7_3}} h<br/>续行里程 = <em>vt</em> = 50 × 9.6 = {{e3c3_qc7_4}} km">
+                (a) Total energy output of motor = 60 &times; 80% = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc7_1" data-ans="48|48 kW h" style="width:70px;" /><span class="teacher-ans">48</span></span> kW h<br/>
+                By <em>E</em> = <em>Pt</em>, <em>t</em> = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc7_2" data-ans="E/P|E / P" style="width:70px;" /><span class="teacher-ans">E / P</span></span> = 48 / 5 = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc7_3" data-ans="9.6|9.6 h" style="width:70px;" /><span class="teacher-ans">9.6</span></span> h<br/>
+                Range = <em>vt</em> = 50 &times; 9.6 = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc7_4" data-ans="480|480 km" style="width:75px;" /><span class="teacher-ans">480</span></span> km
+              </div>
+              <div style="margin-top:5px;" data-zh="(b) 电路元件有 {{e3c3_qc7_5}}，会消耗能量。">
+                (b) There is energy loss due to the <span class="blank-wrap"><input class="blank" data-id="e3c3_qc7_5" data-ans="resistance|电阻|電阻" style="width:105px;" /><span class="teacher-ans">resistance</span></span> of the circuit components.
+              </div>
+              <div style="margin-top:5px;" data-zh="(c) 克服 {{e3c3_qc7_6}}">
+                (c) To overcome <span class="blank-wrap"><input class="blank" data-id="e3c3_qc7_6" data-ans="air resistance|空气阻力|空氣阻力" style="width:125px;" /><span class="teacher-ans">air resistance</span></span>
+              </div>
+              <div id="e3c3-qc7-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) E = 60 × 80% = 48 kW h；t = 48 / 5 = 9.6 h；续行里程 = 50 × 9.6 = 480 km。(b) 电池内阻及电路元件电阻产生热损耗。(c) 汽车以恒速行驶，输出能量主要用于克服空气阻力（及路面摩擦）。">
+                Model Steps: (a) E = 60 &times; 80% = 48 kW h; t = 48 / 5 = 9.6 h; Range = 50 &times; 9.6 = 480 km. (b) Resistance of circuit components dissipates heat. (c) Overcoming air resistance at constant speed.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="混合动力车" data-i18n-mode="inline">Hybrid vehicles</h3></div>
+          <ol class="ws-list">
+            <li data-zh="混合动力车同时具有 {{e3c3_2c1}} 和 {{e3c3_2c2}}，车内的电脑会决定不同时候以哪个部件驱动汽车。">
+              A hybrid vehicle contains both a <span class="blank-wrap"><input class="blank" data-id="e3c3_2c1" data-ans="combustion engine|internal combustion engine|内燃机|內燃機" style="width:155px;" /><span class="teacher-ans">combustion engine</span></span> and a <span class="blank-wrap"><input class="blank" data-id="e3c3_2c2" data-ans="motor|electric motor|电动机|電動機" style="width:95px;" /><span class="teacher-ans">motor</span></span>. A computer decides when to use which part for propulsion.
+            </li>
+            <li data-zh="混合动力车跟电动车相似，也同时安装了 {{e3c3_2c3}} 制动系统和摩擦制动系统。">
+              Similar to an electric vehicle, a hybrid vehicle also has a <span class="blank-wrap"><input class="blank" data-id="e3c3_2c3" data-ans="regenerative|再生" style="width:120px;" /><span class="teacher-ans">regenerative</span></span> braking system and a frictional braking system.
+            </li>
+          </ol>
+
+          <!-- SVG 7: Hybrid Vehicle Powertrain -->
+          <div class="diagram-card" style="margin:12px 0;">
+            <svg viewBox="0 0 600 205" style="max-width:580px;">
+              <rect x="14" y="10" width="572" height="186" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+              <text x="300" y="30" text-anchor="middle" font-size="12" font-weight="800" fill="#0f3d7a">Hybrid Vehicle Powertrain &amp; Energy Flow 混合动力汽车动力与能量流</text>
+              <!-- Upper path: Fossil fuel -> Combustion engine -->
+              <rect x="34" y="44" width="124" height="44" rx="7" fill="#fef3c7" stroke="#d97706" stroke-width="1.8" />
+              <text x="96" y="64" text-anchor="middle" font-size="11.5" font-weight="800" fill="#92400e">Fossil fuel</text>
+              <text x="96" y="79" text-anchor="middle" font-size="10" fill="#b45309">化石燃料</text>
+              <line x1="160" y1="66" x2="218" y2="66" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrBlue)" />
+              <rect x="222" y="44" width="150" height="44" rx="7" fill="#fee2e2" stroke="#dc2626" stroke-width="1.8" />
+              <text x="297" y="64" text-anchor="middle" font-size="11.5" font-weight="800" fill="#991b1b">Combustion engine</text>
+              <text x="297" y="79" text-anchor="middle" font-size="10" fill="#b91c1c">内燃机</text>
+              <!-- Lower path: Batteries <-> Motor / Generator -->
+              <rect x="34" y="112" width="124" height="48" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" />
+              <text x="96" y="134" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1e3a8a">Batteries</text>
+              <text x="96" y="149" text-anchor="middle" font-size="10" fill="#1d4ed8">电池组</text>
+              <rect x="222" y="112" width="150" height="48" rx="7" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.8" />
+              <text x="297" y="133" text-anchor="middle" font-size="11" font-weight="800" fill="#312e81">Electric motor / generator</text>
+              <text x="297" y="149" text-anchor="middle" font-size="10" fill="#4338ca">电动机 / 发电机</text>
+              <!-- Right: Wheels / Regenerative braking -->
+              <rect x="434" y="66" width="134" height="72" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2" />
+              <text x="501" y="92" text-anchor="middle" font-size="11.5" font-weight="800" fill="#14532d">Wheels &amp; Regen</text>
+              <text x="501" y="107" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">Braking System</text>
+              <text x="501" y="123" text-anchor="middle" font-size="10" fill="#15803d">车轮 / 再生制动系统</text>
+              <!-- Arrows -->
+              <path d="M 374 66 L 404 66 L 404 88 L 430 88" fill="none" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrBlue)" />
+              <line x1="160" y1="128" x2="218" y2="128" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrBlue)" />
+              <path d="M 374 128 L 404 128 L 404 106 L 430 106" fill="none" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrBlue)" />
+              <!-- Braking recovery (green dashed) -->
+              <path d="M 432 124 L 414 124 L 414 148 L 376 148" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="5 3" marker-end="url(#arrGreen)" />
+              <line x1="220" y1="148" x2="162" y2="148" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="5 3" marker-end="url(#arrGreen)" />
+              <!-- Engine to Generator charging link -->
+              <line x1="297" y1="90" x2="297" y2="110" stroke="#2563eb" stroke-width="2" stroke-dasharray="3 2" marker-end="url(#arrBlue)" />
+              <!-- Legend -->
+              <line x1="78" y1="180" x2="114" y2="180" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrBlue)" />
+              <text x="122" y="184" font-size="10.5" font-weight="700" fill="#1d4ed8">Energy flow in travelling 行驶时的能量流动</text>
+              <line x1="358" y1="180" x2="394" y2="180" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="5 3" marker-end="url(#arrGreen)" />
+              <text x="402" y="184" font-size="10.5" font-weight="700" fill="#15803d">Energy flow in braking 制动时的能量流动</text>
+            </svg>
+            <div class="diagram-caption" data-zh="图 3.2a：混合动力汽车结合内燃机与电动机／发电机，并具备再生制动能量回收。" data-i18n-mode="inline">Fig. 3.2a: Hybrid vehicle combines a combustion engine and an electric motor/generator with regenerative braking.</div>
+          </div>
+
+          <ol class="ws-list" start="3">
+            <li data-zh="与化石燃料车相比的优点：<br/>(a) 消耗的燃料较少，所以排放较 {{e3c3_2c4}} 空气污染物，燃料费也较 {{e3c3_2c5}}。<br/>(b) 能源效益较 {{e3c3_2c6}}，原因包括：<br/>&nbsp;&nbsp;(i) 再生制动系统回收汽车部分 {{e3c3_2c7}} 能，以备后用；<br/>&nbsp;&nbsp;(ii) 汽车停下时内燃机会 {{e3c3_2c8}}；<br/>&nbsp;&nbsp;(iii) 由于电动机可分担内燃机的负荷，因此内燃机较 {{e3c3_2c9}}，而较小的内燃机效率较高。<br/>(c) 不使用内燃机时很宁静。">
+              Advantages compared to fossil-fuel vehicles:<br/>
+              (a) It uses less fuel and so emits <span class="blank-wrap"><input class="blank" data-id="e3c3_2c4" data-ans="fewer|less|少|较少|較少" style="width:75px;" /><span class="teacher-ans">fewer</span></span> air pollutants and needs <span class="blank-wrap"><input class="blank" data-id="e3c3_2c5" data-ans="lower|less|低|较低|較低" style="width:75px;" /><span class="teacher-ans">lower</span></span> fuel cost.<br/>
+              (b) It is <span class="blank-wrap"><input class="blank" data-id="e3c3_2c6" data-ans="more|higher|高|较高|較高" style="width:75px;" /><span class="teacher-ans">more</span></span> energy efficient. The reasons include:<br/>
+              &nbsp;&nbsp;(i) some <span class="blank-wrap"><input class="blank" data-id="e3c3_2c7" data-ans="kinetic|动|動" style="width:85px;" /><span class="teacher-ans">kinetic</span></span> energy of the vehicle is recovered by the regenerative braking system and reused later;<br/>
+              &nbsp;&nbsp;(ii) the combustion engine can be turned <span class="blank-wrap"><input class="blank" data-id="e3c3_2c8" data-ans="off|熄掉|关闭|關閉|停止" style="width:70px;" /><span class="teacher-ans">off</span></span> when the vehicle is not moving;<br/>
+              &nbsp;&nbsp;(iii) a <span class="blank-wrap"><input class="blank" data-id="e3c3_2c9" data-ans="smaller|小|较小|較小" style="width:85px;" /><span class="teacher-ans">smaller</span></span> combustion engine, which is more efficient than a bigger one, is used since the electric motor can share the load.<br/>
+              (c) It is quiet when the combustion engine is not in use.
+            </li>
+            <li data-zh="与化石燃料车相比的缺点：<br/>(a) 售价较 {{e3c3_2c10}}。<br/>(b) 保养的费用较 {{e3c3_2c11}}。">
+              Disadvantages compared to fossil-fuel vehicles:<br/>
+              (a) It is <span class="blank-wrap"><input class="blank" data-id="e3c3_2c10" data-ans="more|higher|高|较高|較高" style="width:75px;" /><span class="teacher-ans">more</span></span> expensive.<br/>
+              (b) The maintenance cost is <span class="blank-wrap"><input class="blank" data-id="e3c3_2c11" data-ans="higher|more|高|较高|較高" style="width:80px;" /><span class="teacher-ans">higher</span></span>.
+            </li>
+            <li data-zh="与电动车相比，混合动力车补充燃料所需的时间 {{e3c3_2c12}} 得多，但是能源效益较 {{e3c3_2c13}}，且会排放空气污染物。">
+              When compared with an electric vehicle, the refuelling time of a hybrid vehicle is much <span class="blank-wrap"><input class="blank" data-id="e3c3_2c12" data-ans="shorter|短|较短|較短" style="width:85px;" /><span class="teacher-ans">shorter</span></span> but it is <span class="blank-wrap"><input class="blank" data-id="e3c3_2c13" data-ans="less|lower|低|较低|較低" style="width:75px;" /><span class="teacher-ans">less</span></span> energy efficient and emits air pollutants.
+            </li>
+            <li data-zh="下表比较了化石燃料车、电动车和混合动力车。">
+              The table compares the fossil-fuel vehicles, electric vehicles and hybrid vehicles.
+            </li>
+          </ol>
+
+          <table class="ws-table">
+            <thead>
+              <tr>
+                <th data-zh="比较项目" data-i18n-mode="block">Feature</th>
+                <th data-zh="化石燃料车" data-i18n-mode="block">Fossil-fuel vehicles</th>
+                <th data-zh="电动车" data-i18n-mode="block">Electric vehicles</th>
+                <th data-zh="混合动力车" data-i18n-mode="block">Hybrid vehicles</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th data-zh="动力系统" data-i18n-mode="block">Power system</th>
+                <td data-zh="内燃机" data-i18n-mode="block">combustion engine</td>
+                <td data-zh="电动机" data-i18n-mode="block">electric motor</td>
+                <td data-zh="内燃机和电动机" data-i18n-mode="block">combustion engine and electric motor</td>
+              </tr>
+              <tr>
+                <th data-zh="动力来源" data-i18n-mode="block">Power source</th>
+                <td data-zh="化石燃料" data-i18n-mode="block">fossil fuel</td>
+                <td data-zh="电池" data-i18n-mode="block">batteries</td>
+                <td data-zh="化石燃料和电池" data-i18n-mode="block">fossil fuel and batteries</td>
+              </tr>
+              <tr>
+                <th data-zh="制动系统" data-i18n-mode="block">Braking system</th>
+                <td data-zh="摩擦制动" data-i18n-mode="block">frictional braking</td>
+                <td data-zh="再生制动和摩擦制动" data-i18n-mode="block">regenerative braking and frictional braking</td>
+                <td data-zh="再生制动和摩擦制动" data-i18n-mode="block">regenerative braking and frictional braking</td>
+              </tr>
+              <tr>
+                <th data-zh="主要优点" data-i18n-mode="block">Major advantage</th>
+                <td style="text-align:left;" data-zh="&bull; 补充燃料需时短<br/>&bull; 售价较低" data-i18n-mode="block">&bull; short refuelling time<br/>&bull; low selling price</td>
+                <td style="text-align:left;" data-zh="&bull; 能源效益高<br/>&bull; 电费较低<br/>&bull; 不排放空气污染物" data-i18n-mode="block">&bull; energy efficient<br/>&bull; low electricity cost<br/>&bull; does not emit air pollutants</td>
+                <td style="text-align:left;" data-zh="&bull; 补充燃料需时短<br/>&bull; 能源效益高<br/>&bull; 燃料费较低" data-i18n-mode="block">&bull; short refuelling time<br/>&bull; energy efficient<br/>&bull; low fuel cost</td>
+              </tr>
+              <tr>
+                <th data-zh="主要缺点" data-i18n-mode="block">Major disadvantage</th>
+                <td style="text-align:left;" data-zh="&bull; 会排放空气污染物<br/>&bull; 能源效益低<br/>&bull; 燃料费较高" data-i18n-mode="block">&bull; emit air pollutants<br/>&bull; low energy efficiency<br/>&bull; high fuel cost</td>
+                <td style="text-align:left;" data-zh="&bull; 充电时间长<br/>&bull; 售价较高" data-i18n-mode="block">&bull; long recharging time<br/>&bull; high selling price</td>
+                <td style="text-align:left;" data-zh="&bull; 会排放空气污染物<br/>&bull; 售价较高" data-i18n-mode="block">&bull; emits air pollutants<br/>&bull; high selling price</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <ol class="ws-list" start="7">
+            <li data-zh="虽然电动机的能源效益很高 (~85%)，然而，如果把电动车从燃煤发电站获取能量的过程包括在内，电动车的整体能源效益只有大约 38% (= 45% × 85%)，比化石燃料车高不太多。">
+              Although the energy efficiency of an electric motor can be quite high (~85%), the overall energy efficiency of running an electric vehicle with electricity generated from a coal-fired power plant can be only about 38% (= 45% &times; 85%), which is not significantly more efficient than a fossil-fuel vehicle.
+            </li>
+            <li data-zh="电动车行驶时虽不会污染沿途地区，但燃煤发电站会污染环境。">
+              Although electric vehicles do not cause air pollution to the places they pass by, the coal-fired power plants do pollute the environment.
+            </li>
+          </ol>
+
+          <!-- SVG 8: Well-to-Wheel Efficiency Chain -->
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 580 96" style="max-width:560px;">
+              <rect x="12" y="18" width="145" height="58" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.6" />
+              <text x="84" y="42" text-anchor="middle" font-size="11" font-weight="800" fill="#92400e">Coal Power Plant</text>
+              <text x="84" y="59" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">燃煤发电站 (~45%)</text>
+              <text x="176" y="52" text-anchor="middle" font-size="16" font-weight="800" fill="#475569">&times;</text>
+              <rect x="196" y="18" width="150" height="58" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6" />
+              <text x="271" y="42" text-anchor="middle" font-size="11" font-weight="800" fill="#1e3a8a">EV Electric Motor</text>
+              <text x="271" y="59" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">电动车电动机 (~85%)</text>
+              <text x="368" y="52" text-anchor="middle" font-size="16" font-weight="800" fill="#475569">=</text>
+              <rect x="390" y="18" width="178" height="58" rx="8" fill="#fee2e2" stroke="#c81e1e" stroke-width="1.8" />
+              <text x="479" y="42" text-anchor="middle" font-size="11.5" font-weight="800" fill="#991b1b">Overall Efficiency ~38%</text>
+              <text x="479" y="59" text-anchor="middle" font-size="10.5" fill="#b91c1c">整体能源效益仅约 38%</text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- PART D -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">D</span><h3 class="part-title" data-zh="善用交通工具" data-i18n-mode="inline">Efficient use of transportation</h3></div>
+          <ol class="ws-list">
+            <li data-zh="公共运输系统每次可运载大量 {{e3c3_2d1}}。以每个乘客每公里路计算，公共运输系统所需的能量通常都很 {{e3c3_2d2}}。">
+              Public transportation systems usually carry a large number of <span class="blank-wrap"><input class="blank" data-id="e3c3_2d1" data-ans="passengers|乘客" style="width:110px;" /><span class="teacher-ans">passengers</span></span> in each travel. The amount of energy needed per passenger per kilometre for public transportation systems is usually <span class="blank-wrap"><input class="blank" data-id="e3c3_2d2" data-ans="small|low|少|小" style="width:80px;" /><span class="teacher-ans">small</span></span>.
+            </li>
+            <li data-zh="公共运输系统可减少：<br/>(a) 空气污染，<br/>(b) 路面 {{e3c3_2d3}} 的数目，纾缓 {{e3c3_2d4}}。">
+              Public transportation systems can reduce:<br/>
+              (a) air pollution,<br/>
+              (b) the number of <span class="blank-wrap"><input class="blank" data-id="e3c3_2d3" data-ans="vehicles|cars|车辆|車輛|汽车|汽車" style="width:95px;" /><span class="teacher-ans">vehicles</span></span> on the road, thus avoiding <span class="blank-wrap"><input class="blank" data-id="e3c3_2d4" data-ans="traffic jams|traffic congestion|交通挤塞|交通擠塞|交通拥堵|交通擁堵" style="width:120px;" /><span class="teacher-ans">traffic jams</span></span>.
+            </li>
+          </ol>
+
+          <!-- Quick Check 8 -->
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 8</span>
+              <button class="btn btn-sm no-print" data-toggle="e3c3-qc8-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="一般来说，以铁路代步，二氧化碳的排放量比以私家车代步小。<br/>(a) 假设有 100 000 个私家车乘客改为乘坐铁路，每公里路的二氧化碳排放量会减少多少？已知接载每个乘客行驶每公里路，铁路排放大约 9 g 二氧化碳，私家车排放大约 120 g 二氧化碳。<br/>(b) 写出以铁路代替私家车的另一个优点。">
+              In general, travelling by railway instead of car can reduce the amount of carbon dioxide emission.<br/>
+              (a) Suppose 100 000 people start using railway instead of travelling by their own cars. What is the amount of carbon dioxide emission per kilometre reduced due to these people? The amount of carbon dioxide emitted per passenger per kilometre for railway and cars is 9 g and 120 g respectively.<br/>
+              (b) State another advantage in travelling by railway instead of car.
+            </div>
+            <div class="qc-solution">
+              <div class="sol-label" data-zh="题解" data-i18n-mode="inline">Solution</div>
+              <div data-zh="(a) 减少的二氧化碳排放量 = (120 &minus; 9) × 100 000 = {{e3c3_qc8_a}} g km⁻¹">
+                (a) Amount of carbon dioxide emission per kilometre reduced = (120 &minus; 9) &times; 100 000 = <span class="blank-wrap"><input class="blank" data-id="e3c3_qc8_a" data-ans="1.11 × 10^7|1.11×10^7|1.11*10^7|1.11e7|1.11×10⁷|1.11 × 10⁷|11100000|11 100 000" style="width:120px;" /><span class="teacher-ans">1.11 &times; 10<sup>7</sup></span></span> g km<sup>&minus;1</sup>
+              </div>
+              <div style="margin-top:5px;" data-zh="(b) {{e3c3_qc8_b}}">
+                (b) <span class="blank-wrap"><input class="blank" data-id="e3c3_qc8_b" data-ans="Avoid traffic jams|avoid traffic jams|reduce traffic jams|less traffic congestion|减少交通挤塞|減少交通擠塞|避免交通挤塞|避免交通擠塞|纾缓交通挤塞|紓緩交通擠塞" style="width:185px;" /><span class="teacher-ans">Avoid traffic jams</span></span>
+              </div>
+              <div id="e3c3-qc8-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：(a) 每公里减少的 CO₂ 排放量 = (120 − 9) × 100 000 = 1.11 × 10⁷ g km⁻¹ (= 11.1 t km⁻¹)。(b) 减少路面车辆，避免／减少交通挤塞（或：更准时／减低每乘客每公里的能量消耗）。">
+                Model Steps: (a) Reduced CO<sub>2</sub> emission per km = (120 &minus; 9) &times; 100 000 = 1.11 &times; 10<sup>7</sup> g km<sup>&minus;1</sup>. (b) Avoid traffic jams (or lower energy consumption per passenger per km).
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="e3_ch2_lighting.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一课：第 2 课" data-i18n-mode="inline">&larr; Prev: Chapter 2</a>
+        <span data-zh="牛津 HKDSE 物理 · 选修 E3 第 3 课" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book E3 Chapter 3</span>
+        <a href="e3_ch4_energy_sources.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="下一课：第 4 课 →" data-i18n-mode="inline">Next: Chapter 4 &rarr;</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

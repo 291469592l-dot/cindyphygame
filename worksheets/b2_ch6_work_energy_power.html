@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ch 6 Work, Energy and Power · HKDSE Book 2 Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body data-chapter="b2ch6">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="b2_ch1_motion.html">C1</a>
+        <a class="nav-link" href="b2_ch2_straight_line_motion.html">C2</a>
+        <a class="nav-link" href="b2_ch3_force_motion_1.html">C3</a>
+        <a class="nav-link" href="b2_ch4_force_motion_2.html">C4</a>
+        <a class="nav-link" href="b2_ch5_moment.html">C5</a>
+        <a class="nav-link active" href="b2_ch6_work_energy_power.html">C6</a>
+        <a class="nav-link" href="b2_ch7_momentum.html">C7</a>
+        <a class="nav-link" href="b2_ch8_projectile_motion.html">C8</a>
+        <a class="nav-link" href="b2_ch9_circular_motion.html">C9</a>
+        <a class="nav-link" href="b2_ch10_gravitation.html">C10</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 第二册课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book 2 Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 6 课 · 功、能量和功率" data-i18n-mode="inline">Chapter 6 · Work, Energy and Power</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s6-1" data-zh="6.1 功" data-i18n-mode="inline">6.1 Work</a>
+        <a href="#s6-2" data-zh="6.2 机械能" data-i18n-mode="inline">6.2 Mechanical energy</a>
+        <a href="#s6-3" data-zh="6.3 能量转换和能量守恒" data-i18n-mode="inline">6.3 Energy conversion &amp; conservation</a>
+        <a href="#s6-4" data-zh="6.4 功率" data-i18n-mode="inline">6.4 Power</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 6.1 WORK                                             -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s6-1">
+        <div class="sec-banner"><span class="sec-num">6.1</span><h2 class="sec-name" data-zh="功" data-i18n-mode="inline">Work</h2></div>
+
+        <!-- 6.1 Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="功：另一种能量转移" data-i18n-mode="inline">Work: another way of energy transfer</h3></div>
+          <ol class="ws-list">
+            <li data-zh="功是 {{b2c6_61a1}} 作用了一段 {{b2c6_61a2}} 所产生的能量转移。">
+              Work is the energy transferred due to the action of a <span class="blank-wrap"><input class="blank" data-id="b2c6_61a1" data-ans="force|力" style="width:90px;" /><span class="teacher-ans">force</span></span> over a <span class="blank-wrap"><input class="blank" data-id="b2c6_61a2" data-ans="displacement|位移" style="width:120px;" /><span class="teacher-ans">displacement</span></span>.
+            </li>
+            <li data-zh="考虑力 <em>F</em> 作用于物体，期间物体的位移为 <em>s</em>。<em>F</em> 所作的功就是：<br/><strong>功 = 沿位移方向的力 × 位移</strong><br/><em>W</em> = <em>F</em><sub>//</sub><em>s</em>">
+              When a force <em>F</em> acts on an object over a displacement <em>s</em>, the work done by <em>F</em> is:<br/>
+              <strong>work = force parallel to displacement × displacement</strong><br/>
+              <em>W</em> = <em>F</em><sub>//</sub><em>s</em>
+            </li>
+            <li data-zh="功是转移的能量，所以它的单位是 {{b2c6_61a3}} (J)。<br/>1 J = 1 N m">
+              Work is the energy transferred and therefore measured in <span class="blank-wrap"><input class="blank" data-id="b2c6_61a3" data-ans="joules|joule|焦耳" style="width:95px;" /><span class="teacher-ans">joules</span></span> (J).<br/>
+              1 J = 1 N m
+            </li>
+            <li data-zh="当力 <em>F</em> 与位移 <em>s</em> 成夹角 <em>θ</em>：<br/>力 {{b2c6_61a4}} 于位移的分量 = <em>F</em> cos <em>θ</em><br/><em>W</em> = {{b2c6_61a5}}">
+              When the force <em>F</em> makes an angle <em>&theta;</em> with the displacement <em>s</em>:<br/>
+              the force component <span class="blank-wrap"><input class="blank" data-id="b2c6_61a4" data-ans="parallel|平行" style="width:95px;" /><span class="teacher-ans">parallel</span></span> to the displacement = <em>F</em> cos <em>&theta;</em><br/>
+              <em>W</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_61a5" data-ans="Fs cos θ|Fs cos theta|F s cos θ|Fscosθ|Fscos theta" style="width:110px;" /><span class="teacher-ans">Fs cos &theta;</span></span>
+            </li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 460 155" style="max-width:450px;">
+              <defs>
+                <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+                </marker>
+                <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                </marker>
+                <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a" />
+                </marker>
+              </defs>
+              <!-- Ground -->
+              <line x1="25" y1="115" x2="435" y2="115" stroke="#475569" stroke-width="2.2" />
+              <!-- Initial block -->
+              <rect x="65" y="70" width="66" height="45" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="2" />
+              <text x="98" y="97" text-anchor="middle" font-size="13" font-weight="700" fill="#0369a1">m</text>
+              <!-- Final block (dashed) -->
+              <rect x="295" y="70" width="66" height="45" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="5 4" />
+              <text x="328" y="97" text-anchor="middle" font-size="12" fill="#64748b">m</text>
+              <!-- Force F at angle theta -->
+              <line x1="131" y1="88" x2="225" y2="34" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arr-red)" />
+              <text x="195" y="34" font-size="14" font-weight="800" fill="#dc2626">F</text>
+              <!-- Parallel component F cos theta -->
+              <line x1="131" y1="88" x2="225" y2="88" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arr-blue)" />
+              <text x="208" y="104" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">F// = F cos θ</text>
+              <!-- Angle arc -->
+              <path d="M 167 88 A 36 36 0 0 0 162 70" fill="none" stroke="#dc2626" stroke-width="1.6" />
+              <text x="174" y="78" font-size="12" font-weight="700" fill="#dc2626">θ</text>
+              <!-- Displacement s -->
+              <line x1="98" y1="134" x2="328" y2="134" stroke="#16a34a" stroke-width="2.2" marker-end="url(#arr-green)" />
+              <text x="213" y="150" text-anchor="middle" font-size="13" font-weight="800" fill="#15803d">displacement s</text>
+            </svg>
+          </div>
+
+          <ol class="ws-list" start="5">
+            <li data-zh="功是 {{b2c6_61a6}}：只有量值，没有方向。">
+              Work is a <span class="blank-wrap"><input class="blank" data-id="b2c6_61a6" data-ans="scalar|标量" style="width:90px;" /><span class="teacher-ans">scalar</span></span> quantity: it has magnitude but no direction.
+            </li>
+            <li data-zh="当力和位移方向相同，<em>θ</em> = 0°，且 cos 0° = 1，所以 <em>W</em> = {{b2c6_61a7}}。<br/>当力垂直于位移，<em>θ</em> = 90°，且 cos 90° = 0，所以 <em>W</em> = {{b2c6_61a8}}。">
+              When the force acts in the same direction as the displacement, <em>&theta;</em> = 0&deg; and cos 0&deg; = 1. The equation becomes <em>W</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_61a7" data-ans="Fs|F s" style="width:75px;" /><span class="teacher-ans">Fs</span></span>.<br/>
+              When the force is perpendicular to the displacement, <em>&theta;</em> = 90&deg; and cos 90&deg; = 0. The equation becomes <em>W</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_61a8" data-ans="0|0 J" style="width:75px;" /><span class="teacher-ans">0</span></span>.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 1</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c6-qc1-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="求以下各图所标示的力作了多少功 <em>W</em>。<br/>(a) 盒子由 50 N 的力托住，并保持静止。<br/>(b) 质量为 5 kg 的盒子受它的重量作用，从半空释放后下跌了 1.2 m。<br/>(c) 盒子受 24 N 的力作用（与水平面成 40°），在光滑的水平面上移动了 2 m。">
+              Find the work done <em>W</em> by the force marked in each diagram.<br/>
+              (a) The box is held still by an upward force of 50 N.<br/>
+              (b) The box of mass 5 kg drops 1.2 m when it is released and acted by its weight.<br/>
+              (c) The box is pushed by a force of 24 N (at 40&deg; to the horizontal) and it moves 2 m on a smooth horizontal ground.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 540 155" style="max-width:530px;">
+                <!-- (a) -->
+                <text x="75" y="18" text-anchor="middle" font-size="12" font-weight="800" fill="#1e293b">(a)</text>
+                <rect x="48" y="68" width="54" height="40" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+                <line x1="75" y1="68" x2="75" y2="28" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-red)" />
+                <text x="108" y="45" font-size="12" font-weight="700" fill="#dc2626">50 N</text>
+                <text x="75" y="128" text-anchor="middle" font-size="11" fill="#64748b">held still (s = 0)</text>
+                <!-- (b) -->
+                <text x="235" y="18" text-anchor="middle" font-size="12" font-weight="800" fill="#1e293b">(b)</text>
+                <rect x="208" y="32" width="54" height="36" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+                <text x="235" y="54" text-anchor="middle" font-size="11" font-weight="700" fill="#1e40af">5 kg</text>
+                <line x1="235" y1="68" x2="235" y2="112" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-red)" />
+                <text x="268" y="92" font-size="11.5" font-weight="700" fill="#dc2626">weight</text>
+                <rect x="208" y="110" width="54" height="32" rx="3" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4 3" />
+                <line x1="190" y1="50" x2="190" y2="126" stroke="#16a34a" stroke-width="2" marker-end="url(#arr-green)" />
+                <text x="171" y="92" text-anchor="middle" font-size="11.5" font-weight="700" fill="#15803d">1.2 m</text>
+                <!-- (c) -->
+                <text x="425" y="18" text-anchor="middle" font-size="12" font-weight="800" fill="#1e293b">(c)</text>
+                <line x1="335" y1="112" x2="525" y2="112" stroke="#475569" stroke-width="2" />
+                <rect x="378" y="76" width="52" height="36" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="2" />
+                <rect x="466" y="76" width="52" height="36" rx="3" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4 3" />
+                <line x1="335" y1="45" x2="378" y2="78" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-red)" />
+                <line x1="335" y1="78" x2="378" y2="78" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="3 3" />
+                <text x="342" y="42" font-size="11.5" font-weight="700" fill="#dc2626">24 N</text>
+                <text x="353" y="73" font-size="11" font-weight="700" fill="#dc2626">40°</text>
+                <line x1="404" y1="128" x2="492" y2="128" stroke="#16a34a" stroke-width="2" marker-end="url(#arr-green)" />
+                <text x="448" y="144" text-anchor="middle" font-size="11.5" font-weight="700" fill="#15803d">2 m</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) <em>W</em> = {{b2c6_qc1a}}">(a) <em>W</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc1a" data-ans="0|0 J" style="width:80px;" /><span class="teacher-ans">0</span></span></div>
+              <div style="margin-top:5px;" data-zh="(b) <em>W</em> = <em>Fs</em> = 5 × 9.81 × 1.2 = {{b2c6_qc1b}}">(b) <em>W</em> = <em>Fs</em> = 5 × 9.81 × 1.2 = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc1b" data-ans="58.9 J|58.9" style="width:90px;" /><span class="teacher-ans">58.9 J</span></span></div>
+              <div style="margin-top:5px;" data-zh="(c) <em>W</em> = <em>Fs</em> cos <em>θ</em> = 24 × 2 × cos 40° = {{b2c6_qc1c}}">(c) <em>W</em> = <em>Fs</em> cos <em>&theta;</em> = 24 × 2 × cos 40&deg; = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc1c" data-ans="36.8 J|36.8" style="width:90px;" /><span class="teacher-ans">36.8 J</span></span></div>
+              <div id="b2c6-qc1-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：<br/>(a) 位移 s = 0 ⇒ W = 0<br/>(b) W = Fs = mg × s = 5 × 9.81 × 1.2 = 58.9 J<br/>(c) W = Fs cos θ = 24 × 2 × cos 40° = 36.8 J">
+                (a) Since s = 0, W = 0.<br/>
+                (b) W = Fs = 5 × 9.81 × 1.2 = 58.9 J.<br/>
+                (c) W = Fs cos &theta; = 24 × 2 × cos 40&deg; = 36.8 J.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6.1 Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="正功和负功" data-i18n-mode="inline">Positive and negative work</h3></div>
+          <ol class="ws-list">
+            <li data-zh="<em>F</em><sub>//</sub> 和 <em>s</em> 方向相同：<br/>• <em>F</em><sub>//</sub> 作的是 {{b2c6_61b1}} 功；功是 {{b2c6_61b2}} <em>F</em><sub>//</sub> 所作<br/>• 物体 {{b2c6_61b3}} 能量">
+              <em>F</em><sub>//</sub> and <em>s</em> are in the same direction:<br/>
+              &bull; <em>F</em><sub>//</sub> does <span class="blank-wrap"><select class="blank-select" data-id="b2c6_61b1" data-ans="positive|正"><option value="">—</option><option value="positive">positive</option><option value="negative">negative</option></select><span class="teacher-ans">positive</span></span> work; work is done <span class="blank-wrap"><select class="blank-select" data-id="b2c6_61b2" data-ans="by|由"><option value="">—</option><option value="by">by</option><option value="against">against</option></select><span class="teacher-ans">by</span></span> <em>F</em><sub>//</sub><br/>
+              &bull; the object <span class="blank-wrap"><input class="blank" data-id="b2c6_61b3" data-ans="gains|获得" style="width:90px;" /><span class="teacher-ans">gains</span></span> energy
+            </li>
+            <li data-zh="<em>F</em><sub>//</sub> 和 <em>s</em> 方向相反：<br/>• <em>F</em><sub>//</sub> 作的是 {{b2c6_61b4}} 功；物体为 {{b2c6_61b5}} <em>F</em><sub>//</sub> 而作功<br/>• 物体 {{b2c6_61b6}} 能量">
+              <em>F</em><sub>//</sub> and <em>s</em> are in opposite directions:<br/>
+              &bull; <em>F</em><sub>//</sub> does <span class="blank-wrap"><select class="blank-select" data-id="b2c6_61b4" data-ans="negative|负"><option value="">—</option><option value="positive">positive</option><option value="negative">negative</option></select><span class="teacher-ans">negative</span></span> work; work is done <span class="blank-wrap"><select class="blank-select" data-id="b2c6_61b5" data-ans="against|克服"><option value="">—</option><option value="by">by</option><option value="against">against</option></select><span class="teacher-ans">against</span></span> <em>F</em><sub>//</sub><br/>
+              &bull; the object <span class="blank-wrap"><input class="blank" data-id="b2c6_61b6" data-ans="loses|损失" style="width:90px;" /><span class="teacher-ans">loses</span></span> energy
+            </li>
+            <li data-zh="如果力与位移形成夹角，只有 {{b2c6_61b7}} 于位移的分量会对物体作正功或负功。">
+              If the applied force makes an angle with the displacement, only the component <span class="blank-wrap"><input class="blank" data-id="b2c6_61b7" data-ans="parallel|平行" style="width:95px;" /><span class="teacher-ans">parallel</span></span> to the displacement will do positive or negative work on the object.
+            </li>
+          </ol>
+        </div>
+
+        <!-- 6.1 Part C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="多道力所作的功" data-i18n-mode="inline">Work done by more than one force</h3></div>
+          <ol class="ws-list">
+            <li data-zh="物体受多道力作用下，所有力作的总功如下：<br/><strong>总功 = 每道力所作的功的总和</strong> 或 <strong>总功 = 净力所作的功</strong><br/>计算作功的总和时，紧记把为克服力所作的功加上负号。">
+              The total work done due to several forces acting on the object is given by:<br/>
+              <strong>Total work done = sum of work done due to individual forces</strong> or <strong>Total work done = work done by net force</strong><br/>
+              When finding the sum of work done, remember to add a negative sign to the work that is done against a force.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 2</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c6-qc2-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="建明用 24 N 的力（与水平面成 60°）推盒子，令盒子在水平地面上向右移动了 3 m。地面施于盒子的摩擦力为 10 N。<br/>(a) 盒子的能量改变了多少？<br/>(b) 然后建明停止推盒子，盒子向右移动 0.6 m 后停下。建明停止推盒子后，盒子的能量改变了多少？">
+              A box is pushed by a force of 24 N (at 60&deg; to the horizontal) and acted by a friction of 10 N so that it moves 3 m to the right on a horizontal ground.<br/>
+              (a) What is the change in energy of the box?<br/>
+              (b) Then the man stops pushing and the box stops after moving 0.6 m to the right. Find the change in energy of the box after the man stops pushing.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 430 135" style="max-width:420px;">
+                <line x1="25" y1="98" x2="405" y2="98" stroke="#475569" stroke-width="2.2" />
+                <rect x="130" y="54" width="66" height="44" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="2" />
+                <rect x="295" y="54" width="66" height="44" rx="4" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4 3" />
+                <!-- 24 N push at 60 deg -->
+                <line x1="92" y1="16" x2="130" y2="68" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-red)" />
+                <line x1="78" y1="68" x2="130" y2="68" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="3 3" />
+                <text x="66" y="26" font-size="12" font-weight="700" fill="#dc2626">24 N</text>
+                <text x="98" y="61" font-size="11" font-weight="700" fill="#dc2626">60°</text>
+                <!-- 10 N friction left -->
+                <line x1="130" y1="92" x2="62" y2="92" stroke="#d97706" stroke-width="2.4" marker-end="url(#arr-red)" />
+                <text x="86" y="86" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b45309">10 N</text>
+                <!-- 3 m displacement -->
+                <line x1="163" y1="115" x2="328" y2="115" stroke="#16a34a" stroke-width="2.2" marker-end="url(#arr-green)" />
+                <text x="245" y="130" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">3 m</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 应用 <em>W</em> = <em>F</em><sub>//</sub><em>s</em> = <em>Fs</em> cos <em>θ</em>。<br/>能量变化 = 每道力所作的功的总和 = 24(3) cos 60° + 10(3) cos 180° = {{b2c6_qc2a1}}<br/>另一方法：作用于盒子的净力 = 24 cos 60° − 10 = {{b2c6_qc2a2}}（向右）；能量变化 = 净力所作的功 = 2(3) = {{b2c6_qc2a3}}<br/>盒子 {{b2c6_qc2a4}} {{b2c6_qc2a5}} 能量。">
+                (a) Apply <em>W</em> = <em>F</em><sub>//</sub><em>s</em> = <em>Fs</em> cos <em>&theta;</em>.<br/>
+                Energy change = sum of work done = 24(3) cos 60&deg; + 10(3) cos 180&deg; = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc2a1" data-ans="6 J|6" style="width:75px;" /><span class="teacher-ans">6 J</span></span><br/>
+                Alternatively, net force acting on the box = 24 cos 60&deg; &minus; 10 = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc2a2" data-ans="2 N|2" style="width:75px;" /><span class="teacher-ans">2 N</span></span> (to the right); Energy change = work done by net force = 2(3) = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc2a3" data-ans="6 J|6" style="width:75px;" /><span class="teacher-ans">6 J</span></span><br/>
+                The box <span class="blank-wrap"><select class="blank-select" data-id="b2c6_qc2a4" data-ans="gains|获得"><option value="">—</option><option value="gains">gains</option><option value="loses">loses</option></select><span class="teacher-ans">gains</span></span> <span class="blank-wrap"><input class="blank" data-id="b2c6_qc2a5" data-ans="6 J|6" style="width:75px;" /><span class="teacher-ans">6 J</span></span> of energy.
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 能量变化 = 净力所作的功 = 10(0.6) cos 180° = {{b2c6_qc2b1}}<br/>盒子 {{b2c6_qc2b2}} {{b2c6_qc2b3}} 能量。">
+                (b) Energy change = work done by net force = 10(0.6) cos 180&deg; = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc2b1" data-ans="-6 J|-6|−6 J|−6" style="width:75px;" /><span class="teacher-ans">&minus;6 J</span></span><br/>
+                The box <span class="blank-wrap"><select class="blank-select" data-id="b2c6_qc2b2" data-ans="loses|损失"><option value="">—</option><option value="gains">gains</option><option value="loses">loses</option></select><span class="teacher-ans">loses</span></span> <span class="blank-wrap"><input class="blank" data-id="b2c6_qc2b3" data-ans="6 J|6" style="width:75px;" /><span class="teacher-ans">6 J</span></span> of energy.
+              </div>
+              <div id="b2c6-qc2-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：<br/>(a) 能量变化 = 24(3) cos 60° + 10(3) cos 180° = 36 − 30 = 6 J（或净力 = 24 cos 60° − 10 = 2 N 向右，W = 2 × 3 = 6 J）。盒子获得 6 J 能量。<br/>(b) 能量变化 = 10(0.6) cos 180° = −6 J。盒子损失 6 J 能量。">
+                (a) Energy change = 24(3) cos 60&deg; + 10(3) cos 180&deg; = 36 &minus; 30 = 6 J (or net force = 24 cos 60&deg; &minus; 10 = 2 N to the right, W = 2 &times; 3 = 6 J). The box gains 6 J of energy.<br/>
+                (b) Energy change = 10(0.6) cos 180&deg; = &minus;6 J. The box loses 6 J of energy.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 6.2 MECHANICAL ENERGY                                -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s6-2">
+        <div class="sec-banner"><span class="sec-num">6.2</span><h2 class="sec-name" data-zh="机械能" data-i18n-mode="inline">Mechanical energy</h2></div>
+
+        <ol class="ws-list">
+          <li data-zh="动能和势能统称为 {{b2c6_62_0}} 能。">
+            Kinetic energy and potential energy are collectively called <span class="blank-wrap"><input class="blank" data-id="b2c6_62_0" data-ans="mechanical|机械" style="width:110px;" /><span class="teacher-ans">mechanical</span></span> energy.
+          </li>
+        </ol>
+
+        <!-- 6.2 Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="动能" data-i18n-mode="inline">Kinetic energy</h3></div>
+          <ol class="ws-list">
+            <li data-zh="{{b2c6_62a1}} 能 (KE) 是物体因其运动而拥有的能量。">
+              <span class="blank-wrap"><input class="blank" data-id="b2c6_62a1" data-ans="Kinetic|kinetic|动" style="width:90px;" /><span class="teacher-ans">Kinetic</span></span> energy (KE) is the energy possessed by an object due to its motion.
+            </li>
+            <li data-zh="假设质量为 <em>m</em> 的盒子在光滑水平面上受一道恒力 <em>F</em> 作用，从静止匀加速至速度 <em>v</em>，过程中加速度为 <em>a</em>，位移为 <em>s</em>。<em>F</em> 对盒子所作的功为 <em>W</em>，转移到盒子的能量会转换为它的动能。<br/>根据 <em>v</em>² = <em>u</em>² + 2<em>as</em>，<em>s</em> = {{b2c6_62a2}}<br/>根据 <em>F</em> = <em>ma</em> 以及 <em>W</em> = <em>Fs</em>，KE = <em>W</em> = <em>Fs</em> = (<em>ma</em>)(<em>v</em>² / 2<em>a</em>)<br/>KE = {{b2c6_62a3}}">
+              Suppose a constant force <em>F</em> acts on a box of mass <em>m</em> on a frictionless horizontal surface. The box moves with uniform acceleration <em>a</em> from rest to velocity <em>v</em> after displacement <em>s</em>. In this case, <em>F</em> does work <em>W</em> on the box and the energy transferred to the box becomes its kinetic energy.<br/>
+              By <em>v</em><sup>2</sup> = <em>u</em><sup>2</sup> + 2<em>as</em>, <em>s</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_62a2" data-ans="v^2/2a|v^2/(2a)|v²/2a|v²/(2a)" style="width:90px;" /><span class="teacher-ans">v² / 2a</span></span><br/>
+              By <em>F</em> = <em>ma</em> and <em>W</em> = <em>Fs</em>, KE = <em>W</em> = <em>Fs</em> = (<em>ma</em>)(<em>v</em><sup>2</sup> / 2<em>a</em>)<br/>
+              KE = <span class="blank-wrap"><input class="blank" data-id="b2c6_62a3" data-ans="1/2 mv^2|0.5mv^2|½mv²|1/2mv^2|0.5 mv^2" style="width:95px;" /><span class="teacher-ans">&frac12;mv²</span></span>
+            </li>
+            <li data-zh="物体的动能取决于质量 <em>m</em> 和速率 <em>v</em>，它与 <em>m</em> 和 <em>v</em>² 成正比。<em>m</em> 增加一倍时，动能也会 {{b2c6_62a4}}。<em>v</em> 增加一倍时，动能则会变成原来的 {{b2c6_62a5}} 倍。">
+              The KE of an object depends on both its mass <em>m</em> and its speed <em>v</em>. It is directly proportional to <em>m</em> and <em>v</em><sup>2</sup>. It <span class="blank-wrap"><input class="blank" data-id="b2c6_62a4" data-ans="doubles|增加一倍|加倍" style="width:95px;" /><span class="teacher-ans">doubles</span></span> when <em>m</em> doubles, and increases to <span class="blank-wrap"><input class="blank" data-id="b2c6_62a5" data-ans="4|四" style="width:60px;" /><span class="teacher-ans">4</span></span> times when <em>v</em> doubles.
+            </li>
+            <li data-zh="动能不会是负数。它是标量，{{b2c6_62a6}} 受运动方向影响。">
+              KE cannot be negative. It is a scalar and it <span class="blank-wrap"><select class="blank-select" data-id="b2c6_62a6" data-ans="does not depend|不会"><option value="">—</option><option value="depends">depends</option><option value="does not depend">does not depend</option></select><span class="teacher-ans">does not depend</span></span> on the direction of motion.
+            </li>
+            <li data-zh="如果物体的速率从 <em>u</em> 变为 <em>v</em>，动能的变化 (&Delta;KE) 为：<br/>&Delta;KE = &frac12;<em>mv</em>² &minus; &frac12;<em>mu</em>² = &frac12;<em>m</em>(<em>v</em>² &minus; <em>u</em>²)">
+              If the speed of an object changes from <em>u</em> to <em>v</em>, the change in KE (&Delta;KE) is given by:<br/>
+              &Delta;KE = &frac12;<em>mv</em><sup>2</sup> &minus; &frac12;<em>mu</em><sup>2</sup> = &frac12;<em>m</em>(<em>v</em><sup>2</sup> &minus; <em>u</em><sup>2</sup>)
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 3</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c6-qc3-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="质量为 1200 kg 的汽车以 30 m s⁻¹ 行驶。<br/>(a) 求汽车的动能。<br/>(b) 然后汽车减速至 15 m s⁻¹。求汽车动能的变化。">
+              A car of mass 1200 kg travels at 30 m s<sup>&minus;1</sup>.<br/>
+              (a) Find the kinetic energy of the car.<br/>
+              (b) The car then decelerates to 15 m s<sup>&minus;1</sup>. Find its change in kinetic energy.
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 汽车的动能 = &frac12;<em>mv</em>² = &frac12;(1200)(30²) = {{b2c6_qc3a}}">(a) Kinetic energy of car = &frac12;<em>mv</em><sup>2</sup> = &frac12;(1200)(30<sup>2</sup>) = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc3a" data-ans="5.4 × 10^5 J|5.4e5 J|5.4x10^5 J|540000 J|5.4 × 10⁵ J" style="width:120px;" /><span class="teacher-ans">5.4 &times; 10⁵ J</span></span></div>
+              <div style="margin-top:5px;" data-zh="(b) 汽车动能的变化 = &frac12;<em>mv</em>² &minus; &frac12;<em>mu</em>² = &frac12;(1200)(15²) &minus; &frac12;(1200)(30²) = {{b2c6_qc3b1}}<br/>汽车 {{b2c6_qc3b2}} {{b2c6_qc3b3}} 动能。">
+                (b) Change in kinetic energy = &frac12;<em>mv</em><sup>2</sup> &minus; &frac12;<em>mu</em><sup>2</sup> = &frac12;(1200)(15<sup>2</sup>) &minus; &frac12;(1200)(30<sup>2</sup>) = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc3b1" data-ans="-4.05 × 10^5 J|-4.05e5 J|-4.05x10^5 J|-405000 J|−4.05 × 10⁵ J" style="width:130px;" /><span class="teacher-ans">&minus;4.05 &times; 10⁵ J</span></span><br/>
+                The car <span class="blank-wrap"><select class="blank-select" data-id="b2c6_qc3b2" data-ans="loses|损失"><option value="">—</option><option value="gains">gains</option><option value="loses">loses</option></select><span class="teacher-ans">loses</span></span> <span class="blank-wrap"><input class="blank" data-id="b2c6_qc3b3" data-ans="4.05 × 10^5 J|4.05e5 J|4.05x10^5 J|405000 J|4.05 × 10⁵ J" style="width:125px;" /><span class="teacher-ans">4.05 &times; 10⁵ J</span></span> of kinetic energy.
+              </div>
+              <div id="b2c6-qc3-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：<br/>(a) KE = ½(1200)(30²) = 5.4 × 10⁵ J<br/>(b) ΔKE = ½(1200)(15²) − ½(1200)(30²) = −4.05 × 10⁵ J，汽车损失 4.05 × 10⁵ J 动能。">
+                (a) KE = &frac12;(1200)(30<sup>2</sup>) = 5.4 &times; 10<sup>5</sup> J.<br/>
+                (b) &Delta;KE = &frac12;(1200)(15<sup>2</sup>) &minus; &frac12;(1200)(30<sup>2</sup>) = &minus;4.05 &times; 10<sup>5</sup> J. The car loses 4.05 &times; 10<sup>5</sup> J of kinetic energy.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6.2 Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="势能" data-i18n-mode="inline">Potential energy</h3></div>
+          <ol class="ws-list">
+            <li data-zh="势能 (PE) 有很多种，弹性势能和重力势能是其中两种。">
+              There are many types of potential energy (PE). Elastic potential energy and gravitational potential energy are two of them.
+            </li>
+            <li data-zh="拉长、挤压或扭曲弹性物体时，它所具有的能量称为弹性势能。">
+              Elastic potential energy is the energy possessed by an elastic object when the object is stretched, compressed, or bent.
+            </li>
+            <li data-zh="{{b2c6_62b1}} 是物体在重力作用下因其位置而具有的能量。">
+              <span class="blank-wrap"><input class="blank" data-id="b2c6_62b1" data-ans="Gravitational potential|gravitational potential|重力势能" style="width:160px;" /><span class="teacher-ans">Gravitational potential</span></span> energy is the energy possessed by an object due to its position under gravity.
+            </li>
+            <li data-zh="假设质量为 <em>m</em> 的盒子受一道恒力 <em>F</em> 作用，以恒速度从地面上升至高度 <em>h</em>。<em>F</em> 对盒子所作的功为 <em>W</em>，转移到盒子的能量会转换为它的重力势能 (PE)。<br/>由于盒子以恒速度移动：<em>F</em> = 盒子的重量 = <em>mg</em><br/>PE = <em>W</em> = <em>Fs</em> = <em>mg</em> × <em>h</em> = <em>mgh</em>">
+              Suppose a box of mass <em>m</em> is lifted by a constant force <em>F</em> to a height <em>h</em> above the ground at a constant velocity. In this case, <em>F</em> does work on the box and the energy transferred to the box becomes its gravitational potential energy (PE).<br/>
+              As the box moves at a constant velocity: <em>F</em> = weight of the box = <em>mg</em><br/>
+              PE = <em>W</em> = <em>Fs</em> = <em>mg</em> &times; <em>h</em> = <em>mgh</em>
+            </li>
+            <li data-zh="如果取地面为重力势能等于 0 的参考高度，物体在地面以上高度 <em>h</em> 的位置时，它的重力势能就是：<br/>重力势能 = {{b2c6_62b2}}">
+              When the ground is taken as the reference level, the gravitational PE of an object at a height <em>h</em> above the ground is defined as:<br/>
+              gravitational PE = <span class="blank-wrap"><input class="blank" data-id="b2c6_62b2" data-ans="mgh" style="width:80px;" /><span class="teacher-ans">mgh</span></span>
+            </li>
+            <li data-zh="参考高度可任意选取。">
+              The reference level can be chosen arbitrarily.
+            </li>
+            <li data-zh="重力势能是 {{b2c6_62b3}} 量。如果物体位于参考高度以下，势能则为 {{b2c6_62b4}} 数。">
+              Gravitational PE is a <span class="blank-wrap"><input class="blank" data-id="b2c6_62b3" data-ans="scalar|标" style="width:80px;" /><span class="teacher-ans">scalar</span></span>. It will be <span class="blank-wrap"><input class="blank" data-id="b2c6_62b4" data-ans="negative|负" style="width:85px;" /><span class="teacher-ans">negative</span></span> if the object is below the reference level.
+            </li>
+            <li data-zh="重力势能取决于物体克服重力而上升的 {{b2c6_62b5}}（垂直位移），而非实际移动的距离或移动的路径。">
+              Gravitational PE depends on the <span class="blank-wrap"><input class="blank" data-id="b2c6_62b5" data-ans="height|高度" style="width:85px;" /><span class="teacher-ans">height</span></span> (vertical displacement) lifted against gravity, not the distance travelled or path taken.
+            </li>
+            <li data-zh="假设物体由 <em>A</em> 移动至 <em>B</em>，重力势能的变化为：<br/>重力势能的变化 = {{b2c6_62b6}}<br/>重力势能的变化取决于物体从一个位置到另一个位置的高度变化 (&Delta;<em>h</em>)，与参考高度 {{b2c6_62b7}}。">
+              For an object moving from <em>A</em> to <em>B</em>, its change in gravitational PE is given by:<br/>
+              change in gravitational PE = <span class="blank-wrap"><input class="blank" data-id="b2c6_62b6" data-ans="mgΔh|mg delta h|mgΔh" style="width:85px;" /><span class="teacher-ans">mg&Delta;h</span></span><br/>
+              The change in gravitational PE depends on the change in height (&Delta;<em>h</em>) from one position to the other, but is <span class="blank-wrap"><select class="blank-select" data-id="b2c6_62b7" data-ans="independent|无关"><option value="">—</option><option value="dependent">dependent</option><option value="independent">independent</option></select><span class="teacher-ans">independent</span></span> of the choice of the reference level.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c6-qc4-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="质量为 0.5 kg 的小球如图所示沿斜坡下落了 3 m，从 <em>A</em> 点移动至 <em>B</em> 点。斜坡与水平线的夹角为 30°。<em>A</em> 点离地 2 m。取地面的重力势能为 0。<br/>(a) 小球在 <em>A</em> 点的重力势能是多少？<br/>(b) 小球从 <em>A</em> 点移动至 <em>B</em> 点，重力势能的变化是多少？">
+              A ball of mass 0.5 kg rolls down a slope of inclination 30&deg; from positions <em>A</em> to <em>B</em> as shown. The distance travelled by the ball along the slope is 3 m. <em>A</em> is 2 m above the ground. Take the gravitational PE at the ground level as zero.<br/>
+              (a) Find the gravitational PE of the ball at <em>A</em>.<br/>
+              (b) Find the change in gravitational PE of the ball from <em>A</em> to <em>B</em>.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 420 150" style="max-width:410px;">
+                <!-- Ground -->
+                <line x1="25" y1="130" x2="395" y2="130" stroke="#475569" stroke-width="2.2" />
+                <text x="360" y="144" font-size="11.5" fill="#475569">ground</text>
+                <!-- Slope -->
+                <line x1="75" y1="26" x2="310" y2="130" stroke="#334155" stroke-width="2.6" />
+                <!-- Ball at A -->
+                <circle cx="95" cy="35" r="9" fill="#2563eb" />
+                <text x="95" y="18" text-anchor="middle" font-size="12" font-weight="800" fill="#1d4ed8">A</text>
+                <!-- Ball at B -->
+                <circle cx="240" cy="99" r="9" fill="#93c5fd" stroke="#2563eb" stroke-width="2" />
+                <text x="248" y="88" font-size="12" font-weight="800" fill="#1d4ed8">B</text>
+                <!-- 3 m label -->
+                <text x="178" y="57" font-size="12" font-weight="700" fill="#15803d">3 m</text>
+                <!-- 2 m vertical height -->
+                <line x1="65" y1="35" x2="65" y2="130" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4 3" />
+                <text x="45" y="86" font-size="12" font-weight="700" fill="#dc2626">2 m</text>
+                <!-- 30 deg angle -->
+                <path d="M 272 130 A 38 38 0 0 1 278 116" fill="none" stroke="#334155" stroke-width="1.6" />
+                <text x="256" y="124" font-size="11.5" font-weight="700" fill="#334155">30°</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 小球在 <em>A</em> 点的重力势能 = <em>mgh</em> = 0.5 × 9.81 × 2 = {{b2c6_qc4a}}">(a) Gravitational PE at <em>A</em> = <em>mgh</em> = 0.5 &times; 9.81 &times; 2 = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc4a" data-ans="9.81 J|9.81" style="width:85px;" /><span class="teacher-ans">9.81 J</span></span></div>
+              <div style="margin-top:5px;" data-zh="(b) 小球重力势能减少的幅度 = <em>mg</em>&Delta;<em>h</em> = 0.5 × 9.81 × (3 sin 30°) = {{b2c6_qc4b1}}<br/>小球 {{b2c6_qc4b2}} {{b2c6_qc4b3}} 重力势能。">
+                (b) Decrease in gravitational PE = <em>mg</em>&Delta;<em>h</em> = 0.5 &times; 9.81 &times; (3 sin 30&deg;) = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc4b1" data-ans="7.36 J|7.36" style="width:85px;" /><span class="teacher-ans">7.36 J</span></span><br/>
+                The ball <span class="blank-wrap"><select class="blank-select" data-id="b2c6_qc4b2" data-ans="loses|损失"><option value="">—</option><option value="gains">gains</option><option value="loses">loses</option></select><span class="teacher-ans">loses</span></span> <span class="blank-wrap"><input class="blank" data-id="b2c6_qc4b3" data-ans="7.36 J|7.36" style="width:85px;" /><span class="teacher-ans">7.36 J</span></span> of gravitational PE.
+              </div>
+              <div id="b2c6-qc4-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：<br/>(a) PE_A = 0.5 × 9.81 × 2 = 9.81 J<br/>(b) Δh = 3 sin 30° = 1.5 m，重力势能减少量 = 0.5 × 9.81 × 1.5 = 7.36 J，小球损失 7.36 J 重力势能。">
+                (a) PE<sub>A</sub> = 0.5 &times; 9.81 &times; 2 = 9.81 J.<br/>
+                (b) &Delta;h = 3 sin 30&deg; = 1.5 m; decrease in gravitational PE = 0.5 &times; 9.81 &times; 1.5 = 7.36 J. The ball loses 7.36 J of gravitational PE.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 6.3 ENERGY CONVERSION AND CONSERVATION OF ENERGY     -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s6-3">
+        <div class="sec-banner"><span class="sec-num">6.3</span><h2 class="sec-name" data-zh="能量转换和能量守恒" data-i18n-mode="inline">Energy conversion and conservation of energy</h2></div>
+
+        <!-- 6.3 Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="能量守恒定律" data-i18n-mode="inline">Law of conservation of energy</h3></div>
+          <ol class="ws-list">
+            <li data-zh="能量守恒定律指出：<br/>闭合系统内的总能量 {{b2c6_63a1}}，总是不变的。能量既不能被创造，也不能被毁灭。">
+              The law of conservation of energy states that:<br/>
+              The total amount of energy in a closed system is <span class="blank-wrap"><input class="blank" data-id="b2c6_63a1" data-ans="conserved|守恒" style="width:105px;" /><span class="teacher-ans">conserved</span></span>, i.e. always kept constant. Energy cannot be created or destroyed.
+            </li>
+          </ol>
+        </div>
+
+        <!-- 6.3 Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="例子：总机械能不变" data-i18n-mode="inline">Examples: total mechanical energy does not change</h3></div>
+          <ol class="ws-list">
+            <li data-zh="假设物体由 <em>A</em> 点移动至 <em>B</em> 点，如果机械能守恒：<br/><strong>KE<sub><em>A</em></sub> + PE<sub><em>A</em></sub> = KE<sub><em>B</em></sub> + PE<sub><em>B</em></sub></strong> 或 <strong>损失的动能 / 势能 = 获得的势能 / 动能</strong>">
+              If an object moves from position <em>A</em> to position <em>B</em> with the total mechanical energy conserved:<br/>
+              <strong>KE<sub><em>A</em></sub> + PE<sub><em>A</em></sub> = KE<sub><em>B</em></sub> + PE<sub><em>B</em></sub></strong> or <strong>loss in KE / PE = gain in PE / KE</strong>
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 5</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c6-qc5-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="小球以不可延伸的绳悬挂于 <em>O</em> 点，形成单摆。小球在 <em>A</em> 点（比最低点 <em>B</em> 高 5 cm）从静止开始荡下，经过 <em>B</em> 点和 <em>C</em> 点（比 <em>B</em> 点高 <em>h</em>）。假设空气阻力可略去不计。<br/>(a) 小球在 <em>B</em> 点的速率 <em>v</em> 是多少？<br/>(b) 小球在 <em>C</em> 点的速率是 0.5 m s⁻¹，<em>h</em> 是多少？">
+              A simple pendulum consists of a sphere suspended by an inextensible string from a fixed point <em>O</em>. When the sphere is released at <em>A</em> (5 cm above <em>B</em>) from rest, it swings past <em>B</em> and <em>C</em> (height <em>h</em> above <em>B</em>). Assume that air resistance is negligible.<br/>
+              (a) Find the speed <em>v</em> of the sphere at <em>B</em>.<br/>
+              (b) The speed of the sphere is 0.5 m s<sup>&minus;1</sup> at <em>C</em>. Find <em>h</em>.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 380 175" style="max-width:370px;">
+                <!-- Support -->
+                <line x1="145" y1="16" x2="235" y2="16" stroke="#334155" stroke-width="3" />
+                <circle cx="190" cy="16" r="3.5" fill="#0f172a" />
+                <text x="190" y="11" text-anchor="middle" font-size="12" font-weight="800" fill="#0f172a">O</text>
+                <!-- Strings -->
+                <line x1="190" y1="16" x2="105" y2="115" stroke="#475569" stroke-width="1.8" />
+                <line x1="190" y1="16" x2="190" y2="148" stroke="#475569" stroke-width="1.6" stroke-dasharray="4 3" />
+                <line x1="190" y1="16" x2="262" y2="124" stroke="#475569" stroke-width="1.6" stroke-dasharray="4 3" />
+                <text x="128" y="64" font-size="10.5" fill="#475569">inextensible string</text>
+                <!-- Arc path -->
+                <path d="M 105 115 Q 190 165 262 124" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3 3" />
+                <!-- Bobs -->
+                <circle cx="105" cy="115" r="10" fill="#2563eb" />
+                <text x="86" y="119" font-size="12" font-weight="800" fill="#1d4ed8">A</text>
+                <circle cx="190" cy="148" r="10" fill="#93c5fd" stroke="#2563eb" stroke-width="2" />
+                <text x="190" y="170" text-anchor="middle" font-size="12" font-weight="800" fill="#1d4ed8">B</text>
+                <circle cx="262" cy="124" r="10" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" />
+                <text x="280" y="128" font-size="12" font-weight="800" fill="#1d4ed8">C</text>
+                <!-- Height markers -->
+                <line x1="60" y1="115" x2="105" y2="115" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3 2" />
+                <line x1="60" y1="148" x2="325" y2="148" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 2" />
+                <line x1="68" y1="115" x2="68" y2="148" stroke="#dc2626" stroke-width="1.8" />
+                <text x="44" y="135" font-size="11.5" font-weight="700" fill="#dc2626">5 cm</text>
+                <line x1="262" y1="124" x2="318" y2="124" stroke="#16a34a" stroke-width="1.2" stroke-dasharray="3 2" />
+                <line x1="310" y1="124" x2="310" y2="148" stroke="#16a34a" stroke-width="1.8" />
+                <text x="322" y="140" font-size="12" font-weight="700" fill="#15803d">h</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 方法 1（损失的势能 = 获得的动能）或 方法 2（取 <em>B</em> 点的重力势能为零，KE<sub><em>A</em></sub> + PE<sub><em>A</em></sub> = KE<sub><em>B</em></sub> + PE<sub><em>B</em></sub>）：<br/><em>v</em> = {{b2c6_qc5a}}">
+                (a) Method 1 (Loss in PE = gain in KE) or Method 2 (Take PE at <em>B</em> as zero: KE<sub><em>A</em></sub> + PE<sub><em>A</em></sub> = KE<sub><em>B</em></sub> + PE<sub><em>B</em></sub>):<br/>
+                <em>v</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc5a" data-ans="0.99 m s^-1|0.99 m/s|0.99|0.99 m s⁻¹" style="width:110px;" /><span class="teacher-ans">0.99 m s<sup>&minus;1</sup></span></span>
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 考虑小球由 <em>A</em> 点至 <em>C</em> 点的运动（方法 1 或方法 2）：<br/><em>h</em> = {{b2c6_qc5b}}">
+                (b) Consider the motion from <em>A</em> to <em>C</em> (Method 1 or Method 2):<br/>
+                <em>h</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc5b" data-ans="0.0373 m|0.0373|3.73 cm" style="width:100px;" /><span class="teacher-ans">0.0373 m</span></span>
+              </div>
+              <div id="b2c6-qc5-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：<br/>(a) 方法 1：mgh = ½mv² ⇒ 9.81(0.05) = ½v² ⇒ v = 0.99 m s⁻¹。<br/>方法 2：0 + mgh = ½mv² + 0 ⇒ 9.81(0.05) = ½v² ⇒ v = 0.99 m s⁻¹。<br/>(b) 方法 1：mgΔh = ½mv² ⇒ 9.81(0.05 − h) = ½(0.5²) ⇒ h = 0.0373 m。<br/>方法 2：0 + mgh_A = ½mv² + mgh_C ⇒ 9.81(0.05) = ½(0.5²) + 9.81h ⇒ h = 0.0373 m。">
+                (a) Method 1: mgh = &frac12;mv&sup2; &rArr; 9.81(0.05) = &frac12;v&sup2; &rArr; v = 0.99 m s<sup>&minus;1</sup>.<br/>
+                Method 2: 0 + mgh = &frac12;mv&sup2; + 0 &rArr; 9.81(0.05) = &frac12;v&sup2; &rArr; v = 0.99 m s<sup>&minus;1</sup>.<br/>
+                (b) Method 1: mg&Delta;h = &frac12;mv&sup2; &rArr; 9.81(0.05 &minus; h) = &frac12;(0.5&sup2;) &rArr; h = 0.0373 m.<br/>
+                Method 2: 0 + mgh<sub>A</sub> = &frac12;mv&sup2; + mgh<sub>C</sub> &rArr; 9.81(0.05) = &frac12;(0.5&sup2;) + 9.81h &rArr; h = 0.0373 m.
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 6</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c6-qc6-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="家声到一座桥玩蹦极（笨猪跳）。他在身上绑一条弹性索，然后从静止开始离开桥面，下跌到最低点 <em>O</em> 后便反弹。弹性索拉紧前的长度是 40 m，家声的质量是 65 kg。考虑家声从桥面到 <em>O</em> 点的运动。假设家声和弹性索的总机械能守恒，且弹性索的质量可略去不计。<br/>(a) 描述过程中的能量转换。<br/>(b)(i) 弹性索刚拉紧时，家声的速率 <em>v</em> 是多少？<br/>(ii) <em>O</em> 点与桥的距离为 125 m，家声到达 <em>O</em> 点时，弹性索储存的能量 <em>E</em> 是多少？">
+              Jason goes bungee jumping on a bridge. An elastic string is attached to his body. He leaves the bridge from rest and falls to the lowest position <em>O</em>. After that, he rebounds. The elastic string is 40 m long before stretching and the mass of Jason is 65 kg. Consider the motion of Jason from leaving the bridge to reaching point <em>O</em>. Assume that the total mechanical energy of Jason and the string is conserved. The mass of the string is negligible.<br/>
+              (a) Describe the energy change during the journey.<br/>
+              (b)(i) Find the speed <em>v</em> of Jason when the string starts stretching.<br/>
+              (ii) If point <em>O</em> is 125 m below the bridge, what is the energy <em>E</em> stored in the elastic string when Jason reaches that position?
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 340 165" style="max-width:330px;">
+                <!-- Bridge -->
+                <rect x="25" y="18" width="130" height="14" rx="2" fill="#cbd5e1" stroke="#334155" stroke-width="2" />
+                <text x="90" y="13" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">Bridge (GPE = 0)</text>
+                <!-- Elastic string -->
+                <line x1="145" y1="32" x2="145" y2="75" stroke="#2563eb" stroke-width="2.2" />
+                <path d="M 145 75 Q 152 85 145 95 Q 138 105 145 115 Q 152 125 145 136" fill="none" stroke="#dc2626" stroke-width="2.2" />
+                <!-- Position 2 (40 m) -->
+                <circle cx="145" cy="75" r="5" fill="#2563eb" />
+                <text x="160" y="79" font-size="11" font-weight="700" fill="#1d4ed8">40 m (starts stretching)</text>
+                <!-- Lowest point O (125 m) -->
+                <circle cx="145" cy="142" r="7" fill="#dc2626" />
+                <text x="160" y="146" font-size="11.5" font-weight="800" fill="#dc2626">O (125 m · rebounding)</text>
+                <!-- Rebound arrow -->
+                <path d="M 122 142 C 110 132 110 116 122 108" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#arr-green)" />
+                <text x="72" y="128" font-size="11" font-weight="700" fill="#15803d">rebounding</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 弹性索拉紧前，{{b2c6_qc6a1}}。<br/>弹性索刚开始拉紧时，家声仍会加快下跌，所以 {{b2c6_qc6a2}}。<br/>弹性索拉长至某长度后，家声会减慢下跌，所以 {{b2c6_qc6a3}}。<br/>家声到达 <em>O</em> 点时瞬时静止，他损失的所有重力势能都 {{b2c6_qc6a4}}。">
+                (a) Before the string stretches, <span class="blank-wrap"><input class="blank" data-id="b2c6_qc6a1" data-ans="Jason's gravitational PE changes to his KE|gravitational PE changes to KE|家声的重力势能变为他的动能|重力势能变为动能" style="width:290px;" /><span class="teacher-ans">Jason's gravitational PE changes to his KE</span></span>.<br/>
+                When the string starts to stretch, Jason still speeds up. Therefore, <span class="blank-wrap"><input class="blank" data-id="b2c6_qc6a2" data-ans="his gravitational PE changes to his KE and the elastic PE of the string|gravitational PE changes to KE and elastic PE|他的重力势能会变为他的动能和弹性索的弹性势能" style="width:330px;" /><span class="teacher-ans">his gravitational PE changes to his KE and the elastic PE of the string</span></span>.<br/>
+                When the string is stretched to a certain length, Jason slows down. <span class="blank-wrap"><input class="blank" data-id="b2c6_qc6a3" data-ans="Jason's gravitational PE and KE change to the elastic PE of the string|gravitational PE and KE change to elastic PE|他的重力势能和动能会变为弹性索的弹性势能" style="width:330px;" /><span class="teacher-ans">Jason's gravitational PE and KE change to the elastic PE of the string</span></span>.<br/>
+                When Jason reaches <em>O</em>, he is momentarily at rest. All the loss in gravitational PE <span class="blank-wrap"><input class="blank" data-id="b2c6_qc6a4" data-ans="changes to the elastic PE of the string|changes to elastic PE|会变为弹性索的弹性势能" style="width:260px;" /><span class="teacher-ans">changes to the elastic PE of the string</span></span>.
+              </div>
+              <div style="margin-top:6px;" data-zh="(b)(i) 取桥面的重力势能为零。当家声从桥面下跌到弹性索刚拉紧的位置：<br/>KE<sub>1</sub> + EPE<sub>1</sub> + GPE<sub>1</sub> = KE<sub>2</sub> + EPE<sub>2</sub> + GPE<sub>2</sub> &rArr; <em>v</em> = {{b2c6_qc6b1}}">
+                (b)(i) Take the gravitational PE on the bridge as zero. When Jason drops from the bridge to where the string just starts stretching:<br/>
+                KE<sub>1</sub> + EPE<sub>1</sub> + GPE<sub>1</sub> = KE<sub>2</sub> + EPE<sub>2</sub> + GPE<sub>2</sub> &rArr; <em>v</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc6b1" data-ans="28.0 m s^-1|28 m/s|28.0|28|28.0 m s⁻¹" style="width:110px;" /><span class="teacher-ans">28.0 m s<sup>&minus;1</sup></span></span>
+              </div>
+              <div style="margin-top:5px;" data-zh="(ii) 当家声从桥面下跌到 <em>O</em> 点：<br/>KE<sub>1</sub> + EPE<sub>1</sub> + GPE<sub>1</sub> = KE<sub>3</sub> + EPE<sub>3</sub> + GPE<sub>3</sub> &rArr; <em>E</em> = {{b2c6_qc6b2}}">
+                (ii) When Jason drops from the bridge to point <em>O</em>:<br/>
+                KE<sub>1</sub> + EPE<sub>1</sub> + GPE<sub>1</sub> = KE<sub>3</sub> + EPE<sub>3</sub> + GPE<sub>3</sub> &rArr; <em>E</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc6b2" data-ans="79 700 J|79700 J|79700|7.97 × 10^4 J" style="width:110px;" /><span class="teacher-ans">79 700 J</span></span>
+              </div>
+              <div id="b2c6-qc6-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：<br/>(b)(i) 0 + 0 + 0 = ½mv² + 0 + mgh ⇒ 0 = ½v² + 9.81(−40) ⇒ v = 28.0 m s⁻¹。<br/>(ii) 0 = 0 + E + mgh ⇒ 0 = E + (65)(9.81)(−125) ⇒ E = 79 700 J。">
+                (b)(i) 0 + 0 + 0 = &frac12;mv&sup2; + 0 + mgh &rArr; 0 = &frac12;v&sup2; + 9.81(&minus;40) &rArr; v = 28.0 m s<sup>&minus;1</sup>.<br/>
+                (ii) 0 = 0 + E + mgh &rArr; 0 = E + (65)(9.81)(&minus;125) &rArr; E = 79 700 J.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6.3 Part C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="例子：总机械能改变" data-i18n-mode="inline">Examples: total mechanical energy changes</h3></div>
+          <ol class="ws-list">
+            <li data-zh="物体移动时，如果受空气阻力、摩擦力等阻力作用，便会为克服这些阻力而作功，因此物体的机械能会转变为其他形式的能量，例如内能。">
+              When a moving object experiences resistive forces like friction and air resistance, work is done against these forces. The object's mechanical energy is lost as other forms of energy, such as internal energy.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 7</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c6-qc7-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="质量为 2000 kg 的汽车在水平道路上从 15 m s⁻¹ 刹车至停下，刹车时作用于汽车的平均摩擦力为 12 000 N。<br/>(a) 求汽车在刹车期间行驶的距离 <em>d</em>。<br/>(b) 假设汽车沿斜坡向下行驶时刹车，初速率与平均摩擦力维持不变。汽车在刹车期间行驶的距离会有什么变化？">
+              A car of mass 2000 kg moving along a horizontal road at 15 m s<sup>&minus;1</sup> brakes to a stop. The average friction acting on the car during braking is 12 000 N.<br/>
+              (a) Find the distance <em>d</em> travelled by the car during braking.<br/>
+              (b) Suppose the car brakes to a stop when it moves down a slope, with the initial speed and the average friction unchanged. How does the distance travelled by the car during braking change?
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 480 115" style="max-width:470px;">
+                <!-- (a) Horizontal -->
+                <text x="110" y="16" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1e293b">(a) Horizontal road</text>
+                <line x1="20" y1="88" x2="215" y2="88" stroke="#475569" stroke-width="2.2" />
+                <rect x="42" y="58" width="56" height="24" rx="5" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+                <circle cx="55" cy="84" r="5" fill="#1e293b" />
+                <circle cx="85" cy="84" r="5" fill="#1e293b" />
+                <line x1="98" y1="68" x2="145" y2="68" stroke="#16a34a" stroke-width="2.2" marker-end="url(#arr-green)" />
+                <text x="128" y="57" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">15 m s⁻¹</text>
+                <!-- (b) Down slope -->
+                <text x="360" y="16" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1e293b">(b) Down a slope</text>
+                <line x1="265" y1="36" x2="455" y2="104" stroke="#475569" stroke-width="2.2" />
+                <g transform="translate(302,38) rotate(20)">
+                  <rect x="0" y="-12" width="54" height="22" rx="5" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+                  <circle cx="12" cy="12" r="5" fill="#1e293b" />
+                  <circle cx="42" cy="12" r="5" fill="#1e293b" />
+                  <line x1="56" y1="0" x2="96" y2="0" stroke="#16a34a" stroke-width="2.2" marker-end="url(#arr-green)" />
+                </g>
+                <text x="405" y="58" font-size="11" font-weight="700" fill="#15803d">15 m s⁻¹</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) {{b2c6_qc7a1}} 所作的功 = 损失的动能 &rArr; <em>fd</em> = &frac12;<em>mu</em>² &minus; &frac12;<em>mv</em>² &rArr; <em>d</em> = {{b2c6_qc7a2}}">
+                (a) Work done <span class="blank-wrap"><input class="blank" data-id="b2c6_qc7a1" data-ans="against friction|克服摩擦力" style="width:125px;" /><span class="teacher-ans">against friction</span></span> = loss in KE &rArr; <em>fd</em> = &frac12;<em>mu</em><sup>2</sup> &minus; &frac12;<em>mv</em><sup>2</sup> &rArr; <em>d</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc7a2" data-ans="18.8 m|18.8|18.75 m" style="width:85px;" /><span class="teacher-ans">18.8 m</span></span>
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 汽车沿斜坡向下行驶时刹车直至停下，除了损失动能，还损失 {{b2c6_qc7b1}}，而 {{b2c6_qc7b2}} 相等于这些能量损失的总和。因此，汽车在停下前须行驶 {{b2c6_qc7b3}} 的距离。">
+                (b) When the car moves down the slope before it stops, besides the loss in KE, there is also a loss in <span class="blank-wrap"><input class="blank" data-id="b2c6_qc7b1" data-ans="gravitational PE|gravitational potential energy|PE|重力势能" style="width:130px;" /><span class="teacher-ans">gravitational PE</span></span>. The <span class="blank-wrap"><input class="blank" data-id="b2c6_qc7b2" data-ans="work done against friction|克服摩擦力所作的功" style="width:170px;" /><span class="teacher-ans">work done against friction</span></span> is equal to the sum of these losses. Therefore, the car needs to travel a <span class="blank-wrap"><select class="blank-select" data-id="b2c6_qc7b3" data-ans="longer|较长"><option value="">—</option><option value="longer">longer</option><option value="shorter">shorter</option></select><span class="teacher-ans">longer</span></span> distance to stop.
+              </div>
+              <div id="b2c6-qc7-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：<br/>(a) fd = ½mu² − ½mv² ⇒ 12 000d = ½(2000)(15² − 0) ⇒ d = 18.8 m。<br/>(b) 下坡时额外损失重力势能，克服摩擦力所作的功需等于总能量损失，因此刹车距离更长。">
+                (a) fd = &frac12;mu&sup2; &minus; &frac12;mv&sup2; &rArr; 12 000d = &frac12;(2000)(15&sup2; &minus; 0) &rArr; d = 18.8 m.<br/>
+                (b) There is also a loss in gravitational PE; work done against friction equals the sum of losses, so a longer distance is needed.
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 8</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c6-qc8-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="过山车的质量为 400 kg，如图所示从 <em>A</em> 点沿路轨行驶 120 m 到 <em>B</em> 点，<em>A</em> 点与 <em>B</em> 点的垂直距离是 30 m。过山车在 <em>A</em> 点的速率为 5 m s⁻¹。作用于它的摩擦力为 20 N。求它在 <em>B</em> 点的速率 <em>v</em><sub><em>B</em></sub>。">
+              A roller coaster cart of mass 400 kg travels along the track from point <em>A</em> to point <em>B</em> as shown. Its speed at <em>A</em> is 5 m s<sup>&minus;1</sup>. The distance travelled is 120 m. The friction acting on it is 20 N. <em>A</em> is 30 m vertically above <em>B</em>. Find its speed <em>v</em><sub><em>B</em></sub> at <em>B</em>.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 430 140" style="max-width:420px;">
+                <!-- Track curve -->
+                <path d="M 40 36 C 125 36 145 122 215 112 C 275 102 285 75 330 98 C 360 112 378 114 400 114" fill="none" stroke="#334155" stroke-width="3" />
+                <!-- Cart at A -->
+                <rect x="44" y="20" width="32" height="16" rx="3" fill="#2563eb" />
+                <text x="60" y="14" text-anchor="middle" font-size="12" font-weight="800" fill="#1d4ed8">A (5 m s⁻¹)</text>
+                <!-- Point B -->
+                <circle cx="378" cy="114" r="6" fill="#dc2626" />
+                <text x="378" y="133" text-anchor="middle" font-size="12" font-weight="800" fill="#dc2626">B</text>
+                <!-- 30 m vertical distance -->
+                <line x1="76" y1="36" x2="395" y2="36" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3" />
+                <line x1="355" y1="36" x2="355" y2="114" stroke="#dc2626" stroke-width="1.8" />
+                <text x="372" y="78" font-size="12" font-weight="700" fill="#dc2626">30 m</text>
+                <text x="205" y="95" text-anchor="middle" font-size="11.5" font-weight="700" fill="#475569">track length = 120 m, f = 20 N</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="取 <em>B</em> 点的重力势能为零。<br/>KE<sub><em>A</em></sub> + PE<sub><em>A</em></sub> = KE<sub><em>B</em></sub> + PE<sub><em>B</em></sub> + 克服摩擦力所作的功 <em>W</em><br/><em>v</em><sub><em>B</em></sub> = {{b2c6_qc8}}">
+                Take the PE at <em>B</em> as zero.<br/>
+                KE<sub><em>A</em></sub> + PE<sub><em>A</em></sub> = KE<sub><em>B</em></sub> + PE<sub><em>B</em></sub> + <em>W</em> against friction<br/>
+                <em>v</em><sub><em>B</em></sub> = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc8" data-ans="24.5 m s^-1|24.5 m/s|24.5|24.5 m s⁻¹" style="width:115px;" /><span class="teacher-ans">24.5 m s<sup>&minus;1</sup></span></span>
+              </div>
+              <div id="b2c6-qc8-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：<br/>½mv_A² + mgh_A = ½mv_B² + 0 + fd<br/>½(400)(5²) + (400)(9.81)(30) = ½(400)v_B² + (20)(120)<br/>v_B = 24.5 m s⁻¹">
+                &frac12;mv<sub>A</sub>&sup2; + mgh<sub>A</sub> = &frac12;mv<sub>B</sub>&sup2; + 0 + fd<br/>
+                &frac12;(400)(5&sup2;) + (400)(9.81)(30) = &frac12;(400)v<sub>B</sub>&sup2; + (20)(120) &rArr; v<sub>B</sub> = 24.5 m s<sup>&minus;1</sup>.
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="如果我们对系统作正功，系统的总机械能便会 {{b2c6_63c2}}。">
+              If we do positive work on a system, the total mechanical energy of the system <span class="blank-wrap"><input class="blank" data-id="b2c6_63c2" data-ans="increases|增加" style="width:100px;" /><span class="teacher-ans">increases</span></span>.
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 6.4 POWER                                            -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s6-4">
+        <div class="sec-banner"><span class="sec-num">6.4</span><h2 class="sec-name" data-zh="功率" data-i18n-mode="inline">Power</h2></div>
+
+        <!-- 6.4 Part A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="功率的定义" data-i18n-mode="inline">Definition of power</h3></div>
+          <ol class="ws-list">
+            <li data-zh="如果在时间 <em>t</em> 内所作的功为 <em>W</em>，功率 <em>P</em> 可定义为：<br/>功率 = {{b2c6_64a1}}<br/><em>P</em> = {{b2c6_64a2}}">
+              If work <em>W</em> is done in time <em>t</em>, the power <em>P</em> can be defined as:<br/>
+              Power = <span class="blank-wrap"><input class="blank" data-id="b2c6_64a1" data-ans="work done / time taken|work done/time taken|work/time|所作的功/时间|功/时间" style="width:165px;" /><span class="teacher-ans">work done / time taken</span></span><br/>
+              <em>P</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_64a2" data-ans="W/t|W / t" style="width:80px;" /><span class="teacher-ans">W / t</span></span>
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 9</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c6-qc9-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="韵芝以 100 N 的力把质量为 8 kg 的箱子沿水平的地面向右推，箱子在 5 s 内移动了 2 m。求韵芝的功率。">
+              Sandy is pushing a box of mass 8 kg on a horizontal ground. The pushing force is 100 N to the right and the box moves 2 m to the right in 5 s. Find the power delivered by Sandy.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 380 105" style="max-width:370px;">
+                <line x1="25" y1="74" x2="355" y2="74" stroke="#475569" stroke-width="2.2" />
+                <rect x="110" y="34" width="58" height="40" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="2" />
+                <text x="139" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0369a1">8 kg</text>
+                <rect x="250" y="34" width="58" height="40" rx="4" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4 3" />
+                <line x1="45" y1="54" x2="108" y2="54" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-red)" />
+                <text x="72" y="46" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">100 N</text>
+                <line x1="139" y1="88" x2="279" y2="88" stroke="#16a34a" stroke-width="2.2" marker-end="url(#arr-green)" />
+                <text x="209" y="102" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">2 m (in 5 s)</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="功率 = <em>W</em> / <em>t</em> = (100 × 2) / 5 = {{b2c6_qc9}}">
+                Power = <em>W</em> / <em>t</em> = (100 &times; 2) / 5 = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc9" data-ans="40 W|40" style="width:85px;" /><span class="teacher-ans">40 W</span></span>
+              </div>
+              <div id="b2c6-qc9-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：P = W / t = Fs / t = (100 × 2) / 5 = 40 W。">
+                P = W / t = Fs / t = (100 &times; 2) / 5 = 40 W.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6.4 Part B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="功率和速度" data-i18n-mode="inline">Power and velocity</h3></div>
+          <ol class="ws-list">
+            <li data-zh="力 <em>F</em> 所提供的功率 <em>P</em> 可用以下形式来表示：<br/><em>P</em> = <em>W</em>/<em>t</em> = <em>Fs</em>/<em>t</em> = <em>F</em>(<em>s</em>/<em>t</em>) = <em>Fv</em><br/><em>P</em> = {{b2c6_64b1}}<br/>这是 <em>F</em> 输出的瞬时功率。">
+              The power <em>P</em> provided by a force <em>F</em> can also be expressed as:<br/>
+              <em>P</em> = <em>W</em>/<em>t</em> = <em>Fs</em>/<em>t</em> = <em>F</em>(<em>s</em>/<em>t</em>) = <em>Fv</em><br/>
+              <em>P</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_64b1" data-ans="Fv|F v" style="width:75px;" /><span class="teacher-ans">Fv</span></span><br/>
+              This is the instantaneous power delivered by <em>F</em>.
+            </li>
+            <li data-zh="假设作用于物体的 <em>F</em> 恒定不变。<br/>(a) 如果物体在过程中加快，根据 <em>P</em> = <em>Fv</em>，<em>F</em> 输出的功率会 {{b2c6_64b2}}。<br/>(b) 如果有阻力作用于物体，使物体以恒速度移动，物体的机械能便没有变化。<em>F</em> 输出的功率 {{b2c6_64b3}}，且等于阻力造成的功率损失。">
+              Assume that <em>F</em> acting on the object is constant.<br/>
+              (a) If the object speeds up in the process, by <em>P</em> = <em>Fv</em>, the power developed by <em>F</em> will <span class="blank-wrap"><input class="blank" data-id="b2c6_64b2" data-ans="increase|增加" style="width:95px;" /><span class="teacher-ans">increase</span></span>.<br/>
+              (b) If there is a resistive force acting on the object so that the object moves with a constant velocity, the object has no change in mechanical energy. The power developed by <em>F</em> is <span class="blank-wrap"><input class="blank" data-id="b2c6_64b3" data-ans="constant|恒定" style="width:95px;" /><span class="teacher-ans">constant</span></span> and equals the power loss due to the resistive force.
+            </li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 10</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c6-qc10-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="(a) 玩具车在水平表面以恒速度 1.2 m s⁻¹ 移动，作用于它的总阻力是 8 N。求玩具车电动机的功率。<br/>(b) 另一玩具车在 <em>t</em> = 0 时从静止匀加速，在 <em>t</em> = 5 s 时速度变为 1.2 m s⁻¹。电动机提供的推进力是 8 N。求电动机在 <em>t</em> = 2 s 时的瞬时功率。">
+              (a) A toy car moves at a constant velocity of 1.2 m s<sup>&minus;1</sup> on a horizontal surface. The total resistive force acting on it is 8 N. Find the power of the motor of the toy car.<br/>
+              (b) Another toy car accelerates uniformly from rest at <em>t</em> = 0 and its velocity becomes 1.2 m s<sup>&minus;1</sup> at <em>t</em> = 5 s. The forward force provided by the motor is 8 N. Find the instantaneous power of the motor at <em>t</em> = 2 s.
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 电动机提供的推进力 = 总阻力 = {{b2c6_qc10a1}}<br/>功率 = <em>Fv</em> = {{b2c6_qc10a2}}">
+                (a) Forward force due to the motor = total resistive force = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc10a1" data-ans="8 N|8" style="width:75px;" /><span class="teacher-ans">8 N</span></span><br/>
+                Power = <em>Fv</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc10a2" data-ans="9.6 W|9.6" style="width:85px;" /><span class="teacher-ans">9.6 W</span></span>
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 加速度 <em>a</em> = {{b2c6_qc10b1}}<br/>在 <em>t</em> = 2 s，速度 <em>v</em> = {{b2c6_qc10b2}}<br/>功率 = {{b2c6_qc10b3}}">
+                (b) Acceleration <em>a</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc10b1" data-ans="0.24 m s^-2|0.24 m/s^2|0.24|0.24 m s⁻²" style="width:110px;" /><span class="teacher-ans">0.24 m s<sup>&minus;2</sup></span></span><br/>
+                At <em>t</em> = 2 s, velocity <em>v</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc10b2" data-ans="0.48 m s^-1|0.48 m/s|0.48|0.48 m s⁻¹" style="width:110px;" /><span class="teacher-ans">0.48 m s<sup>&minus;1</sup></span></span><br/>
+                Power = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc10b3" data-ans="3.84 W|3.84" style="width:85px;" /><span class="teacher-ans">3.84 W</span></span>
+              </div>
+              <div id="b2c6-qc10-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：<br/>(a) F = 8 N，P = Fv = 8 × 1.2 = 9.6 W。<br/>(b) a = (1.2 − 0) / 5 = 0.24 m s⁻²；t = 2 s 时 v = 0 + 0.24 × 2 = 0.48 m s⁻¹；P = Fv = 8 × 0.48 = 3.84 W。">
+                (a) F = 8 N; P = Fv = 8 &times; 1.2 = 9.6 W.<br/>
+                (b) a = (1.2 &minus; 0) / 5 = 0.24 m s<sup>&minus;2</sup>; at t = 2 s, v = 0 + 0.24 &times; 2 = 0.48 m s<sup>&minus;1</sup>; P = Fv = 8 &times; 0.48 = 3.84 W.
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 11</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c6-qc11-sol" data-zh="👁️ 查看示范线图与步骤" data-i18n-mode="inline">👁️ Show Model Graph &amp; Steps</button>
+            </div>
+            <div data-zh="太空船在外太空以恒功率 <em>P</em> 飞行。在 <em>t</em> = 0，太空船的动能为 <em>E</em><sub>0</sub>。作用于太空船的阻力可略去不计。<br/>(a) 试写出一条方程，显示太空船的动能 <em>E</em> 怎样随时间 <em>t</em> 变化。<br/>(b) 草绘 <em>t</em> = 0 至 <em>t</em> = 5 s 的 <em>E</em>–<em>t</em> 线图。线图的斜率是多少？">
+              A spaceship flies with a constant power <em>P</em> in outer space. At <em>t</em> = 0, the kinetic energy of the spaceship is <em>E</em><sub>0</sub>. The resistive force acting on the spaceship is negligible.<br/>
+              (a) Write an equation to show how the kinetic energy <em>E</em> of the spaceship varies with time <em>t</em>.<br/>
+              (b) Sketch the <em>E</em>&ndash;<em>t</em> graph from <em>t</em> = 0 to <em>t</em> = 5 s. What is the slope of the graph?
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) {{b2c6_qc11a}}">
+                (a) <span class="blank-wrap"><input class="blank" data-id="b2c6_qc11a" data-ans="E = E0 + Pt|E=E0+Pt|E = E_0 + Pt|E = E₀ + Pt" style="width:130px;" /><span class="teacher-ans">E = E₀ + Pt</span></span>
+              </div>
+              <div style="margin-top:8px;" data-zh="(b) 在下方画板草绘 <em>E</em>–<em>t</em> 线图（标明 <em>E</em><sub>0</sub>、<em>E</em><sub>0</sub> + 5<em>P</em> 及 <em>t</em> = 5 s）：">
+                (b) Sketch the <em>E</em>&ndash;<em>t</em> graph on the drawing pad below (label <em>E</em><sub>0</sub>, <em>E</em><sub>0</sub> + 5<em>P</em> and <em>t</em> = 5 s):
+              </div>
+              <div class="canvas-shell" style="margin:8px 0;">
+                <div class="canvas-bar no-print">
+                  <span style="font-size:12px; font-weight:700; color:var(--muted);">✏️ Sketch E–t graph</span>
+                  <button type="button" class="pen-dot active" data-color="#0f172a" style="background:#0f172a;" title="Black"></button>
+                  <button type="button" class="pen-dot" data-color="#2563eb" style="background:#2563eb;" title="Blue"></button>
+                  <button type="button" class="pen-dot" data-color="#dc2626" style="background:#dc2626;" title="Red"></button>
+                  <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+                </div>
+                <canvas class="draw-pad" width="360" height="165" style="background:linear-gradient(to right, transparent 44px, rgba(148,163,184,0.25) 45px, transparent 46px), linear-gradient(to top, transparent 28px, rgba(148,163,184,0.25) 29px, transparent 30px);"></canvas>
+              </div>
+              <div style="margin-top:6px;" data-zh="线图的斜率是 {{b2c6_qc11b}}。">
+                The slope of the graph is <span class="blank-wrap"><input class="blank" data-id="b2c6_qc11b" data-ans="P" style="width:65px;" /><span class="teacher-ans">P</span></span>.
+              </div>
+              <div id="b2c6-qc11-sol" class="model-sol teacher-reveal hidden">
+                <div data-zh="示范线图与步骤：(a) <em>E</em> = <em>E</em><sub>0</sub> + <em>Pt</em>；(b) 从 (0, <em>E</em><sub>0</sub>) 至 (5, <em>E</em><sub>0</sub> + 5<em>P</em>) 的直线，斜率为 <em>P</em>。">
+                  (a) <em>E</em> = <em>E</em><sub>0</sub> + <em>Pt</em>; (b) Straight line from (0, <em>E</em><sub>0</sub>) to (5, <em>E</em><sub>0</sub> + 5<em>P</em>), slope = <em>P</em>.
+                </div>
+                <div class="diagram-card" style="margin-top:6px;">
+                  <svg viewBox="0 0 280 150" style="max-width:270px;">
+                    <line x1="48" y1="125" x2="255" y2="125" stroke="#334155" stroke-width="2" marker-end="url(#arr-blue)" />
+                    <line x1="48" y1="125" x2="48" y2="18" stroke="#334155" stroke-width="2" marker-end="url(#arr-blue)" />
+                    <text x="262" y="129" font-size="12" font-weight="700" fill="#1e293b">t</text>
+                    <text x="48" y="12" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">E</text>
+                    <text x="38" y="138" font-size="11" fill="#475569">0</text>
+                    <line x1="48" y1="88" x2="215" y2="34" stroke="#2563eb" stroke-width="2.6" />
+                    <line x1="215" y1="34" x2="215" y2="125" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3" />
+                    <line x1="48" y1="34" x2="215" y2="34" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3" />
+                    <text x="42" y="92" text-anchor="end" font-size="11.5" font-weight="700" fill="#1d4ed8">E₀</text>
+                    <text x="42" y="38" text-anchor="end" font-size="10.5" font-weight="700" fill="#1d4ed8">E₀+5P</text>
+                    <text x="215" y="140" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">5</text>
+                    <text x="150" y="75" font-size="11" font-weight="700" fill="#dc2626">slope = P</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 12</span>
+              <button class="btn btn-sm no-print" data-toggle="b2c6-qc12-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="质量为 600 kg 的升降机由电动机直接拉动，在 <em>t</em> = 0 至 <em>t</em> = 2 s 期间从静止向上加速，加速度为 0.5 m s⁻²。作用于升降机的阻力 <em>f</em> 为 500 N。<br/>(a) 求电动机从 <em>t</em> = 0 至 <em>t</em> = 2 s 期间的平均输出功率。<br/>(b) 求电动机在 <em>t</em> = 1.5 s 的瞬时输出功率。">
+              A lift of mass 600 kg is raised directly by a motor. It accelerates upwards from rest uniformly at 0.5 m s<sup>&minus;2</sup> from <em>t</em> = 0 to <em>t</em> = 2 s. The resistive force <em>f</em> acting on the lift is 500 N.<br/>
+              (a) Find the average power output of the motor from <em>t</em> = 0 to <em>t</em> = 2 s.<br/>
+              (b) Find the instantaneous power output of the motor at <em>t</em> = 1.5 s.
+            </div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 280 155" style="max-width:270px;">
+                <!-- Cable & tension F -->
+                <line x1="140" y1="14" x2="140" y2="54" stroke="#dc2626" stroke-width="2.6" marker-start="url(#arr-red)" />
+                <text x="152" y="34" font-size="12" font-weight="800" fill="#dc2626">F (motor)</text>
+                <!-- Lift cabin -->
+                <rect x="104" y="54" width="72" height="58" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.2" />
+                <text x="140" y="80" text-anchor="middle" font-size="12" font-weight="800" fill="#0369a1">lift</text>
+                <text x="140" y="96" text-anchor="middle" font-size="11" fill="#0369a1">600 kg</text>
+                <!-- Acceleration arrow -->
+                <line x1="205" y1="102" x2="205" y2="58" stroke="#16a34a" stroke-width="2.4" marker-end="url(#arr-green)" />
+                <text x="214" y="84" font-size="11.5" font-weight="700" fill="#15803d">0.5 m s⁻²</text>
+                <!-- Weight & friction -->
+                <line x1="128" y1="112" x2="128" y2="148" stroke="#334155" stroke-width="2.2" marker-end="url(#arr-blue)" />
+                <text x="118" y="140" text-anchor="end" font-size="11.5" font-weight="700" fill="#334155">mg</text>
+                <line x1="152" y1="112" x2="152" y2="148" stroke="#d97706" stroke-width="2.2" marker-end="url(#arr-red)" />
+                <text x="160" y="140" font-size="11.5" font-weight="700" fill="#b45309">f = 500 N</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 取向上为正。<br/>已知 <em>u</em> = {{b2c6_qc12a1}}，<em>a</em> = {{b2c6_qc12a2}}，<em>t</em> = {{b2c6_qc12a3}}<br/><em>v</em> = <em>u</em> + <em>at</em> = {{b2c6_qc12a4}}<br/><em>s</em> = <em>ut</em> + &frac12;<em>at</em>² = {{b2c6_qc12a5}}<br/>电动机提供的能量 = 获得的 {{b2c6_qc12a6}} 和 {{b2c6_qc12a7}} + 克服 {{b2c6_qc12a8}} 所作的功<br/><em>Pt</em> = &frac12;<em>mv</em>² + <em>mgh</em> + <em>fs</em> &rArr; 电动机的平均输出功率是 {{b2c6_qc12a9}}。">
+                (a) Take the upwards direction as positive.<br/>
+                Given <em>u</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc12a1" data-ans="0|0 m s^-1" style="width:60px;" /><span class="teacher-ans">0</span></span>, <em>a</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc12a2" data-ans="0.5 m s^-2|0.5 m/s^2|0.5|0.5 m s⁻²" style="width:95px;" /><span class="teacher-ans">0.5 m s<sup>&minus;2</sup></span></span>, <em>t</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc12a3" data-ans="2 s|2" style="width:65px;" /><span class="teacher-ans">2 s</span></span><br/>
+                <em>v</em> = <em>u</em> + <em>at</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc12a4" data-ans="1 m s^-1|1 m/s|1|1 m s⁻¹" style="width:90px;" /><span class="teacher-ans">1 m s<sup>&minus;1</sup></span></span><br/>
+                <em>s</em> = <em>ut</em> + &frac12;<em>at</em><sup>2</sup> = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc12a5" data-ans="1 m|1" style="width:70px;" /><span class="teacher-ans">1 m</span></span><br/>
+                Energy provided by motor = gain in <span class="blank-wrap"><input class="blank" data-id="b2c6_qc12a6" data-ans="KE|kinetic energy|动能" style="width:70px;" /><span class="teacher-ans">KE</span></span> and <span class="blank-wrap"><input class="blank" data-id="b2c6_qc12a7" data-ans="PE|potential energy|gravitational PE|势能" style="width:70px;" /><span class="teacher-ans">PE</span></span> + <em>W</em> against <span class="blank-wrap"><input class="blank" data-id="b2c6_qc12a8" data-ans="f|resistive force|阻力" style="width:60px;" /><span class="teacher-ans">f</span></span><br/>
+                <em>Pt</em> = &frac12;<em>mv</em><sup>2</sup> + <em>mgh</em> + <em>fs</em> &rArr; The average power output of the motor is <span class="blank-wrap"><input class="blank" data-id="b2c6_qc12a9" data-ans="3340 W|3340|3343 W" style="width:95px;" /><span class="teacher-ans">3340 W</span></span>.
+              </div>
+              <div style="margin-top:6px;" data-zh="(b) 设 <em>F</em> 为电动机对升降机提供的拉力。<br/>升降机所受的净力 = <em>F</em> &minus; {{b2c6_qc12b1}} &minus; {{b2c6_qc12b2}} = <em>ma</em><br/><em>F</em> = {{b2c6_qc12b3}}<br/>在 <em>t</em> = 1.5 s，<em>v</em> = {{b2c6_qc12b4}}<br/>瞬时输出功率 = <em>Fv</em> = {{b2c6_qc12b5}}">
+                (b) Let <em>F</em> be the upward force acting on the lift due to the motor.<br/>
+                Net force acting on lift = <em>F</em> &minus; <span class="blank-wrap"><input class="blank" data-id="b2c6_qc12b1" data-ans="mg|weight" style="width:65px;" /><span class="teacher-ans">mg</span></span> &minus; <span class="blank-wrap"><input class="blank" data-id="b2c6_qc12b2" data-ans="f" style="width:55px;" /><span class="teacher-ans">f</span></span> = <em>ma</em><br/>
+                <em>F</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc12b3" data-ans="6686 N|6686" style="width:90px;" /><span class="teacher-ans">6686 N</span></span><br/>
+                At <em>t</em> = 1.5 s, <em>v</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc12b4" data-ans="0.75 m s^-1|0.75 m/s|0.75|0.75 m s⁻¹" style="width:105px;" /><span class="teacher-ans">0.75 m s<sup>&minus;1</sup></span></span><br/>
+                Instantaneous power output = <em>Fv</em> = <span class="blank-wrap"><input class="blank" data-id="b2c6_qc12b5" data-ans="5010 W|5010|5015 W" style="width:95px;" /><span class="teacher-ans">5010 W</span></span>
+              </div>
+              <div id="b2c6-qc12-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：<br/>(a) v = 0 + 0.5×2 = 1 m s⁻¹；s = 0 + ½(0.5)(2²) = 1 m；P(2) = ½(600)(1² − 0) + 600(9.81)(1) + 500(1) = 6686 ⇒ P = 3340 W。<br/>(b) F = m(a + g) + f = 600(0.5 + 9.81) + 500 = 6686 N；t = 1.5 s 时 v = 0.5×1.5 = 0.75 m s⁻¹；P = Fv = 6686 × 0.75 = 5010 W。">
+                (a) v = 0 + 0.5 &times; 2 = 1 m s<sup>&minus;1</sup>; s = 0 + &frac12;(0.5)(2&sup2;) = 1 m; P(2) = &frac12;(600)(1&sup2; &minus; 0) + 600(9.81)(1) + 500(1) = 6686 &rArr; P = 3340 W.<br/>
+                (b) F = m(a + g) + f = 600(0.5 + 9.81) + 500 = 6686 N; at t = 1.5 s, v = 0.5 &times; 1.5 = 0.75 m s<sup>&minus;1</sup>; P = Fv = 6686 &times; 0.75 = 5010 W.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="b2_ch5_moment.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一课：第 5 课" data-i18n-mode="inline">&larr; Prev: Chapter 5</a>
+        <span data-zh="牛津 HKDSE 物理 · 第二册 第 6 课" data-i18n-mode="inline">Oxford Physics at Work for HKDSE &middot; Book 2 Chapter 6</span>
+        <a href="b2_ch7_momentum.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="下一课：第 7 课 →" data-i18n-mode="inline">Next: Chapter 7 &rarr;</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HKDSE Physics · Complete Interactive Lesson Worksheets Hub (Books 1–5 + E1–E4)</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body>
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link active" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="#book1">🔥 B1</a>
+        <a class="nav-link" href="#book2">🚀 B2</a>
+        <a class="nav-link" href="#book3a">🌊 B3A/B</a>
+        <a class="nav-link" href="#book4">⚡ B4A/B</a>
+        <a class="nav-link" href="#book5">☢️ B5</a>
+        <a class="nav-link" href="#booke1">🌌 E1</a>
+        <a class="nav-link" href="#booke2">⚛️ E2</a>
+        <a class="nav-link" href="#booke3">🔋 E3</a>
+        <a class="nav-link" href="#booke4">🩺 E4</a>
+      </div>
+      <div class="toolbar-actions">
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <main class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 1:1 完整逐条互动课堂工作纸套装" data-i18n-mode="inline">Physics at Work for HKDSE · Oxford 1:1 Complete Interactive Worksheets</div>
+          <h1 class="ws-ch-title" data-zh="课堂工作纸总控台 · HKDSE 物理全套大满贯 (Book 1–5 + E1–E4)" data-i18n-mode="block">Lesson Worksheets Hub · Complete HKDSE Physics (Books 1–5 + E1–E4)</h1>
+        </div>
+        <div class="score-pill" id="hub-total-pill" data-zh="全套 46 章大满贯 · 支持 EN / 中英 / 中文 自由切换" data-i18n-mode="inline">46 Complete Chapters · EN / Bilingual / 中文</div>
+      </header>
+
+      <p style="margin-top:0; color:var(--muted); font-size:14px;" data-zh="严格按牛津 HKDSE 物理必修全五册（Book 1–5）及选修全四册（E1–E4）原版课堂工作纸及官方答案 1:1 逐条编号重构。每章均支持<strong>英文 / 中英对照 / 中文</strong>三种模式随时切换，内置高清矢量图示、智能中英双语自动判分、Quick Check 分步提示、互动四色画板、一键切换<strong>教师红字答案</strong>以及整洁 A4 打印。">
+        Strictly reconstructed 1:1 item-by-item from the complete Oxford HKDSE Physics series (Compulsory Books 1–5 &amp; Electives E1–E4) Lesson Worksheets and official answer keys. Every chapter supports instant switching between <strong>EN / Bilingual (中英) / Chinese (中文)</strong> modes, crisp vector SVG diagrams, bilingual auto-grading, step-by-step Quick Check hints, drawing pads, one-click <strong>Teacher Answer Key</strong> mode, and clean A4 printing.
+      </p>
+
+      <nav class="sec-nav no-print" style="margin-bottom:18px;">
+        <a href="#book1" data-zh="🔥 Book 1 · 热和气体 (Ch 1–5)" data-i18n-mode="inline">🔥 Book 1 · Heat &amp; Gases (Ch 1–5)</a>
+        <a href="#book2" data-zh="🚀 Book 2 · 力和运动 (Ch 1–10)" data-i18n-mode="inline">🚀 Book 2 · Force &amp; Motion (Ch 1–10)</a>
+        <a href="#book3a" data-zh="🔦 Book 3A · 光学 (Ch 1–3)" data-i18n-mode="inline">🔦 Book 3A · Optics (Ch 1–3)</a>
+        <a href="#book3b" data-zh="🌊 Book 3B · 波动与声音 (Ch 4–7)" data-i18n-mode="inline">🌊 Book 3B · Waves &amp; Sound (Ch 4–7)</a>
+        <a href="#book4" data-zh="⚡ Book 4A · 电学 (Ch 1–4)" data-i18n-mode="inline">⚡ Book 4A · Electricity (Ch 1–4)</a>
+        <a href="#book4b" data-zh="🧲 Book 4B · 磁学与电磁感应 (Ch 5–8)" data-i18n-mode="inline">🧲 Book 4B · Magnetism &amp; Induction (Ch 5–8)</a>
+        <a href="#book5" data-zh="☢️ Book 5 · 放射现象和核能 (Ch 1–3)" data-i18n-mode="inline">☢️ Book 5 · Radioactivity &amp; Nuclear (Ch 1–3)</a>
+        <a href="#booke1" data-zh="🌌 Book E1 · 天文学和航天科学 (Ch 1–3)" data-i18n-mode="inline">🌌 Book E1 · Astronomy &amp; Space (Ch 1–3)</a>
+        <a href="#booke2" data-zh="⚛️ Book E2 · 原子世界 (Ch 1–3)" data-i18n-mode="inline">⚛️ Book E2 · Atomic World (Ch 1–3)</a>
+        <a href="#booke3" data-zh="🔋 Book E3 · 能量和能源的使用 (Ch 1–4)" data-i18n-mode="inline">🔋 Book E3 · Energy &amp; Use of Energy (Ch 1–4)</a>
+        <a href="#booke4" data-zh="🩺 Book E4 · 医学物理学 (Ch 1–3)" data-i18n-mode="inline">🩺 Book E4 · Medical Physics (Ch 1–3)</a>
+      </nav>
+
+      <div id="book1" class="sec-banner" style="margin-top:12px; margin-bottom:10px;">
+        <span class="sec-num">B1</span>
+        <h2 class="sec-name" data-zh="第一册 · 热和气体（第 1–5 课）" data-i18n-mode="inline">Book 1 · Heat and Gases (Chapters 1–5)</h2>
+      </div>
+      <div class="hub-grid" style="margin-top:0;">
+        <a class="hub-card" href="b1_ch1_temperature_thermometers.html" data-ch="b1ch1">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第一册 · 第 1 课" data-i18n-mode="inline">Book 1 · Ch 1</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="温度与温度计" data-i18n-mode="inline">Temperature and Thermometers</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="1.1 温度与摄氏温标校准 · 1.2 各类温度计及其特性">
+              1.1 Temperature &amp; Celsius scale calibration · 1.2 Types of thermometers
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b1_ch2_internal_energy_transfer.html" data-ch="b1ch2">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第一册 · 第 2 课" data-i18n-mode="inline">Book 1 · Ch 2</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="内能、热与热传递" data-i18n-mode="inline">Internal Energy, Heat &amp; Transfer</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="2.1 内能与能量转移 · 2.2 传导 · 2.3 对流 · 2.4 辐射与真空瓶">
+              2.1 Internal energy &amp; heat · 2.2 Conduction · 2.3 Convection · 2.4 Radiation
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b1_ch3_heat_capacity.html" data-ch="b1ch3">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第一册 · 第 3 课" data-i18n-mode="inline">Book 1 · Ch 3</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="温度变化与热容量" data-i18n-mode="inline">Temperature Change &amp; Heat Capacity</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="3.1 功率与焦耳计 · 3.2 热容量与比热容量 · 3.3 混合法与水的高比热容量">
+              3.1 Power &amp; joulemeter · 3.2 Heat &amp; specific heat capacity · 3.3 Mixtures &amp; water
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b1_ch4_change_of_state.html" data-ch="b1ch4">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第一册 · 第 4 课" data-i18n-mode="inline">Book 1 · Ch 4</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="物态的改变" data-i18n-mode="inline">Change of State</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="4.1 潜热与加热/冷却曲线 · 4.2 熔解与汽化比潜热 · 4.3 蒸发与沸腾">
+              4.1 Latent heat &amp; curves · 4.2 Specific latent heat (fusion &amp; vaporization) · 4.3 Evaporation
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b1_ch5_gases.html" data-ch="b1ch5">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第一册 · 第 5 课 (延展)" data-i18n-mode="inline">Book 1 · Ch 5 (Ext)</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="气体与分子运动论" data-i18n-mode="inline">Gases &amp; Kinetic Theory</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="5.1 波义耳、查理、压强与通用气体定律 · 5.2 理想气体与分子运动论">
+              5.1 Gas laws &amp; general gas equation · 5.2 Ideal gas &amp; kinetic theory
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+      </div>
+
+      <div id="book2" class="sec-banner" style="margin-top:26px; margin-bottom:10px;">
+        <span class="sec-num">B2</span>
+        <h2 class="sec-name" data-zh="第二册 · 力和运动（第 1–10 课）" data-i18n-mode="inline">Book 2 · Force and Motion (Chapters 1–10)</h2>
+      </div>
+      <div class="hub-grid" style="margin-top:0;">
+        <a class="hub-card" href="b2_ch1_motion.html" data-ch="b2ch1">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第二册 · 第 1 课" data-i18n-mode="inline">Book 2 · Ch 1</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="运动" data-i18n-mode="inline">Motion</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="1.1 位置、距离与位移 · 1.2 速率与速度 · 1.3 加速度">
+              1.1 Position, distance &amp; displacement · 1.2 Speed &amp; velocity · 1.3 Acceleration
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b2_ch2_straight_line_motion.html" data-ch="b2ch2">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第二册 · 第 2 课" data-i18n-mode="inline">Book 2 · Ch 2</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="直线运动" data-i18n-mode="inline">Straight-line Motion</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="2.1 运动线图 (s–t / v–t / a–t) · 2.2 匀加速运动方程 · 2.3 自由落体">
+              2.1 Motion graphs (s–t / v–t / a–t) · 2.2 Equations of motion · 2.3 Free fall
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b2_ch3_force_motion_1.html" data-ch="b2ch3">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第二册 · 第 3 课" data-i18n-mode="inline">Book 2 · Ch 3</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="力与运动 (I)" data-i18n-mode="inline">Force and Motion (I)</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="3.1 力与牛顿第一定律 · 3.2 牛顿第二定律与隔离体图 · 3.3 牛顿第三定律">
+              3.1 Force &amp; Newton’s 1st law · 3.2 Newton’s 2nd law &amp; FBD · 3.3 Newton’s 3rd law
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b2_ch4_force_motion_2.html" data-ch="b2ch4">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第二册 · 第 4 课" data-i18n-mode="inline">Book 2 · Ch 4</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="力与运动 (II)" data-i18n-mode="inline">Force and Motion (II)</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="4.1 力的合成 · 4.2 力的分解与斜面 · 4.3 平衡状态与拉密定理">
+              4.1 Addition of forces · 4.2 Resolution &amp; inclined planes · 4.3 Equilibrium
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b2_ch5_moment.html" data-ch="b2ch5">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第二册 · 第 5 课" data-i18n-mode="inline">Book 2 · Ch 5</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="力矩" data-i18n-mode="inline">Moment of a Force</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="5.1 力的转动效应与力偶 · 5.2 刚体平衡条件与重心">
+              5.1 Turning effect &amp; couple · 5.2 Equilibrium of rigid bodies &amp; centre of gravity
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b2_ch6_work_energy_power.html" data-ch="b2ch6">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第二册 · 第 6 课" data-i18n-mode="inline">Book 2 · Ch 6</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="功、能量和功率" data-i18n-mode="inline">Work, Energy and Power</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="6.1 机械功 · 6.2 动能与重力势能 · 6.3 能量守恒与功率">
+              6.1 Work · 6.2 KE &amp; gravitational PE · 6.3 Conservation of energy &amp; power
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b2_ch7_momentum.html" data-ch="b2ch7">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第二册 · 第 7 课" data-i18n-mode="inline">Book 2 · Ch 7</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="动量" data-i18n-mode="inline">Momentum</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="7.1 动量、冲量与牛顿第二定律 · 7.2 动量守恒定律与弹性/非弹性碰撞">
+              7.1 Momentum &amp; impulse · 7.2 Conservation of momentum &amp; collisions
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b2_ch8_projectile_motion.html" data-ch="b2ch8">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第二册 · 第 8 课 (延展)" data-i18n-mode="inline">Book 2 · Ch 8 (Ext)</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="抛体运动" data-i18n-mode="inline">Projectile Motion</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="8.1 水平与竖直分运动独立性 · 8.2 轨迹、射程与最高点计算">
+              8.1 Independence of motions · 8.2 Trajectory, range &amp; maximum height
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b2_ch9_circular_motion.html" data-ch="b2ch9">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第二册 · 第 9 课 (延展)" data-i18n-mode="inline">Book 2 · Ch 9 (Ext)</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="匀速圆周运动" data-i18n-mode="inline">Uniform Circular Motion</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="9.1 角速度与线速度 · 9.2 向心加速度与向心力 · 9.3 倾斜弯道与圆锥摆">
+              9.1 Angular &amp; linear speed · 9.2 Centripetal force · 9.3 Banked roads &amp; pendulum
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b2_ch10_gravitation.html" data-ch="b2ch10">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第二册 · 第 10 课 (延展)" data-i18n-mode="inline">Book 2 · Ch 10 (Ext)</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="引力" data-i18n-mode="inline">Gravitation</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="10.1 万有引力定律与引力场强 · 10.2 卫星轨道运动与失重">
+              10.1 Law of universal gravitation &amp; field strength · 10.2 Satellite orbits
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+      </div>
+
+      <div id="book3a" class="sec-banner" style="margin-top:26px; margin-bottom:10px;">
+        <span class="sec-num">3A</span>
+        <h2 class="sec-name" data-zh="第三册 A · 波动：光学篇（第 1–3 课）" data-i18n-mode="inline">Book 3A · Wave Motion: Optics (Chapters 1–3)</h2>
+      </div>
+      <div class="hub-grid" style="margin-top:0;">
+        <a class="hub-card" href="b3a_ch1_reflection.html" data-ch="b3ach1">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第三册 A · 第 1 课" data-i18n-mode="inline">Book 3A · Ch 1</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="光的反射" data-i18n-mode="inline">Reflection of Light</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="1.1 光线与反射定律 · 1.2 漫反射与单向反射 · 1.3 平面镜成像与光路图">
+              1.1 Rays &amp; laws of reflection · 1.2 Regular vs diffuse · 1.3 Plane mirror images
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b3a_ch2_refraction.html" data-ch="b3ach2">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第三册 A · 第 2 课" data-i18n-mode="inline">Book 3A · Ch 2</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="光的折射" data-i18n-mode="inline">Refraction of Light</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="2.1 斯涅耳定律与折射率 · 2.2 视深与色散 · 2.3 全内反射、临界角与光纤">
+              2.1 Snell’s law &amp; refractive index · 2.2 Apparent depth · 2.3 Total internal reflection
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b3a_ch3_lenses.html" data-ch="b3ach3">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第三册 A · 第 3 课" data-i18n-mode="inline">Book 3A · Ch 3</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="透镜" data-i18n-mode="inline">Lenses</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="3.1 凸透镜与凹透镜光路 · 3.2 成像性质与放大率 · 3.3 透镜公式 (延展)">
+              3.1 Convex &amp; concave lens rays · 3.2 Image formation &amp; magnification · 3.3 Lens formula
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+      </div>
+
+      <div id="book3b" class="sec-banner" style="margin-top:26px; margin-bottom:10px;">
+        <span class="sec-num">3B</span>
+        <h2 class="sec-name" data-zh="第三册 B · 波动与声音篇（第 4–7 课）" data-i18n-mode="inline">Book 3B · Wave Motion: Waves &amp; Sound (Chapters 4–7)</h2>
+      </div>
+      <div class="hub-grid" style="margin-top:0;">
+        <a class="hub-card" href="b3b_ch4_nature_of_waves.html" data-ch="b3bch4">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第三册 B · 第 4 课" data-i18n-mode="inline">Book 3B · Ch 4</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="波的本质" data-i18n-mode="inline">Nature of Waves</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="4.1 横波与纵波 · 4.2 波长、频率与波速 (v = fλ) · 4.3 s–d 与 s–t 波形线图">
+              4.1 Transverse &amp; longitudinal waves · 4.2 Wave equation v = fλ · 4.3 Wave graphs
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b3b_ch5_wave_phenomena.html" data-ch="b3bch5">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第三册 B · 第 5 课" data-i18n-mode="inline">Book 3B · Ch 5</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="波的现象和驻波" data-i18n-mode="inline">Wave Phenomena &amp; Stationary Waves</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="5.1 水波槽反射、折射与衍射 · 5.2 叠加原理与双源干涉 · 5.3 驻波 (延展)">
+              5.1 Reflection, refraction &amp; diffraction · 5.2 Interference · 5.3 Stationary waves
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b3b_ch6_light_em_waves.html" data-ch="b3bch6">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第三册 B · 第 6 课" data-i18n-mode="inline">Book 3B · Ch 6</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="光的波动本质与电磁波" data-i18n-mode="inline">Wave Nature of Light &amp; EM Waves</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="6.1 杨氏双缝实验与衍射光栅 (d sin θ = nλ) · 6.2 电磁波谱与应用">
+              6.1 Young’s double-slit &amp; diffraction grating · 6.2 Electromagnetic spectrum
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b3b_ch7_sound.html" data-ch="b3bch7">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第三册 B · 第 7 课" data-i18n-mode="inline">Book 3B · Ch 7</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="声音" data-i18n-mode="inline">Sound</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="7.1 声波性质与声速 · 7.2 响度、音调、音色与分贝 · 7.3 超声波与回声">
+              7.1 Sound waves &amp; speed · 7.2 Loudness, pitch, quality &amp; dB · 7.3 Ultrasound
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+      </div>
+
+      <div id="book4" class="sec-banner" style="margin-top:26px; margin-bottom:10px;">
+        <span class="sec-num">4A</span>
+        <h2 class="sec-name" data-zh="第四册 · 电学篇（第 1–4 章）" data-i18n-mode="inline">Book 4A · Electricity (Chapters 1–4)</h2>
+      </div>
+      <div class="hub-grid" style="margin-top:0;">
+        <a class="hub-card" href="ch1_electrostatics.html" data-ch="ch1">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第 1 章" data-i18n-mode="inline">Chapter 1</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="静电学" data-i18n-mode="inline">Electrostatics</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="1.1 电荷 · 1.2 库仑定律与静电力 · 1.3 电场与电场线图案">
+              1.1 Electric charges · 1.2 Coulomb’s law · 1.3 Electric field &amp; field patterns
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="ch2_current_voltage_resistance.html" data-ch="ch2">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第 2 章" data-i18n-mode="inline">Chapter 2</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="电流、电压与电阻" data-i18n-mode="inline">Current, Voltage &amp; Resistance</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="2.1 电流 · 2.2 电动势与电势差 · 2.3 电阻与欧姆定律 · 2.4 电阻网络 · 2.5 电功率">
+              2.1 Current · 2.2 Voltage · 2.3 Resistance &amp; Ohm’s law · 2.4 Networks · 2.5 Power
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="ch3_circuits_in_practice.html" data-ch="ch3">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第 3 章" data-i18n-mode="inline">Chapter 3</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="实际电路分析" data-i18n-mode="inline">Circuits in Practice</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="3.1 短路、分压器与电路重绘 · 3.2 实际电表内阻与电源内阻">
+              3.1 Short circuit, Potential divider &amp; Redrawing · 3.2 Practical meters &amp; internal resistance
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="ch4_domestic_electricity.html" data-ch="ch4">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第 4 章" data-i18n-mode="inline">Chapter 4</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="家居用电与交流电" data-i18n-mode="inline">Domestic Electricity &amp; a.c.</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="4.1 额定功率与千瓦时电费 · 4.2 三脚插头与安全装置 · 4.3 交流电与均方根值 (延展)">
+              4.1 Power ratings &amp; kW h · 4.2 3-pin plug &amp; safety · 4.3 Alternating current &amp; r.m.s. (Ext)
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+      </div>
+
+      <div id="book4b" class="sec-banner" style="margin-top:26px; margin-bottom:10px;">
+        <span class="sec-num">4B</span>
+        <h2 class="sec-name" data-zh="第四册 · 磁学与电磁感应篇（第 5–8 章）" data-i18n-mode="inline">Book 4B · Magnetism &amp; Electromagnetic Induction (Chapters 5–8)</h2>
+      </div>
+      <div class="hub-grid" style="margin-top:0;">
+        <a class="hub-card" href="ch5_magnetic_fields.html" data-ch="ch5">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第 5 章" data-i18n-mode="inline">Chapter 5</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="磁场" data-i18n-mode="inline">Magnetic Fields</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="5.1 磁极与磁感线 · 5.2 右手握拳定则、螺线管、电磁铁与磁场计算公式">
+              5.1 Magnetic poles &amp; field lines · 5.2 Right-hand grip rule, solenoids, electromagnets &amp; B formulas
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="ch6_magnetic_force.html" data-ch="ch6">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第 6 章" data-i18n-mode="inline">Chapter 6</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="磁场产生的力" data-i18n-mode="inline">Force due to Magnetic Field</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="6.1 弗莱明左手定则与 F = BIl sin θ · 6.2 直流电动机 · 6.3 平行导线、洛伦兹力与速度选择器">
+              6.1 Fleming’s LHR &amp; F = BIl sin &theta; · 6.2 D.c. motors · 6.3 Parallel wires, F = BQv sin &theta; &amp; velocity selector
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="ch7_electromagnetic_induction.html" data-ch="ch7">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第 7 章" data-i18n-mode="inline">Chapter 7</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="电磁感应" data-i18n-mode="inline">Electromagnetic Induction</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="7.1 法拉第与楞次定律 · 7.2 交直流发电机与涡电流 · 7.3 磁通量定量计算与 ε = BLv (延展)">
+              7.1 Faraday’s &amp; Lenz’s laws · 7.2 D.c./a.c. generators &amp; eddy currents · 7.3 Quantitative flux &amp; &varepsilon; = BLv (Ext)
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="ch8_transformers_transmission.html" data-ch="ch8">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第 8 章 (延展)" data-i18n-mode="inline">Chapter 8 (Ext)</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="变压器与电力传输" data-i18n-mode="inline">Transformers &amp; Power Transmission</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="8.1 匝数比、功率损耗与效率 · 8.2 高压交流输电与电网系统">
+              8.1 Turns ratio, power losses &amp; efficiency · 8.2 High-voltage a.c. transmission &amp; grid system
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+      </div>
+
+      <div id="book5" class="sec-banner" style="margin-top:26px; margin-bottom:10px;">
+        <span class="sec-num">B5</span>
+        <h2 class="sec-name" data-zh="第五册 · 放射现象和核能（第 1–3 课）" data-i18n-mode="inline">Book 5 · Radioactivity and Nuclear Energy (Chapters 1–3)</h2>
+      </div>
+      <div class="hub-grid" style="margin-top:0;">
+        <a class="hub-card" href="b5_ch1_radiation_radioactivity.html" data-ch="b5ch1">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第五册 · 第 1 课" data-i18n-mode="inline">Book 5 · Ch 1</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="辐射与放射现象" data-i18n-mode="inline">Radiation and Radioactivity</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="1.1 X 射线 · 1.2 α/β/γ 核辐射性质、电离与穿透能力 · 1.3 探测器与辐射安全">
+              1.1 X-rays · 1.2 α, β &amp; γ radiations &amp; properties · 1.3 Detectors &amp; radiation safety
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b5_ch2_atomic_decay.html" data-ch="b5ch2">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第五册 · 第 2 课" data-i18n-mode="inline">Book 5 · Ch 2</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="原子结构与放射衰变" data-i18n-mode="inline">Atomic Structure &amp; Radioactive Decay</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="2.1 卢瑟福模型与同位素 · 2.2 α/β/γ 衰变方程 · 2.3 半衰期、衰变常数与碳-14 测年">
+              2.1 Atomic model &amp; isotopes · 2.2 Decay equations · 2.3 Half-life &amp; decay constant
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="b5_ch3_nuclear_energy.html" data-ch="b5ch3">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="第五册 · 第 3 课" data-i18n-mode="inline">Book 5 · Ch 3</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="核能" data-i18n-mode="inline">Nuclear Energy</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="3.1 核裂变、链式反应与核聚变 · 3.2 质量亏损与 ΔE = Δmc² (延展) · 3.3 核反应堆">
+              3.1 Nuclear fission &amp; fusion · 3.2 Mass–energy relation ΔE = Δmc² · 3.3 Nuclear power
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+      </div>
+
+      <div id="booke1" class="sec-banner" style="margin-top:26px; margin-bottom:10px;">
+        <span class="sec-num">E1</span>
+        <h2 class="sec-name" data-zh="选修 E1 · 天文学和航天科学（第 1–3 课）" data-i18n-mode="inline">Elective E1 · Astronomy and Space Science (Chapters 1–3)</h2>
+      </div>
+      <div class="hub-grid" style="margin-top:0;">
+        <a class="hub-card" href="e1_ch1_intro_astronomy.html" data-ch="e1ch1">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="选修 E1 · 第 1 课" data-i18n-mode="inline">Elective E1 · Ch 1</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="天文学简论" data-i18n-mode="inline">Introduction to Astronomy</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="1.1 宇宙不同尺度的结构 · 1.2 地心说与日心说 · 1.3 周年视差、天文单位、光年与秒差距">
+              1.1 Scales of the Universe · 1.2 Geocentric vs heliocentric · 1.3 Parallax, AU, ly &amp; pc
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="e1_ch2_celestial_motions.html" data-ch="e1ch2">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="选修 E1 · 第 2 课" data-i18n-mode="inline">Elective E1 · Ch 2</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="天体在重力下的运动" data-i18n-mode="inline">Motions of Celestial Bodies under Gravity</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="2.1 开普勒三大定律与失重 · 2.2 引力势能、轨道机械能与逃逸速度">
+              2.1 Kepler’s laws &amp; weightlessness · 2.2 Gravitational PE, orbital energy &amp; escape velocity
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="e1_ch3_stars_universe.html" data-ch="e1ch3">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="选修 E1 · 第 3 课" data-i18n-mode="inline">Elective E1 · Ch 3</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="恒星和宇宙" data-i18n-mode="inline">Stars and the Universe</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="3.1 星等、黑体辐射、斯特藩定律与赫罗图 · 3.2 多普勒效应、红移与星系旋转曲线">
+              3.1 Magnitude, Stefan’s law &amp; H–R diagram · 3.2 Doppler shift &amp; galactic rotation
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+      </div>
+
+      <div id="booke2" class="sec-banner" style="margin-top:26px; margin-bottom:10px;">
+        <span class="sec-num">E2</span>
+        <h2 class="sec-name" data-zh="选修 E2 · 原子世界（第 1–3 课）" data-i18n-mode="inline">Elective E2 · Atomic World (Chapters 1–3)</h2>
+      </div>
+      <div class="hub-grid" style="margin-top:0;">
+        <a class="hub-card" href="e2_ch1_particle_nature_light.html" data-ch="e2ch1">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="选修 E2 · 第 1 课" data-i18n-mode="inline">Elective E2 · Ch 1</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="光的粒子本质" data-i18n-mode="inline">Particle Nature of Light</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="1.1 光电效应与遏止电势 · 1.2 光子、逸出功、爱因斯坦光电方程与波粒二象性">
+              1.1 Photoelectric effect &amp; stopping potential · 1.2 Photons &amp; Einstein’s equation
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="e2_ch2_modern_atomic_model.html" data-ch="e2ch2">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="选修 E2 · 第 2 课" data-i18n-mode="inline">Elective E2 · Ch 2</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="迈向现代原子模型" data-i18n-mode="inline">Towards the Modern Atomic Model</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="2.1 卢瑟福散射实验 · 2.2 线状光谱与玻尔氢原子模型 · 2.3 德布罗意波长与电子衍射">
+              2.1 Rutherford scattering · 2.2 Spectra &amp; Bohr model · 2.3 de Broglie waves
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="e2_ch3_nano_scale.html" data-ch="e2ch3">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="选修 E2 · 第 3 课" data-i18n-mode="inline">Elective E2 · Ch 3</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="窥探纳米世界" data-i18n-mode="inline">Probing into Nano Scale</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="3.1 纳米材料特性与应用 · 3.2 瑞利判据、透射电子显微镜 (TEM) 与扫描隧穿显微镜 (STM)">
+              3.1 Nano materials &amp; SA/V · 3.2 Rayleigh criterion, TEM &amp; STM
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+      </div>
+
+      <div id="booke3" class="sec-banner" style="margin-top:26px; margin-bottom:10px;">
+        <span class="sec-num">E3</span>
+        <h2 class="sec-name" data-zh="选修 E3 · 能量和能源的使用（第 1–4 课）" data-i18n-mode="inline">Elective E3 · Energy and Use of Energy (Chapters 1–4)</h2>
+      </div>
+      <div class="hub-grid" style="margin-top:0;">
+        <a class="hub-card" href="e3_ch1_electricity_home.html" data-ch="e3ch1">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="选修 E3 · 第 1 课" data-i18n-mode="inline">Elective E3 · Ch 1</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="家居用电" data-i18n-mode="inline">Electricity at Home</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="1.1 端用能源效益与能源标签 · 1.2 电热板/电磁炉/微波炉 · 1.3 空调机、冷却能力与 COP">
+              1.1 End-use efficiency &amp; label · 1.2 Electric cookers · 1.3 Air conditioner &amp; COP
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="e3_ch2_lighting.html" data-ch="e3ch2">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="选修 E3 · 第 2 课" data-i18n-mode="inline">Elective E3 · Ch 2</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="照明" data-i18n-mode="inline">Lighting</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="2.1 白炽灯、气体放电灯与 LED · 2.2 光通量、照度、发光效能与视敏曲线">
+              2.1 Incandescent, gas discharge &amp; LED · 2.2 Luminous flux, illuminance &amp; efficacy
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="e3_ch3_building_transport.html" data-ch="e3ch3">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="选修 E3 · 第 3 课" data-i18n-mode="inline">Elective E3 · Ch 3</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="建筑和运输业的能源效益" data-i18n-mode="inline">Energy Efficiency in Building &amp; Transport</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="3.1 热导率、U 值与总热传送值 (OTTV) · 3.2 化石燃料车、电动车、混合动力车与再生制动">
+              3.1 Thermal conductivity, U-value &amp; OTTV · 3.2 EV, hybrid vehicles &amp; regenerative braking
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="e3_ch4_energy_sources.html" data-ch="e3ch4">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="选修 E3 · 第 4 课" data-i18n-mode="inline">Elective E3 · Ch 4</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="能源与能源消耗" data-i18n-mode="inline">Energy Sources &amp; Energy Consumption</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="4.1 核结合能、风能、水能与太阳能电池 · 4.2 温室效应、环境影响与香港能源消耗">
+              4.1 Nuclear binding energy, wind, hydro &amp; solar · 4.2 Environmental impact &amp; HK energy
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+      </div>
+
+      <div id="booke4" class="sec-banner" style="margin-top:26px; margin-bottom:10px;">
+        <span class="sec-num">E4</span>
+        <h2 class="sec-name" data-zh="选修 E4 · 医学物理学（第 1–3 课）" data-i18n-mode="inline">Elective E4 · Medical Physics (Chapters 1–3)</h2>
+      </div>
+      <div class="hub-grid" style="margin-top:0;">
+        <a class="hub-card" href="e4_ch1_vision_endoscopy.html" data-ch="e4ch1">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="选修 E4 · 第 1 课" data-i18n-mode="inline">Elective E4 · Ch 1</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="人类视觉和光纤内窥镜学" data-i18n-mode="inline">Human Vision &amp; Fibre Optic Endoscopy</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="1.1 眼球结构、视杆/视锥细胞与分辨率 · 1.2 近视/远视矫正与焦度 · 1.3 光纤内窥镜">
+              1.1 Eye structure &amp; resolution · 1.2 Eye defects &amp; lens power · 1.3 Fibre optic endoscopy
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="e4_ch2_hearing_ultrasound.html" data-ch="e4ch2">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="选修 E4 · 第 2 课" data-i18n-mode="inline">Elective E4 · Ch 2</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="人类听觉和超声波扫描" data-i18n-mode="inline">Human Hearing &amp; Ultrasound Scanning</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="2.1 耳部压强放大、声强级与等响曲线 · 2.2 压电换能器、声阻抗与 A/B 型超声扫描">
+              2.1 Ear pressure amplification &amp; loudness curves · 2.2 Acoustic impedance &amp; A/B-scan
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+
+        <a class="hub-card" href="e4_ch3_ionizing_imaging.html" data-ch="e4ch3">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="qc-badge" data-zh="选修 E4 · 第 3 课" data-i18n-mode="inline">Elective E4 · Ch 3</span>
+              <span class="score-pill ch-stat" style="font-size:11.5px; padding:2px 8px;">Not started</span>
+            </div>
+            <h3 style="margin:10px 0 4px; font-size:17px; color:var(--oxford);" data-zh="致电离辐射医学影像学" data-i18n-mode="inline">Medical Imaging Using Ionizing Radiation</h3>
+            <div style="font-size:13px; color:var(--muted);" data-zh="3.1 X 射线衰减、半值厚度与造影剂 · 3.2 计算机断层扫描 (CT) · 3.3 核素成像与有效半衰期">
+              3.1 X-ray attenuation &amp; contrast · 3.2 CT scanning · 3.3 Radionuclide imaging &amp; half-lives
+            </div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        </a>
+      </div>
+
+      <div class="expt-box" style="margin-top:24px;">
+        <div class="expt-title" data-zh="使用指南（学生自学 &amp; 老师讲课）" data-i18n-mode="inline">How to Use This Suite Effectively (Student &amp; Tutor Guide)</div>
+        <ul class="ws-list" style="margin-top:4px;">
+          <li data-zh="<strong>三种语言模式随意切换（顶部 EN / 中英 / 中文）</strong>：英文基础较弱时先开「中英对照」或「中文」理解概念，再切回「EN」熟悉 HKDSE 英文标准表达。输入英文或中文答案均可判对！"><strong>3 Language Modes (Top bar EN / 中英 / 中文)</strong>: Switch seamlessly without losing your typed answers. Both English and Chinese answers are accepted when grading!</li>
+          <li data-zh="<strong>学生碎片化打卡模式</strong>：填几个空即可核对几个空！点击顶部<strong>✓ 核对已填</strong>、每个小节/快测旁的<strong>✓ 核对本节 / 本题</strong>，或在输入框按<strong>回车键 (Enter)</strong>，均仅批改已填答案并按已填数量计算正确率（例如 9/10 = 90%），绝不剧透未做的空位。"><strong>Fragmented Check-In Mode (Default)</strong>: Fill as few or as many blanks as you like! Click <strong>✓ Check Filled</strong>, each section / Quick Check’s mini <strong>✓ Check</strong> button, or press <strong>Enter</strong> inside any blank to grade only attempted blanks by accuracy (e.g. 9/10 = 90%) without spoiling untouched blanks.</li>
+          <li data-zh="<strong>教师答案模式</strong>：上课时点击顶部<strong>🍎 教师答案</strong>，一键以红字显示所有标准答案并展开示范步骤与电路图。"><strong>Teacher Answer Key Mode</strong>: Click <strong>🍎 Teacher Key</strong> in the top bar during lessons to display all official Oxford answers in red ink and expand every model solution.</li>
+          <li data-zh="<strong>打印 / 存 PDF</strong>：点击<strong>🖨️ 打印</strong>会按当前所选语言（英文 / 中英 / 中文）和学生/教师模式直接输出整洁 A4 讲义。"><strong>Print / Save PDF</strong>: Click <strong>🖨️ Print</strong> to print clean A4 worksheets or answer keys in your currently selected language mode.</li>
+        </ul>
+      </div>
+
+      <footer class="ws-footer">
+        <span data-zh="牛津 HKDSE 物理 · 必修全五册 + 选修全四册 1:1 互动课堂工作纸大满贯（共 46 章）" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Complete Books 1–5 + Electives E1–E4 1:1 Interactive Worksheets (46 Chapters)</span>
+        <span data-zh="100% 离线可用 · 零外部依赖" data-i18n-mode="inline">100% Offline · Zero External Dependencies</span>
+      </footer>
+    </main>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+  <script>
+    (function () {
+      function renderHubStats() {
+        const lang = document.body.dataset.lang || 'bi';
+        let summary = {};
+        try { summary = JSON.parse(localStorage.getItem('hkdse_b4_ws_summary_v1') || '{}'); } catch (_) {}
+        document.querySelectorAll('.hub-card').forEach(card => {
+          const ch = card.dataset.ch;
+          const info = summary[ch];
+          const stat = card.querySelector('.ch-stat');
+          const fill = card.querySelector('.bar-fill');
+          if (!info || !info.total || (info.filled === 0 && !info.checked)) {
+            stat.classList.remove('pill-good', 'pill-mid', 'pill-low');
+            stat.textContent = lang === 'zh' ? '尚未开始' : lang === 'bi' ? 'Not started 未开始' : 'Not started';
+            fill.style.width = '0%';
+            return;
+          }
+          const pct = Math.round((info.filled / info.total) * 100);
+          stat.classList.remove('pill-good', 'pill-mid', 'pill-low');
+          if (info.checked && info.checked > 0 && info.score !== undefined) {
+            const acc = Math.round((info.score / info.checked) * 100);
+            if (acc >= 80) stat.classList.add('pill-good');
+            else if (acc >= 50) stat.classList.add('pill-mid');
+            else stat.classList.add('pill-low');
+            stat.textContent = lang === 'zh'
+              ? `正确率 ${info.score}/${info.checked} (${acc}%) · 进度 ${info.filled}/${info.total}`
+              : `${info.score}/${info.checked} (${acc}%) · ${info.filled}/${info.total}`;
+          } else if (info.score !== undefined && info.filled > 0) {
+            const denom = Math.max(info.filled, info.score);
+            const acc = Math.round((info.score / denom) * 100);
+            if (acc >= 80) stat.classList.add('pill-good');
+            else if (acc >= 50) stat.classList.add('pill-mid');
+            else stat.classList.add('pill-low');
+            stat.textContent = lang === 'zh'
+              ? `正确率 ${info.score}/${denom} (${acc}%) · 进度 ${info.filled}/${info.total}`
+              : `${info.score}/${denom} (${acc}%) · ${info.filled}/${info.total}`;
+          } else {
+            stat.textContent = lang === 'zh'
+              ? `已填 ${info.filled}/${info.total} (${pct}%)`
+              : `Done: ${info.filled}/${info.total} (${pct}%)`;
+          }
+          fill.style.width = pct + '%';
+        });
+      }
+      document.addEventListener('ws-lang-change', renderHubStats);
+      renderHubStats();
+    })();
+  </script>
+</body>
+</html>

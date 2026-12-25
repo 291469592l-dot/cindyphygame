@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book 3A Ch 2 Refraction of Light · HKDSE Interactive Worksheet</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body data-chapter="b3ach2">
+
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">📚 Hub</a>
+        <a class="nav-link" href="b3a_ch1_reflection.html">3A C1</a>
+        <a class="nav-link active" href="b3a_ch2_refraction.html">3A C2</a>
+        <a class="nav-link" href="b3a_ch3_lenses.html">3A C3</a>
+        <a class="nav-link" href="b3b_ch4_nature_of_waves.html">3B C4</a>
+        <a class="nav-link" href="b3b_ch5_wave_phenomena.html">3B C5</a>
+        <a class="nav-link" href="b3b_ch6_light_em_waves.html">3B C6</a>
+        <a class="nav-link" href="b3b_ch7_sound.html">3B C7</a>
+      </div>
+      <div class="toolbar-actions">
+        <span id="score-display" class="score-pill">Blanks: 0 / —</span>
+        <button id="btn-check-all" class="btn btn-primary">✓ Check</button>
+        <button id="btn-teacher-mode" class="btn">🍎 Teacher Key: OFF</button>
+        <button id="btn-reset" class="btn">↺ Reset</button>
+        <button id="btn-print" class="btn">🖨️ Print</button>
+        <button id="btn-theme" class="btn">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <article class="sheet">
+      <header class="ws-masthead">
+        <div>
+          <div class="ws-series" data-zh="牛津《生活与物理》HKDSE · 第三册 A 课堂工作纸 (1:1 完整逐条版)" data-i18n-mode="inline">Physics at Work for HKDSE · Book 3A Lesson Worksheet</div>
+          <h1 class="ws-ch-title" data-zh="第 2 课 · 光的折射" data-i18n-mode="inline">Chapter 2 · Refraction of Light</h1>
+        </div>
+        <div class="ws-student-meta">
+          <label class="meta-field">Name: <input class="meta-input" id="meta-name" type="text" /></label>
+          <label class="meta-field">Class: <input class="meta-input" id="meta-class" type="text" style="width:60px;" /></label>
+          <label class="meta-field">Date: <input class="meta-input" id="meta-date" type="text" style="width:92px;" /></label>
+        </div>
+      </header>
+
+      <nav class="sec-nav no-print">
+        <a href="#s2-1" data-zh="2.1 折射" data-i18n-mode="inline">2.1 Refraction</a>
+        <a href="#s2-2" data-zh="2.2 全内反射" data-i18n-mode="inline">2.2 Total internal reflection</a>
+      </nav>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.1 REFRACTION                                       -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-1">
+        <div class="sec-banner"><span class="sec-num">2.1</span><h2 class="sec-name" data-zh="折射" data-i18n-mode="inline">Refraction</h2></div>
+
+        <!-- PART A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="光的偏折" data-i18n-mode="inline">Bending of light</h3></div>
+          <ol class="ws-list">
+            <li data-zh="光线从空气进入水的时候会发生折射。">When a light ray travels from air into water, refraction occurs.</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 420 220" style="max-width:410px;">
+              <defs>
+                <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+                </marker>
+                <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+                </marker>
+              </defs>
+              <!-- Water region -->
+              <rect x="30" y="110" width="360" height="95" fill="#e0f2fe" stroke="none"/>
+              <!-- Boundary -->
+              <line x1="30" y1="110" x2="390" y2="110" stroke="#0284c7" stroke-width="2.2"/>
+              <text x="58" y="98" font-size="12" font-weight="700" fill="#334155">air</text>
+              <text x="58" y="128" font-size="12" font-weight="700" fill="#0369a1">water</text>
+              <!-- Normal -->
+              <line x1="210" y1="20" x2="210" y2="205" stroke="#475569" stroke-width="1.6" stroke-dasharray="5 4"/>
+              <text x="218" y="34" font-size="11.5" font-weight="600" fill="#475569">normal</text>
+              <!-- Incident ray -->
+              <line x1="100" y1="30" x2="210" y2="110" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+              <text x="108" y="54" font-size="11.5" font-weight="700" fill="#1d4ed8">incident ray</text>
+              <!-- Reflected ray -->
+              <line x1="210" y1="110" x2="320" y2="30" stroke="#64748b" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr-slate)"/>
+              <text x="285" y="66" font-size="11" font-weight="600" fill="#64748b">reflected ray</text>
+              <!-- Refracted ray c -->
+              <line x1="210" y1="110" x2="274" y2="198" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+              <text x="282" y="182" font-size="13" font-weight="800" fill="#dc2626">c</text>
+              <!-- Angle a -->
+              <path d="M 183 90 A 34 34 0 0 1 210 76" fill="none" stroke="#dc2626" stroke-width="1.8"/>
+              <text x="190" y="72" font-size="13" font-weight="800" fill="#dc2626">a</text>
+              <!-- Angle b -->
+              <path d="M 210 148 A 38 38 0 0 0 232 141" fill="none" stroke="#dc2626" stroke-width="1.8"/>
+              <text x="218" y="164" font-size="13" font-weight="800" fill="#dc2626">b</text>
+            </svg>
+          </div>
+
+          <div class="indent-block" style="margin:6px 0 6px 22px;">
+            <div data-zh="<strong>a：</strong>{{b3ac2_21a1}}"><strong>a:</strong> <span class="blank-wrap"><input class="blank" data-id="b3ac2_21a1" data-ans="angle of incidence" style="width:155px;" /><span class="teacher-ans">angle of incidence</span></span></div>
+            <div style="margin-top:4px;" data-zh="<strong>b：</strong>{{b3ac2_21a2}}"><strong>b:</strong> <span class="blank-wrap"><input class="blank" data-id="b3ac2_21a2" data-ans="angle of refraction" style="width:155px;" /><span class="teacher-ans">angle of refraction</span></span></div>
+            <div style="margin-top:4px;" data-zh="<strong>c：</strong>{{b3ac2_21a3}}"><strong>c:</strong> <span class="blank-wrap"><input class="blank" data-id="b3ac2_21a3" data-ans="refracted ray" style="width:155px;" /><span class="teacher-ans">refracted ray</span></span></div>
+          </div>
+        </div>
+
+        <!-- PART B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="光速与折射" data-i18n-mode="inline">Speed of light and refraction</h3></div>
+          <ol class="ws-list">
+            <li data-zh="光会发生折射，是因为光在越过不同介质之间的交界面时，{{b3ac2_21b1}} 会改变。">Refraction can be explained by the change in <span class="blank-wrap"><input class="blank" data-id="b3ac2_21b1" data-ans="speed|speed of light" style="width:105px;" /><span class="teacher-ans">speed</span></span> when light crosses a boundary.</li>
+            <li data-zh="光线以斜角从一个介质进入另一个介质时，<br/>• 如果光的速率减小，它便会 {{b3ac2_21b2}} 法线；<br/>• 如果光的速率增加，它便会 {{b3ac2_21b3}} 法线。">For a light ray travelling from one medium to another at an angle,<br/>• it bends <span class="blank-wrap"><input class="blank" data-id="b3ac2_21b2" data-ans="towards" style="width:85px;" /><span class="teacher-ans">towards</span></span> the normal if the speed of light decreases;<br/>• it bends <span class="blank-wrap"><input class="blank" data-id="b3ac2_21b3" data-ans="away" style="width:85px;" /><span class="teacher-ans">away</span></span> from the normal if the speed of light increases.</li>
+            <li data-zh="光在 {{b3ac2_21b4}}（或空气）中传播得最快，在其他介质中传播得比较慢。">Light travels fastest in <span class="blank-wrap"><input class="blank" data-id="b3ac2_21b4" data-ans="vacuum|a vacuum" style="width:95px;" /><span class="teacher-ans">vacuum</span></span> (or air) and slower in other media.</li>
+          </ol>
+        </div>
+
+        <!-- PART C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="日常生活中的折射现象" data-i18n-mode="inline">Daily examples of refraction</h3></div>
+          <ol class="ws-list">
+            <li data-zh="泳池的视深比实际深度 {{b3ac2_21c1}}，即看起来比实际浅。">The apparent depth of a swimming pool is <span class="blank-wrap"><input class="blank" data-id="b3ac2_21c1" data-ans="smaller|less|shallower" style="width:95px;" /><span class="teacher-ans">smaller</span></span> than the real depth, i.e. it appears shallower.</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 430 220" style="max-width:420px;">
+              <defs>
+                <marker id="arr-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+                </marker>
+              </defs>
+              <!-- Water -->
+              <rect x="25" y="95" width="380" height="110" fill="#e0f2fe"/>
+              <line x1="25" y1="95" x2="405" y2="95" stroke="#0284c7" stroke-width="2.2"/>
+              <!-- Observer eye -->
+              <ellipse cx="320" cy="36" rx="18" ry="10" fill="#fff" stroke="#334155" stroke-width="2"/>
+              <circle cx="314" cy="38" r="5" fill="#1e293b"/>
+              <text x="348" y="39" font-size="11.5" font-weight="700" fill="#334155">observer</text>
+              <!-- Object O and Image I -->
+              <circle cx="135" cy="192" r="4.5" fill="#dc2626"/>
+              <text x="144" y="196" font-size="13" font-weight="800" fill="#dc2626">O</text>
+              <circle cx="135" cy="152" r="4.5" fill="#0284c7" stroke="#0284c7" stroke-dasharray="2 2"/>
+              <text x="144" y="156" font-size="13" font-weight="800" fill="#0284c7">I</text>
+              <!-- Real rays from O to interface -->
+              <line x1="135" y1="192" x2="212" y2="95" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-c)"/>
+              <line x1="135" y1="192" x2="240" y2="95" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-c)"/>
+              <!-- Refracted rays to observer -->
+              <line x1="212" y1="95" x2="308" y2="34" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-c)"/>
+              <line x1="240" y1="95" x2="314" y2="44" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-c)"/>
+              <!-- Virtual backward extensions to I -->
+              <line x1="135" y1="152" x2="212" y2="95" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="5 4"/>
+              <line x1="135" y1="152" x2="240" y2="95" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="5 4"/>
+              <!-- Depth brackets -->
+              <line x1="78" y1="95" x2="78" y2="192" stroke="#475569" stroke-width="1.4"/>
+              <line x1="72" y1="95" x2="84" y2="95" stroke="#475569" stroke-width="1.4"/>
+              <line x1="72" y1="192" x2="84" y2="192" stroke="#475569" stroke-width="1.4"/>
+              <text x="32" y="148" font-size="10.5" font-weight="700" fill="#475569">real depth</text>
+              <line x1="115" y1="95" x2="115" y2="152" stroke="#0284c7" stroke-width="1.4"/>
+              <line x1="110" y1="152" x2="120" y2="152" stroke="#0284c7" stroke-width="1.4"/>
+              <text x="120" y="114" font-size="10.5" font-weight="700" fill="#0369a1">apparent</text>
+              <text x="120" y="126" font-size="10.5" font-weight="700" fill="#0369a1">depth</text>
+            </svg>
+          </div>
+
+          <div class="indent-block" style="margin:6px 0 8px 22px;">
+            <div data-zh="来自 O 点的光线会在空气和水的交界面 {{b3ac2_21c2}}，光线看似来自 I 点。">The rays from O are <span class="blank-wrap"><input class="blank" data-id="b3ac2_21c2" data-ans="refracted" style="width:105px;" /><span class="teacher-ans">refracted</span></span> at the water-air interface and appear to come from point I.</div>
+            <div style="margin-top:4px;" data-zh="观察者会在这个位置看到 O 点的 {{b3ac2_21c3}} 像。">The observer sees a <span class="blank-wrap"><input class="blank" data-id="b3ac2_21c3" data-ans="virtual" style="width:90px;" /><span class="teacher-ans">virtual</span></span> image of O at the apparent position.</div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 1</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc1-sol" data-zh="👁️ 查看示范光路图" data-i18n-mode="inline">👁️ Show Model Ray Diagrams</button>
+            </div>
+            <div data-zh="在下列各图中绘画光线，以显示观察者怎样看见物体。">Draw a ray diagram in each of the following figures to show how the observer sees the object.</div>
+
+            <div class="canvas-shell" style="margin-top:8px;">
+              <div class="canvas-bar no-print">
+                <span style="font-size:0.82rem; font-weight:700; color:var(--muted);">✏️ Sketch rays for (a)–(d):</span>
+                <button type="button" class="pen-dot active" data-color="#0f172a" style="background:#0f172a;" title="Black"></button>
+                <button type="button" class="pen-dot" data-color="#2563eb" style="background:#2563eb;" title="Blue"></button>
+                <button type="button" class="pen-dot" data-color="#dc2626" style="background:#dc2626;" title="Red"></button>
+                <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+              </div>
+              <div style="position:relative; width:100%; max-width:640px; margin:0 auto;">
+                <svg viewBox="0 0 640 260" style="width:100%; display:block; pointer-events:none;">
+                  <!-- (a) air to water -->
+                  <rect x="8" y="8" width="150" height="244" rx="6" fill="#fff" stroke="#cbd5e1"/>
+                  <text x="16" y="24" font-size="12" font-weight="800" fill="#334155">(a)</text>
+                  <rect x="9" y="128" width="148" height="123" fill="#e0f2fe"/>
+                  <line x1="9" y1="128" x2="157" y2="128" stroke="#0284c7" stroke-width="1.8"/>
+                  <text x="16" y="120" font-size="10" fill="#475569">air</text>
+                  <text x="16" y="142" font-size="10" fill="#0369a1">water</text>
+                  <ellipse cx="118" cy="52" rx="13" ry="7" fill="#fff" stroke="#334155" stroke-width="1.6"/>
+                  <circle cx="114" cy="53" r="3.5" fill="#1e293b"/>
+                  <text x="96" y="38" font-size="9.5" fill="#475569">observer</text>
+                  <circle cx="52" cy="212" r="4" fill="#dc2626"/>
+                  <text x="58" y="216" font-size="11" font-weight="700" fill="#dc2626">O</text>
+                  <!-- (b) water to air -->
+                  <rect x="166" y="8" width="150" height="244" rx="6" fill="#fff" stroke="#cbd5e1"/>
+                  <text x="174" y="24" font-size="12" font-weight="800" fill="#334155">(b)</text>
+                  <rect x="167" y="128" width="148" height="123" fill="#e0f2fe"/>
+                  <line x1="167" y1="128" x2="315" y2="128" stroke="#0284c7" stroke-width="1.8"/>
+                  <text x="174" y="120" font-size="10" fill="#475569">air</text>
+                  <text x="174" y="142" font-size="10" fill="#0369a1">water</text>
+                  <circle cx="212" cy="54" r="4" fill="#dc2626"/>
+                  <text x="218" y="58" font-size="11" font-weight="700" fill="#dc2626">O</text>
+                  <ellipse cx="276" cy="210" rx="13" ry="7" fill="#fff" stroke="#334155" stroke-width="1.6"/>
+                  <circle cx="272" cy="209" r="3.5" fill="#1e293b"/>
+                  <text x="252" y="232" font-size="9.5" fill="#475569">observer</text>
+                  <!-- (c) glass block -->
+                  <rect x="324" y="8" width="150" height="244" rx="6" fill="#fff" stroke="#cbd5e1"/>
+                  <text x="332" y="24" font-size="12" font-weight="800" fill="#334155">(c)</text>
+                  <rect x="364" y="90" width="70" height="80" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+                  <text x="383" y="134" font-size="10" fill="#1d4ed8">glass</text>
+                  <circle cx="344" cy="190" r="4" fill="#dc2626"/>
+                  <text x="336" y="208" font-size="11" font-weight="700" fill="#dc2626">O</text>
+                  <ellipse cx="452" cy="64" rx="11" ry="6" fill="#fff" stroke="#334155" stroke-width="1.6"/>
+                  <circle cx="449" cy="65" r="3" fill="#1e293b"/>
+                  <!-- (d) bent rod in water -->
+                  <rect x="482" y="8" width="150" height="244" rx="6" fill="#fff" stroke="#cbd5e1"/>
+                  <text x="490" y="24" font-size="12" font-weight="800" fill="#334155">(d)</text>
+                  <rect x="483" y="128" width="148" height="123" fill="#e0f2fe"/>
+                  <line x1="483" y1="128" x2="631" y2="128" stroke="#0284c7" stroke-width="1.8"/>
+                  <line x1="510" y1="74" x2="578" y2="215" stroke="#92400e" stroke-width="3.5"/>
+                  <ellipse cx="602" cy="54" rx="12" ry="6.5" fill="#fff" stroke="#334155" stroke-width="1.6"/>
+                  <circle cx="598" cy="55" r="3" fill="#1e293b"/>
+                </svg>
+                <canvas class="draw-pad" width="640" height="260" style="position:absolute; inset:0; width:100%; height:100%; background:transparent;"></canvas>
+              </div>
+            </div>
+
+            <div id="c2-qc1-sol" class="model-sol teacher-reveal hidden" style="margin-top:8px;">
+              <div data-zh="示范要点：(a) 水中物体向法线外偏折，虚像 I 较浅；(b) 空气中物体向法线偏折，水中观察者所见虚像 I 较高；(c) 经平行玻璃块两次折射后出射光线与入射光线平行，虚像横向平移；(d) 浸入水中的木棒末端呈较浅虚像，整根木棒看似向上弯折。">
+                <strong>Model Ray Guide:</strong> (a) Rays from submerged O bend away from normal into air → virtual image I appears shallower. (b) Rays from O in air bend towards normal into water → virtual image I appears higher. (c) Rays refract twice through glass block (emergent ray parallel to incident ray) → virtual image appears shifted closer/sideways. (d) Submerged tip of rod forms a shallower virtual image → rod appears bent upwards at the surface.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART D -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">D</span><h3 class="part-title" data-zh="折射定律" data-i18n-mode="inline">The laws of refraction</h3></div>
+
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：斯涅耳定律" data-i18n-mode="inline">Experiment: Snell’s law</div>
+            <ol class="ws-list" style="margin-bottom:8px;">
+              <li data-zh="量度入射角 <em>i</em> 和折射角 <em>r</em>。">Measure the angle of incidence <em>i</em> and angle of refraction <em>r</em>.</li>
+              <li data-zh="用不同的入射角 <em>i</em> 重复步骤 1。">Repeat step 1 with other values of <em>i</em>.</li>
+              <li data-zh="标绘 sin <em>i</em> 对 sin <em>r</em> 的关系线图 / 利用每组 <em>i</em> 和 <em>r</em>，找出 sin <em>i</em> / sin <em>r</em> 的值。">Plot a graph of sin <em>i</em> against sin <em>r</em> / find the value of sin <em>i</em> / sin <em>r</em> for each pair of <em>i</em> and <em>r</em>.</li>
+            </ol>
+
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 280 170" style="max-width:260px;">
+                <defs>
+                  <marker id="arr-ax" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+                  </marker>
+                </defs>
+                <!-- Axes -->
+                <line x1="50" y1="142" x2="245" y2="142" stroke="#334155" stroke-width="2" marker-end="url(#arr-ax)"/>
+                <line x1="50" y1="142" x2="50" y2="20" stroke="#334155" stroke-width="2" marker-end="url(#arr-ax)"/>
+                <!-- Straight line through origin -->
+                <line x1="50" y1="142" x2="218" y2="34" stroke="#2563eb" stroke-width="2.6"/>
+                <!-- Data points -->
+                <circle cx="84" cy="120" r="3.2" fill="#dc2626"/>
+                <circle cx="118" cy="98" r="3.2" fill="#dc2626"/>
+                <circle cx="152" cy="76" r="3.2" fill="#dc2626"/>
+                <circle cx="186" cy="54" r="3.2" fill="#dc2626"/>
+                <text x="36" y="154" font-size="12" font-weight="700" fill="#334155">0</text>
+                <text x="16" y="28" font-size="12.5" font-style="italic" font-weight="700" fill="#0f172a">sin i</text>
+                <text x="220" y="160" font-size="12.5" font-style="italic" font-weight="700" fill="#0f172a">sin r</text>
+              </svg>
+            </div>
+
+            <div data-zh="<strong>结果：</strong>线图是一条穿过 {{b3ac2_21d2}} 的 {{b3ac2_21d1}}，由此可知，sin <em>i</em> / sin <em>r</em> = {{b3ac2_21d3}}。这个关系就是<strong>斯涅耳定律</strong>。">
+              <strong>Result:</strong> The graph is a <span class="blank-wrap"><input class="blank" data-id="b3ac2_21d1" data-ans="straight" style="width:85px;" /><span class="teacher-ans">straight</span></span> line passing through the <span class="blank-wrap"><input class="blank" data-id="b3ac2_21d2" data-ans="origin" style="width:80px;" /><span class="teacher-ans">origin</span></span>, i.e. sin <em>i</em> / sin <em>r</em> = <span class="blank-wrap"><input class="blank" data-id="b3ac2_21d3" data-ans="constant|a constant" style="width:90px;" /><span class="teacher-ans">constant</span></span>. This relationship is known as <strong>Snell’s law</strong>.
+            </div>
+          </div>
+
+          <ol class="ws-list">
+            <li data-zh="折射定律：<br/>光线从一个介质进入另一个介质时，<br/>• 入射光线、折射光线和 {{b3ac2_21d4}} 都在同一平面上。<br/>• sin <em>i</em> / sin <em>r</em> = 常数">The laws of refraction:<br/>When a ray of light passes from one medium to another,<br/>• The incident ray, the refracted ray and the <span class="blank-wrap"><input class="blank" data-id="b3ac2_21d4" data-ans="normal" style="width:85px;" /><span class="teacher-ans">normal</span></span> all lie in the same plane.<br/>• sin <em>i</em> / sin <em>r</em> = constant</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 2</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc2-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="光线从介质 1 进入介质 2 时，入射角 <em>i</em> = 20°，折射角 <em>r</em> = 30°。试在下图中绘画光线以 <em>i</em> = 40° 从介质 1 进入介质 2 的情况，并标示 <em>r</em> 的大小。">A ray of light travels from medium 1 to medium 2 with angle of incidence <em>i</em> = 20° and angle of refraction <em>r</em> = 30°. Draw rays in the figure below to show a ray entering medium 2 from medium 1 with <em>i</em> = 40°. Label the size of <em>r</em>.</div>
+
+            <div class="canvas-shell" style="margin-top:8px;">
+              <div class="canvas-bar no-print">
+                <span style="font-size:0.82rem; font-weight:700; color:var(--muted);">✏️ Draw ray (i = 40°, label r):</span>
+                <button type="button" class="pen-dot active" data-color="#2563eb" style="background:#2563eb;" title="Blue"></button>
+                <button type="button" class="pen-dot" data-color="#dc2626" style="background:#dc2626;" title="Red"></button>
+                <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+              </div>
+              <div style="position:relative; width:100%; max-width:340px; margin:0 auto;">
+                <svg viewBox="0 0 340 175" style="width:100%; display:block; pointer-events:none;">
+                  <rect x="10" y="88" width="320" height="78" fill="#f1f5f9"/>
+                  <line x1="10" y1="88" x2="330" y2="88" stroke="#334155" stroke-width="2"/>
+                  <line x1="170" y1="14" x2="170" y2="164" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+                  <text x="22" y="76" font-size="12" font-weight="700" fill="#334155">medium 1</text>
+                  <text x="22" y="108" font-size="12" font-weight="700" fill="#475569">medium 2</text>
+                </svg>
+                <canvas class="draw-pad" width="340" height="175" style="position:absolute; inset:0; width:100%; height:100%; background:transparent;"></canvas>
+              </div>
+            </div>
+
+            <div class="qc-solution">
+              <div data-zh="根据斯涅耳定律，sin 20° / sin 30° = {{b3ac2_qc2_1}}（= 常数），解得 <em>r</em> = {{b3ac2_qc2_2}}°。">
+                By Snell’s law, sin 20° / sin 30° = <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc2_1" data-ans="sin 40° / sin r|sin 40/sin r|sin40/sinr" style="width:115px;" /><span class="teacher-ans">sin 40° / sin r</span></span> (= constant) ⇒ <em>r</em> = <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc2_2" data-ans="70|70.0|70°" style="width:65px;" /><span class="teacher-ans">70</span></span>°.
+              </div>
+              <div id="c2-qc2-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：sin 20° / sin 30° = sin 40° / sin r ⇒ sin r = (sin 40° × sin 30°) / sin 20° = 0.9397 ⇒ r = 70°。">
+                By Snell’s law: sin 20° / sin 30° = sin 40° / sin r ⇒ sin r = (sin 40° × 0.5) / sin 20° ≈ 0.9397 ⇒ r = 70°.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART E -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">E</span><h3 class="part-title" data-zh="折射率" data-i18n-mode="inline">Refractive index</h3></div>
+          <ol class="ws-list">
+            <li data-zh="介质 X 的折射率 <em>n</em><sub>X</sub>：">Refractive index <em>n</em> of a medium X:</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:8px 0;">
+            <svg viewBox="0 0 360 175" style="max-width:345px;">
+              <defs>
+                <marker id="arr-e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+                </marker>
+              </defs>
+              <rect x="20" y="88" width="190" height="78" fill="#dbeafe"/>
+              <line x1="20" y1="88" x2="210" y2="88" stroke="#2563eb" stroke-width="2"/>
+              <line x1="115" y1="16" x2="115" y2="162" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+              <line x1="46" y1="24" x2="115" y2="88" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-e)"/>
+              <line x1="115" y1="88" x2="152" y2="158" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-e)"/>
+              <text x="32" y="78" font-size="12" font-weight="700" fill="#334155">air</text>
+              <text x="32" y="108" font-size="12" font-weight="700" fill="#1d4ed8">medium X</text>
+              <text x="92" y="54" font-size="12.5" font-style="italic" font-weight="700" fill="#dc2626">θₐ</text>
+              <text x="122" y="132" font-size="12.5" font-style="italic" font-weight="700" fill="#dc2626">θₓ</text>
+              <!-- Formula on right -->
+              <rect x="225" y="52" width="122" height="66" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+              <text x="286" y="80" text-anchor="middle" font-size="14" font-weight="800" fill="#0f172a">nₓ = sin θₐ / sin θₓ</text>
+              <text x="286" y="102" text-anchor="middle" font-size="10.5" fill="#475569">(air ↔ medium X)</text>
+            </svg>
+          </div>
+
+          <div class="indent-block" style="margin:6px 0 8px 22px;">
+            <div data-zh="* <em>θ</em><sub>a</sub> 是 {{b3ac2_21e1}} 中光线与法线之间的夹角。">* <em>θ</em><sub>a</sub> is the angle between ray and normal in <span class="blank-wrap"><input class="blank" data-id="b3ac2_21e1" data-ans="air" style="width:75px;" /><span class="teacher-ans">air</span></span>.</div>
+            <div style="margin-top:4px;" data-zh="* <em>θ</em><sub>X</sub> 是介质 X 中光线与法线之间的夹角。">* <em>θ</em><sub>X</sub> is the angle between ray and normal in the medium X.</div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="折射率不带单位。">The refractive index has no unit.</li>
+            <li data-zh="比较两个介质时，折射率较大的称为 {{b3ac2_21e2}} 介质，折射率较小的则称为 {{b3ac2_21e3}} 介质。">For two media, the one with greater <em>n</em> is optically <span class="blank-wrap"><input class="blank" data-id="b3ac2_21e2" data-ans="denser" style="width:90px;" /><span class="teacher-ans">denser</span></span>, while that with a lower <em>n</em> is optically <span class="blank-wrap"><input class="blank" data-id="b3ac2_21e3" data-ans="less dense" style="width:105px;" /><span class="teacher-ans">less dense</span></span>.</li>
+          </ol>
+        </div>
+
+        <!-- PART F -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">F</span><h3 class="part-title" data-zh="斯涅耳定律的一般形式" data-i18n-mode="inline">General form of Snell’s law</h3></div>
+          <ol class="ws-list">
+            <li data-zh="斯涅耳定律（适用于任何两种介质）：<br/><strong><em>n</em><sub>1</sub> sin <em>θ</em><sub>1</sub> = <em>n</em><sub>2</sub> sin <em>θ</em><sub>2</sub></strong>">Snell’s law (for refraction between any two media):<br/><strong><em>n</em><sub>1</sub> sin <em>θ</em><sub>1</sub> = <em>n</em><sub>2</sub> sin <em>θ</em><sub>2</sub></strong></li>
+            <li data-zh="注意：<br/>• 如果 <em>n</em><sub>2</sub> &gt; <em>n</em><sub>1</sub>，光折射后会 {{b3ac2_21f1}} 法线。<br/>• 如果 <em>n</em><sub>2</sub> &lt; <em>n</em><sub>1</sub>，光折射后会 {{b3ac2_21f2}} 法线。">Note that:<br/>• If <em>n</em><sub>2</sub> &gt; <em>n</em><sub>1</sub>, light bends <span class="blank-wrap"><input class="blank" data-id="b3ac2_21f1" data-ans="towards" style="width:85px;" /><span class="teacher-ans">towards</span></span> the normal.<br/>• If <em>n</em><sub>2</sub> &lt; <em>n</em><sub>1</sub>, light bends <span class="blank-wrap"><input class="blank" data-id="b3ac2_21f2" data-ans="away" style="width:85px;" /><span class="teacher-ans">away</span></span> from the normal.</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 3</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc3-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="求 <em>θ</em> 的大小。">Find angle <em>θ</em>.</div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 340 175" style="max-width:320px;">
+                <defs>
+                  <marker id="arr-qc3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+                  </marker>
+                </defs>
+                <rect x="20" y="88" width="300" height="78" fill="#dbeafe"/>
+                <line x1="20" y1="88" x2="320" y2="88" stroke="#1d4ed8" stroke-width="2"/>
+                <line x1="170" y1="16" x2="170" y2="162" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+                <!-- Ray in medium 2 (top, n=1.2) at 65 deg to normal -->
+                <line x1="65" y1="39" x2="170" y2="88" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-qc3)"/>
+                <!-- Ray in medium 1 (bottom, n=1.42) at 50 deg to normal -> 40 deg to boundary -->
+                <line x1="170" y1="88" x2="246" y2="152" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-qc3)"/>
+                <text x="28" y="28" font-size="11.5" font-weight="700" fill="#334155">medium 2 (n = 1.2)</text>
+                <text x="28" y="152" font-size="11.5" font-weight="700" fill="#1d4ed8">medium 1 (n = 1.42)</text>
+                <text x="126" y="60" font-size="12" font-weight="700" fill="#dc2626">65°</text>
+                <text x="218" y="108" font-size="13" font-style="italic" font-weight="800" fill="#dc2626">θ</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="根据 <em>n</em><sub>1</sub> sin <em>θ</em><sub>1</sub> = <em>n</em><sub>2</sub> sin <em>θ</em><sub>2</sub>：<br/>1.42 sin <em>θ</em><sub>1</sub> = 1.2 sin 65° ⇒ <em>θ</em><sub>1</sub> = {{b3ac2_qc3_1}}°<br/><em>θ</em> = 90° − 50.0° = {{b3ac2_qc3_2}}°">
+                By <em>n</em><sub>1</sub> sin <em>θ</em><sub>1</sub> = <em>n</em><sub>2</sub> sin <em>θ</em><sub>2</sub>,<br/>
+                1.42 sin <em>θ</em><sub>1</sub> = 1.2 sin 65° ⇒ <em>θ</em><sub>1</sub> = <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc3_1" data-ans="50.0|50|50.0°" style="width:70px;" /><span class="teacher-ans">50.0</span></span>°<br/>
+                <em>θ</em> = 90° − 50.0° = <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc3_2" data-ans="40.0|40|40.0°" style="width:70px;" /><span class="teacher-ans">40.0</span></span>°
+              </div>
+              <div id="c2-qc3-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：1.42 sin θ₁ = 1.2 sin 65° ⇒ θ₁ = 50.0°；因为 θ 与 θ₁ 互余，θ = 90° − 50.0° = 40.0°。">
+                1.42 sin θ₁ = 1.2 sin 65° ⇒ θ₁ = 50.0°. Since θ is between the ray and the boundary, θ = 90° − 50.0° = 40.0°.
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 4</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc4-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="求 <em>θ</em> 的大小，并比较入射光线 <em>p</em> 与出射光线 <em>q</em> 的传播方向。">Find angle <em>θ</em>. Hence state the relationship between the travelling directions of the incident ray <em>p</em> and the emergent ray <em>q</em>.</div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 380 210" style="max-width:365px;">
+                <defs>
+                  <marker id="arr-qc4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+                  </marker>
+                </defs>
+                <!-- Rectangular block -->
+                <rect x="65" y="64" width="250" height="82" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+                <text x="76" y="136" font-size="11" font-weight="700" fill="#1d4ed8">rectangular block (medium 2)</text>
+                <text x="26" y="42" font-size="11.5" font-weight="700" fill="#334155">medium 1</text>
+                <text x="26" y="185" font-size="11.5" font-weight="700" fill="#334155">medium 1</text>
+                <!-- Normals -->
+                <line x1="150" y1="22" x2="150" y2="128" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 4"/>
+                <line x1="196" y1="86" x2="196" y2="192" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 4"/>
+                <!-- Incident ray p -->
+                <line x1="94" y1="14" x2="150" y2="64" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-qc4)"/>
+                <text x="96" y="34" font-size="13" font-style="italic" font-weight="800" fill="#1d4ed8">p</text>
+                <text x="122" y="54" font-size="11.5" font-weight="700" fill="#dc2626">48°</text>
+                <!-- Ray inside block -->
+                <line x1="150" y1="64" x2="196" y2="146" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-qc4)"/>
+                <text x="155" y="96" font-size="12" font-style="italic" font-weight="800" fill="#dc2626">a</text>
+                <text x="180" y="128" font-size="12" font-style="italic" font-weight="800" fill="#dc2626">b</text>
+                <!-- Emergent ray q -->
+                <line x1="196" y1="146" x2="252" y2="196" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-qc4)"/>
+                <text x="242" y="182" font-size="13" font-style="italic" font-weight="800" fill="#1d4ed8">q</text>
+                <text x="202" y="176" font-size="12.5" font-style="italic" font-weight="800" fill="#dc2626">θ</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="<em>a</em> = <em>b</em>（内错角）。应用 <em>n</em><sub>1</sub> sin <em>θ</em><sub>1</sub> = <em>n</em><sub>2</sub> sin <em>θ</em><sub>2</sub>：<br/>第 1 次折射时：<em>n</em><sub>1</sub> sin 48° = <em>n</em><sub>2</sub> sin <em>a</em> ⇒ <em>n</em><sub>1</sub> / <em>n</em><sub>2</sub> = {{b3ac2_qc4_1}} …… (1)<br/>第 2 次折射时：<em>n</em><sub>1</sub> sin <em>θ</em> = <em>n</em><sub>2</sub> sin <em>b</em> ⇒ <em>n</em><sub>1</sub> / <em>n</em><sub>2</sub> = {{b3ac2_qc4_2}} = sin <em>a</em> / sin <em>θ</em> …… (2)<br/>由 (1) 和 (2)，sin <em>a</em> / sin 48° = sin <em>a</em> / sin <em>θ</em> ⇒ <em>θ</em> = {{b3ac2_qc4_3}}°<br/>光线 <em>p</em> 和 <em>q</em> 的传播方向 {{b3ac2_qc4_4}}。">
+                <em>a</em> = <em>b</em> (alt. ∠s). Apply <em>n</em><sub>1</sub> sin <em>θ</em><sub>1</sub> = <em>n</em><sub>2</sub> sin <em>θ</em><sub>2</sub>.<br/>
+                For the 1st refraction: <em>n</em><sub>1</sub> sin 48° = <em>n</em><sub>2</sub> sin <em>a</em> ⇒ <em>n</em><sub>1</sub> / <em>n</em><sub>2</sub> = <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc4_1" data-ans="sin a / sin 48°|sin a/sin 48|sina/sin48" style="width:115px;" /><span class="teacher-ans">sin a / sin 48°</span></span> …… (1)<br/>
+                For the 2nd refraction: <em>n</em><sub>1</sub> sin <em>θ</em> = <em>n</em><sub>2</sub> sin <em>b</em> ⇒ <em>n</em><sub>1</sub> / <em>n</em><sub>2</sub> = <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc4_2" data-ans="sin b / sin θ|sin b/sin θ|sinb/sinθ" style="width:115px;" /><span class="teacher-ans">sin b / sin θ</span></span> = sin <em>a</em> / sin <em>θ</em> …… (2)<br/>
+                From (1) and (2): sin <em>a</em> / sin 48° = sin <em>a</em> / sin <em>θ</em> ⇒ <em>θ</em> = <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc4_3" data-ans="48|48°" style="width:60px;" /><span class="teacher-ans">48</span></span>°<br/>
+                <em>p</em> and <em>q</em> travel in <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc4_4" data-ans="the same|same" style="width:95px;" /><span class="teacher-ans">the same</span></span> direction.
+              </div>
+              <div id="c2-qc4-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：由于矩形块两面平行，a = b（内错角），由 (1)(2) 得 sin θ = sin 48°，故 θ = 48°，出射光线 q 与入射光线 p 平行（传播方向相同）。">
+                Since opposite faces of the rectangular block are parallel, a = b (alt. ∠s). Comparing (1) and (2) gives sin θ = sin 48° ⇒ θ = 48°. Thus p and q travel in the same direction (parallel).
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART G -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">G</span><h3 class="part-title" data-zh="光速与折射率" data-i18n-mode="inline">Speed of light and refractive index</h3></div>
+          <ol class="ws-list">
+            <li data-zh="光在空气中以速率 <em>c</em>（3.00 × 10<sup>8</sup> m s<sup>−1</sup>）传播，在其他介质中则以较低的速率 <em>v</em> 传播。">Light travels at speed <em>c</em> (3.00 × 10<sup>8</sup> m s<sup>−1</sup>) in air and at lower speed <em>v</em> in any other medium.</li>
+            <li data-zh="某介质的折射率 <em>n</em> 定义为 <strong><em>n</em> = <em>c</em> / <em>v</em></strong>，其中 <em>c</em> 是光在 {{b3ac2_21g1}} 中的速率，<em>v</em> 则是光在介质中的速率。">Refractive index <em>n</em> of a medium is defined as <strong><em>n</em> = <em>c</em> / <em>v</em></strong>, where <em>c</em> is the speed of light in <span class="blank-wrap"><input class="blank" data-id="b3ac2_21g1" data-ans="air|vacuum" style="width:80px;" /><span class="teacher-ans">air</span></span>, <em>v</em> is the speed of light in the medium.</li>
+            <li data-zh="光在介质中的速率愈低，介质的折射率便愈 {{b3ac2_21g2}}。">The lower the speed of light in a medium, the <span class="blank-wrap"><input class="blank" data-id="b3ac2_21g2" data-ans="greater|larger|higher" style="width:85px;" /><span class="teacher-ans">greater</span></span> the refractive index of the medium.</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header"><span class="qc-badge">⚡ Quick Check 5</span></div>
+            <div data-zh="光线在水中穿过一个气泡，气泡的中心位于 O 点。已知光在空气中的速率是在水中的 1.33 倍，试指出下列叙述是否必然正确。">A ray of light in water passes through an air bubble. O is the centre of the bubble. The speed of light in air is 1.33 times the speed in water. Determine whether each of the following statements must be correct.</div>
+
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 340 190" style="max-width:320px;">
+                <defs>
+                  <marker id="arr-qc5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+                  </marker>
+                </defs>
+                <!-- Water background -->
+                <rect x="15" y="10" width="310" height="170" rx="8" fill="#e0f2fe"/>
+                <text x="26" y="30" font-size="11.5" font-weight="700" fill="#0369a1">water</text>
+                <!-- Air bubble -->
+                <circle cx="170" cy="95" r="56" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+                <text x="162" y="138" font-size="11" font-weight="700" fill="#475569">air</text>
+                <circle cx="170" cy="95" r="3" fill="#0f172a"/>
+                <text x="174" y="108" font-size="12" font-weight="800" fill="#0f172a">O</text>
+                <!-- Normal L through O and A(122, 66) -->
+                <line x1="78" y1="40" x2="195" y2="110" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 4"/>
+                <text x="72" y="36" font-size="11.5" font-weight="700" fill="#475569">L</text>
+                <!-- Normal through O and B(218, 66) -->
+                <line x1="150" y1="107" x2="262" y2="40" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 4"/>
+                <!-- Incident ray into A -->
+                <line x1="68" y1="54" x2="122" y2="66" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-qc5)"/>
+                <text x="90" y="72" font-size="10.5" font-weight="700" fill="#dc2626">15°</text>
+                <!-- Ray inside bubble A to B -->
+                <line x1="122" y1="66" x2="218" y2="66" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-qc5)"/>
+                <text x="112" y="60" font-size="11.5" font-weight="800" fill="#0f172a">A</text>
+                <text x="220" y="60" font-size="11.5" font-weight="800" fill="#0f172a">B</text>
+                <text x="142" y="79" font-size="11.5" font-style="italic" font-weight="800" fill="#dc2626">a</text>
+                <text x="190" y="79" font-size="11.5" font-style="italic" font-weight="800" fill="#dc2626">b</text>
+                <!-- Emergent ray from B -->
+                <line x1="218" y1="66" x2="274" y2="54" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-qc5)"/>
+                <text x="242" y="72" font-size="11.5" font-style="italic" font-weight="800" fill="#dc2626">θ</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div data-zh="(a) 直线 L 是 A 点的法线：{{b3ac2_qc5a}}">(a) Line L is the normal at A: <span class="blank-wrap"><select class="blank-select" data-id="b3ac2_qc5a" data-ans="Correct"><option value="">—</option><option value="Correct">Correct</option><option value="Incorrect">Incorrect</option><option value="Not necessarily correct">Not necessarily correct</option></select><span class="teacher-ans">Correct</span></span></div>
+              <div style="margin-top:4px;" data-zh="(b) sin <em>a</em> = 1.33 sin 15°：{{b3ac2_qc5b}}">(b) sin <em>a</em> = 1.33 sin 15°: <span class="blank-wrap"><select class="blank-select" data-id="b3ac2_qc5b" data-ans="Correct"><option value="">—</option><option value="Correct">Correct</option><option value="Incorrect">Incorrect</option><option value="Not necessarily correct">Not necessarily correct</option></select><span class="teacher-ans">Correct</span></span></div>
+              <div style="margin-top:4px;" data-zh="(c) ∠AOB = 90°：{{b3ac2_qc5c}}">(c) ∠AOB = 90°: <span class="blank-wrap"><select class="blank-select" data-id="b3ac2_qc5c" data-ans="Not necessarily correct"><option value="">—</option><option value="Correct">Correct</option><option value="Incorrect">Incorrect</option><option value="Not necessarily correct">Not necessarily correct</option></select><span class="teacher-ans">Not necessarily correct</span></span></div>
+              <div style="margin-top:4px;" data-zh="(d) <em>a</em> = <em>b</em>：{{b3ac2_qc5d}}">(d) <em>a</em> = <em>b</em>: <span class="blank-wrap"><select class="blank-select" data-id="b3ac2_qc5d" data-ans="Correct"><option value="">—</option><option value="Correct">Correct</option><option value="Incorrect">Incorrect</option><option value="Not necessarily correct">Not necessarily correct</option></select><span class="teacher-ans">Correct</span></span></div>
+              <div style="margin-top:4px;" data-zh="(e) 1.33 sin <em>b</em> = sin <em>θ</em>：{{b3ac2_qc5e}}">(e) 1.33 sin <em>b</em> = sin <em>θ</em>: <span class="blank-wrap"><select class="blank-select" data-id="b3ac2_qc5e" data-ans="Incorrect"><option value="">—</option><option value="Correct">Correct</option><option value="Incorrect">Incorrect</option><option value="Not necessarily correct">Not necessarily correct</option></select><span class="teacher-ans">Incorrect</span></span></div>
+              <div style="margin-top:4px;" data-zh="(f) <em>θ</em> = 15°：{{b3ac2_qc5f}}">(f) <em>θ</em> = 15°: <span class="blank-wrap"><select class="blank-select" data-id="b3ac2_qc5f" data-ans="Correct"><option value="">—</option><option value="Correct">Correct</option><option value="Incorrect">Incorrect</option><option value="Not necessarily correct">Not necessarily correct</option></select><span class="teacher-ans">Correct</span></span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART H -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">H</span><h3 class="part-title" data-zh="色散" data-i18n-mode="inline">Dispersion</h3></div>
+          <ol class="ws-list">
+            <li data-zh="白光通过玻璃棱镜时会散开成彩虹的颜色（{{b3ac2_21h1}}）。">White light splits into colour <span class="blank-wrap"><input class="blank" data-id="b3ac2_21h1" data-ans="spectrum" style="width:105px;" /><span class="teacher-ans">spectrum</span></span> after passing through a prism.</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:8px 0;">
+            <svg viewBox="0 0 400 170" style="max-width:385px;">
+              <!-- Prism -->
+              <polygon points="185,22 115,148 255,148" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.2"/>
+              <!-- White light -->
+              <line x1="25" y1="108" x2="147" y2="90" stroke="#334155" stroke-width="3.2"/>
+              <text x="34" y="96" font-size="11.5" font-weight="700" fill="#334155">white light</text>
+              <!-- Dispersed inside -->
+              <line x1="147" y1="90" x2="221" y2="87" stroke="#ef4444" stroke-width="2"/>
+              <line x1="147" y1="90" x2="229" y2="102" stroke="#7c3aed" stroke-width="2"/>
+              <!-- Dispersed outside -->
+              <line x1="221" y1="87" x2="345" y2="108" stroke="#ef4444" stroke-width="2.2"/>
+              <line x1="224" y1="92" x2="345" y2="122" stroke="#f59e0b" stroke-width="1.8"/>
+              <line x1="226" y1="97" x2="345" y2="136" stroke="#22c55e" stroke-width="1.8"/>
+              <line x1="229" y1="102" x2="345" y2="150" stroke="#7c3aed" stroke-width="2.2"/>
+              <text x="352" y="110" font-size="11.5" font-weight="700" fill="#dc2626">red</text>
+              <text x="352" y="153" font-size="11.5" font-weight="700" fill="#6d28d9">violet</text>
+              <text x="300" y="64" font-size="11.5" font-weight="700" fill="#334155">colour spectrum</text>
+            </svg>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="色谱形成的原因：<br/>(a) 白光由一系列色光混合而成。<br/>(b) 不同色光在 {{b3ac2_21h2}} 中以相同速率传播。不过，不同色光在介质中有 {{b3ac2_21h3}} 的速率及折射率。<br/>(c) 不同色光以稍微 {{b3ac2_21h4}} 的角度偏折，因此会散开成色谱。">Explanation of the formation of colour spectrum:<br/>(a) White light is composed of a mixture of a whole range of coloured lights.<br/>(b) Different coloured lights travel with the same speed in <span class="blank-wrap"><input class="blank" data-id="b3ac2_21h2" data-ans="air|vacuum" style="width:75px;" /><span class="teacher-ans">air</span></span>. However, they have <span class="blank-wrap"><input class="blank" data-id="b3ac2_21h3" data-ans="different" style="width:90px;" /><span class="teacher-ans">different</span></span> speeds and refractive indices in a medium.<br/>(c) Different coloured lights are refracted at slightly <span class="blank-wrap"><input class="blank" data-id="b3ac2_21h4" data-ans="different" style="width:90px;" /><span class="teacher-ans">different</span></span> angles and therefore spread into a colour spectrum.</li>
+            <li data-zh="白光在折射时，紫光的偏折程度最大，红光最小。因此在玻璃中，红光的速率比紫光 {{b3ac2_21h5}}，但折射率比紫光 {{b3ac2_21h6}}。">Violet light bends the most and red light bends the least upon refraction. Therefore, red light has a <span class="blank-wrap"><input class="blank" data-id="b3ac2_21h5" data-ans="higher|greater|larger" style="width:85px;" /><span class="teacher-ans">higher</span></span> speed and a <span class="blank-wrap"><input class="blank" data-id="b3ac2_21h6" data-ans="smaller|lower" style="width:85px;" /><span class="teacher-ans">smaller</span></span> refractive index than violet light in glass.</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 6</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc6-sol" data-zh="👁️ 查看完整解释" data-i18n-mode="inline">👁️ Show Full Explanation</button>
+            </div>
+            <div data-zh="指出下列各图中白光的路径有什么错处。">Explain why the following paths of white light are incorrect.</div>
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 480 155" style="max-width:460px;">
+                <!-- (a) wrong bending on exit -->
+                <text x="14" y="22" font-size="12" font-weight="800" fill="#334155">(a)</text>
+                <polygon points="110,20 55,135 165,135" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+                <line x1="12" y1="95" x2="80" y2="82" stroke="#334155" stroke-width="2.6"/>
+                <text x="10" y="76" font-size="10" fill="#334155">white light</text>
+                <line x1="80" y1="82" x2="138" y2="80" stroke="#ef4444" stroke-width="1.8"/>
+                <line x1="80" y1="82" x2="144" y2="92" stroke="#7c3aed" stroke-width="1.8"/>
+                <!-- Wrongly bending upwards (towards normal) -->
+                <line x1="138" y1="80" x2="205" y2="54" stroke="#ef4444" stroke-width="2"/>
+                <line x1="144" y1="92" x2="205" y2="74" stroke="#7c3aed" stroke-width="2"/>
+                <text x="208" y="57" font-size="10.5" font-weight="700" fill="#dc2626">red</text>
+                <text x="208" y="78" font-size="10.5" font-weight="700" fill="#6d28d9">violet</text>
+                <!-- (b) violet above red -->
+                <text x="256" y="22" font-size="12" font-weight="800" fill="#334155">(b)</text>
+                <polygon points="352,20 297,135 407,135" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+                <line x1="254" y1="95" x2="322" y2="82" stroke="#334155" stroke-width="2.6"/>
+                <text x="252" y="76" font-size="10" fill="#334155">white light</text>
+                <line x1="322" y1="82" x2="380" y2="80" stroke="#7c3aed" stroke-width="1.8"/>
+                <line x1="322" y1="82" x2="386" y2="92" stroke="#ef4444" stroke-width="1.8"/>
+                <line x1="380" y1="80" x2="444" y2="98" stroke="#7c3aed" stroke-width="2"/>
+                <line x1="386" y1="92" x2="444" y2="128" stroke="#ef4444" stroke-width="2"/>
+                <text x="447" y="102" font-size="10.5" font-weight="700" fill="#6d28d9">violet</text>
+                <text x="447" y="132" font-size="10.5" font-weight="700" fill="#dc2626">red</text>
+              </svg>
+            </div>
+            <div class="qc-solution">
+              <div data-zh="(a) 光线离开棱镜进入空气时，应 {{b3ac2_qc6a}} 法线。">(a) When light rays leave the prism into the air, they should bend <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc6a" data-ans="away|away from" style="width:85px;" /><span class="teacher-ans">away</span></span> from the normal.</div>
+              <div style="margin-top:5px;" data-zh="(b) {{b3ac2_qc6b}} 光进入和离开棱镜时，折射程度都应比 {{b3ac2_qc6c}} 光大。">(b) <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc6b" data-ans="Violet|violet" style="width:75px;" /><span class="teacher-ans">Violet</span></span> light should bend more than <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc6c" data-ans="red|Red" style="width:65px;" /><span class="teacher-ans">red</span></span> light when entering and leaving the prism.</div>
+              <div id="c2-qc6-sol" class="model-sol teacher-reveal hidden" data-zh="(a) 光线离开棱镜进入空气（光密→光疏）时，应偏离法线（向下偏折），而不是偏向法线。(b) 紫光的折射率比红光大，因此进入和离开棱镜时偏折程度都应比红光大（红在上，紫在下）。">
+                (a) When light leaves glass into air (denser to less dense), it must bend away from the normal (downwards). (b) Violet light has a higher refractive index in glass than red light, so it bends more than red light at both surfaces.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ -->
+      <!-- SECTION 2.2 TOTAL INTERNAL REFLECTION                        -->
+      <!-- ============================================================ -->
+      <section class="section-block" id="s2-2">
+        <div class="sec-banner"><span class="sec-num">2.2</span><h2 class="sec-name" data-zh="全内反射" data-i18n-mode="inline">Total internal reflection</h2></div>
+
+        <!-- PART A -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">A</span><h3 class="part-title" data-zh="全内反射的条件" data-i18n-mode="inline">Criteria for total internal reflection</h3></div>
+
+          <div class="expt-box">
+            <div class="expt-title" data-zh="实验：全内反射" data-i18n-mode="inline">Experiment: Total internal reflection</div>
+            <ol class="ws-list">
+              <li data-zh="把半圆玻璃块放在全圆量角器上。确保玻璃块的 {{b3ac2_22a1}} 与量角器的 90°–90° 线对齐，玻璃块的中心点 O 也须与量角器中心点对齐。">Put a semicircular glass block on a full circle protractor. The <span class="blank-wrap"><input class="blank" data-id="b3ac2_22a1" data-ans="straight" style="width:90px;" /><span class="teacher-ans">straight</span></span> edge of the block must lie on the 90°–90° line and the centre O of the block at the centre of the protractor.</li>
+              <li data-zh="把光线经半圆玻璃块的 {{b3ac2_22a2}} 射向它的中心点 O。">Direct a light ray at O from the <span class="blank-wrap"><input class="blank" data-id="b3ac2_22a2" data-ans="curved" style="width:85px;" /><span class="teacher-ans">curved</span></span> edge of the block.</li>
+              <li data-zh="慢慢增加入射角 <em>θ</em><sub>g</sub>，观察折射光线的变化。">Slowly increase <em>θ</em><sub>g</sub> and see how the refracted ray changes.</li>
+            </ol>
+          </div>
+
+          <ol class="ws-list">
+            <li data-zh="当折射角 <em>θ</em><sub>a</sub> 变成 90° 时，入射角 <em>θ</em><sub>g</sub> 等于 {{b3ac2_22a3}}（<em>C</em>），且 sin <em>C</em> = {{b3ac2_22a4}}。">When the angle of refraction <em>θ</em><sub>a</sub> is 90°, the angle of incidence <em>θ</em><sub>g</sub> is equal to the <span class="blank-wrap"><input class="blank" data-id="b3ac2_22a3" data-ans="critical angle" style="width:120px;" /><span class="teacher-ans">critical angle</span></span> (<em>C</em>), where sin <em>C</em> = <span class="blank-wrap"><input class="blank" data-id="b3ac2_22a4" data-ans="1/n|1 / n" style="width:65px;" /><span class="teacher-ans">1 / n</span></span>.</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:10px 0;">
+            <svg viewBox="0 0 560 185" style="max-width:540px;">
+              <defs>
+                <marker id="arr-tir" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+                </marker>
+                <marker id="arr-tir-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+                </marker>
+              </defs>
+              <!-- Panel 1: i < C -->
+              <path d="M 22 92 A 70 70 0 0 0 162 92 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+              <line x1="92" y1="20" x2="92" y2="170" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 4"/>
+              <line x1="65" y1="158" x2="92" y2="92" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-tir)"/>
+              <line x1="92" y1="92" x2="148" y2="54" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-tir)"/>
+              <line x1="92" y1="92" x2="119" y2="158" stroke="#64748b" stroke-width="1.4" stroke-dasharray="3 3"/>
+              <text x="92" y="14" text-anchor="middle" font-size="11.5" font-weight="800" fill="#334155">i &lt; C</text>
+              <text x="77" y="138" font-size="11" font-style="italic" font-weight="700" fill="#dc2626">i</text>
+              <text x="104" y="70" font-size="11" font-style="italic" font-weight="700" fill="#dc2626">r</text>
+              <text x="20" y="178" font-size="10" fill="#475569">incident / refracted + weak reflected</text>
+              <!-- Panel 2: i = C -->
+              <path d="M 210 92 A 70 70 0 0 0 350 92 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+              <line x1="280" y1="20" x2="280" y2="170" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 4"/>
+              <line x1="234" y1="145" x2="280" y2="92" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-tir)"/>
+              <line x1="280" y1="92" x2="360" y2="92" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-tir-red)"/>
+              <line x1="280" y1="92" x2="326" y2="145" stroke="#64748b" stroke-width="1.6" stroke-dasharray="3 3"/>
+              <text x="280" y="14" text-anchor="middle" font-size="11.5" font-weight="800" fill="#dc2626">i = C (r = 90°)</text>
+              <text x="260" y="134" font-size="11.5" font-style="italic" font-weight="800" fill="#dc2626">C</text>
+              <text x="292" y="80" font-size="11" font-weight="700" fill="#dc2626">90°</text>
+              <!-- Panel 3: i > C -->
+              <path d="M 398 92 A 70 70 0 0 0 538 92 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+              <line x1="468" y1="20" x2="468" y2="170" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 4"/>
+              <line x1="408" y1="126" x2="468" y2="92" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-tir)"/>
+              <line x1="468" y1="92" x2="528" y2="126" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-tir-red)"/>
+              <text x="468" y="14" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f172a">i &gt; C (TIR)</text>
+              <text x="444" y="122" font-size="11" font-style="italic" font-weight="700" fill="#dc2626">i</text>
+              <text x="484" y="122" font-size="11" font-style="italic" font-weight="700" fill="#dc2626">r</text>
+              <text x="415" y="178" font-size="10" font-weight="700" fill="#dc2626">total internal reflection</text>
+            </svg>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="发生全内反射的条件：<br/>(a) 光从 {{b3ac2_22a5}} 介质传播到 {{b3ac2_22a6}} 介质，并且<br/>(b) 入射角 {{b3ac2_22a7}} 临界角 <em>C</em>。">Total internal reflection occurs when<br/>(a) light travels from an optically <span class="blank-wrap"><input class="blank" data-id="b3ac2_22a5" data-ans="denser" style="width:90px;" /><span class="teacher-ans">denser</span></span> medium to an optically <span class="blank-wrap"><input class="blank" data-id="b3ac2_22a6" data-ans="less dense" style="width:105px;" /><span class="teacher-ans">less dense</span></span> medium, and<br/>(b) the angle of incidence is <span class="blank-wrap"><input class="blank" data-id="b3ac2_22a7" data-ans="larger|greater" style="width:85px;" /><span class="teacher-ans">larger</span></span> than the critical angle <em>C</em>.</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 7</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc7-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="试解释光线在以下情况中会否出现全内反射。">Explain whether total internal reflection occurs in each of the following cases.</div>
+
+            <div class="diagram-card" style="margin:8px 0;">
+              <svg viewBox="0 0 540 155" style="max-width:520px;">
+                <defs>
+                  <marker id="arr-qc7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+                  </marker>
+                </defs>
+                <!-- (a) diamond -> air, 35 deg -->
+                <text x="10" y="18" font-size="12" font-weight="800" fill="#334155">(a)</text>
+                <rect x="10" y="78" width="160" height="68" fill="#dbeafe"/>
+                <line x1="10" y1="78" x2="170" y2="78" stroke="#1d4ed8" stroke-width="1.8"/>
+                <line x1="90" y1="26" x2="90" y2="140" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4 4"/>
+                <line x1="52" y1="132" x2="90" y2="78" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-qc7)"/>
+                <text x="64" y="122" font-size="11" font-weight="700" fill="#dc2626">35°</text>
+                <text x="18" y="66" font-size="10.5" font-weight="700" fill="#334155">air (n = 1)</text>
+                <text x="18" y="142" font-size="10.5" font-weight="700" fill="#1d4ed8">diamond (n = 2.42)</text>
+                <!-- (b) water -> glass, 67 deg -->
+                <text x="190" y="18" font-size="12" font-weight="800" fill="#334155">(b)</text>
+                <rect x="190" y="78" width="160" height="68" fill="#e0f2fe"/>
+                <rect x="190" y="24" width="160" height="54" fill="#cbd5e1" fill-opacity="0.4"/>
+                <line x1="190" y1="78" x2="350" y2="78" stroke="#334155" stroke-width="1.8"/>
+                <line x1="270" y1="26" x2="270" y2="140" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4 4"/>
+                <line x1="205" y1="106" x2="270" y2="78" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-qc7)"/>
+                <text x="236" y="116" font-size="11" font-weight="700" fill="#dc2626">67°</text>
+                <text x="198" y="42" font-size="10.5" font-weight="700" fill="#334155">glass (n = 1.6)</text>
+                <text x="198" y="142" font-size="10.5" font-weight="700" fill="#0369a1">water (n = 1.33)</text>
+                <!-- (c) Perspex -> water, 41 deg -->
+                <text x="370" y="18" font-size="12" font-weight="800" fill="#334155">(c)</text>
+                <rect x="370" y="78" width="160" height="68" fill="#fef3c7"/>
+                <rect x="370" y="24" width="160" height="54" fill="#e0f2fe"/>
+                <line x1="370" y1="78" x2="530" y2="78" stroke="#0284c7" stroke-width="1.8"/>
+                <line x1="450" y1="26" x2="450" y2="140" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4 4"/>
+                <line x1="404" y1="130" x2="450" y2="78" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-qc7)"/>
+                <text x="424" y="122" font-size="11" font-weight="700" fill="#dc2626">41°</text>
+                <text x="378" y="42" font-size="10.5" font-weight="700" fill="#0369a1">water (n = 1.33)</text>
+                <text x="378" y="142" font-size="10.5" font-weight="700" fill="#92400e">Perspex (n = 1.5)</text>
+              </svg>
+            </div>
+
+            <div class="qc-solution">
+              <div data-zh="(a) <em>C</em> = sin<sup>−1</sup>(1 / 2.42) = {{b3ac2_qc7a1}}°。∵ <em>i</em> = 35° &gt; <em>C</em>，∴ 全内反射 {{b3ac2_qc7a2}}。">
+                (a) <em>C</em> = sin<sup>−1</sup>(1 / 2.42) = <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc7a1" data-ans="24.4|24.4°" style="width:65px;" /><span class="teacher-ans">24.4</span></span>°. ∵ <em>i</em> = 35° &gt; <em>C</em>, ∴ total internal reflection <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc7a2" data-ans="occurs|does occur" style="width:85px;" /><span class="teacher-ans">occurs</span></span>.
+              </div>
+              <div style="margin-top:5px;" data-zh="(b) 光线从 {{b3ac2_qc7b1}} 介质传播到 {{b3ac2_qc7b2}} 介质，因此全内反射 {{b3ac2_qc7b3}}。">
+                (b) Since the ray travels from an optically <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc7b1" data-ans="less dense" style="width:95px;" /><span class="teacher-ans">less dense</span></span> medium to an optically <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc7b2" data-ans="denser" style="width:80px;" /><span class="teacher-ans">denser</span></span> medium, total internal reflection <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc7b3" data-ans="never occurs|does not occur" style="width:115px;" /><span class="teacher-ans">never occurs</span></span>.
+              </div>
+              <div style="margin-top:5px;" data-zh="(c) 根据 <em>n</em><sub>1</sub> sin <em>θ</em><sub>1</sub> = <em>n</em><sub>2</sub> sin <em>θ</em><sub>2</sub>，1.5 sin <em>C</em> = 1.33 sin 90° ⇒ <em>C</em> = {{b3ac2_qc7c1}}°。∵ <em>i</em> = 41° &lt; <em>C</em>，∴ 全内反射 {{b3ac2_qc7c2}}。">
+                (c) By <em>n</em><sub>1</sub> sin <em>θ</em><sub>1</sub> = <em>n</em><sub>2</sub> sin <em>θ</em><sub>2</sub>, 1.5 sin <em>C</em> = 1.33 sin 90° ⇒ <em>C</em> = <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc7c1" data-ans="62.5|62.5°" style="width:65px;" /><span class="teacher-ans">62.5</span></span>°. ∵ <em>i</em> = 41° &lt; <em>C</em>, ∴ total internal reflection <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc7c2" data-ans="does not occur|never occurs" style="width:120px;" /><span class="teacher-ans">does not occur</span></span>.
+              </div>
+              <div id="c2-qc7-sol" class="model-sol teacher-reveal hidden" data-zh="(a) C = sin⁻¹(1/2.42) = 24.4°，i = 35° > C，会发生全内反射。(b) 水→玻璃为光疏→光密，永不会发生全内反射。(c) 1.5 sin C = 1.33 sin 90° ⇒ C = 62.5°，i = 41° < C，不会发生全内反射。">
+                (a) C = sin⁻¹(1/2.42) = 24.4°; since i = 35° &gt; C, TIR occurs. (b) Water to glass is less dense to denser, so TIR never occurs. (c) 1.5 sin C = 1.33 sin 90° ⇒ C = 62.5°; since i = 41° &lt; C, TIR does not occur.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART B -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">B</span><h3 class="part-title" data-zh="全内反射的例子" data-i18n-mode="inline">Examples of total internal reflection</h3></div>
+          <ol class="ws-list">
+            <li data-zh="<strong>海市蜃楼</strong>"><strong>Mirage</strong></li>
+          </ol>
+
+          <div class="diagram-card" style="margin:8px 0;">
+            <svg viewBox="0 0 460 190" style="max-width:445px;">
+              <defs>
+                <marker id="arr-mir" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+                </marker>
+              </defs>
+              <!-- Air layers -->
+              <rect x="20" y="25" width="420" height="32" fill="#e0f2fe" fill-opacity="0.7"/>
+              <rect x="20" y="57" width="420" height="32" fill="#f0f9ff" fill-opacity="0.7"/>
+              <rect x="20" y="89" width="420" height="32" fill="#fef9c3" fill-opacity="0.6"/>
+              <rect x="20" y="121" width="420" height="28" fill="#fed7aa" fill-opacity="0.7"/>
+              <line x1="20" y1="149" x2="440" y2="149" stroke="#92400e" stroke-width="2.5"/>
+              <text x="348" y="45" font-size="10.5" font-weight="700" fill="#0369a1">colder air (higher n)</text>
+              <text x="348" y="139" font-size="10.5" font-weight="700" fill="#c2410c">hotter air (lower n)</text>
+              <!-- Curved ray from sky -->
+              <path d="M 48 34 Q 165 92 225 138 Q 275 104 332 62" fill="none" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arr-mir)"/>
+              <text x="36" y="20" font-size="11" font-weight="700" fill="#1d4ed8">light from the sky</text>
+              <!-- Virtual line to image of sky -->
+              <line x1="332" y1="62" x2="152" y2="178" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+              <text x="108" y="182" font-size="11" font-weight="700" fill="#475569">image of the sky</text>
+              <!-- Observer -->
+              <ellipse cx="346" cy="54" rx="13" ry="7" fill="#fff" stroke="#334155" stroke-width="1.8"/>
+              <circle cx="342" cy="55" r="3.5" fill="#1e293b"/>
+              <text x="364" y="58" font-size="11" font-weight="700" fill="#334155">observer</text>
+              <!-- Labels pointing to refraction & TIR -->
+              <circle cx="152" cy="94" r="3.5" fill="#0284c7"/>
+              <text x="90" y="108" font-size="10.5" font-weight="700" fill="#0369a1">(1) upper layers</text>
+              <circle cx="225" cy="138" r="4" fill="#dc2626"/>
+              <text x="234" y="142" font-size="10.5" font-weight="700" fill="#dc2626">(2) hot layer</text>
+            </svg>
+          </div>
+
+          <div class="indent-block" style="margin:6px 0 8px 22px;">
+            <div data-zh="• (1) 较上层空气：发生 {{b3ac2_22b1}}。">• (1) Upper layers: <span class="blank-wrap"><input class="blank" data-id="b3ac2_22b1" data-ans="Refraction|refraction" style="width:105px;" /><span class="teacher-ans">Refraction</span></span> occurs.</div>
+            <div style="margin-top:4px;" data-zh="• (2) 贴近地面的较热空气层：发生 {{b3ac2_22b2}}。">• (2) Lowest hotter air layer: <span class="blank-wrap"><input class="blank" data-id="b3ac2_22b2" data-ans="Total internal reflection|total internal reflection" style="width:175px;" /><span class="teacher-ans">Total internal reflection</span></span> occurs.</div>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="<strong>鱼的视域：</strong>在水中的观察者可以看到水面上不同方向的物体，但视域会压缩成一个圆形。"><strong>Fish eye view:</strong> An observer underwater can see objects in all directions above the water, but the view is squeezed into a circle.</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:8px 0;">
+            <svg viewBox="0 0 380 175" style="max-width:365px;">
+              <defs>
+                <marker id="arr-fish" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+                </marker>
+              </defs>
+              <rect x="20" y="65" width="340" height="100" fill="#e0f2fe"/>
+              <line x1="20" y1="65" x2="360" y2="65" stroke="#0284c7" stroke-width="2.2"/>
+              <!-- Circle on surface -->
+              <ellipse cx="190" cy="65" rx="75" ry="12" fill="#bae6fd" fill-opacity="0.65" stroke="#0284c7" stroke-width="1.6"/>
+              <!-- Grazing rays -->
+              <line x1="35" y1="60" x2="115" y2="65" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-fish)"/>
+              <line x1="345" y1="60" x2="265" y2="65" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-fish)"/>
+              <!-- Cone rays to observer -->
+              <line x1="115" y1="65" x2="190" y2="145" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-fish)"/>
+              <line x1="265" y1="65" x2="190" y2="145" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-fish)"/>
+              <!-- Vertical normal -->
+              <line x1="190" y1="35" x2="190" y2="145" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 4"/>
+              <text x="166" y="112" font-size="12" font-style="italic" font-weight="800" fill="#dc2626">C</text>
+              <text x="202" y="112" font-size="12" font-style="italic" font-weight="800" fill="#dc2626">C</text>
+              <circle cx="190" cy="148" r="5" fill="#1e293b"/>
+              <text x="202" y="152" font-size="11.5" font-weight="700" fill="#334155">observer</text>
+              <text x="190" y="28" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0369a1">light from objects above water reaches observer through a circle</text>
+            </svg>
+          </div>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 8</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc8-sol" data-zh="👁️ 查看示范步骤" data-i18n-mode="inline">👁️ Show Model Steps</button>
+            </div>
+            <div data-zh="求右图中圆锥的角度。海水的折射率是 <strong>1.4</strong>。">Find the angle of the cone as shown. The refractive index of seawater is <strong>1.4</strong>.</div>
+            <div class="qc-solution">
+              <div data-zh="临界角 <em>C</em> = sin<sup>−1</sup>(1 / 1.4) = {{b3ac2_qc8_1}}°">Critical angle <em>C</em> = sin<sup>−1</sup>(1 / 1.4) = <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc8_1" data-ans="45.6|45.6°" style="width:70px;" /><span class="teacher-ans">45.6</span></span>°</div>
+              <div style="margin-top:5px;" data-zh="圆锥的角度 = 2 × 45.6° = {{b3ac2_qc8_2}}°">Angle of the cone = 2 × 45.6° = <span class="blank-wrap"><input class="blank" data-id="b3ac2_qc8_2" data-ans="91.2|91.2°" style="width:70px;" /><span class="teacher-ans">91.2</span></span>°</div>
+              <div id="c2-qc8-sol" class="model-sol teacher-reveal hidden" data-zh="示范步骤：C = sin⁻¹(1/1.4) = 45.6°，圆锥顶角 = 2C = 2 × 45.6° = 91.2°。">
+                C = sin⁻¹(1/1.4) = 45.6° ⇒ Angle of the cone = 2C = 2 × 45.6° = 91.2°.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART C -->
+        <div class="part-block">
+          <div class="part-head"><span class="part-badge">C</span><h3 class="part-title" data-zh="全内反射的应用" data-i18n-mode="inline">Using total internal reflection</h3></div>
+          <ol class="ws-list">
+            <li data-zh="<strong>光纤</strong>：信号经一连串全内反射从一端传播到另一端（包覆层的折射率 <em>n</em><sub>cladding</sub> &lt; 内芯的折射率 <em>n</em><sub>core</sub>）。"><strong>Optical fibres:</strong> A series of total internal reflections carries the signal from one end to the other end (<em>n</em><sub>cladding</sub> &lt; <em>n</em><sub>core</sub>).</li>
+          </ol>
+
+          <div class="diagram-card" style="margin:8px 0;">
+            <svg viewBox="0 0 430 135" style="max-width:415px;">
+              <defs>
+                <marker id="arr-fib" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+                </marker>
+              </defs>
+              <!-- Cladding -->
+              <rect x="40" y="24" width="350" height="76" rx="10" fill="#cbd5e1" stroke="#475569" stroke-width="1.6"/>
+              <!-- Core -->
+              <rect x="40" y="40" width="350" height="44" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.4"/>
+              <!-- Zigzag TIR path -->
+              <polyline points="12,68 40,62 96,40 164,84 232,40 300,84 368,40 416,58" fill="none" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-fib)"/>
+              <text x="54" y="36" font-size="10.5" font-weight="700" fill="#334155">cladding</text>
+              <text x="54" y="76" font-size="11" font-weight="700" fill="#0369a1">core</text>
+              <text x="215" y="122" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">n_cladding &lt; n_core</text>
+            </svg>
+          </div>
+
+          <ol class="ws-list" start="2">
+            <li data-zh="<strong>利用棱镜作平面镜：</strong>光线在棱镜内出现全内反射时，棱镜就可当作完美的 {{b3ac2_22c1}} 使用，形成高质素的像。"><strong>Using prisms as mirrors:</strong> Prisms behave like perfect <span class="blank-wrap"><input class="blank" data-id="b3ac2_22c1" data-ans="mirrors|mirror" style="width:90px;" /><span class="teacher-ans">mirrors</span></span> to form quality images when total internal reflection occurs inside.</li>
+          </ol>
+
+          <div class="quick-check">
+            <div class="qc-header">
+              <span class="qc-badge">⚡ Quick Check 9</span>
+              <button class="btn btn-sm no-print" data-toggle="c2-qc9-sol" data-zh="👁️ 查看示范光路图" data-i18n-mode="inline">👁️ Show Model Ray Diagrams</button>
+            </div>
+            <div data-zh="玻璃与空气交界面的临界角约为 40°。在下列各图中，绘画光线通过 45°–90°–45° 玻璃棱镜的路径。">The critical angle for a glass-air interface is about 40°. Complete the paths of the light rays through 45°–90°–45° glass prisms in the following figures.</div>
+
+            <div class="canvas-shell" style="margin-top:8px;">
+              <div class="canvas-bar no-print">
+                <span style="font-size:0.82rem; font-weight:700; color:var(--muted);">✏️ Complete ray paths in (a) and (b):</span>
+                <button type="button" class="pen-dot active" data-color="#dc2626" style="background:#dc2626;" title="Red"></button>
+                <button type="button" class="pen-dot" data-color="#2563eb" style="background:#2563eb;" title="Blue"></button>
+                <button type="button" class="btn btn-sm btn-canvas-clear">Clear</button>
+              </div>
+              <div style="position:relative; width:100%; max-width:500px; margin:0 auto;">
+                <svg viewBox="0 0 500 185" style="width:100%; display:block; pointer-events:none;">
+                  <defs>
+                    <marker id="arr-qc9" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+                    </marker>
+                  </defs>
+                  <!-- (a) 90 deg turn prism -->
+                  <text x="16" y="24" font-size="12" font-weight="800" fill="#334155">(a)</text>
+                  <polygon points="85,35 85,145 195,145" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+                  <line x1="25" y1="88" x2="85" y2="88" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arr-qc9)"/>
+                  <text x="90" y="138" font-size="10" fill="#475569">90°</text>
+                  <text x="90" y="54" font-size="10" fill="#475569">45°</text>
+                  <!-- (b) 180 deg turn prism -->
+                  <text x="270" y="24" font-size="12" font-weight="800" fill="#334155">(b)</text>
+                  <polygon points="340,30 340,155 403,92" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+                  <line x1="275" y1="62" x2="340" y2="62" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arr-qc9)"/>
+                  <text x="383" y="96" font-size="10" fill="#475569">90°</text>
+                </svg>
+                <canvas class="draw-pad" width="500" height="185" style="position:absolute; inset:0; width:100%; height:100%; background:transparent;"></canvas>
+              </div>
+            </div>
+
+            <div id="c2-qc9-sol" class="model-sol teacher-reveal hidden" style="margin-top:8px;">
+              <div data-zh="示范光路：(a) 光线垂直射入直角边不偏折，以 45° (&gt; 40°) 入射斜边发生全内反射，再垂直由底边射出（偏转 90°）。(b) 光线垂直射入斜边，先后以 45° (&gt; 40°) 在两个直角边发生两次全内反射，沿原方向平行射回（偏转 180°）。">
+                <strong>Model Paths:</strong> (a) Ray enters perpendicular to the vertical face (no bending), hits the hypotenuse at 45° (&gt; 40°) → total internal reflection downwards → exits perpendicular to the bottom face (90° turn). (b) Ray enters perpendicular to the hypotenuse, undergoes two total internal reflections at 45° (&gt; 40°) on the two shorter faces, and exits parallel in the opposite direction (180° turn).
+              </div>
+            </div>
+          </div>
+
+          <ol class="ws-list" start="3">
+            <li data-zh="<strong>闪烁的钻石：</strong>钻石的折射率很大，因此钻石和空气交界面的临界角很小。大部分入射光都可以靠全内反射经钻石的顶部射出，钻石看起来便会闪闪生辉。"><strong>Sparkling of diamonds:</strong> A diamond has a large refractive index and the critical angle for a diamond-air interface is small. Most light entering a diamond is totally internally reflected back to the top surface. This makes a diamond sparkle.</li>
+          </ol>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <a href="b3a_ch1_reflection.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="← 上一课：第 1 课 光的反射" data-i18n-mode="inline">← Prev: Chapter 1</a>
+        <span data-zh="牛津 HKDSE 物理 · 第三册 A 第 2 课" data-i18n-mode="inline">Oxford Physics at Work for HKDSE · Book 3A Chapter 2</span>
+        <a href="b3a_ch3_lenses.html" style="color:var(--oxford); font-weight:700; text-decoration:none;" data-zh="下一课：第 3 课 透镜 →" data-i18n-mode="inline">Next: Chapter 3 →</a>
+      </footer>
+    </article>
+  </div>
+
+  <script src="i18n_core.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>
