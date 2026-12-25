@@ -7,6 +7,7 @@
 - **牛津题库（`books/`）**：全部 **9 册、47 章、3,911 题**（选择题、短答题、长答题、阅读题）与 **1,307 条合并物理词汇**，支持「中文优先 → 中英对照 → 关键词 → 全英文」四级阅读过渡与生词本。
 - **双向联动与双进度同步**：46 个正式章节工作纸与题库 1:1 双向一键直达，总控台同源汇总工作纸与题库双轨进度。
 - **学习时长统计与鼓励式日报/周报（`report.html`）**：前台活跃自动计时（2 分钟无操作自动暂停防挂机），按天记录所学的章节、题数、填空与新词，支持 7 天柱状图、12 周打卡热力图、一键复制鼓励式日报/周报以及 JSON 全量数据备份恢复。
+- **全站统一备份与智能合并恢复（`assets/backup.js`）**：支持在首页、`report.html` 与《星墨旅人》一键导出全量 JSON 备份（涵盖题库、46 章工作纸、期末冲刺、学习日报与星墨旅人存档），恢复时支持按模块勾选、智能合并保留更高进度、本次会话撤销快照及版本升级无损迁移。
 
 ## 收录书册
 
@@ -24,6 +25,7 @@
 - **选修 E4 · 医学物理**（Medical Physics）— 3 章工作纸 · 3 章题库（188 题）
 
 ## 在线访问（GitHub Pages）
-- 一体化总控台：https://291469592l-dot.github.io/phyquestionbank/
-- 课堂工作纸总控台：https://291469592l-dot.github.io/phyquestionbank/worksheets/
-- 学习统计与鼓励式日报/周报：https://291469592l-dot.github.io/phyquestionbank/report.html
+- 一体化总控台：https://291469592l-dot.github.io/cindyphygame/
+- 课堂工作纸总控台：https://291469592l-dot.github.io/cindyphygame/worksheets/
+- 学习统计与鼓励式日报/周报：https://291469592l-dot.github.io/cindyphygame/report.html
+- 星墨旅人 · 学习领券：https://291469592l-dot.github.io/cindyphygame/StarInk_Physics.html

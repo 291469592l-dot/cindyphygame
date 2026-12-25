@@ -671,18 +671,24 @@
   }
 
   function bindBackup() {
+    var B = window.PHY_BACKUP;
     document.getElementById('btn-export').addEventListener('click', function () {
+      if (B) {
+        B.exportJSON();
+        toast('已导出全量进度备份 JSON（含星墨旅人存档）！');
+        return;
+      }
       var dump = { exportedAt: new Date().toISOString(), keys: {} };
       for (var i = 0; i < localStorage.length; i++) {
         var k = localStorage.key(i);
-        if (k === 'hkdse_phy_studylog_v1' || ['f5_phy_pp_lang_v1','f5_phy_pp_bi_checklist_v1','f5_phy_p1_mastery_v2','f5_phy_p1_verify_v1','f5_phy_exam22','mechbank.v2'].includes(k) || k.indexOf('hkdse_b4_ws_') === 0) {
+        if (k === 'hkdse_phy_studylog_v1' || k === 'inkEightCh1' || ['f5_phy_pp_lang_v1','f5_phy_pp_bi_checklist_v1','f5_phy_p1_mastery_v2','f5_phy_p1_verify_v1','f5_phy_exam22','mechbank.v2'].includes(k) || k.indexOf('hkdse_b4_ws_') === 0) {
           dump.keys[k] = localStorage.getItem(k);
         }
       }
       var blob = new Blob([JSON.stringify(dump, null, 2)], { type: 'application/json' });
       var a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
-      a.download = 'hkdse-physics-backup-' + S.dateKey(new Date()) + '.json';
+      a.download = 'cindyphy-backup-' + S.dateKey(new Date()) + '.json';
       a.click();
       setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
       toast('已导出完整学习备份 JSON！');
@@ -691,28 +697,39 @@
     document.getElementById('inp-import').addEventListener('change', function () {
       var f = this.files && this.files[0];
       if (!f) return;
+      this.value = '';
       var reader = new FileReader();
       reader.onload = function () {
         try {
+          if (B) {
+            var parsed = B.parseBackupText(reader.result);
+            B.openModal({ initialParsed: parsed });
+            return;
+          }
           var obj = JSON.parse(reader.result);
           if (!obj || !obj.keys || typeof obj.keys !== 'object') throw new Error('bad format');
-          if (!confirm('确认导入备份？这将合并/覆盖本机现有的学习时长、刷题记录和工作纸填空。')) return;
+          if (!confirm('确认导入备份？这将合并/覆盖本机现有的学习时长、刷题记录、工作纸填空和星墨旅人存档。')) return;
           Object.keys(obj.keys).forEach(function (k) {
-            if (k === 'hkdse_phy_studylog_v1' || ['f5_phy_pp_lang_v1','f5_phy_pp_bi_checklist_v1','f5_phy_p1_mastery_v2','f5_phy_p1_verify_v1','f5_phy_exam22','mechbank.v2'].includes(k) || k.indexOf('hkdse_b4_ws_') === 0) {
+            if (k === 'hkdse_phy_studylog_v1' || k === 'inkEightCh1' || ['f5_phy_pp_lang_v1','f5_phy_pp_bi_checklist_v1','f5_phy_p1_mastery_v2','f5_phy_p1_verify_v1','f5_phy_exam22','mechbank.v2'].includes(k) || k.indexOf('hkdse_b4_ws_') === 0) {
               localStorage.setItem(k, obj.keys[k]);
             }
           });
           toast('备份已成功恢复！');
           setTimeout(function () { location.reload(); }, 600);
         } catch (e) {
-          alert('备份文件格式不正确，请选择本网站导出的 JSON 备份文件。');
+          alert('备份文件格式不正确：' + (e && e.message ? e.message : '请选择本网站导出的 JSON 备份文件。'));
         }
       };
       reader.readAsText(f);
     });
 
+    var mgrBtn = document.getElementById('btn-backup-mgr');
+    if (mgrBtn && B) {
+      mgrBtn.addEventListener('click', function () { B.openModal(); });
+    }
+
     document.getElementById('btn-clear-log').addEventListener('click', function () {
-      if (!confirm('确定要清空学习时长和日报/周报记录吗？（题库刷题进度和工作纸填空内容会保留）')) return;
+      if (!confirm('确定要清空学习时长和日报/周报记录吗？（题库刷题进度、工作纸填空和星墨旅人存档会保留）')) return;
       localStorage.removeItem(S.LOG_KEY);
       toast('已清空学习时长记录');
       renderAll();

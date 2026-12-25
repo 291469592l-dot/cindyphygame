@@ -31,9 +31,10 @@
         <button data-lang="2">关键词</button>
         <button data-lang="3">全英文</button>
       </div>
-      <button class="btn" id="reset">清空题库记录</button>
+      <button class="btn primary" id="btn-backup" type="button" style="background:#0f766e;border-color:#0f766e">💾 备份 / 恢复进度</button>
     </div>
   </div>
+  <div id="backup-reminder-slot" style="display:none"></div>
 
   <section style="background:linear-gradient(115deg,#112c4d,#155c72);border-radius:16px;color:white;padding:22px;margin:20px 0"><div style="letter-spacing:2px;color:#ffe1a1;font-size:13px">F5　 /　 TERM 1 FINAL　 ·　 PAPER 1</div>
 <h2 style="color:white;margin:8px 0">期末物理 · 双语真题冲刺</h2>
@@ -83,6 +84,7 @@ document.getElementById('fprogress').textContent='自评掌握 '+m.filter(x=>x==
   </div>
 </div>
 <script src="assets/glossary.js"></script>
+<script src="assets/backup.js"></script>
 <script src="assets/common.js"></script>
 <script src="assets/books.js"></script>
 <script src="assets/tracker.js"></script>

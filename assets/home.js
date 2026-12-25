@@ -187,6 +187,15 @@
     var hs = document.getElementById('homesearch');
     if (hs) hs.addEventListener('input', function(){ renderSearch(this.value); });
 
+    var bkBtn = document.getElementById('btn-backup');
+    if (bkBtn && window.PHY_BACKUP) {
+      bkBtn.addEventListener('click', function(){ window.PHY_BACKUP.openModal(); });
+    }
+    var remSlot = document.getElementById('backup-reminder-slot');
+    if (remSlot && window.PHY_BACKUP) {
+      window.PHY_BACKUP.mountReminder(remSlot);
+    }
+
     var rs = document.getElementById('reset');
     if (rs) rs.addEventListener('click', function(){
       if (!confirm('清空全部 ' + BOOKS.length + ' 册的题库练习记录？（收藏和生词本也会清空；工作纸填空记录将保留）')) return;

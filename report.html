@@ -152,16 +152,18 @@
 
   <div class="panel backup-panel no-print">
     <h2>数据备份与安全</h2>
-    <p>所有学习时长、日报周报、刷题进度、生词本与工作纸填空均保存在本机浏览器中。建议定期导出备份文件，换电脑或清理浏览器后可一键完整恢复。</p>
+    <p>所有学习时长、日报周报、刷题进度、生词本、工作纸填空、期末冲刺与《星墨旅人》游戏存档均保存在本机浏览器中。建议定期导出备份文件，升级、换电脑或清理浏览器后可一键智能合并恢复。</p>
     <div class="backup-bar">
-      <button class="btn primary sm" id="btn-export">💾 导出全部学习数据 (JSON)</button>
-      <label class="btn sm" style="cursor:pointer">📂 导入备份恢复<input id="inp-import" type="file" accept=".json,application/json" style="display:none"></label>
+      <button class="btn primary sm" id="btn-export">💾 导出全部进度 (JSON)</button>
+      <label class="btn sm" style="cursor:pointer">📂 导入备份（支持智能合并）<input id="inp-import" type="file" accept=".json,application/json" style="display:none"></label>
+      <button class="btn sm" id="btn-backup-mgr" type="button">🛡️ 备份详情与管理</button>
       <button class="btn sm" id="btn-clear-log">清空时长与日报记录</button>
     </div>
   </div>
 </div>
 
 <script src="assets/glossary.js"></script>
+<script src="assets/backup.js"></script>
 <script src="assets/common.js"></script>
 <script src="assets/books.js"></script>
 <script src="assets/tracker.js"></script>

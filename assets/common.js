@@ -6,6 +6,20 @@
   var KEY = 'mechbank.v2';
   var store = {};
   try { store = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e){ store = {}; }
+  // 版本升级兜底：若 mechbank.v2 尚无刷题记录但存在旧版 mechbank.v1，则无损迁移
+  try {
+    if ((!store.q || !Object.keys(store.q).length) && localStorage.getItem('mechbank.v1')) {
+      var legacy = JSON.parse(localStorage.getItem('mechbank.v1') || '{}') || {};
+      if (legacy.q && Object.keys(legacy.q).length) {
+        store = Object.assign({}, legacy, store, {
+          q: Object.assign({}, legacy.q, store.q || {}),
+          wb: Object.assign({}, legacy.wb || {}, store.wb || {}),
+          set: Object.assign({}, legacy.set || {}, store.set || {})
+        });
+        localStorage.setItem(KEY, JSON.stringify(store));
+      }
+    }
+  } catch(e){}
   if (!store.q) store.q = {};
   if (!store.set) store.set = {};
   if (!store.wb) store.wb = {};
