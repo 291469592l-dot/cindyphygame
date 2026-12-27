@@ -26,12 +26,51 @@
     type: qs.get('t') && ORDER.indexOf(qs.get('t')) >= 0 ? qs.get('t') : 'mc',
     idx: 0,
     ans: {},
+    lastWrong: {},
+    justGraded: null,
     only: 'all',
     word: '',
-    lang: MB.setting('lang')
+    lang: MB.setting('lang'),
+    autoNext: !!MB.setting('autoNext')
   };
   if (st.lang === undefined || st.lang === null) st.lang = MB.defaultLang(CH.meta);
   st.lang = parseInt(st.lang, 10) || 0;
+
+  var autoNextTimer = null;
+  function cancelAutoNext(){
+    if (autoNextTimer){ clearTimeout(autoNextTimer); autoNextTimer = null; }
+  }
+  function syncAutoNextUI(){
+    var topBtn = document.getElementById('autonextbtn');
+    if (topBtn){
+      topBtn.classList.toggle('on', st.autoNext);
+      topBtn.textContent = st.autoNext ? '⚡ 答对自动跳' : '切题：手动';
+      topBtn.title = st.autoNext
+        ? '当前：答对自动跳转下一题，答错自动展开解析（点击切换为手动切题）'
+        : '当前：答对停留本题以便核对解析，需手动点下一题（点击切换为答对自动跳）';
+    }
+    document.querySelectorAll('.mode-seg button[data-autonext]').forEach(function(b){
+      b.classList.toggle('on', (b.getAttribute('data-autonext') === '1') === st.autoNext);
+    });
+  }
+  function setAutoNext(on, silent){
+    var nextVal = !!on;
+    if (!nextVal) cancelAutoNext();
+    st.autoNext = nextVal;
+    MB.setting('autoNext', st.autoNext);
+    syncAutoNextUI();
+    if (!silent){
+      toast(st.autoNext
+        ? '已切换：答对自动跳转下一题（答错自动展开解析）'
+        : '已切换：手动切题（答对停留本题，方便核对解析）');
+    }
+  }
+  function modeSegHtml(){
+    return '<div class="seg mode-seg" aria-label="答对切题模式" title="自由切换：答对后停留手动切题，或答对自动跳下一题">' +
+      '<button type="button" data-autonext="0"' + (!st.autoNext ? ' class="on"' : '') + '>手动切题</button>' +
+      '<button type="button" data-autonext="1"' + (st.autoNext ? ' class="on"' : '') + '>⚡ 答对自动跳</button>' +
+      '</div>';
+  }
 
   function curList(){ return (CH.questions[st.type] || []); }
   function curQ(){ return curList()[st.idx]; }
@@ -322,6 +361,8 @@
     box.innerHTML = h || '<div class="grp">暂无题目</div>';
     box.querySelectorAll('.qitem').forEach(function(el){
       el.addEventListener('click', function(){
+        cancelAutoNext();
+        st.justGraded = null;
         st.idx = parseInt(el.getAttribute('data-i'), 10);
         render();
         document.body.classList.remove('sbopen');
@@ -405,6 +446,8 @@
     h += '<span class="qhint">做完后给自己记一笔：</span>';
     h += '<button class="btn sm' + (rec.s === 1 ? ' okbtn' : '') + '" id="btnok">我会做</button>';
     h += '<button class="btn sm' + (rec.s === 2 ? ' nobtn' : '') + '" id="btnno">还不会</button>';
+    if (st.idx < curList().length - 1) h += '<button class="btn sm" id="btnnextfoot" type="button">下一题 →</button>';
+    h += modeSegHtml();
     h += '</div>';
 
     h += '</div>';
@@ -421,13 +464,33 @@
   function bindQuestion(q){
     var ansLetter = q.type === 'mc' ? mcAnswer(q) : '';
     var selKey = null;
+    var opts = document.querySelectorAll('.opt');
+    var hasNext = st.idx < curList().length - 1;
+
+    function markOptions(sel, right){
+      sel = sel || selKey || st.lastWrong[q.code];
+      right = right || ansLetter;
+      if (!right) return;
+      document.querySelectorAll('.opt').forEach(function(o){
+        var k = o.getAttribute('data-key');
+        o.classList.remove('right','wrong');
+        if (k === right) o.classList.add('right');
+        else if (k === sel) o.classList.add('wrong');
+      });
+    }
 
     document.getElementById('btnans').addEventListener('click', function(){
+      cancelAutoNext();
+      if (st.justGraded && st.justGraded.code === q.code) st.justGraded.autoPending = false;
       st.ans[q.code] = !st.ans[q.code];
       var wrap = document.getElementById('answrap');
       if (wrap) wrap.classList.toggle('hidden', !st.ans[q.code]);
       this.textContent = st.ans[q.code] ? '收起答案' : '查看答案';
       if (st.ans[q.code]) markOptions();
+      else {
+        delete st.lastWrong[q.code];
+        if (st.justGraded && st.justGraded.code === q.code && !st.justGraded.ok) st.justGraded = null;
+      }
     });
     document.getElementById('btnstar').addEventListener('click', function(){
       var rec = MB.getQ(q.code);
@@ -442,21 +505,51 @@
     const foot=document.querySelector('.qfoot')
     if(ansLetter){
       foot.style.cssText='display:block;padding:16px;line-height:1.8'
-      foot.innerHTML='<b>独立作答</b>　<span id="grade13" role="status"></span><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:9px">'+['A','B','C','D'].map(k=>'<button class="btn letter13" data-letter="'+k+'">'+k+'</button>').join('')+'<button class="btn primary" id="submit13" disabled>提交判分</button><a class="btn" href="../../StarInk_Physics.html">星墨旅人 · 领券</a></div><small>首次独立答对或订正成功可领 1 券，每题一次。答错或查看答案后，收起答案并间隔 60 秒再试。</small>'
+      foot.innerHTML='<div class="qfoot-bar"><div><b>独立作答</b>　<span id="grade13" role="status"></span></div>'+modeSegHtml()+'</div><div class="qfoot-acts">'+['A','B','C','D'].map(k=>'<button class="btn letter13" type="button" data-letter="'+k+'">'+k+'</button>').join('')+'<button class="btn primary" id="submit13" type="button" disabled>提交判分</button>'+(hasNext?'<button class="btn" id="btnnextfoot" type="button">下一题 →</button>':'')+'<a class="btn" href="../../StarInk_Physics.html">星墨旅人 · 领券</a></div><small>首次独立答对或订正成功可领 1 券，每题一次。答错会自动展开解析；收起答案并间隔 60 秒后可订正重做。</small>'
       const status=document.getElementById('grade13'),submit=document.getElementById('submit13')
       const left=()=>Math.max(0,Math.ceil(((grade.until||0)-Date.now())/1000))
       function update(){
         if(!submit.isConnected)return
         submit.disabled=!selKey||!!st.ans[q.code]||!!left()
+        var jg = (st.justGraded && st.justGraded.code === q.code) ? st.justGraded : null;
+        if (jg && jg.ok) {
+          status.className = 'grade-ok';
+          if (jg.autoPending) {
+            status.innerHTML = '✅ 回答正确！' + (jg.fixed ? '订正成功。' : '') + ' 已记 1 券，即将自动进入下一题…<button type="button" class="btn sm stay-btn" id="btnstay">停留本题</button>';
+            var stayBtn = document.getElementById('btnstay');
+            if (stayBtn) stayBtn.onclick = function(){
+              cancelAutoNext();
+              jg.autoPending = false;
+              toast('已留在当前题，可点「查看答案」核对思路');
+              update();
+            };
+          } else if (jg.isLast) {
+            status.textContent = '🎉 回答正确！' + (jg.fixed ? '订正成功。' : '') + ' 本题已记录 1 券，已是本章该题型最后一题。';
+          } else {
+            status.textContent = '✅ 回答正确！' + (jg.fixed ? '订正成功。' : '') + ' 本题已记录 1 券（重练不叠加）。可核对答案后点「下一题」继续。';
+          }
+          return;
+        }
+        if (jg && !jg.ok && st.ans[q.code]) {
+          status.className = 'grade-err';
+          var sec = left();
+          status.textContent = '❌ 选了 ' + jg.sel + '，答错了（正确答案 ' + ansLetter + '），已自动展开解析。看完后点「收起答案」' + (sec ? '，' + sec + ' 秒后可订正重做。' : '即可订正重做。');
+          return;
+        }
+        status.className = '';
         status.textContent=(grade.earned?(grade.fixed?'已订正':'已答对')+' · 已记奖励，重练不重复发券。 ':'')+(st.ans[q.code]?'正在查看答案':left()?(grade.last?'上次选择 '+grade.last+'，答错。':'已看答案。')+left()+' 秒后可重做':grade.last&&!grade.earned?'请重新选择':grade.earned?'':'请选择答案')
       }
       function choose(k){
+        if (k) {
+          cancelAutoNext();
+          if (st.justGraded && st.justGraded.code === q.code) st.justGraded = null;
+        }
         selKey=k
         foot.querySelectorAll('.letter13').forEach(b=>b.classList.toggle('primary',b.dataset.letter===k))
         opts.forEach(b=>b.classList.toggle('sel',b.dataset.key===k));update()
       }
       foot.querySelectorAll('.letter13').forEach(b=>b.onclick=()=>choose(b.dataset.letter))
-      document.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>choose(b.dataset.key)))
+      opts.forEach(b=>b.addEventListener('click',()=>choose(b.dataset.key)))
       function pause(){
         grade.until=Date.now()+60000;grade.retry=true;record.auto13=grade;MB.save();choose(null)
       }
@@ -466,24 +559,78 @@
       })
       submit.onclick=()=>{
         if(!selKey||left()||st.ans[q.code])return
-        let ok=selKey===ansLetter
-        grade.attempts++;grade.last=selKey
-        if(ok){if(!grade.earned)grade.fixed=!!grade.retry;grade.earned=true;grade.answer=selKey;grade.until=0}
-        else pause()
+        var submittedKey = selKey;
+        let ok=submittedKey===ansLetter
+        grade.attempts++;grade.last=submittedKey
+        if(ok){
+          if(!grade.earned)grade.fixed=!!grade.retry;
+          grade.earned=true;grade.answer=submittedKey;grade.until=0;
+          delete st.lastWrong[q.code];
+        }else{
+          st.ans[q.code]=true;
+          st.lastWrong[q.code]=submittedKey;
+          pause();
+        }
         record.auto13=grade;MB.setQ(q.code,'s',ok?1:2)
         if(MB.studyEmit)MB.studyEmit('recordQB',ok?'ok':'fail',q.code)
-        render()
-        if(ok)document.getElementById('grade13').textContent='回答正确！'+(grade.fixed?'订正成功。':'')+' 本题已记录 1 券，重复练习不叠加。'
+        var willAuto = !!(ok && st.autoNext && hasNext);
+        st.justGraded = { code: q.code, ok: ok, sel: submittedKey, fixed: !!grade.fixed, autoPending: willAuto, isLast: !hasNext };
+        render();
+        if (ok) {
+          if (willAuto) {
+            toast('✅ 回答正确！自动进入下一题…');
+            cancelAutoNext();
+            autoNextTimer = setTimeout(function(){
+              autoNextTimer = null;
+              if (curQ() && curQ().code === q.code) goto(1);
+            }, 750);
+          } else if (!hasNext) {
+            toast('🎉 回答正确！本章该题型已全部完成');
+          }
+        } else {
+          toast('答错了，已自动展开解析，请先核对思路');
+        }
       }
+      if (st.ans[q.code]) markOptions(st.lastWrong[q.code], ansLetter);
+      else if (st.justGraded && st.justGraded.code === q.code && st.justGraded.ok) markOptions(st.justGraded.sel, ansLetter);
       update()
       const tick=setInterval(()=>{if(!submit.isConnected)clearInterval(tick);else update()},1000)
-    }else foot.insertAdjacentHTML('beforeend','<small>本题为自评练习，记录进度，不自动发券。</small>')
+    }else foot.insertAdjacentHTML('beforeend','<small style="width:100%">本题为自评练习，记录进度，不自动发券。</small>')
+
+    foot.querySelectorAll('.mode-seg button[data-autonext]').forEach(function(b){
+      b.addEventListener('click', function(){
+        setAutoNext(b.getAttribute('data-autonext') === '1');
+      });
+    });
+
+    var nextFootBtn = document.getElementById('btnnextfoot');
+    if (nextFootBtn) nextFootBtn.addEventListener('click', function(){ goto(1); });
 
     var bok = document.getElementById('btnok'), bno = document.getElementById('btnno');
-    if (bok) bok.addEventListener('click', function(){ MB.setQ(q.code, 's', 1); if (MB.studyEmit) MB.studyEmit('recordQB', 'ok', q.code); render(); });
-    if (bno) bno.addEventListener('click', function(){ MB.setQ(q.code, 's', 2); if (MB.studyEmit) MB.studyEmit('recordQB', 'fail', q.code); render(); });
+    if (bok) bok.addEventListener('click', function(){
+      cancelAutoNext();
+      MB.setQ(q.code, 's', 1);
+      if (MB.studyEmit) MB.studyEmit('recordQB', 'ok', q.code);
+      if (st.autoNext && hasNext) {
+        render();
+        toast('✅ 已标记「我会做」，自动进入下一题…');
+        autoNextTimer = setTimeout(function(){
+          autoNextTimer = null;
+          if (curQ() && curQ().code === q.code) goto(1);
+        }, 550);
+      } else {
+        render();
+      }
+    });
+    if (bno) bno.addEventListener('click', function(){
+      cancelAutoNext();
+      st.ans[q.code] = true;
+      MB.setQ(q.code, 's', 2);
+      if (MB.studyEmit) MB.studyEmit('recordQB', 'fail', q.code);
+      render();
+      toast('已标记「还不会」并展开参考答案');
+    });
 
-    var opts = document.querySelectorAll('.opt');
     opts.forEach(function(el){
       el.addEventListener('click', function(){
         opts.forEach(function(o){ o.classList.remove('sel'); });
@@ -492,18 +639,6 @@
         if (st.ans[q.code]) markOptions(selKey, ansLetter);
       });
     });
-
-    function markOptions(sel, right){
-      sel = sel || selKey;
-      right = right || ansLetter;
-      if (!right) return;
-      document.querySelectorAll('.opt').forEach(function(o){
-        var k = o.getAttribute('data-key');
-        o.classList.remove('right','wrong');
-        if (k === right) o.classList.add('right');
-        else if (k === sel) o.classList.add('wrong');
-      });
-    }
 
     document.querySelectorAll('.vitem').forEach(function(el){
       el.addEventListener('click', function(){
@@ -532,7 +667,7 @@
     document.getElementById('pcount').textContent = (st.idx + 1) + ' / ' + curList().length;
     var sel = document.getElementById('typeselect');
     if (sel) sel.value = st.type;
-    document.querySelectorAll('.seg button').forEach(function(b){
+    document.querySelectorAll('.seg button[data-lang]').forEach(function(b){
       b.classList.toggle('on', parseInt(b.getAttribute('data-lang'), 10) === st.lang);
     });
   }
@@ -543,6 +678,8 @@
   }
 
   function goto(delta){
+    cancelAutoNext();
+    st.justGraded = null;
     var arr = curList();
     var n = st.idx + delta;
     if (n < 0 || n >= arr.length) return;
@@ -563,17 +700,28 @@
       MB.setting('frac', MB.fracInline ? 'inline' : 'stack');
       applyFrac(); render();
     });
+    var _ab = document.createElement('button');
+    _ab.className = 'btn sm autonext-btn'; _ab.id = 'autonextbtn'; _ab.type = 'button';
+    _ab.addEventListener('click', function(){
+      setAutoNext(!st.autoNext);
+    });
     var _nb = document.querySelector('.navbtns');
-    if (_nb) _nb.insertBefore(_fb, _nb.firstChild);
+    if (_nb) {
+      _nb.insertBefore(_fb, _nb.firstChild);
+      _nb.insertBefore(_ab, _nb.firstChild);
+    }
     applyFrac();
+    syncAutoNextUI();
 
     document.getElementById('typeselect').innerHTML =
       ORDER.filter(function(t){ return (CH.questions[t]||[]).length; })
         .map(function(t){ return '<option value="' + t + '">' + TNAME[t] + ' (' + CH.questions[t].length + ')</option>'; }).join('');
     document.getElementById('typeselect').addEventListener('change', function(){
+      cancelAutoNext();
+      st.justGraded = null;
       st.type = this.value; st.idx = 0; render();
     });
-    document.querySelectorAll('.seg button').forEach(function(b){
+    document.querySelectorAll('.seg button[data-lang]').forEach(function(b){
       b.addEventListener('click', function(){
         st.lang = parseInt(b.getAttribute('data-lang'), 10);
         MB.setting('lang', st.lang);

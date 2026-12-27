@@ -430,3 +430,15 @@ body.inlinefrac .frac{display:inline-flex;flex-direction:row;align-items:baselin
 body.inlinefrac .frac .num{border-bottom:0;padding:0}
 body.inlinefrac .frac .num::after{content:"/";margin:0 .05em;color:#7b8794}
 body.inlinefrac .frac .den{padding:0}
+
+/* ---------- 刷题切题模式（手动 / 答对自动下一题） ---------- */
+.autonext-btn.on{background:var(--teal-soft);border-color:#99ded6;color:#0f766e;font-weight:600}
+.qfoot-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.qfoot-acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:9px}
+.mode-seg{margin-left:auto}
+.mode-seg button{font-size:12px;padding:4px 9px}
+.mode-seg button.on{color:#0f766e}
+.stay-btn{margin-left:6px;padding:2px 8px;font-size:12px;border-color:#99ded6;color:#0f766e;background:var(--teal-soft)}
+.stay-btn:hover{background:#d4f4ef;color:#0b5d56}
+.grade-ok{color:var(--green);font-weight:600}
+.grade-err{color:var(--rose);font-weight:600}

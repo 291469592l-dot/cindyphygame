@@ -165,6 +165,18 @@
       });
     });
 
+    var autoNext = !!MB.setting('autoNext');
+    document.querySelectorAll('.seg button[data-autonext]').forEach(function(b){
+      b.classList.toggle('on', (b.getAttribute('data-autonext') === '1') === autoNext);
+      b.addEventListener('click', function(){
+        autoNext = b.getAttribute('data-autonext') === '1';
+        MB.setting('autoNext', autoNext);
+        document.querySelectorAll('.seg button[data-autonext]').forEach(function(x){
+          x.classList.toggle('on', (x.getAttribute('data-autonext') === '1') === autoNext);
+        });
+      });
+    });
+
     var rb = document.getElementById('random');
     if (rb) rb.addEventListener('click', function(){
       var all = [];
