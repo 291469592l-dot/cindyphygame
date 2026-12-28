@@ -1,0 +1,48 @@
+{
+  "name": "HKDSE 牛津物理 × 星墨旅人",
+  "short_name": "星墨物理",
+  "description": "HKDSE 牛津物理全 9 册互动课堂工作纸、中英对照题库、鼓励式日报与《星墨旅人》学习激励 RPG",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101725",
+  "theme_color": "#112c4d",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "星墨旅人",
+      "short_name": "星墨旅人",
+      "url": "./StarInk_Physics.html"
+    },
+    {
+      "name": "课堂工作纸",
+      "short_name": "工作纸",
+      "url": "./worksheets/index.html"
+    },
+    {
+      "name": "学习日报",
+      "short_name": "日报",
+      "url": "./report.html"
+    },
+    {
+      "name": "期末冲刺",
+      "short_name": "期末冲刺",
+      "url": "./final.html"
+    }
+  ]
+}

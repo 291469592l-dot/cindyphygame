@@ -3,6 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#112c4d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="星墨物理">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <title>HKDSE 牛津物理 · 课堂工作纸 × 题库一体化平台</title>
 <link rel="stylesheet" href="assets/app.css">
 </head>
@@ -36,6 +44,7 @@
         <button type="button" data-autonext="1">⚡ 答对自动下一题</button>
       </div>
       <button class="btn primary" id="btn-backup" type="button" style="background:#0f766e;border-color:#0f766e">💾 备份 / 恢复进度</button>
+      <button class="btn" id="btn-pwa-install" data-pwa-install type="button">📲 装到主屏幕</button>
     </div>
   </div>
   <div id="backup-reminder-slot" style="display:none"></div>
@@ -93,5 +102,6 @@ document.getElementById('fprogress').textContent='自评掌握 '+m.filter(x=>x==
 <script src="assets/books.js"></script>
 <script src="assets/tracker.js"></script>
 <script src="assets/home.js"></script>
+<script src="assets/pwa.js"></script>
 </body>
 </html>
