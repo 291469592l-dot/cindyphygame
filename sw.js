@@ -1,5 +1,5 @@
 // 轻量安全 PWA Service Worker（网络优先，确保老师更新后学生第一时间拿到新版；静态图智能缓存加速二次打开）
-const CACHE_NAME = 'cindyphy-pwa-v1';
+const CACHE_NAME = 'cindyphy-pwa-v2';
 const CORE_PRECACHE = [
   './manifest.json',
   './assets/icons/icon-192.png',

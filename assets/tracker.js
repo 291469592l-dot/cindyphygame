@@ -91,6 +91,7 @@
     else if (p.indexOf('/worksheets/') >= 0) rootPrefix = '../';
 
     if(p.endsWith('/final.html'))return {mode:'qb',rootPrefix:'',itemId:'f5:final',meta:{kind:'exam',bookId:'final',ch:'Paper 1',bookTitle:'F5 期末复习',chTitle:'期末物理 · 双语真题冲刺',href:'final.html'}}
+    if(p.endsWith('/formula-hub.html'))return {mode:'vocab',rootPrefix:'',itemId:'hub:formula',meta:{kind:'vocab',bookId:'hub',ch:'Formula Hub',bookTitle:'常数与跨册公式专馆',chTitle:'HKDSE 常数表 × 公式串联 × 电磁特训',href:'formula-hub.html'}}
     // 1. 题库章节页
     if (window.__CH__ && window.__BOOK_ID__) {
       var b = (window.BOOKS_MAP && window.BOOKS_MAP[window.__BOOK_ID__]) || null;

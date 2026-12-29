@@ -82,7 +82,7 @@ dialog{width:min(95%,660px);max-height:92dvh}.pic{width:100%;aspect-ratio:1;back
 @media(max-width:560px){.ach-grid,.hk-grid,.qopt-grid{grid-template-columns:1fr}.gal-grid{grid-template-columns:repeat(3,1fr)}}
 @media(prefers-reduced-motion:reduce){.gacha-ring,.gacha-star,.spark-btn{animation:none}}
 </style>
-<main><header><a href="index.html" class="gold">← 物理总控台</a><a class="gold" href="final.html">期末复习</a><div><h1>✧ 星墨旅人</h1><small class=en>IX REALMS　 /　 3.0</small></div><div id=route></div><nav><button data-pwa-install>📲 装到主屏幕</button><button onclick="openSiteBackup()">存档备份</button><button onclick="help()">手记</button><button id=music onclick="bgmToggle()">音乐 开</button><button id=sound onclick="audioToggle()">音效 开</button></nav></header>
+<main><header><a href="index.html" class="gold">← 物理总控台</a><a class="gold" href="formula-hub.html">📐 常数与公式</a><a class="gold" href="final.html">期末复习</a><div><h1>✧ 星墨旅人</h1><small class=en>IX REALMS　 /　 3.0</small></div><div id=route></div><nav><button data-pwa-install>📲 装到主屏幕</button><button onclick="openSiteBackup()">存档备份</button><button onclick="help()">手记</button><button id=music onclick="bgmToggle()">音乐 开</button><button id=sound onclick="audioToggle()">音效 开</button></nav></header>
 <section><div id=scene><canvas id=cv width=1080 height=360></canvas><div id=cutin aria-hidden=true></div></div><div id=panel></div></section>
 <footer><span>← → / A D 移动　·　空格互动　·　也可点地面或目标</span><span id=saved></span><button onclick="restart()">重新启程</button></footer></main>
 <dialog id=box><div id=story></div><nav id=opts></nav></dialog>
@@ -576,7 +576,7 @@ if(k==='鸣钟'&&s.kills===3)s.end=true;
 if(k==='鸣钟')say(s.kills===3?'尾声 · 第九个名字':'断裂的钟绳',s.kills===3?'钟响八次，八个名字回到了书页上。柯勒律治合上书，又忽然停住了。<br><br>「奇怪……这里怎么多了一个名字？」<br><br>最后一行，墨迹未干。<b>Cindy</b><br><br>第一章 完　✦　可以自由返回小镇。':'夜枭还守着钟楼。')
 save();ui()}
 function buy(h){if(h){s.herb++;s.coin-=10}else{s.power++;s.coin-=30}closeBox();use('铁匠铺')}
-// ---------- Boss 战可选「⚡ 物理灵感破招」（24 道 HKDSE 核心概念快问） ----------
+// ---------- Boss 战可选「⚡ 物理灵感破招」（36 道 HKDSE 核心概念 + 常数表 + 跨册 Power + 电磁强化快问） ----------
 const PHY_QUIZ=[
 ['热学 · 潜热','物体在熔化过程中持续吸热，其温度与内能如何变化？',['温度升高，势能不变','温度不变，分子势能增加','温度不变，内能不变','温度与势能均升高'],1,'熔化潜热用于克服分子间作用力，分子势能增加而平均动能（温度）不变。'],
 ['热学 · 气体定律','一定质量理想气体等温压缩至原来一半体积，压强变为多少？',['原来的 2 倍','原来的 1/2','保持不变','原来的 4 倍'],0,'由波义耳定律 pV = 常数，等温时体积减半则压强加倍。'],
@@ -601,7 +601,19 @@ const PHY_QUIZ=[
 ['能源 E3 · 太阳能','光伏太阳能电池板可将光能直接转化为什么能量？',['化学能','核能','电能','内能'],2,'利用半导体光伏效应将太阳能直接转化为电能。'],
 ['医学 E4 · 超声波','超声波扫描时在探头与皮肤间涂抹耦合凝胶的目的是？',['降温防烫伤','排除空气以减少界面反射','放大声波频率','阻挡 X 射线'],1,'空气与皮肤声阻抗差异极大，凝胶可匹配声阻抗让超声波顺利透射。'],
 ['医学 E4 · X 光','X 光管加速电压 V 升高时，连续 X 光的最短波长 λmin 会？',['变短','变长','保持不变','先变长后变短'],0,'由 eV = hc / λmin，电压越高最短波长越短、穿透力越强。'],
-['力学 · 动能定理','静止在光滑水平面上的物体受恒力 F 移动距离 s，其末动能等于？',['F/s','½Fs','Fs','Fs²'],2,'由动能定理，光滑平面无摩擦，合外力做功 W = Fs 全部转化为动能。']
+['力学 · 动能定理','静止在光滑水平面上的物体受恒力 F 移动距离 s，其末动能等于？',['F/s','½Fs','Fs','Fs²'],2,'由动能定理，光滑平面无摩擦，合外力做功 W = Fs 全部转化为动能。'],
+['常数表 · 电子质量','题干求电子经电压 V 加速后的速率却未给电子质量 mₑ 和电荷 e，应如何处理？',['缺条件无法计算','直接翻 HKDSE 卷尾 Data Sheet（mₑ = 9.1×10⁻³¹ kg, e = 1.60×10⁻¹⁹ C）','默认 mₑ = 1 kg','必须靠自己死背'],1,'mₑ 和 e 永远印在 HKDSE 试卷最后的数据表里，联立 ½mₑv² = eV 即可求解！'],
+['常数表 · 分子动能','温度相同的氢气和氧气，哪种气体单个分子的平均动能更大？',['氢气更大','氧气更大','两者完全相等（由卷尾 A5：E_K = 3RT/2Nₐ）','取决于容器体积'],2,'卷尾 A5 公式 E_K = 3RT/(2Nₐ) 只与开尔文温度 T 有关，与分子质量无关！'],
+['公式神器 · 匀强电场','两块相距 d 的平行金属板加电压 V，卷尾哪条公式可直接求出板间匀强电场强度 E？',['E = V / d（卷尾 D3）','E = mcΔT','E = Q / (4πε₀r²)','E = ½mv²'],0,'卷尾 D3 印有 E = V/d，配合 F = qE 可一秒算出平行板间电荷受力！'],
+['跨册 Power · 串并联','两盏标称「220V 100W」与「220V 40W」的灯串联接电源，哪盏更亮？',['100W 更亮','40W 更亮（串联电流同，40W 电阻更大，由 P = I²R 功率更大）','一样亮','都不亮'],1,'先算 R = V²/P 知 40W 电阻更大；串联电流相等用 P = I²R，电阻大者更亮！'],
+['跨册 Power · 输电线损','发电厂输出功率不变，若将高压输电电压提升为原来的 5 倍，输电线热损耗变为原来的？',['1/5','1/10','1/25','25 倍'],2,'由 I = P/V，电流降为 1/5；再由 P_loss = I²R_线，损耗降为 (1/5)² = 1/25（绝不能用总电压算 V²/R_线）！'],
+['跨册 Power · 电动机','12V 直流电动机电流 2A、线圈内阻 1Ω，正常转动时有用机械输出功率是多少？',['24 W','20 W（VI − I²r）','144 W','4 W'],1,'电动机是非纯电阻！总输入 VI = 24W，内阻发热 I²r = 4W，有用机械功率 = 20W！'],
+['跨册 Power · 机械功率','汽车以 20 m/s 匀速行驶克服 500 N 阻力，用卷尾 B6 公式求牵引功率为？',['25 W','10 000 W（P = Fv）','250 W','500 W'],1,'卷尾 B6 印有 P = Fv！匀速时 F = f = 500 N，故 P = 500 × 20 = 10 kW！'],
+['电磁 · 电子左手定则','匀强磁场垂直纸面向里(×)，电子水平向右射入，所受洛伦兹力方向是？',['竖直向上','竖直向下（电子带负电，左手定则中指朝左！）','垂直纸面向外','不受力'],1,'左手定则 FLHR：食指向里，因电子带负电中指（电流方向）指向左，大拇指向下！'],
+['电磁 · 洛伦兹力做功','带电粒子垂直进入匀强磁场做匀速圆周运动时，洛伦兹力对粒子做的功是多少？',['Bqvr','½mv²','0 J（力始终垂直速度，只改方向不改速率）','2πrBq'],2,'洛伦兹力永远垂直于速度方向，不做功，仅提供向心力 Bqv = mv²/r！'],
+['电磁 · 感应条件','闭合金属线圈静止放在极强的恒定匀强磁场中，线圈里的感应电流是多少？',['很大','0 A（磁通量无变化，ΔΦ/Δt = 0）','交变电流','等于 BA/R'],1,'法拉第定律 ε = NΔΦ/Δt：只有磁通量发生「变化」才会产生感应电动势！'],
+['电磁 · 变压器负载','理想变压器原线圈接 220V 交流电，副线圈再并联一盏相同灯泡后，原线圈电流 Iₚ 会？',['不变','减半','加倍（副功率加倍 → 原功率加倍 → Iₚ 加倍）','变为 0'],2,'副电压不变、并联增负载使 Pₛ 加倍，由能量守恒 Pₚ = Pₛ，故原电流 Iₚ 也加倍！'],
+['跨册闭环 · 切割功率','外力拉动金属棒以速率 v 匀速切割磁场 B（导轨宽 l、回路总阻 R），外力功率为？',['Blv / R','B²l²v² / R','Blv² / R','0 W'],1,'机械功率 Fv = (BIl)v = εI = I²R = B²l²v²/R，Book 2 与 Book 4 在此完美闭环！']
 ]
 let quizTimer=null,activeQuiz=null
 function canSparkCounter(){

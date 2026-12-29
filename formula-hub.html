@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#112c4d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="星墨物理">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<title>HKDSE 物理 · 常数表拆解 × 跨册公式大串联 × 电磁专题突破</title>
+<link rel="stylesheet" href="assets/app.css">
+<style>
+  .hub-wrap{max-width:1140px;margin:0 auto;padding:24px 22px 96px}
+  .hub-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+  .hub-hero{
+    background:linear-gradient(125deg,#0f172a 0%,#1d3b72 52%,#0f766e 100%);
+    color:#fff;border-radius:18px;padding:26px 26px 22px;position:relative;overflow:hidden;
+    box-shadow:0 16px 40px -20px rgba(15,23,42,.55)
+  }
+  .hub-hero::after{
+    content:"";position:absolute;right:-60px;top:-60px;width:280px;height:280px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,225,161,.2),transparent 70%);pointer-events:none
+  }
+  .hub-kicker{
+    display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;letter-spacing:.06em;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);color:#ffe4a1;
+    padding:3px 12px;border-radius:999px;margin-bottom:10px
+  }
+  .hub-hero h1{margin:0 0 8px;font-size:26px;line-height:1.3}
+  .hub-hero p{margin:0;color:rgba(255,255,255,.88);font-size:14.5px;max-width:860px;line-height:1.75}
+  .hub-stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:16px}
+  .hub-stat{
+    background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.18);
+    border-radius:12px;padding:9px 14px;min-width:142px
+  }
+  .hub-stat b{display:block;font-size:20px;color:#ffe4a1;font-family:var(--en)}
+  .hub-stat span{font-size:12px;color:rgba(255,255,255,.82)}
+
+  .hub-tabs{
+    display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 18px;
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:7px;box-shadow:var(--shadow);
+    position:sticky;top:10px;z-index:30
+  }
+  .hub-tab{
+    flex:1;min-width:165px;border:1px solid transparent;background:transparent;color:var(--ink2);
+    border-radius:10px;padding:10px 12px;font-size:14px;font-weight:700;text-align:center;transition:.16s
+  }
+  .hub-tab:hover{background:#f4f7fb;color:var(--ink)}
+  .hub-tab.on{background:#1e3a8a;color:#fff;box-shadow:0 6px 18px -8px rgba(30,58,138,.6)}
+  .hub-tab small{display:block;font-size:11.5px;font-weight:400;opacity:.82;margin-top:2px}
+
+  .tab-pane{display:none}
+  .tab-pane.on{display:block}
+
+  .callout{
+    border-radius:14px;padding:15px 18px;margin-bottom:18px;border:1px solid #bfdbfe;
+    background:linear-gradient(135deg,#eff6ff,#f0fdfa);color:#1e293b;font-size:14px;line-height:1.75
+  }
+  .callout.amber{border-color:#fde68a;background:linear-gradient(135deg,#fffbeb,#fff7ed)}
+  .callout.purple{border-color:#ddd6fe;background:linear-gradient(135deg,#f5f3ff,#eff6ff)}
+  .callout b.hl{color:#b45309}
+  .callout h3{margin:0 0 6px;font-size:15.5px;color:#0f172a}
+
+  .filter-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0 16px}
+  .filter-bar input[type="search"]{
+    flex:1;min-width:210px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;
+    font-size:13.5px;background:#fff;outline:none
+  }
+  .filter-bar input[type="search"]:focus{border-color:#93c5fd}
+  .fchip{
+    border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:999px;
+    padding:5px 12px;font-size:12.5px;font-weight:600;transition:.14s
+  }
+  .fchip:hover{border-color:#93c5fd;color:var(--ink)}
+  .fchip.on{background:#1d4ed8;border-color:#1d4ed8;color:#fff}
+
+  .const-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+  .ccard{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 16px;
+    box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;position:relative;transition:.15s
+  }
+  .ccard:hover{border-color:#bfdbfe;transform:translateY(-1px)}
+  .ccard.gem{border-color:#f59e0b;background:linear-gradient(180deg,#fffdf5,#fff);box-shadow:0 10px 24px -16px rgba(217,119,6,.45)}
+  .ccard.must-mem{border-left:4px solid #be123c}
+  .ccard.given{border-left:4px solid #0d9488}
+  .ctop{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .cbadges{display:flex;gap:5px;flex-wrap:wrap}
+  .tag{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;display:inline-flex;align-items:center;gap:3px}
+  .tag.hot{background:#ffedd5;color:#c2410c}
+  .tag.gem{background:#fef3c7;color:#b45309;border:1px solid #fcd34d}
+  .tag.later{background:#f1f5f9;color:#475569}
+  .tag.given{background:#ccfbf1;color:#0f766e}
+  .tag.nomem{background:#ffe4e6;color:#be123c}
+  .tag.bk{background:#eaf1ff;color:#1d4ed8}
+
+  .cval{
+    font-family:"Cambria Math","Times New Roman",Georgia,serif;
+    font-size:19px;font-weight:700;color:#0f172a;background:#f8fafc;border:1px solid #e2e8f0;
+    border-radius:10px;padding:8px 12px;letter-spacing:.01em;line-height:1.45
+  }
+  .ccard.gem .cval{background:#fffbeb;border-color:#fde68a;color:#78350f}
+  .cname{font-size:14px;font-weight:700;color:var(--ink)}
+  .cname small{font-weight:400;color:var(--ink3);font-family:var(--en);margin-left:5px}
+  .cwhy{font-size:13px;color:var(--ink2);line-height:1.65}
+  .cpit{font-size:12.5px;color:#9f1239;background:#fff1f2;border-radius:8px;padding:6px 9px;line-height:1.55}
+  .cfoot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:6px;border-top:1px dashed var(--line2);font-size:12px}
+  .mark-btn{
+    border:1px solid var(--line);background:#f8fafc;color:var(--ink2);border-radius:8px;
+    padding:3px 9px;font-size:12px;font-weight:600;transition:.14s
+  }
+  .mark-btn.ok{background:#dcfce7;border-color:#86efac;color:#15803d}
+  .mark-btn.star{background:#fef3c7;border-color:#fcd34d;color:#b45309}
+
+  /* Cross-book Power Map & Interactive Selector */
+  .map-box{
+    background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;
+    box-shadow:var(--shadow);margin-bottom:18px
+  }
+  .map-box h2{margin:0 0 6px;font-size:18px;display:flex;align-items:center;gap:8px}
+  .map-box .sub{font-size:13.5px;color:var(--ink2);margin:0 0 14px;line-height:1.7}
+  .svg-wrap{overflow-x:auto;padding:4px 0}
+  .svg-wrap svg{width:100%;min-width:680px;height:auto;display:block}
+
+  .picker-btns{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+  .picker-btn{
+    border:1px solid #cbd5e1;background:#f8fafc;color:#1e293b;border-radius:10px;
+    padding:8px 12px;font-size:13px;font-weight:600;transition:.15s
+  }
+  .picker-btn:hover{border-color:#60a5fa;background:#eff6ff}
+  .picker-btn.on{background:#1d4ed8;border-color:#1d4ed8;color:#fff;box-shadow:0 6px 16px -8px rgba(29,78,216,.65)}
+  .picker-out{
+    border:1px solid #bfdbfe;background:linear-gradient(135deg,#f8fbff,#f0fdfa);
+    border-radius:13px;padding:16px 18px;margin-top:8px
+  }
+  .picker-formula{
+    font-family:"Cambria Math","Times New Roman",serif;font-size:22px;font-weight:700;
+    color:#1e3a8a;margin:6px 0 10px
+  }
+  .picker-cols{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
+  .picker-col{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:11px 13px;font-size:13px;line-height:1.65}
+  .picker-col.warn{border-color:#fecdd3;background:#fff1f2;color:#881337}
+  .picker-col b{display:block;margin-bottom:4px}
+
+  .chain-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:12px}
+  .chain-card{
+    background:#f8fafc;border:1px solid var(--line);border-top:3px solid var(--ck,#2563eb);
+    border-radius:12px;padding:13px 14px;font-size:13.5px;line-height:1.65
+  }
+  .chain-card .eq{font-family:"Cambria Math","Times New Roman",serif;font-size:17px;font-weight:700;color:#0f172a;margin:4px 0 6px}
+
+  .cmp-tbl{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:10px}
+  .cmp-tbl th,.cmp-tbl td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top;line-height:1.6}
+  .cmp-tbl th{background:#f1f5f9;font-weight:700;color:#0f172a}
+  .cmp-tbl td .eq{font-family:"Cambria Math","Times New Roman",serif;font-weight:700;color:#1e3a8a}
+
+  /* Hand Rule Interactive Discriminator */
+  .hand-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:12px 0}
+  .hand-btn{
+    text-align:left;padding:12px 14px;border-radius:12px;border:1px solid #cbd5e1;background:#fff;
+    color:#1e293b;font-size:13px;line-height:1.5;transition:.15s
+  }
+  .hand-btn b{display:block;font-size:14px;margin-bottom:3px;color:#0f172a}
+  .hand-btn:hover{border-color:#8b5cf6;background:#f5f3ff}
+  .hand-btn.on{border-color:#7c3aed;background:linear-gradient(135deg,#ede9fe,#eff6ff);box-shadow:0 6px 18px -10px rgba(124,58,237,.5)}
+  .hand-res{
+    border:1px solid #c4b5fd;background:linear-gradient(135deg,#faf5ff,#fff);border-radius:13px;
+    padding:16px 18px;margin-top:8px;line-height:1.7;font-size:14px
+  }
+
+  /* Interactive Mini Quiz */
+  .quiz-box{
+    background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;
+    box-shadow:var(--shadow);margin-top:18px
+  }
+  .quiz-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+  .quiz-q{border:1px solid var(--line2);background:#fbfcfd;border-radius:12px;padding:14px 16px;margin-bottom:12px}
+  .quiz-q .qt{font-weight:700;font-size:14.5px;color:#0f172a;margin-bottom:4px}
+  .quiz-q .qen{font-size:13px;color:#475569;font-family:var(--en);margin-bottom:9px}
+  .quiz-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .qopt{
+    text-align:left;border:1px solid #cbd5e1;background:#fff;border-radius:9px;padding:8px 11px;
+    font-size:13px;color:#1e293b;line-height:1.5;transition:.14s
+  }
+  .qopt:hover:not(:disabled){border-color:#60a5fa;background:#eff6ff}
+  .qopt.right{border-color:#22c55e;background:#dcfce7;color:#14532d;font-weight:700}
+  .qopt.wrong{border-color:#f43f5e;background:#ffe4e6;color:#881337}
+  .qexp{margin-top:9px;padding:9px 12px;border-radius:9px;font-size:13px;line-height:1.65;background:#eff6ff;border-left:3px solid #2563eb;color:#1e3a8a}
+  .qexp.err{background:#fff1f2;border-left-color:#e11d48;color:#881337}
+
+  @media (max-width:720px){
+    .hub-wrap{padding:16px 12px 84px}
+    .hub-hero{padding:18px 16px}
+    .hub-hero h1{font-size:21px}
+    .picker-cols,.quiz-opts{grid-template-columns:1fr}
+    .hub-tabs{position:static}
+  }
+  @media print{
+    .hub-nav,.hub-tabs,.filter-bar,.mark-btn,.no-print{display:none!important}
+    .tab-pane{display:block!important;page-break-before:always}
+    .tab-pane:first-of-type{page-break-before:auto}
+  }
+</style>
+</head>
+<body>
+<div class="hub-wrap">
+  <div class="hub-nav no-print">
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+      <a class="btn" href="index.html">← 返回物理总控台</a>
+      <a class="btn ws-btn" href="books/em/index.html">🧲 直达 Book 4 电磁题库</a>
+      <a class="btn rep-btn" href="StarInk_Physics.html">✦ 星墨旅人</a>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+      <button class="btn" type="button" onclick="window.print()">🖨️ 打印速查讲义</button>
+      <button class="btn" type="button" id="hub-backup-btn">💾 备份进度</button>
+    </div>
+  </div>
+
+  <div class="hub-hero">
+    <div class="hub-kicker">HKDSE Physics · Cindy 专属提分专馆 · Data Sheet × Formula Map × EM Mastery</div>
+    <h1>常数表深度拆解 · 跨册公式大串联 · 电磁专项突破</h1>
+    <p>专门针对 F5 刷题与考试两大高频卡点打造：<strong>① 把考场卷尾《常数表与公式表》彻底捋顺</strong>（不再漏看 <em>m<sub>e</sub></em>、<em>e</em>、<em>E = V/d</em>、<em>P = Fv</em> 等「考场白送分」信息）；<strong>② 用 Power 功率、能量、场与力把 Book 1、2、4 串成一张网</strong>，彻底攻克电磁学理解弱项！</p>
+    <div class="hub-stats">
+      <div class="hub-stat"><b id="st-const">15</b><span>官方常数拆解</span></div>
+      <div class="hub-stat"><b id="st-form">0 / 34</b><span>核心公式已自评掌握</span></div>
+      <div class="hub-stat"><b id="st-hunt">0 / 8</b><span>翻表寻宝小测得分</span></div>
+      <div class="hub-stat"><b id="st-em">0 / 12</b><span>电磁与功率特训得分</span></div>
+    </div>
+  </div>
+
+  <div class="hub-tabs no-print" role="tablist">
+    <button type="button" class="hub-tab on" data-tab="data">📋 1. 官方常数表拆解<small>电子质量 mₑ 等卷尾宝藏</small></button>
+    <button type="button" class="hub-tab" data-tab="formula">📐 2. 公式表全捋顺<small>高频常用 · 隐藏神器 · 考场不给</small></button>
+    <button type="button" class="hub-tab" data-tab="connect">🔗 3. 跨册公式大串联<small>Power 贯穿 Book 1·2·4</small></button>
+    <button type="button" class="hub-tab" data-tab="em">🧲 4. 电磁学专项突破<small>定则辨析 · 防坑卡 · 12题特训</small></button>
+  </div>
+
+  <!-- ================= TAB 1: DATA SHEET ================= -->
+  <section class="tab-pane on" id="pane-data">
+    <div class="callout amber">
+      <h3>💡 Cindy 上周特别提醒：做题卡住「缺数字」时，先翻卷尾常数表！</h3>
+      HKDSE 物理 Paper 1 与 Paper 2 试卷最后都印有官方 <b>List of Data（数据/常数表）</b>。很多题干<strong>故意不给电子质量 <i>m<sub>e</sub></i>、电子电荷 <i>e</i>、真空电容率 <i>ε</i><sub>0</sub>、磁导率 <i>μ</i><sub>0</sub>、摩尔气体常数 <i>R</i>、阿伏伽德罗常数 <i>N<sub>A</sub></i></strong>，因为考评局默认你会去卷尾查！下面把全部常数按「🔥 目前已学高频」「💎 极易漏看宝藏」「📘 后续进阶」分类整理好，先扫一遍建立肌肉记忆。
+    </div>
+
+    <div class="filter-bar no-print">
+      <button type="button" class="fchip on" data-dfilter="all">全部常数</button>
+      <button type="button" class="fchip" data-dfilter="gem">💎 极易漏看宝藏</button>
+      <button type="button" class="fchip" data-dfilter="hot">🔥 Book 1–4 当前高频</button>
+      <button type="button" class="fchip" data-dfilter="later">📘 Book 5 / 选修将学</button>
+      <input type="search" id="data-search" placeholder="搜索常数，如：电子 / me / 气体 / 磁 / 重力 / eV…">
+    </div>
+
+    <div class="const-grid" id="const-grid"></div>
+
+    <div class="callout" style="margin-top:18px">
+      <h3>⚠️ 补充：哪些常见数值【不在】官方 Data Sheet 里？</h3>
+      <ul style="margin:6px 0 0 18px;padding:0;line-height:1.8">
+        <li><b>水的比热容</b> <i>c</i> = 4200 J kg⁻¹ °C⁻¹、<b>冰熔解潜热</b> <i>l<sub>f</sub></i> = 3.34×10⁵ J kg⁻¹、<b>水汽化潜热</b> <i>l<sub>v</sub></i> = 2.26×10⁶ J kg⁻¹：考题一般会在题干直接给，<b>不用硬背</b>，但做题时务必检查质量单位是不是 <b>kg</b>（1 g = 10⁻³ kg）！</li>
+        <li><b>空气中声速</b> ≈ 340 m s⁻¹、<b>玻璃折射率</b> ≈ 1.5、<b>标准大气压</b> ≈ 100 kPa（1.01×10⁵ Pa）：通常随题给出，但心里有量级概念能帮你一眼排查算错数量级的答案。</li>
+        <li><b>绝对零度换算</b>：<i>T</i> (K) = <i>θ</i> (°C) + 273 —— 考场不给，<b>Book 1 理想气体题必须自己加 273</b>！</li>
+        <li><b>千瓦时换算</b>：1 kW h = 1000 W × 3600 s = <b>3.6 × 10⁶ J</b> —— Book 4 家居用电高频考点，考场不给！</li>
+      </ul>
+    </div>
+
+    <div class="quiz-box" id="hunt-quiz-box"></div>
+  </section>
+
+  <!-- ================= TAB 2: FORMULAE ================= -->
+  <section class="tab-pane" id="pane-formula">
+    <div class="callout">
+      <h3>📐 官方《公式与关系式》到底该怎么用？记住三条心法</h3>
+      <b>① 卷尾有给 ≠ 不用懂：</b>像 <b class="hl">E = V/d</b>、<b class="hl">P = Fv</b>、<b class="hl">E<sub>K</sub> = 3RT/(2N<sub>A</sub>)</b> 都印在卷尾，但平时没标记「什么时候最好用」，考场压根想不起来去用！<br>
+      <b>② 留心「只给一半」的公式：</b>例如电功率卷尾只印 <i>P = VI = I²R</i>，<b>没印 <i>P = V²/R</i></b>；牛顿第二定律印 <i>F = ma = Δp/Δt</i>，但没单独印 <i>W = Fs</i>；法拉第定律印 <i>ε = NΔΦ/Δt</i>，但没印 <i>Φ = BA</i> 和 <i>ε = Blv</i>。<br>
+      <b>③ 重点背「🚫 考场不给」的高频公式：</b>下方已用红色左边框单独标出，Cindy 可以直接点卡片右下角自评打卡！
+    </div>
+
+    <div class="filter-bar no-print">
+      <button type="button" class="fchip on" data-ffilter="all">全部公式</button>
+      <button type="button" class="fchip" data-ffilter="hot">🔥 已学高频</button>
+      <button type="button" class="fchip" data-ffilter="gem">💎 隐藏好用神器</button>
+      <button type="button" class="fchip" data-ffilter="nomem">🚫 考场不给·必背</button>
+      <button type="button" class="fchip" data-ffilter="b1">Book 1 热学</button>
+      <button type="button" class="fchip" data-ffilter="b2">Book 2 力学</button>
+      <button type="button" class="fchip" data-ffilter="b3">Book 3 波动光</button>
+      <button type="button" class="fchip" data-ffilter="b4">Book 4 电磁学</button>
+      <button type="button" class="fchip" data-ffilter="b5">Book 5 核物理</button>
+      <input type="search" id="formula-search" placeholder="搜公式/关键词，如：power / 功率 / V/d / 磁通 / 透镜 / 变压器…">
+    </div>
+
+    <div class="const-grid" id="formula-grid"></div>
+  </section>
+
+  <!-- ================= TAB 3: CROSS-BOOK CONNECTIONS ================= -->
+  <section class="tab-pane" id="pane-connect">
+    <!-- 1. Power Master Map -->
+    <div class="map-box">
+      <h2>⚡ 主线一：Power 功率 (<i>P</i>) 跨册全景图（Book 1 × Book 2 × Book 4 一网打尽）</h2>
+      <p class="sub">所有「功率」公式看起来很多，其实全部来自<b>同一个老祖宗：<i>P = E / t = W / t</i>（每秒转化了多少焦耳的能量）</b>。只是在热学、力学、电学与电磁感应里，能量的“马甲”换了写法！下面这张图帮你把上周讲过的 Book 1、2、4 一次串成闭环：</p>
+      <div class="svg-wrap">
+        <svg viewBox="0 0 920 390" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Power 功率跨册串联图">
+          <defs>
+            <linearGradient id="gCore" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1e3a8a"/><stop offset="100%" stop-color="#0f766e"/></linearGradient>
+            <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/></marker>
+            <marker id="arrGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/></marker>
+          </defs>
+          <!-- Core Box -->
+          <rect x="235" y="14" width="450" height="72" rx="14" fill="url(#gCore)"/>
+          <text x="460" y="40" text-anchor="middle" fill="#ffe4a1" font-size="13" font-weight="700">全物理唯一底层定义 · Power 功率</text>
+          <text x="460" y="68" text-anchor="middle" fill="#ffffff" font-size="19.5" font-weight="700" font-family="Cambria Math,Georgia,serif">P = E / t = W / t  （单位：W = J s⁻¹）</text>
+
+          <!-- Arrows from Core to Books -->
+          <path d="M 350 86 L 150 132" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arr)"/>
+          <path d="M 460 86 L 460 132" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arr)"/>
+          <path d="M 570 86 L 765 132" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arr)"/>
+
+          <!-- Book 1 Heat -->
+          <rect x="16" y="136" width="272" height="148" rx="13" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+          <text x="32" y="160" fill="#c2410c" font-size="13" font-weight="700">🔥 Book 1 · 热学（能量 = 热能 Q）</text>
+          <text x="32" y="188" fill="#0f172a" font-size="16" font-weight="700" font-family="Cambria Math,Georgia,serif">P·t = m c ΔT  (升温/降温)</text>
+          <text x="32" y="213" fill="#0f172a" font-size="16" font-weight="700" font-family="Cambria Math,Georgia,serif">P·t = m l        (熔化/沸腾)</text>
+          <text x="32" y="238" fill="#7c2d12" font-size="13.5" font-weight="700" font-family="Cambria Math,Georgia,serif">流动液体: P = (m/t)·c·ΔT</text>
+          <text x="32" y="266" fill="#9a3412" font-size="12">常见考法：电热器烧水、热水器水流</text>
+
+          <!-- Book 2 Mechanics -->
+          <rect x="314" y="136" width="292" height="148" rx="13" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+          <text x="330" y="160" fill="#1d4ed8" font-size="13" font-weight="700">🚀 Book 2 · 力学（能量 = 机械功 W）</text>
+          <text x="330" y="188" fill="#0f172a" font-size="16" font-weight="700" font-family="Cambria Math,Georgia,serif">P = W / t = (ΔEₖ + ΔEₚ + W_f) / t</text>
+          <text x="330" y="216" fill="#1e3a8a" font-size="17" font-weight="700" font-family="Cambria Math,Georgia,serif">★ P = F · v   (卷尾 B6 宝藏公式!)</text>
+          <text x="330" y="242" fill="#1e40af" font-size="12.5">匀速爬坡：F = f + mg sinθ → P = Fv</text>
+          <text x="330" y="266" fill="#1e40af" font-size="12">常见考法：汽车、电梯、传送带、抽水机</text>
+
+          <!-- Book 4 Electricity & EM -->
+          <rect x="632" y="136" width="272" height="148" rx="13" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+          <text x="648" y="160" fill="#6d28d9" font-size="13" font-weight="700">⚡ Book 4 · 电磁学（能量 = 电能）</text>
+          <text x="648" y="187" fill="#0f172a" font-size="16" font-weight="700" font-family="Cambria Math,Georgia,serif">P = V·I  (所有元件万能通用!)</text>
+          <text x="648" y="212" fill="#0f172a" font-size="15.5" font-weight="700" font-family="Cambria Math,Georgia,serif">P = I²R = V²/R  (仅纯电阻!)</text>
+          <text x="648" y="237" fill="#be123c" font-size="14" font-weight="700" font-family="Cambria Math,Georgia,serif">输电线损: P_loss = I² R_cable</text>
+          <text x="648" y="266" fill="#5b21b6" font-size="12">电磁切割: Fv = (BIl)v = εI = I²R</text>
+
+          <!-- Cross-Book Bridges at Bottom -->
+          <rect x="16" y="308" width="888" height="68" rx="12" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="6 4"/>
+          <text x="34" y="331" fill="#b45309" font-size="13.5" font-weight="700">🌉 跨册大综合「能量桥梁」（HKDSE 长答题最爱考！）</text>
+          <text x="34" y="357" fill="#78350f" font-size="13" font-weight="600">① 电→热 (B4+B1)：η·VIt = mcΔT　　② 电→力 (B4+B2)：VI = mgv + I²r　　③ 力→电→热 (B2+B4)：Fv = BIlv = εI = I²R</text>
+
+          <!-- Dashed Golden Bridge Connectors -->
+          <path d="M 152 284 L 152 306" stroke="#d97706" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrGold)"/>
+          <path d="M 460 284 L 460 306" stroke="#d97706" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrGold)"/>
+          <path d="M 768 284 L 768 306" stroke="#d97706" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrGold)"/>
+        </svg>
+      </div>
+
+      <h3 style="margin:14px 0 4px;font-size:15.5px">🧭 互动演练：遇到这道题，该掏出哪个 Power 公式？</h3>
+      <p style="margin:0;font-size:13px;color:var(--ink2)">点选下方真实 HKDSE 常见场景，立刻看「最优公式 + 避坑提醒」：</p>
+      <div class="picker-btns" id="power-picker-btns"></div>
+      <div class="picker-out" id="power-picker-out"></div>
+    </div>
+
+    <!-- 2. Energy & Work Chain -->
+    <div class="map-box">
+      <h2>🔋 主线二：能量 <i>E</i> 的跨册变身链（含「电子加速」查表实战！）</h2>
+      <p class="sub">只要题目里出现两种物理现象（比如电压加速电子、电热器熔冰、刹车变热、核反应放能），核心永远是 <b>能量守恒：一种形式的 <i>E</i> 变成另一种形式的 <i>E</i></b>。</p>
+      <div class="chain-grid">
+        <div class="chain-card" style="--ck:#ea580c">
+          <b>🔥 热能 (Book 1)</b>
+          <div class="eq">Q = mcΔT 或 ml</div>
+          温升用 <i>mcΔT</i>，物态变化（熔化/沸腾，温度不变！）用 <i>ml</i>。混合题：高温放热 = 低温吸热。
+        </div>
+        <div class="chain-card" style="--ck:#2563eb">
+          <b>🚀 机械能 (Book 2)</b>
+          <div class="eq">½mv² ↔ mgh ↔ Fs</div>
+          光滑斜面/自由落体直接 <i>mgh = ½mv²</i>；有阻力就加上克服摩擦力做的功 <i>f·s</i>。
+        </div>
+        <div class="chain-card" style="--ck:#7c3aed">
+          <b>⚡ 电能 & 电子加速 (Book 4)</b>
+          <div class="eq">E = QV = VIt ｜ eV = ½mₑv²</div>
+          <span style="color:#b45309;font-weight:600">★ 联动常数表！</span>电子经电压 <i>V</i> 加速，直接用 <b><i>eV = ½m<sub>e</sub>v²</i></b>，<i>e</i> 和 <i>m<sub>e</sub></i> 全在卷尾 Data Sheet！
+        </div>
+        <div class="chain-card" style="--ck:#be123c">
+          <b>☢️ 光子能 & 核能 (Book 5 / E2)</b>
+          <div class="eq">E = hf = hc/λ ｜ ΔE = Δmc²</div>
+          <i>h</i>、<i>c</i>、<i>1 u = 1.661×10⁻²⁷ kg</i>（≈ 931 MeV）全部在卷尾常数表里。
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. Three Fields Comparison -->
+    <div class="map-box">
+      <h2>🧲 主线三：把「重力场 · 电场 · 磁场」放一起对比，电磁学瞬间清晰！</h2>
+      <p class="sub">很多同学觉得 Book 4 抽象，其实<b>电场和 Book 2 的重力场几乎是双胞胎</b>，真正与众不同的是<b>磁场（只对“运动”的电荷或电流施力，而且力永远垂直速度！）</b>：</p>
+      <div style="overflow-x:auto">
+        <table class="cmp-tbl">
+          <thead>
+            <tr><th>对比维度</th><th>🌍 重力场 (Book 2)</th><th>⚡ 电场 (Book 4 Ch1)</th><th>🧲 磁场 (Book 4 Ch5–6)</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>谁会受力？</b></td>
+              <td>有<b>质量 <i>m</i></b> 的物体（静止/运动都受）</td>
+              <td>有<b>电荷 <i>Q</i></b> 的物体（静止/运动都受）</td>
+              <td><b>运动电荷</b>（<i>v ≠ 0</i> 且不平行 <i>B</i>）或<b>通电导线</b></td>
+            </tr>
+            <tr>
+              <td><b>核心受力公式</b></td>
+              <td><span class="eq">F = mg</span><br><span class="eq">F = Gm₁m₂ / r²</span></td>
+              <td><span class="eq">F = qE = qV / d</span><br><span class="eq">F = Q₁Q₂ / (4πε₀r²)</span></td>
+              <td><span class="eq">F = BQv sinθ</span>（运动电荷）<br><span class="eq">F = BIl sinθ</span>（通电导线）</td>
+            </tr>
+            <tr>
+              <td><b>场强定义</b></td>
+              <td><span class="eq">g = F/m = GM/r²</span></td>
+              <td><span class="eq">E = F/q = Q/(4πε₀r²) = V/d</span></td>
+              <td><span class="eq">B = μ₀I/(2πr)</span>（直导线）<br><span class="eq">B = μ₀NI/l</span>（螺线管）</td>
+            </tr>
+            <tr>
+              <td><b>力的方向 & 做功</b></td>
+              <td>指向地心；<b>可做功</b>（改变速率与高度）</td>
+              <td>正电荷顺着 <i>E</i>，负电荷逆着 <i>E</i>；<b>可做功</b>（加速电子 <i>eV = ½mₑv²</i>）</td>
+              <td>用<b>左手定则 FLHR</b>，力永远 ⊥ <i>v</i>；<b>洛伦兹力不做功</b>，只提供向心力做圆周运动：<span class="eq">Bqv = mv²/r ⇒ r = mv/(Bq)</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- 4. Graphs Unified -->
+    <div class="map-box">
+      <h2>📈 主线四：全册物理图像「斜率 Slope × 面积 Area」秒杀总表</h2>
+      <div style="overflow-x:auto">
+        <table class="cmp-tbl">
+          <thead>
+            <tr><th>图像 (y-x)</th><th>所属书册</th><th>斜率 Slope (Δy/Δx) 的物理意义</th><th>面积 Area (∫y dx) 的物理意义</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><b><i>s–t</i> 图</b></td><td>Book 2 力学</td><td>速度 <i>v</i></td><td>无常用意义</td></tr>
+            <tr><td><b><i>v–t</i> 图</b></td><td>Book 2 力学</td><td>加速度 <i>a</i></td><td>位移 <i>s</i>（区分正负面积）</td></tr>
+            <tr><td><b><i>F–t</i> 图</b></td><td>Book 2 力学</td><td>—</td><td>冲量 Impulse = 动量变化 Δ<i>p</i> = <i>mv − mu</i></td></tr>
+            <tr><td><b><i>F–s</i> 图</b></td><td>Book 2 力学</td><td>—</td><td>做功 Work Done <i>W</i></td></tr>
+            <tr><td><b><i>T–t</i> 加热曲线</b></td><td>Book 1 热学</td><td>升温速率 Δ<i>T</i>/Δ<i>t</i> = <i>P</i>/(<i>mc</i>)（斜率越陡，<i>mc</i> 越小！）</td><td>—（水平段长度 <i>t</i> 对应潜热 <i>Pt = ml</i>）</td></tr>
+            <tr><td><b><i>I–V</i> 图</b></td><td>Book 4 电学</td><td>注意坐标轴！欧姆导体为过原点直线，电阻 <b><i>R = V/I</i>（取点坐标比，别盲目求切线斜率！）</b></td><td>—</td></tr>
+            <tr><td><b><i>Φ–t</i> 或 <i>B–t</i> 图</b></td><td>Book 4 电磁感应</td><td><b>感应电动势核心！</b><i>ε = N |ΔΦ/Δt| = NA |ΔB/Δt|</i>（水平段斜率为 0 → <i>ε = 0</i>！）</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TAB 4: ELECTROMAGNETISM MASTERY ================= -->
+  <section class="tab-pane" id="pane-em">
+    <div class="callout purple">
+      <h3>🧲 Book 4 电磁学弱项精准突破：先把最容易晕的 3 件事理成“条件反射”</h3>
+      电磁学之所以感觉难，通常不是计算难，而是<b>① 三个手定则搞混</b>、<b>② 电功率/输电线损套错公式</b>、<b>③ 磁通量与感应电动势没分清</b>。先用下面三个互动防坑工具把逻辑打牢，再挑战 12 道电磁×功率综合特训！
+    </div>
+
+    <!-- 1. Hand Rules Discriminator -->
+    <div class="map-box">
+      <h2>🖐️ 模块一：三只手定则 + 楞次定律「永不搞混」速辨器</h2>
+      <p class="sub">做题别猜左手还是右手，先问自己：<b>「这道题要我找什么？」</b> 点击下方问题立刻锁定唯一正确定则：</p>
+      <div class="hand-grid" id="hand-btns"></div>
+      <div class="hand-res" id="hand-res"></div>
+    </div>
+
+    <!-- 2. EM 6 Classic Traps -->
+    <div class="map-box">
+      <h2>🚧 模块二：Book 4 电磁学 6 大高频丢分坑（逐个拆雷）</h2>
+      <div class="const-grid">
+        <div class="ccard must-mem">
+          <div class="ctop"><span class="cname">坑 1：串并联比灯泡亮度用错公式</span><span class="tag nomem">极高频</span></div>
+          <div class="cval">串联看 I²R ｜ 并联看 V²/R</div>
+          <div class="cwhy"><b>怎么秒判：</b>先由额定值算电阻 <i>R = V<sub>额</sub>²/P<sub>额</sub></i>（额定功率大的灯泡，电阻反而小！）。<br>• <b>串联</b>电流 <i>I</i> 相同 → 用 <i>P = I²R</i> → <b>电阻大的更亮</b>（即额定功率小的反而更亮！）。<br>• <b>并联</b>电压 <i>V</i> 相同 → 用 <i>P = V²/R</i> → <b>电阻小的更亮</b>。</div>
+        </div>
+        <div class="ccard must-mem">
+          <div class="ctop"><span class="cname">坑 2：高压输电损耗套用 V²/R<sub>线</sub></span><span class="tag nomem">致命陷阱</span></div>
+          <div class="cval">先算 I = P/V，再算 P<sub>loss</sub> = I²R<sub>线</sub></div>
+          <div class="cwhy"><b>为什么不能用 <i>V²/R<sub>线</sub></i>？</b>因为 <i>V</i> 是发电源总电压，并不是输电线两端的压降 <i>V<sub>线</sub> = IR<sub>线</sub></i>！<br><b>提分结论：</b>输电功率 <i>P</i> 不变，输电电压升为 <i>k</i> 倍 → 电流降为 1/<i>k</i> → 线损降为 <b>1/<i>k²</i></b>！</div>
+        </div>
+        <div class="ccard gem">
+          <div class="ctop"><span class="cname">坑 3：电子进磁场——忘反向 + 忘查 m<sub>e</sub></span><span class="tag gem">Cindy 必看</span></div>
+          <div class="cval">Bqv = mv²/r ⇒ r = mv/(Bq)</div>
+          <div class="cwhy"><b>两步防错：</b>① 电子带<b>负电</b>，用左手定则时中指（电流 <i>I</i>）必须指在电子运动方向的<b>反方向</b>！② 题目没给电子质量和电荷时，<b>立刻翻卷尾 Data Sheet</b> 查 <i>m<sub>e</sub> = 9.1×10⁻³¹ kg</i>、<i>e = 1.60×10⁻¹⁹ C</i>！</div>
+        </div>
+        <div class="ccard given">
+          <div class="ctop"><span class="cname">坑 4：磁场很强 ≠ 有感应电流</span><span class="tag given">概念核心</span></div>
+          <div class="cval">ε = N · ΔΦ / Δt</div>
+          <div class="cwhy"><b>核心区别：</b>磁通量 <i>Φ = BA</i> 很大但<b>保持不变</b>（ΔΦ = 0），感应电动势 <b>ε = 0</b>！只有在磁铁相对运动、磁场变化、或线圈转动切割磁感线导致 <b>ΔΦ/Δt ≠ 0</b> 时才有感应电动势。</div>
+        </div>
+        <div class="ccard given">
+          <div class="ctop"><span class="cname">坑 5：变压器 DC 陷阱 & 负载反推</span><span class="tag given">必考逻辑</span></div>
+          <div class="cval">V<sub>s</sub>/V<sub>p</sub> = N<sub>s</sub>/N<sub>p</sub> ｜ P<sub>p</sub> = P<sub>s</sub> (理想)</div>
+          <div class="cwhy">① 接<b>直流电 DC</b>（如干电池）时，稳态磁通不变，副线圈输出 <b>0 V</b>！<br>② 副线圈<b>多并联一个灯泡</b>：副电压 <i>V<sub>s</sub></i> 由匝数比决定<b>不变</b> → 副总电阻 <i>R<sub>s</sub></i>↓ → <i>I<sub>s</sub></i>↑ → <i>P<sub>s</sub></i>↑ → 原线圈 <i>P<sub>p</sub></i>↑ → <b>原电流 <i>I<sub>p</sub></i>↑</b>！</div>
+        </div>
+        <div class="ccard given">
+          <div class="ctop"><span class="cname">坑 6：金属棒切割磁感线 = 功率闭环</span><span class="tag bk">Book 2 × Book 4</span></div>
+          <div class="cval">F<sub>拉</sub>·v = BIl·v = ε·I = I²R</div>
+          <div class="cwhy">匀速向右拉动金属棒：产生感应电动势 <i>ε = Blv</i> → 感应电流 <i>I = Blv/R</i> → 受向左安培阻力 <i>F = BIl = B²l²v/R</i> → 外力拉力等于阻力 → <b>机械功率 <i>Fv</i> 100% 转化为电路电热功率 <i>I²R</i></b>！</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. 12-Question EM + Power Sprint Quiz -->
+    <div class="quiz-box" id="em-quiz-box"></div>
+  </section>
+</div>
+
+<script src="assets/backup.js"></script>
+<script src="assets/tracker.js"></script>
+<script src="assets/pwa.js"></script>
+<script>
+(function(){
+  'use strict';
+  var STORE_KEY = 'hkdse_formula_hub_v1';
+  var state = { fMark: {}, hunt: {}, em: {} };
+  try {
+    var saved = JSON.parse(localStorage.getItem(STORE_KEY) || '{}');
+    if (saved && typeof saved === 'object') {
+      state.fMark = saved.fMark || {};
+      state.hunt = saved.hunt || {};
+      state.em = saved.em || {};
+    }
+  } catch (e) {}
+
+  function saveState() {
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {}
+    updateStats();
+  }
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  }
+
+  // ==================== 1. HKDSE OFFICIAL DATA SHEET ====================
+  var CONSTANTS = [
+    {
+      id:'me', sym:'mₑ = 9.1 × 10⁻³¹ kg', name:'电子质量', en:'mass of electron',
+      tags:['gem','hot'], book:'Book 4 / Book 5 / E2', href:'books/em/ch06.html',
+      why:'<b>★ Cindy 必留意宝藏！</b>题目问电子在平行板加速后的速率（½mₑv² = eV）或在磁场中的偏转半径（r = mₑv / eB）时，<b>题干经常不给电子质量</b>，直接翻卷尾 Data Sheet 拿来代！',
+      pit:'注意单位已经是 kg（不要再乘 10⁻³）。质子质量约为电子的 1836 倍，若考质子题干会给 mₚ ≈ 1.67×10⁻²⁷ kg。'
+    },
+    {
+      id:'e', sym:'e = 1.60 × 10⁻¹⁹ C', name:'电子电荷量（元电荷）', en:'charge of electron',
+      tags:['gem','hot'], book:'Book 4 / Book 5 / E2', href:'books/em/ch01.html',
+      why:'与 mₑ 永远成对出现！算电子电场力 F = eE、加速动能 ΔEₖ = eV、磁场洛伦兹力 F = Bev、以及电流中每秒经过的电子数 N/t = I/e 都直接从卷尾查！',
+      pit:'计算大小代正值 1.60×10⁻¹⁹ C，但判断电场力/洛伦兹力方向时千万记得电子带负电！'
+    },
+    {
+      id:'g', sym:'g = 9.81 m s⁻²', name:'重力加速度', en:'acceleration due to gravity (close to Earth)',
+      tags:['hot'], book:'Book 2 力学', href:'books/force/ch02.html',
+      why:'HKDSE 物理统一用 <b>9.81</b>（除非题目明确写 take g = 10）。自由落体、抛体、重力势能 mgh、斜面 mg sinθ 全靠它。',
+      pit:'千万别习惯性代 9.8 或 10 导致有效数字偏差，看清题干要求，默认 9.81！'
+    },
+    {
+      id:'c', sym:'c = 3.00 × 10⁸ m s⁻¹', name:'真空中光速 / 电磁波速', en:'speed of light in vacuum',
+      tags:['hot'], book:'Book 3 / Book 5 / E2', href:'books/wavelight/ch02.html',
+      why:'所有电磁波（无线电、微波、红外、可见光、UV、X光、γ射线）在真空/空气中的波速都是 c！结合 v = fλ 秒算频率与波长，也是核能 ΔE = Δmc² 的 c。',
+      pit:'光从空气进入玻璃/水时速度变慢 v = c/n，但频率 f 保持不变！'
+    },
+    {
+      id:'R', sym:'R = 8.31 J mol⁻¹ K⁻¹', name:'摩尔气体常数', en:'molar gas constant',
+      tags:['hot'], book:'Book 1 Ch5 气体', href:'books/heat/ch05.html',
+      why:'理想气体定律 pV = nRT 与分子平均动能 Eₖ = 3RT/(2Nₐ) 的核心常数。',
+      pit:'用 pV = nRT 时必须全用 SI 单位：p 用 Pa、V 用 m³（1 L = 10⁻³ m³）、T 必须用开尔文 K（°C + 273）！'
+    },
+    {
+      id:'NA', sym:'Nₐ = 6.02 × 10²³ mol⁻¹', name:'阿伏伽德罗常数', en:'Avogadro constant',
+      tags:['gem','hot'], book:'Book 1 Ch5 / Book 5', href:'books/heat/ch05.html',
+      why:'连接「宏观摩尔数 n」与「微观分子数 N = nNₐ」的桥梁！在 Eₖ = 3RT/(2Nₐ) 里直接算单个气体分子的平均动能（记住 R/Nₐ 就是玻尔兹曼常数）。',
+      pit:'求气体总内能（单原子理想气体）要乘分子数 N：U = N·(3RT/2Nₐ) = 3/2 nRT = 3/2 pV，超级好用的速算结论！'
+    },
+    {
+      id:'eps0', sym:'ε₀ = 8.85 × 10⁻¹² C² N⁻¹ m⁻²', name:'真空电容率', en:'permittivity of free space',
+      tags:['gem','hot'], book:'Book 4 Ch1 静电学', href:'books/em/ch01.html',
+      why:'库仑定律 F = Q₁Q₂/(4πε₀r²) 和点电荷场强 E = Q/(4πε₀r²) 的分母常数。顺便记住 1/(4πε₀) ≈ 8.99×10⁹，考场按计算器更快也方便验算！',
+      pit:'算库仑力时 4πε₀ 要整体加括号除，别按成 ÷ 4π × ε₀！'
+    },
+    {
+      id:'mu0', sym:'μ₀ = 4π × 10⁻⁷ H m⁻¹', name:'真空磁导率', en:'permeability of free space',
+      tags:['gem','hot'], book:'Book 4 Ch5 磁场', href:'books/em/ch05.html',
+      why:'直导线磁场 B = μ₀I/(2πr)（约分后就是 2×10⁻⁷·I/r，超快！）和长螺线管磁场 B = μ₀NI/l 的必备常数，卷尾直接印好了。',
+      pit:'直导线公式分母是 2πr，刚好和 μ₀ = 4π×10⁻⁷ 里的 2π 约成 2×10⁻⁷；螺线管则是 4π×10⁻⁷ 不约分！'
+    },
+    {
+      id:'G', sym:'G = 6.67 × 10⁻¹¹ N m² kg⁻²', name:'万有引力常数', en:'universal gravitational constant',
+      tags:['hot'], book:'Book 2 Ch10 / E1', href:'books/force/ch10.html',
+      why:'万有引力 F = Gm₁m₂/r² 与卫星轨道公式 GM/r² = v²/r = ω²r 的基石。',
+      pit:'注意 r 是球心到球心的距离！近地卫星 r = R_E + h，别漏加地球半径 R_E！'
+    },
+    {
+      id:'earth', sym:'R_E = 6.37 × 10⁶ m ｜ M_E = 5.97 × 10²⁴ kg', name:'地球半径与质量（常见考场补充数据）', en:'radius & mass of Earth',
+      tags:['gem','hot'], book:'Book 2 Ch10 / E1', href:'books/force/ch10.html',
+      why:'常配合 G 出现在卫星题里；而且知道 GM_E = gR_E² 这一黄金代换，很多题不用代 G 和 M_E 直接秒算！',
+      pit:'题目给“离地高度 h = 400 km”时，轨道半径是 R_E + h，且 km 要换成 m！'
+    },
+    {
+      id:'eV', sym:'1 eV = 1.60 × 10⁻¹⁹ J', name:'电子伏特换算', en:'electron-volt',
+      tags:['gem','later'], book:'Book 4 / Book 5 / E2', href:'books/e2/ch01.html',
+      why:'一个电子经过 1 V 电压加速获得的能量就是 1 eV。在光电效应、原子能级、X光和核能里到处都是 eV / MeV！',
+      pit:'1 MeV = 10⁶ eV = 1.60×10⁻¹³ J；算波长或速度前，务必先把 eV 转回焦耳 J！'
+    },
+    {
+      id:'h', sym:'h = 6.63 × 10⁻³⁴ J s', name:'普朗克常数', en:'Planck constant',
+      tags:['later'], book:'选修 E2 原子 / E4 医学', href:'books/e2/ch01.html',
+      why:'光子能量 E = hf = hc/λ 和德布罗意物质波 λ = h/p 的核心常数。',
+      pit:'选修 E2 还会和电子质量 mₑ 联手考电子显微镜波长 λ = h / √(2mₑeV)！'
+    },
+    {
+      id:'u', sym:'1 u = 1.661 × 10⁻²⁷ kg (≈ 931 MeV)', name:'原子质量单位', en:'unified atomic mass unit',
+      tags:['later'], book:'Book 5 Ch3 核能', href:'books/nuclear/ch03.html',
+      why:'核裂变/核聚变质量亏损 Δm 常以 u 给出，卷尾同时给了 1 u 对应的 kg 和等价能量 931 MeV（或用 ΔE = Δmc²）。',
+      pit:'题目要求答案单位是 MeV 时直接 × 931，要求是 J 时转成 kg 乘 c² 或把 MeV × 1.60×10⁻¹³！'
+    },
+    {
+      id:'astro', sym:'1 AU = 1.50×10¹¹ m ｜ 1 ly = 9.46×10¹⁵ m ｜ 1 pc = 3.09×10¹⁶ m', name:'天文距离单位（Paper 2）', en:'AU / light year / parsec',
+      tags:['later'], book:'选修 E1 天文航天', href:'books/e1/ch01.html',
+      why:'视差测距 d(pc) = 1 / p(″)，再配合这些换算秒切米/光年（1 pc ≈ 3.26 ly）。',
+      pit:'仅在 Paper 2 选修卷尾印出，注意角秒 ″ 不是度 °。'
+    },
+    {
+      id:'sigma', sym:'σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴', name:'斯特藩常数（Paper 2）', en:'Stefan constant',
+      tags:['later'], book:'选修 E1 恒星光度', href:'books/e1/ch03.html',
+      why:'恒星光度公式 L = 4πR²σT⁴ 的核心常数（温度 T 必须用 K）。',
+      pit:'常考两颗恒星光度比 L₁/L₂ = (R₁/R₂)²(T₁/T₂)⁴，用比例法可直接约掉 4πσ！'
+    }
+  ];
+
+  // ==================== 2. HKDSE FORMULAE (GIVEN + MUST-MEMORIZE) ====================
+  var FORMULAE = [
+    // Book 1
+    {id:'A1',bk:'b1',bkName:'Book 1 热学',given:'卷尾有给 (A1)',tags:['hot'],eq:'E = m c ΔT',name:'比热容吸放热',why:'升温/降温基本功；配合热容量 C = mc。',pit:'混合热平衡题：高温放热 = 低温吸热，ΔT 取正值。'},
+    {id:'A2',bk:'b1',bkName:'Book 1 热学',given:'卷尾有给 (A2)',tags:['hot'],eq:'E = l Δm',name:'物态变化潜热',why:'熔化、凝固、汽化、液化时温度不变，全部用来改分子势能！',pit:'如果冰从 −10°C 变到 20°C 水，要分三段加：升冰 + 熔冰 + 升水！'},
+    {id:'A3',bk:'b1',bkName:'Book 1 热学',given:'卷尾有给 (A3)',tags:['hot'],eq:'p V = n R T',name:'理想气体状态方程',why:'质量不变的气体对比题直接用 p₁V₁/T₁ = p₂V₂/T₂，秒杀各种气缸/气泡题！',pit:'T 必须转成开尔文 K（+273），绝不能直接代摄氏度 °C！'},
+    {id:'A4',bk:'b1',bkName:'Book 1 热学',given:'卷尾有给 (A4)',tags:['gem'],eq:'p V = ⅓ N m c̄²',name:'气体动理论压强公式',why:'隐藏好用！改写成 p = ⅓ ρ c̄²（ρ 为密度）或联立 pV = nRT，秒推导方均根速率 c_rms ∝ √T！',pit:'c̄² 是速度平方的平均值，开根号才是方均根速率 c_rms。'},
+    {id:'A5',bk:'b1',bkName:'Book 1 热学',given:'卷尾有给 (A5)',tags:['gem','hot'],eq:'E_K = 3 R T / (2 Nₐ)',name:'单分子平均动能（超级神器！）',why:'<b>选择题秒杀神器！</b>只要温度 T（单位 K）相同，不管是氢气还是氧气，单个气体分子的平均动能完全相同！',pit:'它算的是「单个分子」的平均动能；整团气体总动能要再乘分子数 N（= 3/2 nRT = 3/2 pV）。'},
+
+    // Book 2
+    {id:'B1',bk:'b2',bkName:'Book 2 力学',given:'卷尾有给 (B1)',tags:['hot'],eq:'v = u + at ｜ s = ut + ½at² ｜ v² = u² + 2as',name:'匀加速直线运动 SUVAT',why:'最常用；还有一条卷尾没印但超好用的 s = ½(u + v)t！',pit:'只适用于「加速度恒定」的直线运动，务必先定好正方向！'},
+    {id:'B2',bk:'b2',bkName:'Book 2 力学',given:'卷尾有给 (B2)',tags:['hot'],eq:'F = m a = Δp / Δt',name:'牛顿第二定律 & 冲力',why:'碰撞/水流/安全气囊解释题的核心：Δp 相同时，拉长撞击时间 Δt 可减小平均撞击力 F！',pit:'F 是「合外力 Net Force」，画受力图（FBD）后再列式；动量 Δp = mv − mu 是矢量，反弹要变号！'},
+    {id:'B3',bk:'b2',bkName:'Book 2 力学',given:'卷尾有给 (B3)',tags:['hot'],eq:'F = G m₁ m₂ / r²',name:'万有引力定律',why:'配合向心加速度 B7 可推出任意卫星轨道速度 v = √(GM/r) 与开普勒第三定律 T² ∝ r³。',pit:'r 是两球心距离，地面上高度 h 处 r = R_E + h。'},
+    {id:'B4',bk:'b2',bkName:'Book 2 力学',given:'卷尾有给 (B4–B5)',tags:['hot'],eq:'Eₚ = m g h ｜ Eₖ = ½ m v²',name:'重力势能与动能',why:'能量守恒大杀器，不管路径多弯，只要无摩擦就能直接初末态相等！',pit:'有摩擦力时：初机械能 = 末机械能 + f·s（沿斜面路程 s，不是竖直高度 h！）。'},
+    {id:'B6',bk:'b2',bkName:'Book 2 力学',given:'卷尾有给 (B6)',tags:['gem','hot'],eq:'P = F v',name:'机械瞬时/匀速功率（超好用神器！）',why:'<b>最容易忘但最爽的公式！</b>汽车最大速度、匀速爬坡、电动起重机、甚至 Book 4 匀速拉金属棒切割磁感线（P = Fv = BIlv = εI），一行秒杀！',pit:'必须与力 F 同方向的速度分量 v；匀速时牵引力 F = 阻力 f (+ mg sinθ)。'},
+    {id:'B7',bk:'b2',bkName:'Book 2 力学',given:'卷尾有给 (B7)',tags:['hot'],eq:'a = v² / r = ω² r',name:'向心加速度',why:'配 F = ma 得向心力 F_c = mv²/r = mω²r；在 Book 4 磁场偏转中联立 Bqv = mv²/r 必考！',pit:'向心力不是一种新力，而是现有力（重力/拉力/支持力/洛伦兹力）的合力！'},
+    {id:'M_W',bk:'b2',bkName:'Book 2 力学',given:'🚫 考场不给',tags:['nomem','hot'],eq:'W = F s cosθ ｜ P = W / t',name:'功与功率基本定义',why:'所有能量转换与功率公式的总源头。',pit:'力与位移垂直（θ = 90°，如向心力、洛伦兹力）时，做功 W = 0！'},
+    {id:'M_M',bk:'b2',bkName:'Book 2 力学',given:'🚫 考场不给',tags:['nomem','hot'],eq:'τ = F × d⊥ ｜ m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂',name:'力矩平衡 & 动量守恒',why:'Book 2 Ch5 杠杆/梯子平衡必考，Ch7 碰撞/爆炸必考。',pit:'动量守恒条件是「合外力为 0」；碰撞方向一正一负切记带符号！'},
+
+    // Book 3
+    {id:'C1',bk:'b3',bkName:'Book 3 波动光',given:'卷尾有给 (C1)',tags:['hot'],eq:'Δy = λ D / a',name:'杨氏双缝条纹间距',why:'判断红光/蓝光条纹宽窄、改变缝距 a 或屏距 D 时条纹怎么变的黄金公式。',pit:'a 是双缝间距，D 是缝到屏的距离，注意 mm/nm 统一换算成 m！'},
+    {id:'C2',bk:'b3',bkName:'Book 3 波动光',given:'卷尾有给 (C2)',tags:['hot'],eq:'d sinθ = n λ',name:'衍射光栅公式',why:'求最大可见级数 n_max：直接令 sinθ ≤ 1 → n ≤ d/λ 向下取整！',pit:'题目常给“每毫米 500 条线”，先算光栅间距 d = 10⁻³ / 500 m！'},
+    {id:'C3',bk:'b3',bkName:'Book 3 波动光',given:'卷尾有给 (C3)',tags:['gem','hot'],eq:'1/u + 1/v = 1/f',name:'透镜成像公式（计算验算神器）',why:'画光路图之外，用来精准算像距、焦距，配放大率 m = |v/u| = hᵢ/hₒ。',pit:'采用「实正虚负」符号规则：凸透镜 f > 0、凹透镜 f < 0、虚像 v < 0！'},
+    {id:'M_VFL',bk:'b3',bkName:'Book 3 波动光',given:'🚫 考场不给',tags:['nomem','hot'],eq:'v = f λ ｜ n₁ sinθ₁ = n₂ sinθ₂ ｜ sin C = 1/n',name:'波速、斯涅尔折射与临界角',why:'Book 3 出现率 100% 的三件套，但考场一个都不给，必须滚瓜烂熟！',pit:'入射角/折射角永远是光线与「法线 Normal」的夹角，不是与界面的夹角！'},
+
+    // Book 4 (HEAVY FOCUS!)
+    {id:'D1',bk:'b4',bkName:'Book 4 电磁学',given:'卷尾有给 (D1–D2)',tags:['hot'],eq:'F = Q₁Q₂/(4πε₀r²) ｜ E = Q/(4πε₀r²)',name:'库仑定律与点电荷场强',why:'静电学计算核心，注意 1/(4πε₀) ≈ 8.99×10⁹。',pit:'电场强度 E 是矢量！两个点电荷合成场强必须考虑方向（同向相加、反向相减）。'},
+    {id:'D3',bk:'b4',bkName:'Book 4 电磁学',given:'卷尾有给 (D3)',tags:['gem','hot'],eq:'E = V / d',name:'匀强电场公式（极易漏用的神器！）',why:'<b>平行金属板必用！</b>给出两板电压 V 与间距 d，秒算板间电场强度 E，再乘电荷 q 就得电场力 F = qV/d！',pit:'只适用于平行板间的「匀强电场」，点电荷周围不能用 V/d！'},
+    {id:'D4',bk:'b4',bkName:'Book 4 电磁学',given:'卷尾有给 (D4)',tags:['hot'],eq:'R = ρ l / A',name:'电阻定律',why:'金属丝拉长到原来 2 倍（体积不变 → 截面积 A 减半），电阻变成 <b>4 倍</b>！经典高频 MC！',pit:'截面积 A = πr² = πd²/4，直径翻倍时面积变 4 倍、电阻变 1/4！'},
+    {id:'D5',bk:'b4',bkName:'Book 4 电磁学',given:'卷尾有给 (D5)',tags:['hot'],eq:'R = R₁ + R₂ ｜ 1/R = 1/R₁ + 1/R₂',name:'串并联等效电阻',why:'两电阻并联巧算：R_并 = R₁R₂/(R₁ + R₂)；n 个相同电阻 R 并联 = R/n。',pit:'并联支路越多，总电阻越小（永远比最小的那个支路电阻还小）！'},
+    {id:'D6',bk:'b4',bkName:'Book 4 电磁学',given:'卷尾只给一半 (D6)',tags:['gem','hot'],eq:'P = V I = I² R  （+ 自行联立 P = V²/R）',name:'电功率三兄弟（上周重点！）',why:'<b>P = VI 全电路通用</b>；纯电阻才可用 I²R（串联比亮）和 V²/R（并联比亮，卷尾没印但必会！）。',pit:'电动机转动时输出机械功，V > Ir，不能用 V²/r 算总功率；输电线损耗只能用 P_loss = I²R_线！'},
+    {id:'D7',bk:'b4',bkName:'Book 4 电磁学',given:'卷尾有给 (D7)',tags:['gem','hot'],eq:'F = B Q v sinθ',name:'运动电荷洛伦兹力',why:'垂直射入匀强磁场做匀速圆周运动：Bqv = mv²/r ⇒ <b>r = mv/(Bq)</b>，周期 T = 2πm/(Bq) 与速度无关！',pit:'电子带负电，用左手定则时电流方向与电子运动方向相反！缺 mₑ、e 去卷尾 Data Sheet 查！'},
+    {id:'D8',bk:'b4',bkName:'Book 4 电磁学',given:'卷尾有给 (D8)',tags:['hot'],eq:'F = B I l sinθ',name:'通电导线安培力',why:'电动机转动、天平测磁感应强度、导轨拉动金属棒的核心公式。',pit:'导线平行磁场时（θ = 0°）受力为 0；垂直时最大 F = BIl。'},
+    {id:'D9',bk:'b4',bkName:'Book 4 电磁学',given:'卷尾有给 (D9)',tags:['gem','hot'],eq:'B = μ₀I/(2πr) ｜ B = μ₀NI/l',name:'直导线与长螺线管磁场',why:'卷尾印好了！配合右手握拳定则判断磁场方向。',pit:'螺线管里 N/l 是单位长度匝数 n；题目给“每米 500 匝”就是直接给了 N/l！'},
+    {id:'D10',bk:'b4',bkName:'Book 4 电磁学',given:'卷尾有给 (D10)',tags:['hot'],eq:'ε = N ΔΦ / Δt',name:'法拉第电磁感应定律',why:'感应电动势大小只看「磁通量变化有多快」！在 Φ–t 或 B–t 图像里就是看斜率。',pit:'卷尾没印 Φ = BA cosθ 和直棒切割 ε = Blv，这两条必须顺手记牢！'},
+    {id:'D11',bk:'b4',bkName:'Book 4 电磁学',given:'卷尾有给 (D11)',tags:['hot'],eq:'Vₛ / Vₚ ≈ Nₛ / Nₚ',name:'理想变压器电压比',why:'理想变压器还满足输入功率 = 输出功率：<b>VₚIₚ = VₛIₛ ⇒ Iₛ/Iₚ = Nₚ/Nₛ</b>（电流比与匝数比相反！）。',pit:'只对交流电 AC 有效！实际变压器效率 η = (VₛIₛ)/(VₚIₚ) × 100%。'},
+    {id:'M_OHM',bk:'b4',bkName:'Book 4 电磁学',given:'🚫 考场不给',tags:['nomem','hot'],eq:'V = I R ｜ Q = I t ｜ E = Q V = V I t',name:'欧姆定律、电量与电功',why:'电路最底层的三块砖，考场一个都不印，必须像呼吸一样自然！',pit:'闭合电路含电源内阻 r 时：ε = V_路 + Ir = I(R + r)，外电阻越大路端电压 V 越接近 ε！'},
+    {id:'M_EMX',bk:'b4',bkName:'Book 4 电磁学',given:'🚫 考场不给',tags:['nomem','hot'],eq:'Φ = B A cosθ ｜ ε = B l v ｜ V_rms = V₀ / √2',name:'磁通量、切割电动势与交流有效值',why:'Book 4 Ch7–8 极高频！算交流电功率一律用有效值 P = V_rms · I_rms（香港市电 220 V 就是 rms，峰值 ≈ 311 V）。',pit:'θ 是磁场 B 与线圈平面「法线」的夹角（垂直穿过线圈平面时 θ = 0°，Φ 最大 = BA）。'},
+
+    // Book 5
+    {id:'E1',bk:'b5',bkName:'Book 5 核物理',given:'卷尾有给 (E1)',tags:['later'],eq:'N = N₀ e⁻ᵏᵗ ｜ t₁/₂ = ln 2 / k ｜ A = k N',name:'放射性衰变与半衰期',why:'整数个半衰期直接用 N = N₀(½)ⁿ 更直观；非整数时间用指数公式。',pit:'题目若问「衰变掉了多少」是 N₀ − N，不是剩余的 N！计数率记得先扣本底辐射！'},
+    {id:'E2',bk:'b5',bkName:'Book 5 核物理',given:'卷尾有给 (E2)',tags:['later'],eq:'ΔE = Δm c²',name:'爱因斯坦质能方程',why:'核裂变/聚变放能计算；若 Δm 单位为 u，可直接乘 931 MeV。',pit:'反应后总质量变小（Δm = 反应物质量 − 生成物质量）才释放能量！'}
+  ];
+
+  // ==================== 3. SCAVENGER HUNT QUIZ (8 Qs) ====================
+  var HUNT_QS = [
+    {
+      q:'一道 Book 4 计算题问：「静止电子经 500 V 电压加速后的最终速率是多少？」题干里完全没给电子质量 mₑ 和电荷 e，怎么办？',
+      en:'An electron accelerates from rest across 500 V. Neither mₑ nor e is printed in the question. What should you do?',
+      opts:['题目出错了，缺条件无法算','翻试卷最后官方 Data Sheet，里面有 mₑ = 9.1×10⁻³¹ kg 和 e = 1.60×10⁻¹⁹ C','把电子质量当成 1 kg 估算','只能背诵，考场完全不提供'],
+      ans:1,
+      exp:'<b>正确！</b>电子质量 mₑ 和电荷 e 永远印在 HKDSE 试卷最后的 Data Sheet 里！用 eV = ½mₑv² 即可算出 v = √(2eV/mₑ)。'
+    },
+    {
+      q:'题目给了一对间距 d = 2 cm 的平行金属板，电压 400 V，要你算板间一个电荷受的电场力。卷尾哪条「宝藏公式」能立刻算出电场强度 E？',
+      en:'Two parallel plates separated by 2 cm have p.d. 400 V. Which printed formula gives E immediately?',
+      opts:['E = V / d（卷尾 D3 已印出）','E = mcΔT','E = Q / (4πε₀r²)','考场没给，无法用电压算 E'],
+      ans:0,
+      exp:'<b>就是 D3：E = V / d！</b>平行板匀强电场用 E = 400 / 0.02 = 2.0×10⁴ V m⁻¹，再算 F = qE，记得 cm 转 m！'
+    },
+    {
+      q:'要算单根长直通电导线周围 r 处的磁感应强度 B，需要用到真空磁导率 μ₀，请问考场会印吗？',
+      en:'Finding magnetic field B around a long straight wire needs μ₀. Is μ₀ provided on the Data Sheet?',
+      opts:['不印，必须死记','会印！μ₀ = 4π×10⁻⁷ H m⁻¹，连公式 B = μ₀I/(2πr) 也在 D9 印好了','只给公式不给 μ₀','只给 μ₀ 不给公式'],
+      ans:1,
+      exp:'<b>双双都给！</b>Data Sheet 给 μ₀ = 4π×10⁻⁷ H m⁻¹，Formulae D9 给 B = μ₀I/(2πr) 和 B = μ₀NI/l，记得直导线约分后就是 2×10⁻⁷·I/r！'
+    },
+    {
+      q:'以下哪一条【高频核心公式】HKDSE 试卷最后【并没有】直接印出来，必须自己牢记？',
+      en:'Which high-frequency formula is NOT directly printed on the official HKDSE Formula Sheet?',
+      opts:['P = Fv','E_K = 3RT / (2Nₐ)','P = V² / R（以及 V = IR）','Δy = λD / a'],
+      ans:2,
+      exp:'<b>火眼金睛！</b>卷尾 D6 只印了 P = VI = I²R，并没有印 V = IR 和 P = V²/R（也没印 v = fλ、Snell 定律、ε = Blv），这些必须滚瓜烂熟！'
+    },
+    {
+      q:'Book 1 气体选择题问：「温度相同的氢气和氧气，哪种气体分子的平均动能更大？」看卷尾哪条公式能 3 秒出答案？',
+      en:'Hydrogen and oxygen are at the same temperature. Which printed formula solves their average molecular KE in 3 seconds?',
+      opts:['E = mcΔT','E_K = 3RT / (2Nₐ)（卷尾 A5）','pV = nRT','E = lΔm'],
+      ans:1,
+      exp:'<b>卷尾 A5 神器！</b>E_K = 3RT/(2Nₐ) 里完全没有分子质量 m，只取决于开尔文温度 T，所以同温下两者单分子平均动能完全相等！'
+    },
+    {
+      q:'Book 4 题要算长直导线外电子做圆周运动的周期/半径，除了 mₑ 和 e，用到了 F = BQv sinθ 和 a = v²/r，这两条卷尾有印吗？',
+      en:'Are F = BQv sinθ and centripetal acceleration a = v²/r printed on the Formula Sheet?',
+      opts:['两条都印了（D7 和 B7）','一条都没印','只印了 B7 没印 D7','只印了 D7 没印 B7'],
+      ans:0,
+      exp:'<b>两条都印了！</b>把 D7（F = BQv）和 B7（F = mv²/r）联立，立刻得到经典半径公式 r = mv/(Bq)。'
+    },
+    {
+      q:'Book 1 热学题求将 500 g 水从 20°C 加热到 80°C 所需热量，发现卷尾 Data Sheet 没印水的比热容 c，应该怎么看？',
+      en:'Water specific heat capacity c is not on the Data Sheet. Why?',
+      opts:['说明这道题不用 c','HKDSE 会在该题题干或题首直接给出 c = 4200 J kg⁻¹ °C⁻¹','必须查化学周期表','说明 c = 1'],
+      ans:1,
+      exp:'<b>完全正确！</b>材料属性（水的比热容、潜热、特定金属电阻率等）不是宇宙基本常数，HKDSE 都会随题给出，只要仔细读题干和换算单位（500 g = 0.5 kg）即可。'
+    },
+    {
+      q:'Book 2 力学题：「汽车以 20 m/s 匀速行驶，克服阻力 600 N，求发动机输出功率。」最快的卷尾公式是？',
+      en:'A car moves at steady 20 m/s against 600 N resistance. Fastest printed formula for power?',
+      opts:['P = VI','P = Fv（卷尾 B6）→ 600 × 20 = 12 000 W','Eₖ = ½mv²','F = ma'],
+      ans:1,
+      exp:'<b>卷尾 B6：P = Fv 秒杀！</b>匀速时牵引力等于阻力 600 N，直接 600 × 20 = 12 kW，一步到位！'
+    }
+  ];
+
+  // ==================== 4. POWER SCENARIO PICKER ====================
+  var POWER_SCENARIOS = [
+    {
+      id:'kettle', label:'🔥 电热壶烧水 (B1+B4)',
+      eq:'V·I·t = m c ΔT　（或 η·P·t = m c ΔT）',
+      why:'电热壶把电能转为热能。若给电压电流就用 P = VI，若给额定功率就直接 P·t = mcΔT（沸腾蒸发则换 P·t = ml）；若有散热/效率 η，记得左边乘 η！',
+      trap:'❌ 常见错：忘了把分钟 min 换成秒 s，或者把 g 忘了除以 1000 换成 kg！'
+    },
+    {
+      id:'waterflow', label:'🚿 瞬热式热水器/水流 (B1)',
+      eq:'P = (m / t) · c · ΔT',
+      why:'水流源源不断时，题目会给「每秒流过多少 kg 水（质量流率 m/t）」以及出水与入水温差 ΔT，把 P = mcΔT/t 看成 (m/t)·c·ΔT 一行出答案！',
+      trap:'❌ 常见错：题目给每分钟流过 3 kg 水，别忘除以 60 变成每秒 0.05 kg/s！'
+    },
+    {
+      id:'car', label:'🚗 汽车匀速行驶/爬坡 (B2)',
+      eq:'P = F · v　（匀速爬坡：F = f + mg sinθ）',
+      why:'卷尾 B6 神器！匀速时合外力为 0，先列牵引力 F 等于阻力（爬坡还要加上重力沿斜面向下的分力 mg sinθ），再乘速率 v 即可！',
+      trap:'❌ 常见错：汽车「加速」时 F > f，此时 F = f + ma，不能只代阻力 f！'
+    },
+    {
+      id:'series', label:'💡 串联两盏灯比亮度 (B4)',
+      eq:'P = I² R　（电流 I 相同，R 越大越亮！）',
+      why:'串联电路电流处处相等，锁定 I 不变，用 P = I²R 最直接。先用 R = V额²/P额 算出各灯电阻，电阻大的分压多、实际功率更大！',
+      trap:'❌ 常见错：以为“标称 100 W 的灯在串联时也比 40 W 的亮”——错！串联时 40 W 电阻更大，反而更亮！'
+    },
+    {
+      id:'parallel', label:'🏠 并联灯泡/家用电器 (B4)',
+      eq:'P = V² / R　（电压 V 相同，R 越小越亮！）',
+      why:'家庭电路是并联，每个电器两端电压 V 都是 220 V。电压锁定相同，用 P = V²/R 最快，电阻越小电流越大、功率越大！',
+      trap:'❌ 常见错：卷尾没直接印 P = V²/R，但由 P = VI 和 I = V/R 一秒推出，并联必用它！'
+    },
+    {
+      id:'motor', label:'⚙️ 电动机吊重物 (B4+B2)',
+      eq:'输入 VI = 机械输出 mgv + 线圈发热 I²r',
+      why:'电动机是「非纯电阻」！总输入电功率永远用万能公式 P_in = VI；线圈内阻 r 发热损耗用 P_heat = I²r；有用机械功率用 P_mech = Fv = mgv。效率 η = mgv / (VI)。',
+      trap:'❌ 致命大坑：电动机正常转动时，绝对不能用 V²/r 算总功率或发热功率！（只有卡死不转时才退化成纯电阻）'
+    },
+    {
+      id:'grid', label:'🗼 高压输电算线损 (B4)',
+      eq:'① I = P_送 / V_送　② P_loss = I² R_线',
+      why:'发电站输出功率 P_送 一定时，升压变压器把输电电压 V_送 提高 10 倍，输电电流 I 降为 1/10，导线发热损耗 I²R_线 暴降为原来的 1/100！',
+      trap:'❌ 致命大坑：绝不能把总电压 V_送 直接代进 V_送² / R_线！因为 V_送 并不是输电线两端的电压降！'
+    },
+    {
+      id:'rail', label:'🧲 导轨拉金属棒切割磁感线 (B2+B4)',
+      eq:'P_机 = F_拉·v = (BIl)·v = (Blv)·I = εI = I²R = P_电',
+      why:'Book 2 力学与 Book 4 电磁学的终极合体！你拉金属棒用的机械功率 Fv，通过电磁感应 100% 变成了电路里的电热功率 I²R = (Blv)²/R！',
+      trap:'❌ 常见错：忘记电路里有总电阻 R_总 = R_棒 + R_外，算电流 I = ε / R_总 别漏了金属棒自身电阻！'
+    }
+  ];
+
+  // ==================== 5. HAND RULES DISCRIMINATOR ====================
+  var HAND_RULES = [
+    {
+      id:'rg', title:'找「电流产生的磁场」方向', sub:'直导线周围 / 螺线管哪端是 N 极',
+      rule:'👍 右手握拳定则（Right-hand Grip Rule）',
+      steps:'<b>• 长直导线：</b>右手大拇指指向电流 I，四指弯曲方向 = 环绕磁场 B 方向。<br><b>• 螺线管：</b>右手四指顺着线圈电流方向握住，大拇指指向 = 螺线管 <b>N 极</b>（内部磁场方向）。',
+      tip:'记忆口诀：「电生磁，握右拳」——只要是题目问“电流周围的磁场方向”，唯一选择右手握拳！'
+    },
+    {
+      id:'flhr', title:'找「通电导线 / 运动电荷受的磁力」方向', sub:'电动机 / 导线摆动 / 电子偏转',
+      rule:'👈 弗莱明左手定则（FLHR · Fleming’s Left-Hand Rule）',
+      steps:'伸出<b>左手</b>三指互相垂直：<br>• <b>食指 (First finger)</b> → 磁场方向 <b>Field (N → S)</b><br>• <b>中指 (seCond finger)</b> → 传统电流方向 <b>Current (+ → −)</b><br>• <b>大拇指 (thuMb)</b> → 受力/运动方向 <b>Motion / Force</b>',
+      tip:'⚠️ <b>电子/负离子必查：</b>电子向左飞，中指（传统电流 I）必须指向<b>右边</b>（与电子运动方向相反）！口诀：「左手通电受磁力（Left = Motor）」。'
+    },
+    {
+      id:'frhr', title:'找「直导体切割磁感线产生的感应电流」方向', sub:'发电机 / 导轨上向右拉金属棒',
+      rule:'👉 弗莱明右手定则（FRHR · Fleming’s Right-Hand Rule）',
+      steps:'伸出<b>右手</b>三指互相垂直（字母含义和左手完全一样！）：<br>• <b>食指</b> → 磁场 <b>Field (N → S)</b><br>• <b>大拇指</b> → 导体运动方向 <b>Motion</b><br>• <b>中指</b> → 感应电流方向 <b>Induced Current</b>',
+      tip:'口诀：「右手切割生电流（Right = Generator）」——先有运动，后有感应电流，所以用右手！'
+    },
+    {
+      id:'lenz', title:'找「磁铁靠近/远离线圈时的感应电流与受力」', sub:'磁铁插入线圈 / 铜管落磁铁 / 开关通断',
+      rule:'🛡️ 楞次定律（Lenz’s Law）+ 右手握拳',
+      steps:'1️⃣ 看原磁场穿过线圈的磁通量是<b>增加</b>还是<b>减少</b>。<br>2️⃣ <b>增反减同 / 来拒去留：</b>N 极靠近 → 线圈面对它一端变 N 极去推拒它；N 极远离 → 变 S 极去挽留它！<br>3️⃣ 知道线圈哪端是 N 极后，再用<b>右手握拳定则</b>反推感应电流绕行方向！',
+      tip:'本质就是<b>能量守恒</b>！如果靠近时反而吸引，磁铁就会自己越跑越快白嫖动能+电能，这违反能量守恒！'
+    }
+  ];
+
+  // ==================== 6. 12-QUESTION EM + POWER SPRINT QUIZ ====================
+  var EM_QS = [
+    {
+      tag:'跨册 Power · B4 串并联',
+      q:'两盏标称「220 V, 100 W」的灯 A 和「220 V, 40 W」的灯 B 串联接到 220 V 电源上（忽略电阻随温度变化），哪盏灯更亮？',
+      en:'Bulb A (220 V, 100 W) and Bulb B (220 V, 40 W) are connected in SERIES to 220 V. Which is brighter?',
+      opts:['灯 A 更亮（因为标称 100 W 更大）','灯 B 更亮（因为串联电流同，B 电阻更大，I²R 更大）','两盏一样亮','两盏都不会亮'],
+      ans:1,
+      exp:'先算电阻 R = V²/P：R_B > R_A。串联电流 I 相同，用 <b>P = I²R</b> → 电阻越大的灯 B 实际消耗功率越大，反而更亮！'
+    },
+    {
+      tag:'跨册 Power · 高压输电',
+      q:'发电厂以恒定输出功率 P 向远处输电，用升压变压器将输电电压提高为原来的 4 倍，输电线上的发热损耗功率变为原来的多少？',
+      en:'A power station transmits constant power P. If transmission voltage is stepped up 4×, power loss in cables becomes:',
+      opts:['原来的 1/4','原来的 1/8','原来的 1/16','原来的 16 倍'],
+      ans:2,
+      exp:'由 I = P/V，电压升 4 倍 → 电流降为 1/4；再由 <b>P_loss = I²R_线</b>，损耗降为 (1/4)² = <b>1/16</b>！千万别套 V²/R_线！'
+    },
+    {
+      tag:'跨册 Power · B4+B2 电动机',
+      q:'一台直流电动机接在 12 V 电源上，工作电流 2 A，线圈内阻 r = 1 Ω。它匀速吊起重物时的有用机械功率是多少？',
+      en:'A 12 V d.c. motor draws 2 A and has coil resistance 1 Ω. What is its useful mechanical output power?',
+      opts:['24 W','20 W','4 W','144 W'],
+      ans:1,
+      exp:'总输入电功率 P_in = VI = 12 × 2 = 24 W；线圈发热损耗 P_heat = I²r = 2² × 1 = 4 W；故有用机械功率 = 24 − 4 = <b>20 W</b>！（不能用 V²/r！）'
+    },
+    {
+      tag:'跨册 Power · B1+B4 电热壶',
+      q:'功率 2000 W、效率 80% 的电热水壶烧水，每秒钟实际传递给水的热量是多少？',
+      en:'A 2000 W kettle with 80% efficiency heats water. How much thermal energy reaches the water each second?',
+      opts:['2000 J','1600 J','2500 J','400 J'],
+      ans:1,
+      exp:'有效加热功率 P_eff = η·P = 0.8 × 2000 = 1600 W = <b>1600 J s⁻¹</b>，即每秒传给水 1600 J。'
+    },
+    {
+      tag:'常数表联动 · 电子磁场偏转',
+      q:'一个电子以速率 v 垂直进入匀强磁场 B 做匀速圆周运动，关于磁场力做功与轨道半径 r 的说法正确的是？',
+      en:'An electron enters a uniform B-field perpendicularly at speed v. Which statement about work done and radius r is correct?',
+      opts:['磁力做正功使电子加速，r = Bq/(mₑv)','磁力不做功、速率不变，r = mₑv/(eB)（mₑ 和 e 查卷尾常数表）','磁力不做功，r 与速率 v 无关','电子受的磁力与电子运动方向平行'],
+      ans:1,
+      exp:'洛伦兹力永远垂直速度，<b>不做功</b>（只改变方向），充当向心力：eBv = mₑv²/r ⇒ <b>r = mₑv/(eB)</b>，且 mₑ 与 e 均在卷尾 Data Sheet！'
+    },
+    {
+      tag:'三手定则 · 负电荷防坑',
+      q:'匀强磁场垂直纸面向里（×），一个电子水平向右飞入磁场，它刚进入时受到的磁力方向是？',
+      en:'A uniform B-field points INTO the page (×). An electron moves horizontally to the RIGHT. Direction of magnetic force?',
+      opts:['竖直向上','竖直向下','垂直纸面向外','不受力'],
+      ans:1,
+      exp:'用<b>左手定则 FLHR</b>：食指向里（×）；因电子带<b>负电</b>，中指（传统电流）必须指向<b>左</b>！大拇指自然指向<b>竖直向下</b>！'
+    },
+    {
+      tag:'匀强电场 · 卷尾 D3 神器',
+      q:'两块水平平行金属板相距 d = 5.0 cm，板间电压 V = 1000 V。一个电子在板间受到的电场力大小为多少？（e = 1.60×10⁻¹⁹ C）',
+      en:'Two parallel plates 5.0 cm apart have p.d. 1000 V. Magnitude of electric force on an electron between them?',
+      opts:['3.2 × 10⁻¹⁵ N','3.2 × 10⁻¹⁷ N','8.0 × 10⁻¹⁸ N','2.0 × 10⁴ N'],
+      ans:0,
+      exp:'先用卷尾 D3：E = V/d = 1000 / 0.05 = 2.0×10⁴ V m⁻¹；再算 F = eE = 1.60×10⁻¹⁹ × 2.0×10⁴ = <b>3.2 × 10⁻¹⁵ N</b>！'
+    },
+    {
+      tag:'磁场计算 · 卷尾 D9',
+      q:'一根长直导线通有电流 I，距离导线 r 处的磁感应强度为 B。若电流加倍且距离也加倍，新位置的磁感应强度是？',
+      en:'For a long straight wire, B at distance r with current I. If both I and r are doubled, new B is:',
+      opts:['2B','B/2','B（保持不变）','4B'],
+      ans:2,
+      exp:'由卷尾 D9：<b>B = μ₀I / (2πr)</b>，分子 I 变 2 倍、分母 r 变 2 倍，约分后 B 保持不变！'
+    },
+    {
+      tag:'电磁感应 · 磁通变化率',
+      q:'一个闭合金属线圈静止放在极强的【恒定】匀强磁场中，线圈平面与磁场垂直。此时线圈中的感应电流是多少？',
+      en:'A closed coil rests in a very strong STEADY uniform magnetic field perpendicular to its plane. Induced current is:',
+      opts:['很大，与 B 成正比','等于 0（因为磁通量没有变化，ΔΦ/Δt = 0）','方向不断交替变化','等于 BA/R'],
+      ans:1,
+      exp:'牢记 <b>ε = NΔΦ/Δt</b>！磁场再强，只要磁通量 Φ 不变，变化率就是 0，感应电动势与感应电流均为 <b>0</b>！'
+    },
+    {
+      tag:'电磁感应 · 楞次定律',
+      q:'条形磁铁的 N 极竖直向下加速靠近下方水平放置的闭合铜环，从上方俯视，铜环中感应电流方向与铜环对磁铁的作用力是？',
+      en:'A bar magnet with N-pole down falls towards a horizontal copper ring. Viewed from above, induced current & force on magnet:',
+      opts:['顺时针，吸引磁铁','逆时针，排斥磁铁（阻碍靠近）','顺时针，排斥磁铁','逆时针，吸引磁铁'],
+      ans:1,
+      exp:'由<b>楞次定律（来拒去留）</b>：N 极靠近，铜环上方必须感应出 N 极去<b>排斥</b>它；用右手握拳，大拇指朝上（N 极）→ 从上俯视四指为<b>逆时针</b>！'
+    },
+    {
+      tag:'变压器 · 直流电与负载逻辑',
+      q:'理想降压变压器原线圈接 220 V 交流电，副线圈接一个灯泡。若在副线圈【再并联】一盏相同的灯泡，原线圈电流 Iₚ 会如何变化？',
+      en:'An ideal step-down transformer powers one bulb. A second identical bulb is added in PARALLEL to the secondary. Primary current Iₚ:',
+      opts:['不变（因为原线圈电压和匝数没变）','减半','增大为原来的 2 倍','变为 0'],
+      ans:2,
+      exp:'副电压 Vₛ 由匝数比决定不变 → 并联两盏灯后副功率 Pₛ 加倍 → 理想变压器 Pₚ = Pₛ 也加倍 → 由 Pₚ = VₚIₚ，原线圈电流 <b>Iₚ 增大为 2 倍</b>！'
+    },
+    {
+      tag:'跨册闭环 · 切割磁感线功率',
+      q:'光滑水平导轨间距 l 处于竖直磁场 B 中，外力以恒定速率 v 拉动接入电阻 R 的金属棒做匀速运动。外力做功的功率等于？',
+      en:'A rod slides at steady speed v on smooth rails (width l, resistance R) in vertical B-field. Power of the pulling force is:',
+      opts:['Blv / R','B²l²v² / R','Blv² / R','0 W'],
+      ans:1,
+      exp:'<b>Book 2 × Book 4 完美闭环！</b>ε = Blv → I = Blv/R → 机械功率 P = Fv = (BIl)v = εI = I²R = <b>B²l²v² / R</b>！'
+    }
+  ];
+
+  // ==================== RENDERERS ====================
+  var dFilter = 'all', fFilter = 'all', dQuery = '', fQuery = '';
+
+  function renderConstants() {
+    var box = document.getElementById('const-grid');
+    var q = dQuery.trim().toLowerCase();
+    var list = CONSTANTS.filter(function(c){
+      if (dFilter !== 'all' && c.tags.indexOf(dFilter) < 0) return false;
+      if (q) {
+        var hay = (c.sym + ' ' + c.name + ' ' + c.en + ' ' + c.book + ' ' + c.why + ' ' + c.pit).toLowerCase();
+        if (hay.indexOf(q) < 0) return false;
+      }
+      return true;
+    });
+    if (!list.length) {
+      box.innerHTML = '<div class="callout">没有匹配「' + esc(dQuery) + '」的常数，试试清空搜索词。</div>';
+      return;
+    }
+    box.innerHTML = list.map(function(c){
+      var isGem = c.tags.indexOf('gem') >= 0;
+      var badges = '';
+      if (isGem) badges += '<span class="tag gem">💎 极易漏看宝藏</span>';
+      if (c.tags.indexOf('hot') >= 0) badges += '<span class="tag hot">🔥 当前高频</span>';
+      if (c.tags.indexOf('later') >= 0) badges += '<span class="tag later">📘 后续进阶</span>';
+      badges += '<span class="tag bk">' + esc(c.book) + '</span>';
+      return '<div class="ccard given' + (isGem ? ' gem' : '') + '">' +
+        '<div class="ctop"><div class="cname">' + esc(c.name) + '<small>' + esc(c.en) + '</small></div></div>' +
+        '<div class="cbadges">' + badges + '</div>' +
+        '<div class="cval">' + esc(c.sym) + '</div>' +
+        '<div class="cwhy">' + c.why + '</div>' +
+        '<div class="cpit">⚠️ ' + esc(c.pit) + '</div>' +
+        '<div class="cfoot"><span style="color:var(--teal);font-weight:600">✅ 卷尾 Data Sheet 已提供</span>' +
+        '<a href="' + esc(c.href) + '">去对应章节刷题 →</a></div>' +
+      '</div>';
+    }).join('');
+  }
+
+  function renderFormulae() {
+    var box = document.getElementById('formula-grid');
+    var q = fQuery.trim().toLowerCase();
+    var list = FORMULAE.filter(function(f){
+      if (fFilter === 'hot' || fFilter === 'gem' || fFilter === 'nomem') {
+        if (f.tags.indexOf(fFilter) < 0) return false;
+      } else if (fFilter !== 'all' && f.bk !== fFilter) {
+        return false;
+      }
+      if (q) {
+        var hay = (f.id + ' ' + f.eq + ' ' + f.name + ' ' + f.bkName + ' ' + f.why + ' ' + f.pit + ' ' + f.given).toLowerCase();
+        if (hay.indexOf(q) < 0) return false;
+      }
+      return true;
+    });
+    if (!list.length) {
+      box.innerHTML = '<div class="callout">没有匹配「' + esc(fQuery) + '」的公式，试试换个关键词（如 power / V/d / 磁通）。</div>';
+      return;
+    }
+    box.innerHTML = list.map(function(f){
+      var isNo = f.tags.indexOf('nomem') >= 0;
+      var isGem = f.tags.indexOf('gem') >= 0;
+      var mk = state.fMark[f.id] || '';
+      var badges = '<span class="tag ' + (isNo ? 'nomem' : 'given') + '">' + esc(f.given) + '</span>';
+      badges += '<span class="tag bk">' + esc(f.bkName) + '</span>';
+      if (isGem) badges += '<span class="tag gem">💎 超好用神器</span>';
+      if (f.tags.indexOf('hot') >= 0) badges += '<span class="tag hot">🔥 当前高频</span>';
+      if (f.tags.indexOf('later') >= 0) badges += '<span class="tag later">📘 后续</span>';
+      return '<div class="ccard ' + (isNo ? 'must-mem' : 'given') + (isGem ? ' gem' : '') + '">' +
+        '<div class="ctop"><div class="cname">' + esc(f.name) + '</div></div>' +
+        '<div class="cbadges">' + badges + '</div>' +
+        '<div class="cval">' + esc(f.eq) + '</div>' +
+        '<div class="cwhy">' + f.why + '</div>' +
+        '<div class="cpit">⚠️ ' + esc(f.pit) + '</div>' +
+        '<div class="cfoot">' +
+          '<button type="button" class="mark-btn' + (mk === 'ok' ? ' ok' : '') + '" data-fmark="' + f.id + '" data-v="ok">' + (mk === 'ok' ? '✓ 已掌握' : '标为已掌握') + '</button>' +
+          '<button type="button" class="mark-btn' + (mk === 'star' ? ' star' : '') + '" data-fmark="' + f.id + '" data-v="star">' + (mk === 'star' ? '⭐ 考前必再看' : '☆ 收藏提醒') + '</button>' +
+        '</div>' +
+      '</div>';
+    }).join('');
+
+    box.querySelectorAll('[data-fmark]').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var id = btn.getAttribute('data-fmark'), v = btn.getAttribute('data-v');
+        state.fMark[id] = (state.fMark[id] === v) ? '' : v;
+        saveState();
+        renderFormulae();
+      });
+    });
+  }
+
+  function renderPowerPicker(activeId) {
+    var btns = document.getElementById('power-picker-btns');
+    var out = document.getElementById('power-picker-out');
+    var cur = POWER_SCENARIOS.find(function(x){ return x.id === activeId; }) || POWER_SCENARIOS[0];
+    btns.innerHTML = POWER_SCENARIOS.map(function(s){
+      return '<button type="button" class="picker-btn' + (s.id === cur.id ? ' on' : '') + '" data-ps="' + s.id + '">' + esc(s.label) + '</button>';
+    }).join('');
+    out.innerHTML =
+      '<div style="font-size:12.5px;font-weight:700;color:#0f766e">当前场景最优公式：</div>' +
+      '<div class="picker-formula">' + esc(cur.eq) + '</div>' +
+      '<div class="picker-cols">' +
+        '<div class="picker-col"><b>✅ 为什么这样选 & 思路</b>' + esc(cur.why) + '</div>' +
+        '<div class="picker-col warn"><b>🚨 千万别踩这个坑</b>' + esc(cur.trap) + '</div>' +
+      '</div>';
+    btns.querySelectorAll('[data-ps]').forEach(function(b){
+      b.addEventListener('click', function(){ renderPowerPicker(b.getAttribute('data-ps')); });
+    });
+  }
+
+  function renderHandRules(activeId) {
+    var btns = document.getElementById('hand-btns');
+    var res = document.getElementById('hand-res');
+    var cur = HAND_RULES.find(function(x){ return x.id === activeId; }) || HAND_RULES[0];
+    btns.innerHTML = HAND_RULES.map(function(r){
+      return '<button type="button" class="hand-btn' + (r.id === cur.id ? ' on' : '') + '" data-hr="' + r.id + '"><b>' + esc(r.title) + '</b><span>' + esc(r.sub) + '</span></button>';
+    }).join('');
+    res.innerHTML =
+      '<div style="font-size:17px;font-weight:800;color:#5b21b6;margin-bottom:8px">' + cur.rule + '</div>' +
+      '<div style="margin-bottom:8px">' + cur.steps + '</div>' +
+      '<div style="background:#fffbeb;border:1px solid #fde68a;border-radius:9px;padding:8px 11px;font-size:13px;color:#78350f">' + cur.tip + '</div>';
+    btns.querySelectorAll('[data-hr]').forEach(function(b){
+      b.addEventListener('click', function(){ renderHandRules(b.getAttribute('data-hr')); });
+    });
+  }
+
+  function renderQuizBox(hostId, title, sub, qs, storeMap, storeName) {
+    var host = document.getElementById(hostId);
+    var done = 0, ok = 0;
+    qs.forEach(function(q, idx){
+      if (storeMap[idx] !== undefined) { done++; if (storeMap[idx] === q.ans) ok++; }
+    });
+    var h = '<div class="quiz-head"><div><h2 style="margin:0;font-size:17px">' + esc(title) + '</h2>' +
+      '<div style="font-size:13px;color:var(--ink2);margin-top:2px">' + esc(sub) + '</div></div>' +
+      '<div style="display:flex;gap:8px;align-items:center"><span class="tag given">已答 ' + done + '/' + qs.length + ' · 答对 ' + ok + '</span>' +
+      '<button type="button" class="btn sm" data-reset="' + storeName + '">🔄 重做本组</button></div></div>';
+
+    h += qs.map(function(q, idx){
+      var picked = storeMap[idx];
+      var answered = picked !== undefined;
+      var opts = q.opts.map(function(o, oi){
+        var cls = 'qopt';
+        if (answered) {
+          if (oi === q.ans) cls += ' right';
+          else if (oi === picked) cls += ' wrong';
+        }
+        return '<button type="button" class="' + cls + '" data-q="' + storeName + '" data-i="' + idx + '" data-o="' + oi + '">' +
+          '<b>' + ['A','B','C','D'][oi] + '.</b> ' + esc(o) + '</button>';
+      }).join('');
+      var exp = answered
+        ? '<div class="qexp' + (picked === q.ans ? '' : ' err') + '">' + (picked === q.ans ? '✅ 回答正确！' : '💡 解析：') + q.exp + '</div>'
+        : '';
+      return '<div class="quiz-q">' +
+        (q.tag ? '<div style="margin-bottom:5px"><span class="tag bk">' + esc(q.tag) + '</span></div>' : '') +
+        '<div class="qt">' + (idx + 1) + '. ' + esc(q.q) + '</div>' +
+        '<div class="qen">' + esc(q.en) + '</div>' +
+        '<div class="quiz-opts">' + opts + '</div>' + exp +
+      '</div>';
+    }).join('');
+
+    host.innerHTML = h;
+    host.querySelectorAll('[data-q="' + storeName + '"]').forEach(function(b){
+      b.addEventListener('click', function(){
+        var idx = parseInt(b.getAttribute('data-i'), 10);
+        var oi = parseInt(b.getAttribute('data-o'), 10);
+        storeMap[idx] = oi;
+        saveState();
+        renderQuizBox(hostId, title, sub, qs, storeMap, storeName);
+      });
+    });
+    var rst = host.querySelector('[data-reset="' + storeName + '"]');
+    if (rst) rst.addEventListener('click', function(){
+      Object.keys(storeMap).forEach(function(k){ delete storeMap[k]; });
+      saveState();
+      renderQuizBox(hostId, title, sub, qs, storeMap, storeName);
+    });
+  }
+
+  function updateStats() {
+    var fOk = Object.keys(state.fMark).filter(function(k){ return state.fMark[k] === 'ok'; }).length;
+    var hOk = HUNT_QS.filter(function(q, i){ return state.hunt[i] === q.ans; }).length;
+    var eOk = EM_QS.filter(function(q, i){ return state.em[i] === q.ans; }).length;
+    var el1 = document.getElementById('st-const'); if (el1) el1.textContent = CONSTANTS.length;
+    var el2 = document.getElementById('st-form'); if (el2) el2.textContent = fOk + ' / ' + FORMULAE.length;
+    var el3 = document.getElementById('st-hunt'); if (el3) el3.textContent = hOk + ' / ' + HUNT_QS.length;
+    var el4 = document.getElementById('st-em'); if (el4) el4.textContent = eOk + ' / ' + EM_QS.length;
+  }
+
+  function switchTab(tab) {
+    document.querySelectorAll('.hub-tab').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-tab') === tab); });
+    document.querySelectorAll('.tab-pane').forEach(function(p){ p.classList.toggle('on', p.id === 'pane-' + tab); });
+    if (history.replaceState) history.replaceState(null, '', '#' + tab);
+  }
+
+  // Bindings
+  document.querySelectorAll('.hub-tab').forEach(function(b){
+    b.addEventListener('click', function(){ switchTab(b.getAttribute('data-tab')); });
+  });
+  document.querySelectorAll('[data-dfilter]').forEach(function(b){
+    b.addEventListener('click', function(){
+      dFilter = b.getAttribute('data-dfilter');
+      document.querySelectorAll('[data-dfilter]').forEach(function(x){ x.classList.toggle('on', x === b); });
+      renderConstants();
+    });
+  });
+  document.getElementById('data-search').addEventListener('input', function(){ dQuery = this.value; renderConstants(); });
+
+  document.querySelectorAll('[data-ffilter]').forEach(function(b){
+    b.addEventListener('click', function(){
+      fFilter = b.getAttribute('data-ffilter');
+      document.querySelectorAll('[data-ffilter]').forEach(function(x){ x.classList.toggle('on', x === b); });
+      renderFormulae();
+    });
+  });
+  document.getElementById('formula-search').addEventListener('input', function(){ fQuery = this.value; renderFormulae(); });
+
+  var bk = document.getElementById('hub-backup-btn');
+  if (bk && window.PHY_BACKUP) bk.addEventListener('click', function(){ window.PHY_BACKUP.openModal(); });
+
+  // Hash deep-link support (#data, #formula, #connect, #em)
+  var initHash = (location.hash || '').replace('#', '');
+  if (['data','formula','connect','em'].indexOf(initHash) >= 0) switchTab(initHash);
+
+  renderConstants();
+  renderFormulae();
+  renderPowerPicker('kettle');
+  renderHandRules('rg');
+  renderQuizBox('hunt-quiz-box', '🔍 考场翻表寻宝（8 题快问）', '训练“缺数字/找公式先翻 Data Sheet”的条件反射，告别漏看 mₑ、e、E = V/d！', HUNT_QS, state.hunt, 'hunt');
+  renderQuizBox('em-quiz-box', '🎯 电磁学 × 跨册 Power 12 题专项冲关', '专攻串并联功率、高压输电、电动机、电子磁场偏转、三手定则、楞次定律与变压器。', EM_QS, state.em, 'em');
+  updateStats();
+})();
+</script>
+</body>
+</html>

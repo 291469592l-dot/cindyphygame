@@ -50,7 +50,7 @@
   ];
 
   function classifyKey(k) {
-    if (k === 'mechbank.v2') return 'bank';
+    if (k === 'mechbank.v2' || k === 'hkdse_formula_hub_v1') return 'bank';
     if (k && k.indexOf('hkdse_b4_ws_') === 0) return 'worksheets';
     if (FINAL_KEYS.indexOf(k) >= 0) return 'final';
     if (k === 'hkdse_phy_studylog_v1') return 'studylog';
@@ -466,6 +466,14 @@
     if (incRaw == null || incRaw === '') return curRaw;
     if (k === 'mechbank.v2') {
       return JSON.stringify(mergeBank(safeParse(curRaw, {}), safeParse(incRaw, {})));
+    }
+    if (k === 'hkdse_formula_hub_v1') {
+      var fhA = safeParse(curRaw, {}), fhB = safeParse(incRaw, {});
+      return JSON.stringify({
+        fMark: Object.assign({}, fhB.fMark || {}, fhA.fMark || {}),
+        hunt: Object.assign({}, fhB.hunt || {}, fhA.hunt || {}),
+        em: Object.assign({}, fhB.em || {}, fhA.em || {})
+      });
     }
     if (k === 'hkdse_b4_ws_summary_v1') {
       return JSON.stringify(mergeWsSummary(safeParse(curRaw, {}), safeParse(incRaw, {})));

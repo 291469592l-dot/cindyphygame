@@ -705,10 +705,16 @@
     _ab.addEventListener('click', function(){
       setAutoNext(!st.autoNext);
     });
+    var _dsb = document.createElement('button');
+    _dsb.className = 'btn sm ds-btn'; _dsb.id = 'dsbtn'; _dsb.type = 'button';
+    _dsb.textContent = '📋 常数/公式表';
+    _dsb.title = '打开 HKDSE 考场官方常数表与跨册公式速查（快捷键 F）';
+    _dsb.addEventListener('click', toggleDataDrawer);
     var _nb = document.querySelector('.navbtns');
     if (_nb) {
       _nb.insertBefore(_fb, _nb.firstChild);
       _nb.insertBefore(_ab, _nb.firstChild);
+      _nb.insertBefore(_dsb, _nb.firstChild);
     }
     applyFrac();
     syncAutoNextUI();
@@ -753,6 +759,8 @@
 
     document.addEventListener('keydown', function(e){
       if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+      if (e.key === 'Escape'){ closeDataDrawer(); return; }
+      if (e.key === 'f' || e.key === 'F'){ toggleDataDrawer(); return; }
       if (e.key === 'ArrowLeft') goto(-1);
       else if (e.key === 'ArrowRight') goto(1);
       else if (e.key === 'a' || e.key === 'A'){
@@ -778,6 +786,97 @@
       st.type = ORDER.filter(function(t){ return (CH.questions[t]||[]).length; })[0] || 'mc';
     }
     render();
+  }
+
+  // ---------------- HKDSE 常数表 & 跨册公式速查抽屉 ----------------
+  var dsDrawer = null, dsBackdrop = null, dsTab = 'data';
+  var DS_CONST = [
+    {gem:1, eq:'mₑ = 9.1 × 10⁻³¹ kg', lbl:'电子质量 mass of electron', tip:'卷尾有给！电子加速 ½mₑv²=eV、磁场偏转 r=mₑv/(eB) 直接查'},
+    {gem:1, eq:'e = 1.60 × 10⁻¹⁹ C', lbl:'电子电荷量 charge of electron', tip:'卷尾有给！注意判断方向时电子带负电'},
+    {eq:'g = 9.81 m s⁻²', lbl:'重力加速度 (close to Earth)', tip:'HKDSE 默认 9.81'},
+    {eq:'c = 3.00 × 10⁸ m s⁻¹', lbl:'真空中光速 / 电磁波速', tip:'v = fλ, ΔE = Δmc²'},
+    {eq:'R = 8.31 J mol⁻¹ K⁻¹', lbl:'摩尔气体常数', tip:'pV = nRT（T 必用 K = °C + 273）'},
+    {gem:1, eq:'Nₐ = 6.02 × 10²³ mol⁻¹', lbl:'阿伏伽德罗常数', tip:'E_K = 3RT/(2Nₐ)，同温分子平均动能相等'},
+    {gem:1, eq:'ε₀ = 8.85 × 10⁻¹² C² N⁻¹ m⁻²', lbl:'真空电容率', tip:'1/(4πε₀) ≈ 8.99×10⁹'},
+    {gem:1, eq:'μ₀ = 4π × 10⁻⁷ H m⁻¹', lbl:'真空磁导率', tip:'直导线 B=μ₀I/(2πr)=2×10⁻⁷·I/r；螺线管 B=μ₀NI/l'},
+    {eq:'G = 6.67 × 10⁻¹¹ N m² kg⁻²', lbl:'万有引力常数', tip:'F = Gm₁m₂/r²，卫星别忘 r = R_E + h'},
+    {eq:'h = 6.63 × 10⁻³⁴ J s', lbl:'普朗克常数', tip:'E = hf = hc/λ, λ = h/p'},
+    {eq:'1 u = 1.661 × 10⁻²⁷ kg (≈ 931 MeV)', lbl:'原子质量单位', tip:'核能 ΔE = Δmc²'},
+    {eq:'1 eV = 1.60 × 10⁻¹⁹ J', lbl:'电子伏特换算', tip:'1 MeV = 10⁶ eV = 1.60×10⁻¹³ J'}
+  ];
+  var DS_POWER = [
+    {gem:1, eq:'P = E / t = W / t', lbl:'全物理唯一核心定义', tip:'单位 W = J s⁻¹；1 kW h = 3.6×10⁶ J（考场不给）'},
+    {eq:'Book 1 热学：Pt = mcΔT ｜ Pt = ml', lbl:'流动液体：P = (m/t)·c·ΔT', tip:'电热壶联动：η·VIt = mcΔT'},
+    {gem:1, eq:'Book 2 力学：P = Fv （卷尾 B6）', lbl:'匀速爬坡 F = f + mg sinθ', tip:'汽车最大速度 / 起重机 / 导轨切割神器'},
+    {gem:1, eq:'Book 4 电学：P = VI = I²R = V²/R', lbl:'VI 万能；串联看 I²R，并联看 V²/R', tip:'卷尾 D6 没印 V²/R！电动机不能用 V²/r'},
+    {gem:1, eq:'输电线损：I = P/V ⇒ P_loss = I²R_线', lbl:'升压 k 倍 → 损耗降为 1/k²', tip:'绝不能用总电压算 V²/R_线！'},
+    {eq:'电磁切割：Fv = BIlv = εI = I²R', lbl:'机械功率 100% 变电热功率', tip:'ε = Blv，R 取回路总电阻'}
+  ];
+  var DS_EM = [
+    {gem:1, eq:'E = V / d （卷尾 D3）', lbl:'平行板匀强电场', tip:'极易漏用！电场力 F = qE = qV/d'},
+    {eq:'F = BQv sinθ ｜ r = mv / (Bq)', lbl:'运动电荷磁场偏转', tip:'洛伦兹力不做功；电子用左手定则电流取反方向'},
+    {eq:'F = BIl sinθ ｜ B = μ₀I/(2πr), μ₀NI/l', lbl:'安培力 & 电流磁场', tip:'电生磁用右手握拳；通电受力用左手 FLHR'},
+    {eq:'ε = N ΔΦ/Δt ｜ Φ = BA cosθ ｜ ε = Blv', lbl:'电磁感应（后两条考场不给）', tip:'切割找电流用右手 FRHR；磁铁靠近用楞次「来拒去留」'},
+    {eq:'Vₛ/Vₚ = Nₛ/Nₚ ｜ VₚIₚ = VₛIₛ', lbl:'理想变压器（仅吃 AC）', tip:'副线圈多并联用电器 → Iₛ↑ → Pₛ↑ → Iₚ↑'}
+  ];
+  function renderDSBody(){
+    if (!dsDrawer) return;
+    dsDrawer.querySelectorAll('.ds-tabs button').forEach(function(b){
+      b.classList.toggle('on', b.getAttribute('data-dst') === dsTab);
+    });
+    var list = dsTab === 'data' ? DS_CONST : (dsTab === 'power' ? DS_POWER : DS_EM);
+    var note = dsTab === 'data'
+      ? '<div class="ds-sec">💎 标黄为极易漏看宝藏（无需硬背，考场卷尾直接印出）</div>'
+      : (dsTab === 'power'
+        ? '<div class="ds-sec">⚡ Book 1 × Book 2 × Book 4 功率全家桶</div>'
+        : '<div class="ds-sec">🧲 Book 4 电磁学高频公式 & 三手定则口诀</div>');
+    var html = note + list.map(function(it){
+      return '<div class="ds-item' + (it.gem ? ' gem' : '') + '">' +
+        '<div class="ds-eq">' + esc(it.eq) + '</div>' +
+        '<div class="ds-lbl">' + esc(it.lbl) + '</div>' +
+        '<div class="ds-tip">' + esc(it.tip) + '</div></div>';
+    }).join('');
+    dsDrawer.querySelector('.ds-body').innerHTML = html;
+  }
+  function ensureDataDrawer(){
+    if (dsDrawer) return;
+    if (window.__BOOK_ID__ === 'em') dsTab = 'em';
+    dsBackdrop = document.createElement('div');
+    dsBackdrop.className = 'ds-backdrop';
+    dsBackdrop.addEventListener('click', closeDataDrawer);
+    dsDrawer = document.createElement('aside');
+    dsDrawer.className = 'ds-drawer';
+    dsDrawer.setAttribute('aria-label', 'HKDSE 常数表与公式速查');
+    dsDrawer.innerHTML =
+      '<div class="ds-head"><h3>📋 HKDSE 常数表与公式速查</h3><button type="button" class="ds-close" title="关闭 (Esc)">✕</button></div>' +
+      '<div class="ds-tabs">' +
+        '<button type="button" data-dst="data">常数表 Data</button>' +
+        '<button type="button" data-dst="power">⚡ 跨册 Power</button>' +
+        '<button type="button" data-dst="em">🧲 电磁防坑</button>' +
+      '</div>' +
+      '<div class="ds-body"></div>' +
+      '<div class="ds-foot"><small style="color:#64748b">按 F 键随时开关</small>' +
+      '<a class="btn sm primary" href="../../formula-hub.html" target="_blank" rel="noopener">完整公式串联专馆 ↗</a></div>';
+    dsDrawer.querySelector('.ds-close').addEventListener('click', closeDataDrawer);
+    dsDrawer.querySelectorAll('.ds-tabs button').forEach(function(b){
+      b.addEventListener('click', function(){
+        dsTab = b.getAttribute('data-dst');
+        renderDSBody();
+      });
+    });
+    document.body.appendChild(dsBackdrop);
+    document.body.appendChild(dsDrawer);
+    renderDSBody();
+  }
+  function toggleDataDrawer(){
+    ensureDataDrawer();
+    var open = !dsDrawer.classList.contains('open');
+    dsDrawer.classList.toggle('open', open);
+    dsBackdrop.classList.toggle('open', open);
+  }
+  function closeDataDrawer(){
+    if (dsDrawer) dsDrawer.classList.remove('open');
+    if (dsBackdrop) dsBackdrop.classList.remove('open');
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
