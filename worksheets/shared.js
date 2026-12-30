@@ -626,47 +626,20 @@
     });
   });
 
-  // Multi-canvas drawing pad
-  document.querySelectorAll('.canvas-shell').forEach(shell => {
-    const canvas = shell.querySelector('canvas.draw-pad');
-    if (!canvas) return;
-    const ctx = canvas.getContext('2d');
-    let drawing = false;
-    let penColor = '#0f172a';
-    ctx.lineCap = 'round';
-    ctx.lineJoin = 'round';
-    ctx.lineWidth = 2.6;
-
-    function getPos(e) {
-      const rect = canvas.getBoundingClientRect();
-      const sx = canvas.width / rect.width;
-      const sy = canvas.height / rect.height;
-      const cx = e.touches ? e.touches[0].clientX : e.clientX;
-      const cy = e.touches ? e.touches[0].clientY : e.clientY;
-      return { x: (cx - rect.left) * sx, y: (cy - rect.top) * sy };
+  // Multi-canvas drawing pad -> upgrade all .canvas-shell pads to Vector Sketchpad v2
+  if (document.querySelector('.canvas-shell')) {
+    const mountPads = () => {
+      if (window.PhySketchpad) window.PhySketchpad.upgradeWorksheetShells(chapterKey);
+    };
+    if (window.PhySketchpad) {
+      mountPads();
+    } else {
+      const spScript = document.createElement('script');
+      spScript.src = '../assets/sketchpad.js';
+      spScript.onload = mountPads;
+      document.head.appendChild(spScript);
     }
-
-    function start(e) { e.preventDefault(); drawing = true; const p = getPos(e); ctx.strokeStyle = penColor; ctx.beginPath(); ctx.moveTo(p.x, p.y); }
-    function move(e) { if (!drawing) return; e.preventDefault(); const p = getPos(e); ctx.lineTo(p.x, p.y); ctx.stroke(); }
-    function stop() { drawing = false; }
-
-    canvas.addEventListener('mousedown', start);
-    canvas.addEventListener('mousemove', move);
-    window.addEventListener('mouseup', stop);
-    canvas.addEventListener('touchstart', start, { passive: false });
-    canvas.addEventListener('touchmove', move, { passive: false });
-    window.addEventListener('touchend', stop);
-
-    shell.querySelectorAll('.pen-dot').forEach(dot => {
-      dot.addEventListener('click', () => {
-        penColor = dot.dataset.color;
-        shell.querySelectorAll('.pen-dot').forEach(d => d.classList.toggle('active', d === dot));
-      });
-    });
-
-    const clearBtn = shell.querySelector('.btn-canvas-clear');
-    if (clearBtn) clearBtn.addEventListener('click', () => ctx.clearRect(0, 0, canvas.width, canvas.height));
-  });
+  }
 
   // Apply initial language
   applyLang(currentLang);

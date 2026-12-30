@@ -18,8 +18,8 @@
     {
       id: 'worksheets',
       icon: '📝',
-      name: '课堂工作纸 (46章)',
-      desc: '各章填空作答、历史最高分、语言与深色主题偏好'
+      name: '课堂工作纸与手写草稿',
+      desc: '46 章填空作答、历史最高分、矢量草稿板笔迹与主题偏好'
     },
     {
       id: 'final',
@@ -51,7 +51,7 @@
 
   function classifyKey(k) {
     if (k === 'mechbank.v2' || k === 'hkdse_formula_hub_v1') return 'bank';
-    if (k && k.indexOf('hkdse_b4_ws_') === 0) return 'worksheets';
+    if (k && (k.indexOf('hkdse_b4_ws_') === 0 || k === 'cindy.phy.pad.v1' || k === 'cindy.phy.pad.prefs.v1')) return 'worksheets';
     if (FINAL_KEYS.indexOf(k) >= 0) return 'final';
     if (k === 'hkdse_phy_studylog_v1') return 'studylog';
     if (k === 'inkEightCh1') return 'starink';
@@ -483,6 +483,13 @@
     }
     if (k.indexOf('hkdse_b4_ws_data_') === 0) {
       return JSON.stringify(mergeWsData(safeParse(curRaw, {}), safeParse(incRaw, {})));
+    }
+    if (k === 'cindy.phy.pad.v1') {
+      var pA = safeParse(curRaw, {}), pB = safeParse(incRaw, {}), pOut = Object.assign({}, pB);
+      Object.keys(pA).forEach(function (pid) {
+        if (!pOut[pid] || ((pA[pid] && pA[pid].t) || 0) >= ((pOut[pid] && pOut[pid].t) || 0)) pOut[pid] = pA[pid];
+      });
+      return JSON.stringify(pOut);
     }
     if (k === 'f5_phy_p1_mastery_v2') {
       return JSON.stringify(mergeMastery(safeParse(curRaw, {}), safeParse(incRaw, {})));

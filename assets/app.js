@@ -26,6 +26,7 @@
     type: qs.get('t') && ORDER.indexOf(qs.get('t')) >= 0 ? qs.get('t') : 'mc',
     idx: 0,
     ans: {},
+    padOpen: {},
     lastWrong: {},
     justGraded: null,
     only: 'all',
@@ -389,8 +390,11 @@
     var host = document.getElementById('content');
     if (!q){ host.innerHTML = '<div class="qcard"><div class="qbody"><p class="para">本章该题型暂无题目。</p></div></div>'; return; }
 
+    if (activePad) { activePad.destroy(); activePad = null; }
     var rec = MB.store.q[q.code] || {};
     var showAns = !!st.ans[q.code];
+    var showPad = !!st.padOpen[q.code];
+    var hasPadInk = !!(window.PhySketchpad && window.PhySketchpad.hasSavedContent('qb_' + q.code));
     var typeCn = TNAME[q.type] || q.type;
     var h = '';
     h += '<div class="qcard">';
@@ -400,6 +404,7 @@
     if (q.marks) h += '<span class="badge mk">' + esc(q.marks) + ' 分</span>';
     if (q.level) h += '<span class="badge lv">' + esc(levelCn(q.level)) + '</span>';
     h += '<span class="sp">';
+    h += '<button class="btn sm' + (showPad ? ' on' : '') + '" id="btnpad" type="button" title="打开矢量草稿板（画受力图/光路/电路与演算，自动保存）">✎ 草稿板' + (hasPadInk ? '<span class="psp-dot-badge"></span>' : '') + '</button>';
     h += '<button class="btn sm" id="btnstar">' + (rec.star ? '★ 已收藏' : '☆ 收藏') + '</button>';
     h += '<button class="btn sm primary" id="btnans">' + (showAns ? '收起答案' : '查看答案') + '</button>';
     h += '</span></div>';
@@ -407,6 +412,7 @@
     h += '<div class="qbody">';
     (q.body || []).forEach(function(b, i){ h += renderBlock(b, i, i < 2); });
     h += '</div>';
+    h += '<div id="padslot" style="padding:0 20px;' + (showPad ? 'margin-bottom:8px' : 'display:none') + '"></div>';
 
     // 生词
     var words = [];
@@ -492,6 +498,15 @@
         if (st.justGraded && st.justGraded.code === q.code && !st.justGraded.ok) st.justGraded = null;
       }
     });
+    var padBtn = document.getElementById('btnpad');
+    if (padBtn) {
+      padBtn.addEventListener('click', function(){
+        st.padOpen[q.code] = !st.padOpen[q.code];
+        syncQuestionPad(q);
+      });
+    }
+    if (st.padOpen[q.code]) syncQuestionPad(q);
+
     document.getElementById('btnstar').addEventListener('click', function(){
       var rec = MB.getQ(q.code);
       rec.star = !rec.star;
@@ -718,6 +733,10 @@
     }
     applyFrac();
     syncAutoNextUI();
+    ensureSketchpadScript(function(){
+      var cq = curQ();
+      if (cq) updatePadBadge(cq.code);
+    });
 
     document.getElementById('typeselect').innerHTML =
       ORDER.filter(function(t){ return (CH.questions[t]||[]).length; })
@@ -877,6 +896,60 @@
   function closeDataDrawer(){
     if (dsDrawer) dsDrawer.classList.remove('open');
     if (dsBackdrop) dsBackdrop.classList.remove('open');
+  }
+
+  // ---------------- 题目矢量草稿板 v2 懒加载与挂载 ----------------
+  var activePad = null;
+  var padScriptCbs = [];
+  var padScriptLoading = false;
+  function ensureSketchpadScript(cb) {
+    if (window.PhySketchpad) { if (cb) cb(); return; }
+    if (cb) padScriptCbs.push(cb);
+    if (padScriptLoading) return;
+    padScriptLoading = true;
+    var sc = document.createElement('script');
+    sc.src = '../../assets/sketchpad.js';
+    sc.onload = function () {
+      var list = padScriptCbs.slice(); padScriptCbs = [];
+      list.forEach(function (fn) { try { fn(); } catch (_) {} });
+    };
+    document.head.appendChild(sc);
+  }
+  function updatePadBadge(code) {
+    var b = document.getElementById('btnpad');
+    if (!b || !window.PhySketchpad) return;
+    var has = window.PhySketchpad.hasSavedContent('qb_' + code);
+    b.innerHTML = '✎ 草稿板' + (has ? '<span class="psp-dot-badge"></span>' : '');
+  }
+  function syncQuestionPad(q) {
+    var slot = document.getElementById('padslot');
+    var b = document.getElementById('btnpad');
+    if (!slot) return;
+    var open = !!st.padOpen[q.code];
+    if (b) b.classList.toggle('on', open);
+    if (!open) {
+      if (activePad) { activePad.destroy(); activePad = null; }
+      slot.style.display = 'none';
+      slot.innerHTML = '';
+      updatePadBadge(q.code);
+      return;
+    }
+    slot.style.display = 'block';
+    slot.style.marginBottom = '8px';
+    ensureSketchpadScript(function () {
+      if (!st.padOpen[q.code] || !slot.isConnected) return;
+      if (activePad) { activePad.destroy(); activePad = null; }
+      slot.innerHTML = '';
+      activePad = window.PhySketchpad.create({
+        id: 'qb_' + q.code,
+        label: q.code,
+        initialHeight: 190,
+        defaultPaper: 'grid',
+        showNote: true,
+        onChange: function () { updatePadBadge(q.code); }
+      });
+      slot.appendChild(activePad.el);
+    });
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
