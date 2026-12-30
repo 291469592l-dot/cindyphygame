@@ -458,6 +458,9 @@
       codes: uniqArr(cp.codes, ip.codes),
       ws: wsMerged
     };
+    if (Array.isArray(cur.redeemed) || Array.isArray(inc.redeemed)) {
+      base.redeemed = uniqArr(cur.redeemed, inc.redeemed);
+    }
     return base;
   }
 

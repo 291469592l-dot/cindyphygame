@@ -79,10 +79,15 @@ dialog{width:min(95%,660px);max-height:92dvh}.pic{width:100%;aspect-ratio:1;back
 .qopt-grid button{text-align:left;padding:10px 12px;line-height:1.45}
 .qtimer{height:6px;background:#0a121f;border-radius:99px;overflow:hidden;margin:8px 0 12px}
 .qtimer i{display:block;height:100%;background:linear-gradient(90deg,#74c8ac,#f2c672);transition:width .2s linear}
+.gift-row{display:flex;gap:8px;margin:12px 0;align-items:center}
+.gift-in{flex:1;min-width:0;padding:9px 12px;border-radius:7px;border:1px solid #6e5a3d;background:#0c1524;color:#fff6df;font:inherit;letter-spacing:1px;outline:none}
+.gift-in:focus{border-color:#ffdb84;box-shadow:0 0 0 2px rgba(255,219,132,.2)}
+.gift-msg{min-height:22px;font-size:13.5px;margin-top:6px;color:#ffb4a2}
+.gift-card{padding:14px 16px;border-radius:10px;border:1px solid #e5bd6c;background:linear-gradient(135deg,#2e2344,#162a42);margin:10px 0;line-height:1.7}
 @media(max-width:560px){.ach-grid,.hk-grid,.qopt-grid{grid-template-columns:1fr}.gal-grid{grid-template-columns:repeat(3,1fr)}}
 @media(prefers-reduced-motion:reduce){.gacha-ring,.gacha-star,.spark-btn{animation:none}}
 </style>
-<main><header><a href="index.html" class="gold">← 物理总控台</a><a class="gold" href="formula-hub.html">📐 常数与公式</a><a class="gold" href="final.html">期末复习</a><div><h1>✧ 星墨旅人</h1><small class=en>IX REALMS　 /　 3.0</small></div><div id=route></div><nav><button data-pwa-install>📲 装到主屏幕</button><button onclick="openSiteBackup()">存档备份</button><button onclick="help()">手记</button><button id=music onclick="bgmToggle()">音乐 开</button><button id=sound onclick="audioToggle()">音效 开</button></nav></header>
+<main><header><a href="index.html" class="gold">← 物理总控台</a><a class="gold" href="formula-hub.html">📐 常数与公式</a><a class="gold" href="final.html">期末复习</a><div><h1>✧ 星墨旅人</h1><small class=en>IX REALMS　 /　 3.0</small></div><div id=route></div><nav><button data-pwa-install>📲 装到主屏幕</button><button onclick="giftModal()">🎁 兑换码</button><button onclick="openSiteBackup()">存档备份</button><button onclick="help()">手记</button><button id=music onclick="bgmToggle()">音乐 开</button><button id=sound onclick="audioToggle()">音效 开</button></nav></header>
 <section><div id=scene><canvas id=cv width=1080 height=360></canvas><div id=cutin aria-hidden=true></div></div><div id=panel></div></section>
 <footer><span>← → / A D 移动　·　空格互动　·　也可点地面或目标</span><span id=saved></span><button onclick="restart()">重新启程</button></footer></main>
 <dialog id=box><div id=story></div><nav id=opts></nav></dialog>
@@ -94,7 +99,30 @@ try{Object.assign(s,JSON.parse(localStorage.getItem(key))||{})}catch{}
 names.push('牛顿','法拉第','居里夫人','爱因斯坦')
 els.push('剑','火','光','风');skills.push('万有引力','电磁感应','镭光','时空曲率')
 colors.push('#406aa7','#d29337','#42b89f','#9261c1');hair.push('#fff2ce','#dd8539','#255858','#dfd4ff');max.push(120,103,92,100)
-s.back??=s.front.map(i=>i^4);s.tix??=10;s.level??=Array(8).fill(1).concat([0,0,0,0]);s.pity??=0;s.four??=0;s.trials??=0;s.ink??=0;s.fast??=false;s.bgm??=true;s.guide??=0
+s.back??=s.front.map(i=>i^4);s.tix??=10;s.level??=Array(8).fill(1).concat([0,0,0,0]);s.pity??=0;s.four??=0;s.trials??=0;s.ink??=0;s.fast??=false;s.bgm??=true;s.guide??=0;if(!Array.isArray(s.redeemed))s.redeemed=[]
+function giftHash(str){let h=2166136261;for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0).toString(16)}
+const GIFT_CODES={
+'a07ecc21':{id:'cindy_bug_hunter_10',tix:10,title:'✦ 致最细心的物理探索家 Cindy',note:'谢谢你敏锐地发现了课堂工作纸的隐藏 Bug，让全站 46 章互动讲义变得更加完美！老师特别为你准备了一份「星轨十连大礼」，祝你在星墨旅途与 HKDSE 物理的世界里一路金光闪闪！'}
+}
+function giftModal(){
+if(fight)return
+say('🎁 专属礼遇兑换码','<p>输入老师赠送的专属兑换码，即可直接领取星轨召唤券等旅途奖励（每个兑换码仅限领取一次）。</p><div class=gift-row><input id=giftCode class=gift-in type=text placeholder="请输入兑换码…" autocomplete=off onkeydown="if(event.key===\'Enter\')redeemGift()">'+btn('✦ 立即兑换','redeemGift()','go')+'</div><div id=giftMsg class=gift-msg></div>',btn('去星轨召唤','hall()')+btn('返回冒险','closeBox()'))
+setTimeout(()=>{let el=$('giftCode');if(el)el.focus()},60)
+}
+function redeemGift(){
+let el=$('giftCode'),msgEl=$('giftMsg')
+let raw=(el?el.value:'').trim().toLowerCase().replace(/\s+/g,'')
+if(!raw){if(msgEl)msgEl.textContent='请先输入兑换码哦～';return}
+let g=GIFT_CODES[giftHash(raw)]
+if(!g){beep(180,.18);if(msgEl)msgEl.textContent='未识别到该兑换码，请检查拼写后再试一次～';return}
+if(!Array.isArray(s.redeemed))s.redeemed=[]
+if(s.redeemed.includes(g.id)){beep(220,.15);if(msgEl)msgEl.textContent='该兑换码已经领取过啦（每个兑换码仅限使用一次哦～）';return}
+s.redeemed.push(g.id)
+s.tix+=g.tix
+save();ui()
+chime([523.25,659.25,783.99,987.77,1046.5,1318.5],.06,.055,.72)
+say('🎉 兑换成功 · 召唤券 +'+g.tix,'<div class=gift-card><h2 class=gold style="font-size:19px;margin-bottom:8px">'+g.title+'</h2><p style="margin:0">'+g.note+'</p></div><p><b style="font-size:17px">✦ 获得：星轨召唤券 × '+g.tix+'</b>（当前共 <b>'+s.tix+'</b> 券，已自动保存）</p>',btn('✦ 立刻去星轨十连！','hall()','go')+btn('返回冒险','closeBox()'))
+}
 const BONDS=[
 {id:'calc',name:'微积分双星',pair:[8,12],desc:'同在前排时，牛顿与莱布尼茨伤害 +20%'},
 {id:'unify',name:'电磁统一',pair:[9,16],desc:'同在前排时，法拉第与麦克斯韦伤害 +20%，且技能额外再削 1 盾'},
@@ -153,7 +181,7 @@ body='<div class="twins">'+pair.map(i=>'<button onclick="detail('+i+')">'+portra
 }
 say('星轨召唤　✦ '+s.tix+' 券',
 '<nav>'+btn('双星 UP','changeBanner(0)',bannerMode===0?'go':'')+btn('📖 学科限定 · HKDSE','changeBanner(1)',bannerMode===1?'go':'')+btn('常驻召唤','changeBanner(2)',bannerMode===2?'go':'')+'</nav>'+body+
-'<p>最多再 '+(80-s.pity)+' 抽出五星　'+(s.firstTen?'':'✦ 首次十连额外赠送牛顿')+'</p><nav>'+btn('单次 · 1 券','draw(1)','',!s.tix)+btn('十连 · 10 券','draw(10)','go',s.tix<10)+'</nav><details><summary>概率、保底与轮换日历</summary>五星 2%，四星 18%，三星星墨 80%。同组均分。双星池与 HKDSE 学科限定池共享 80 抽五星、10 抽四星保底及限定大保底（歪牛顿或爱因斯坦后下次限定池必出当期 UP / 定轨巨匠）。常驻五星为牛顿和爱因斯坦。赠卡独立结算。重复升阶，每阶每击 +2，满 6 阶转为 5 星墨。<p>双星池按设备时间每 21 天轮换，四期循环。</p>'+pairs.map((_,i)=>stamp(opened+i)+'　'+duet(opened+i).map(j=>names[j]).join(' × ')).join('<br>')+'</details><p>四星伙伴 · 星墨 '+s.ink+'</p><div class=cards>'+pool.slice(2).map(i=>tile(i,'detail('+i+')')).join('')+'</div><p>五星图鉴（10 位 · 含 HKDSE 学科巨匠）</p><div class=cards>'+[8,11,12,13,14,15,16,17,18,19].map(i=>tile(i,'detail('+i+')')).join('')+'</div>',btn('返回冒险','closeBox()'));$('box').scrollTop=0
+'<p>最多再 '+(80-s.pity)+' 抽出五星　'+(s.firstTen?'':'✦ 首次十连额外赠送牛顿')+'</p><nav>'+btn('单次 · 1 券','draw(1)','',!s.tix)+btn('十连 · 10 券','draw(10)','go',s.tix<10)+btn('🎁 输入兑换码','giftModal()')+'</nav><details><summary>概率、保底与轮换日历</summary>五星 2%，四星 18%，三星星墨 80%。同组均分。双星池与 HKDSE 学科限定池共享 80 抽五星、10 抽四星保底及限定大保底（歪牛顿或爱因斯坦后下次限定池必出当期 UP / 定轨巨匠）。常驻五星为牛顿和爱因斯坦。赠卡独立结算。重复升阶，每阶每击 +2，满 6 阶转为 5 星墨。<p>双星池按设备时间每 21 天轮换，四期循环。</p>'+pairs.map((_,i)=>stamp(opened+i)+'　'+duet(opened+i).map(j=>names[j]).join(' × ')).join('<br>')+'</details><p>四星伙伴 · 星墨 '+s.ink+'</p><div class=cards>'+pool.slice(2).map(i=>tile(i,'detail('+i+')')).join('')+'</div><p>五星图鉴（10 位 · 含 HKDSE 学科巨匠）</p><div class=cards>'+[8,11,12,13,14,15,16,17,18,19].map(i=>tile(i,'detail('+i+')')).join('')+'</div>',btn('返回冒险','closeBox()'));$('box').scrollTop=0
 }
 function detail(i){
 let owned=s.level[i],field=lineup().includes(i)
