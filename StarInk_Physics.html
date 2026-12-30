@@ -1,4 +1,4 @@
-<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101725"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="星墨物理"><link rel="manifest" href="manifest.json"><link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png"><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png"><title>星墨旅人 3.0 · 旅途剧场</title>
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101725"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="星墨物理"><link rel="manifest" href="manifest.json"><link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png"><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png"><title>星墨旅人 3.2 · 速度轴回合制</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 55% 10%,#253546,#101725 48%,#070d17);color:#ede4ce;font:15px/1.55 system-ui,"Microsoft YaHei";min-height:100vh}main{max-width:1140px;margin:auto;padding:1vw 2vw}header,footer,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}header{padding:12px 0}h1,h2,p{margin:0}h1,h2{font-family:serif;letter-spacing:3px;font-weight:500}h1{font-size:26px}h2{font-size:21px}small,.muted{color:#a0b1c5;font-size:13px}b,.gold{color:#efca85}small.en{letter-spacing:4px;color:#cfb884;font:11px Georgia;letter-spacing:3px}button{font:inherit;cursor:pointer;color:#ede4ce;border:1px solid #435365;border-radius:5px;padding:7px 14px;background:linear-gradient(#263447,#192434);touch-action:manipulation}button:hover,button.on{border-color:#e0b977;color:#ffdf9d;background:#384053}button:disabled{opacity:.45;cursor:default}.go{background:linear-gradient(120deg,#ffe2a6,#d9aa63);color:#31251b;font-weight:bold;border-color:#ffe3aa}section{border:1px solid #766449;border-radius:9px;overflow:hidden;background:#111c2af2;box-shadow:0 14px 48px #03091488}canvas{width:100%;display:block;touch-action:none;cursor:pointer}#panel{padding:17px 22px;border-top:1px solid #95754c}#panel p{margin:7px 0 13px}nav{justify-content:flex-start}.team{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:12px 0}.pair{padding:10px;background:#1b283a;border:1px solid #38485b;border-radius:7px}.pair button{padding:5px 7px;font-size:13px}.pair nav{gap:4px;margin-top:6px}.hp{background:#0c1420;height:5px;margin:5px 0 9px;border-radius:4px;overflow:hidden}.hp i{display:block;height:100%;background:#74c8ac}footer{margin-top:14px;color:#99abbb;font-size:13px}dialog{background:#142131;color:#eee3c8;border:1px solid #a78654;border-radius:9px;width:min(92%,550px);padding:24px}dialog::backdrop{background:#060d19bf}dialog p{margin:14px 0}#route{display:flex;gap:10px;align-items:center}#route span{color:#8997ab;font-size:13px}#route .lit{color:#f3ce86}.stat{font-size:14px;color:#eec989}#log{color:#b9d3e3;font-size:14px} @media(max-width:760px){.team{grid-template-columns:1fr 1fr;gap:5px}.pair{padding:7px}main{padding:7px}#panel{padding:11px}h1{font-size:21px}h2{font-size:18px}body{font-size:14px}button{padding:7px 10px}header{padding:5px 0 9px}small.en{display:none}#route{order:3;width:100%;justify-content:center}#scene{overflow:hidden}canvas{width:150%;max-width:none}footer{font-size:12px}}
 dialog{width:min(95%,660px);max-height:92dvh}.pic{width:100%;aspect-ratio:1;background-size:202% 202%;border-radius:5px}.science{background-image:url(assets/starink/science.webp)}.poet{background-size:303% 202%;background-image:url(assets/starink/poet.webp)}.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0;text-align:center}.tile{padding:4px;width:100%;font-size:13px;animation:arrive .55s both}.r5{color:#ffdb84;border-color:#ffca61}.r4{color:#e0b2ff;border-color:#b790f9}.r3{color:#8dceff}.gem{display:grid;place-items:center;background:radial-gradient(#3179ab,#132546);font-size:36px}.banner{display:flex;align-items:center;gap:16px;margin:12px 0;background:linear-gradient(115deg,#423362,#192437);padding:12px;border-radius:8px}.banner .pic{width:36%;flex-shrink:0}.show{text-align:center;font-size:20px}.show .pic{width:min(95%,45vh);margin:20px auto;box-shadow:0 0 46px #ffbe5488;border:2px solid #ffe4a1;animation:arrive .9s both}@keyframes arrive{from{opacity:.25;transform:scale(.75);filter:brightness(3)}}@media(max-width:540px){.cards{grid-template-columns:repeat(3,1fr)}dialog{padding:12px}} .twins{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}.twins button{padding:6px;background:linear-gradient(135deg,#322542,#152338);border-color:#a47b46}.twins .pic{margin-bottom:6px}.twins b{font-size:18px}.duet{background-image:url(assets/starink/duet.webp)}.masters{background-image:url(assets/starink/masters.webp)}.vista{height:clamp(95px,19vh,175px);background-size:100% 300%;margin:14px 0;border:1px solid #796042;border-radius:6px}.mapgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}.mapgrid button{font-size:14px;padding:6px 2px}#story .row{padding:5px;border-bottom:1px solid #34404e}#opts{margin-top:12px}#story nav{margin:10px 0}#box{scrollbar-color:#977c51 #172233}.gala{background-image:url(assets/starink/gala.webp);background-size:403% 403%}.workpic{float:right;width:94px;margin:6px}#box .skit{margin:12px 0 8px;padding:14px 16px;border-radius:10px;background:radial-gradient(ellipse at 100% 10%,#4b3656,transparent 65%),linear-gradient(120deg,#10182e,#1c3143);border:1px solid #95744e;box-shadow:none;overflow:visible}
@@ -90,10 +90,30 @@ dialog{width:min(95%,660px);max-height:92dvh}.pic{width:100%;aspect-ratio:1;back
 .gift-in:focus{border-color:#ffdb84;box-shadow:0 0 0 2px rgba(255,219,132,.2)}
 .gift-msg{min-height:22px;font-size:13.5px;margin-top:6px;color:#ffb4a2}
 .gift-card{padding:14px 16px;border-radius:10px;border:1px solid #e5bd6c;background:linear-gradient(135deg,#2e2344,#162a42);margin:10px 0;line-height:1.7}
-@media(max-width:560px){.ach-grid,.hk-grid,.qopt-grid{grid-template-columns:1fr}.gal-grid{grid-template-columns:repeat(3,1fr)}}
-@media(prefers-reduced-motion:reduce){.gacha-ring,.gacha-star,.spark-btn{animation:none}}
+.turn-box{margin:8px 0 6px;padding:8px 10px;border-radius:9px;background:#0d1626;border:1px solid #30425a}
+.turn-row{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.turn-row+.turn-row{margin-top:6px;padding-top:6px;border-top:1px dashed #243449;opacity:.82}
+.turn-lbl{font-size:11px;font-weight:700;letter-spacing:1px;color:#cfb884;flex:0 0 auto;margin-right:2px}
+.turn-chip{display:inline-flex;align-items:center;gap:4px;padding:3px 8px;border-radius:999px;font-size:12px;background:#1a2940;border:1px solid #3b4f6b;color:#eef4fb;transition:.15s}
+.turn-chip.foe{background:linear-gradient(120deg,#4a1e2e,#2c1928);border-color:#d96b6b;color:#ffd5d5}
+.turn-chip.foe.heavy{border-color:#ff9b54;box-shadow:0 0 10px rgba(255,130,67,.35)}
+.turn-chip.prio{border-color:#ffd87a;background:linear-gradient(120deg,#3d2f4e,#1f344d);color:#fff2c2}
+.turn-chip.now{border-color:#ffe48f;box-shadow:0 0 14px rgba(255,224,130,.65);transform:scale(1.06);font-weight:700}
+.turn-chip.done{opacity:.38;text-decoration:line-through}
+.turn-chip.brk{opacity:.55;text-decoration:line-through;border-color:#ffdc77;color:#ffd982}
+.turn-chip small{font-size:10.5px;opacity:.8}
+.turn-arr{color:#5e738f;font-size:11px}
+.spd-tag{font-size:11px;color:#8de3cf;margin-left:5px}
+.prio-tag{display:inline-block;font-size:10.5px;padding:0 5px;border-radius:999px;background:linear-gradient(120deg,#7c3aed,#2563eb);color:#fff;font-weight:700;margin-left:4px;vertical-align:1px}
+.pair.boost-1{box-shadow:0 0 10px rgba(255,214,112,.22);border-color:#b89754}
+.pair.boost-2{box-shadow:0 0 16px rgba(255,214,112,.38);border-color:#e5bd6c}
+.pair.boost-3{box-shadow:0 0 22px rgba(255,218,120,.62),inset 0 0 14px rgba(255,220,125,.14);border-color:#ffe48f;animation:bPulse 1.5s ease-in-out infinite}
+@keyframes bPulse{0%,100%{box-shadow:0 0 18px rgba(255,218,120,.5)}50%{box-shadow:0 0 28px rgba(255,228,140,.85)}}
+.wk-pill{display:inline-flex;align-items:center;gap:2px;padding:1px 7px;border-radius:999px;background:#26344a;border:1px solid #d9b466;color:#ffe6a1;font-size:12px;margin-left:3px}
+@media(max-width:560px){.ach-grid,.hk-grid,.qopt-grid{grid-template-columns:1fr}.gal-grid{grid-template-columns:repeat(3,1fr)}.turn-chip{font-size:11px;padding:2px 6px}}
+@media(prefers-reduced-motion:reduce){.gacha-ring,.gacha-star,.spark-btn,.pair.boost-3{animation:none}}
 </style>
-<main><header><a href="index.html" class="gold">← 物理总控台</a><a class="gold" href="formula-hub.html">📐 常数与公式</a><a class="gold" href="final.html">期末复习</a><div><h1>✧ 星墨旅人</h1><small class=en>IX REALMS　 /　 3.0</small></div><div id=route></div><nav><button data-pwa-install>📲 装到主屏幕</button><button onclick="giftModal()">🎁 兑换码</button><button onclick="openSiteBackup()">存档备份</button><button onclick="help()">手记</button><button id=music onclick="bgmToggle()">音乐 开</button><button id=sound onclick="audioToggle()">音效 开</button></nav></header>
+<main><header><a href="index.html" class="gold">← 物理总控台</a><a class="gold" href="formula-hub.html">📐 常数与公式</a><a class="gold" href="final.html">期末复习</a><div><h1>✧ 星墨旅人</h1><small class=en>IX REALMS　 /　 3.2</small></div><div id=route></div><nav><button data-pwa-install>📲 装到主屏幕</button><button onclick="giftModal()">🎁 兑换码</button><button onclick="openSiteBackup()">存档备份</button><button onclick="help()">手记</button><button id=music onclick="bgmToggle()">音乐 开</button><button id=sound onclick="audioToggle()">音效 开</button></nav></header>
 <section><div id=scene><canvas id=cv width=1080 height=360></canvas><div id=cutin aria-hidden=true></div></div><div id=panel></div></section>
 <footer><span>← → / A D 移动　·　空格互动　·　也可点地面或目标</span><span id=saved></span><button onclick="restart()">重新启程</button></footer></main>
 <dialog id=box><div id=story></div><nav id=opts></nav></dialog>
@@ -198,7 +218,7 @@ function upgrade(i,from='detail'){if(s.ink>=10&&s.level[i]<6){s.ink-=10;s.level[
 function equip(i,j){if(fight||!s.level[i]||lineup().includes(i))return;(j<4?s.front:s.back)[j%4]=i;save();ui();detail(i)}
 function team(){say('八人编队','点选任意两位互换位置。替补也可以换入。<div id=slots></div><div id=teamBonds></div>',btn('完成','closeBox()','go'));let a=-1
 function show(){let ids=lineup().concat(names.map((_,i)=>i).filter(i=>s.level[i]&&!lineup().includes(i)))
-$('slots').innerHTML=ids.map((i,j)=>(j%4===0?'<p>'+['前排','后排','替补'][j/4]+'</p>':'')+btn(names[i]+' · '+els[i]+' · '+(s.level[i]>=6?'满阶':s.level[i]+'阶'),'',a===j?'on':'')).join(' ')
+$('slots').innerHTML=ids.map((i,j)=>(j%4===0?'<p>'+['前排','后排','替补'][j/4]+'</p>':'')+btn(names[i]+' · '+els[i]+' · '+(s.level[i]>=6?'满阶':s.level[i]+'阶')+' ⚡'+unitSpd(i),'',a===j?'on':'')).join(' ')
 $('teamBonds').innerHTML=bondListHtml()
 $('slots').querySelectorAll('button').forEach((b,j)=>b.onclick=()=>{if(a<0)a=j;else{[ids[a],ids[j]]=[ids[j],ids[a]];s.front=ids.slice(0,4);s.back=ids.slice(4,8);a=-1;save();ui()}show()})}show()}
 function award(i,prefix){
@@ -322,10 +342,14 @@ const letters=['我曾把决斗书写了三遍。最后那封寄给了昨天的�
 const defaultJobs=[0,1,2,3,0,2,1,3,0,3,2,1,0,2,3,1,1,3,2,0]
 s.world??={chapter:0,tower:0,bag:[],dust:0,heroes:names.map((_,i)=>({xp:0,bond:0,job:defaultJobs[i]||0,gear:[null,null,null],path:0,limit:0}))}
 while(s.world.heroes.length<20)s.world.heroes.push({xp:0,bond:0,job:defaultJobs[s.world.heroes.length]||0,gear:[null,null,null],path:0,limit:0})
+const BASE_SPD=[118,134,104,98,124,122,96,100,114,116,108,130,106,94,126,88,92,132,110,112]
+const EL_ICO={剑:'⚔️',火:'🔥',风:'🌪️',光:'✨'}
+const accSpd=g=>g&&g.j===2?3+g.q*4+(g.ref||0)*2:0
+const unitSpd=i=>(BASE_SPD[i]||100)+accSpd(H(i).gear[2])
 const W=()=>s.world,H=i=>W().heroes[i],lv=i=>Math.min(20+20*H(i).limit,1+Math.floor(H(i).xp/60)),gear=(i,j)=>H(i).gear[j]?.v||0
 function attack(i,k,f){let h=H(i);return (lv(i)-1)*.55+gear(i,0)+(h.path===1?5:0)+Math.floor(h.bond/10)}
 function bonus(i,k,f){let j=H(i).job;return (j===0&&f.broken?1.25:j===1&&k||j===3&&!k?1.2:1)*(1+gear(i,2)/100)}
-function equipName(g){return g?'<span style="color:'+tint[g.q]+'">'+qualities[g.q]+' · '+g.name+(g.ref?' +'+g.ref+'阶':'')+' (+'+g.v+(g.j===2?'%':'')+')</span>':'空'}
+function equipName(g){return g?'<span style="color:'+tint[g.q]+'">'+qualities[g.q]+' · '+g.name+(g.ref?' +'+g.ref+'阶':'')+' (+'+g.v+(g.j===2?'% · ⚡+'+accSpd(g)+'速':'')+')</span>':'空'}
 function loot(n,rare){
 let j=Math.floor(Math.random()*3),r=Math.random(),q=rare?3:r<.07?3:r<.27?2:r<.6?1:0
 let g={j,q,v:Math.ceil((2+q*3+n/5)*(j===1?.65:1)),name:[['霜刃','月弓','银羽笔'],['锁子甲','星纱衣','龙鳞袍'],['海蓝石','旅人戒','霞光坠']][j][Math.floor(Math.random()*3)]}
@@ -341,7 +365,7 @@ function outfit(i){H(i).dress=!H(i).dress;save();roster(i)}
 function roster(i=s.front[0]){
 let h=H(i),l=lv(i),cap=20+h.limit*20
 let lowCnt=W().bag.filter(g=>g.q<=1).length
-say('旅团工坊　·　'+W().dust+' 星砂　·　'+s.ink+' 星墨','<nav>'+lineup().concat(names.map((_,j)=>j).filter(j=>s.level[j]&&!lineup().includes(j))).map(j=>btn(names[j]+(s.level[j]>=6?' 满':s.level[j]>1?' '+s.level[j]+'阶':''),'roster('+j+')',i===j?'on':'')).join('')+'</nav><div class="workpic">'+castPic(i)+'</div><p><b>'+names[i]+'　Lv.'+l+' / '+cap+'　'+(s.level[i]>=6?'✦ 满阶':s.level[i]+'/6 阶')+'（每击 +'+2*(s.level[i]-1)+' 伤）　'+jobs[h.job]+'</b><br>经验 '+h.xp+'　·　'+skills[i]+'　·　'+talents[h.job]+'<br>羁绊 '+h.bond+' / 50　每 10 点攻击 +1</p>'+bondOf(i)+btn(s.level[i]>=6?'已满阶':'升阶 · 10 星墨','upgrade('+i+',\'roster\')','',s.ink<10||s.level[i]>=6)+btn('舞会故事与礼服 · 10 羁绊','gala('+i+')','',h.bond<10)+btn('私人信件 · 3 羁绊','letter('+i+')','',h.bond<3)+btn('突破 · 5 星砂','limit('+i+')','',l<cap||cap>=80||W().dust<5)+btn(s.guide===i?'✦ 当前看板向导':'设为看板向导','setGuide('+i+',true)',s.guide===i?'on':'')+'<p>天赋 · 可自由切换</p>'+['强袭 +5 攻击','守护 −4 受伤','蓄势 +1 初始 BP'].map((x,j)=>btn(x,'pathway('+i+','+(j+1)+')',h.path===j+1?'on':'',l<3)).join(' ')+'<p>装备 · 武器加攻，防具减伤，饰品增伤（每件可用 3 星砂精炼，上限 +5）</p><nav>'+btn('✨ 一键穿戴最强装备','autoEquip('+i+')','go',!W().bag.length)+btn('♻️ 一键分解蓝/绿装 ('+lowCnt+')','salvageLow('+i+')','',!lowCnt)+'</nav>'+slots.map((x,j)=>{let g=h.gear[j],canRef=g&&(g.ref||0)<5&&W().dust>=3;return '<div class=row><span>'+x+' '+equipName(g)+'</span><span>'+(g?btn('🔥 精炼 3砂','refineGear('+i+','+j+')','',!canRef)+' ':'')+btn('更换','bag('+i+','+j+')')+'</span></div>'}).join('')+'<p><small>每胜获得经验和装备。天赋 3 级开放，20 / 40 / 60 级可突破。行囊可放 60 件，多余掉落自动分解。</small></p>',btn('返回','closeBox()'));$('box').scrollTop=0}
+say('旅团工坊　·　'+W().dust+' 星砂　·　'+s.ink+' 星墨','<nav>'+lineup().concat(names.map((_,j)=>j).filter(j=>s.level[j]&&!lineup().includes(j))).map(j=>btn(names[j]+(s.level[j]>=6?' 满':s.level[j]>1?' '+s.level[j]+'阶':''),'roster('+j+')',i===j?'on':'')).join('')+'</nav><div class="workpic">'+castPic(i)+'</div><p><b>'+names[i]+'　Lv.'+l+' / '+cap+'　'+(s.level[i]>=6?'✦ 满阶':s.level[i]+'/6 阶')+'（每击 +'+2*(s.level[i]-1)+' 伤）　⚡速度 '+unitSpd(i)+'　'+jobs[h.job]+'</b><br>经验 '+h.xp+'　·　'+skills[i]+'　·　'+talents[h.job]+'<br>羁绊 '+h.bond+' / 50　每 10 点攻击 +1'+(accSpd(h.gear[2])?'　·　饰品提速 +'+accSpd(h.gear[2]):'')+'</p>'+bondOf(i)+btn(s.level[i]>=6?'已满阶':'升阶 · 10 星墨','upgrade('+i+',\'roster\')','',s.ink<10||s.level[i]>=6)+btn('舞会故事与礼服 · 10 羁绊','gala('+i+')','',h.bond<10)+btn('私人信件 · 3 羁绊','letter('+i+')','',h.bond<3)+btn('突破 · 5 星砂','limit('+i+')','',l<cap||cap>=80||W().dust<5)+btn(s.guide===i?'✦ 当前看板向导':'设为看板向导','setGuide('+i+',true)',s.guide===i?'on':'')+'<p>天赋 · 可自由切换</p>'+['强袭 +5 攻击','守护 −4 受伤','蓄势 +1 初始 BP'].map((x,j)=>btn(x,'pathway('+i+','+(j+1)+')',h.path===j+1?'on':'',l<3)).join(' ')+'<p>装备 · 武器加攻，防具减伤，饰品增伤（每件可用 3 星砂精炼，上限 +5）</p><nav>'+btn('✨ 一键穿戴最强装备','autoEquip('+i+')','go',!W().bag.length)+btn('♻️ 一键分解蓝/绿装 ('+lowCnt+')','salvageLow('+i+')','',!lowCnt)+'</nav>'+slots.map((x,j)=>{let g=h.gear[j],canRef=g&&(g.ref||0)<5&&W().dust>=3;return '<div class=row><span>'+x+' '+equipName(g)+'</span><span>'+(g?btn('🔥 精炼 3砂','refineGear('+i+','+j+')','',!canRef)+' ':'')+btn('更换','bag('+i+','+j+')')+'</span></div>'}).join('')+'<p><small>每胜获得经验和装备。天赋 3 级开放，20 / 40 / 60 级可突破。行囊可放 60 件，多余掉落自动分解。</small></p>',btn('返回','closeBox()'));$('box').scrollTop=0}
 function autoEquip(i){
 let h=H(i),changed=0
 for(let j=0;j<3;j++){
@@ -380,7 +404,7 @@ let ownedCnt=all.filter(i=>s.level[i]>0).length
 say('🖼️ 旅团画廊 · '+ownedCnt+' / '+names.length,'<nav>'+[['all','全员 (20)'],['owned','已结缘 ('+ownedCnt+')'],['r5','五星巨匠 (10)'],['poet','浪漫诗人 (8)'],['sci','科学学者 (12)']].map(([k,t])=>btn(t,"gallery('"+k+"')",filter===k?'on':'')).join('')+'</nav><div class=gal-grid>'+list.map(i=>{let own=s.level[i]>0;return '<button type=button class="gal-item '+(rar(i)===5?'r5':'')+(own?'':' locked')+'" onclick="'+(own?'profile('+i+')':'detail('+i+')')+'">'+(own?rankBadge(i):'')+castPic(i)+'<b>'+names[i]+'</b><br><small>'+(own?(s.guide===i?'✦ 看板向导':els[i]+' · Lv.'+lv(i)):'未结缘')+'</small></button>'}).join('')+'</div>',btn('返回冒险','closeBox()','go'));$('box').scrollTop=0}
 function profile(i){
 let h=H(i),owned=s.level[i]
-say(names[i]+' · 旅途档案','<div class=banner>'+castPic(i)+'<div><b>'+names[i]+'　'+('★'.repeat(rar(i)))+'</b><br><small>'+els[i]+'系 · '+skills[i]+' · '+jobs[h.job]+' · Lv.'+lv(i)+' · '+(owned>=6?'✦ 满阶':owned+'/6 阶')+'（每击 +'+2*(owned-1)+' 伤）· 羁绊 '+h.bond+'/50</small><p style="margin:8px 0">「'+intro[i]+'」</p></div></div>'+bondOf(i)+'<nav>'+btn(s.guide===i?'✦ 当前看板向导':'设为看板向导','setGuide('+i+')',s.guide===i?'on':'go')+btn(owned>=6?'已满阶':'升阶 · 10 星墨（现有 '+s.ink+'）','upgrade('+i+',\'profile\')','',s.ink<10||owned>=6)+(h.bond>=10?btn(h.dress?'切回常服立绘':'切换舞会礼服','H('+i+').dress=!H('+i+').dress;save();ui();profile('+i+')'):'')+btn('前往工坊培养','roster('+i+')')+'</nav><div class=qcard><b>✉️ 给 Cindy 的私人信件（3 羁绊）</b><p>'+(h.bond>=3?'「'+letters[i]+'」':'<small>再并肩战斗 '+(3-h.bond)+' 场即可拆封。</small>')+'</p></div><div class=qcard><b>💃 星灯舞会故事（10 羁绊）</b><p>'+(h.bond>=10?tales[i]:'<small>再并肩战斗 '+(10-h.bond)+' 场即可解锁舞会故事与礼服。</small>')+'</p></div>',btn('返回画廊','gallery()')+btn('返回冒险','closeBox()','go'));$('box').scrollTop=0}
+say(names[i]+' · 旅途档案','<div class=banner>'+castPic(i)+'<div><b>'+names[i]+'　'+('★'.repeat(rar(i)))+'</b><br><small>'+els[i]+'系 · '+skills[i]+' · '+jobs[h.job]+' · Lv.'+lv(i)+' · ⚡速度 '+unitSpd(i)+' · '+(owned>=6?'✦ 满阶':owned+'/6 阶')+'（每击 +'+2*(owned-1)+' 伤）· 羁绊 '+h.bond+'/50</small><p style="margin:8px 0">「'+intro[i]+'」</p></div></div>'+bondOf(i)+'<nav>'+btn(s.guide===i?'✦ 当前看板向导':'设为看板向导','setGuide('+i+')',s.guide===i?'on':'go')+btn(owned>=6?'已满阶':'升阶 · 10 星墨（现有 '+s.ink+'）','upgrade('+i+',\'profile\')','',s.ink<10||owned>=6)+(h.bond>=10?btn(h.dress?'切回常服立绘':'切换舞会礼服','H('+i+').dress=!H('+i+').dress;save();ui();profile('+i+')'):'')+btn('前往工坊培养','roster('+i+')')+'</nav><div class=qcard><b>✉️ 给 Cindy 的私人信件（3 羁绊）</b><p>'+(h.bond>=3?'「'+letters[i]+'」':'<small>再并肩战斗 '+(3-h.bond)+' 场即可拆封。</small>')+'</p></div><div class=qcard><b>💃 星灯舞会故事（10 羁绊）</b><p>'+(h.bond>=10?tales[i]:'<small>再并肩战斗 '+(10-h.bond)+' 场即可解锁舞会故事与礼服。</small>')+'</p></div>',btn('返回画廊','gallery()')+btn('返回冒险','closeBox()','go'));$('box').scrollTop=0}
 function letter(i){say(names[i]+' · 给 Cindy','「'+letters[i]+'」<p>与你并肩的第 '+H(i).bond+' 点羁绊。</p>',btn('收好信件','roster('+i+')'))}
 function pathway(i,n){H(i).path=n;save();roster(i)}
 function limit(i){if(W().dust>=5&&H(i).limit<3&&lv(i)>=20*(1+H(i).limit)){H(i).limit++;W().dust-=5;save()}roster(i)}
@@ -589,7 +613,7 @@ function say(title,text,actions=btn('继续','closeBox()','go')){move=0;target=a
 function closeBox(){clearInterval(quizTimer);activeQuiz=null;$('box').close()}
 $('box').addEventListener('close',()=>{clearInterval(quizTimer);activeQuiz=null})
 function restart(){if(confirm('清除全部章节、卡片、装备及物理领券记录，重新开始？')){localStorage.removeItem(key);location.reload()}}
-function help(){say('旅行手记 · 第一章','午夜，钟楼吞掉了全镇的名字。到藏书馆找柯勒律治，穿过森林，夺回钟声。<br><br>点场景标记会自动走近互动。鸣钟后从星轨地图推进第 2–30 章，旅团工坊中可以更换装备和天赋。每战胜利增加上阵成员羁绊，3 点解锁来信，10 点解锁舞会。<br><br>星穹塔首层在击败第一名守卫后开放。每逢十层首通和区域末章首通可获 1 券，重练只给成长资源。每组前后两人共用一次行动，换位后由新前排行动，后排每回合回复 12 HP。<br><br>命中弱点每击削 1 盾。普攻消耗 1 BP 多打一下，最多追加三击。技能命中一次，伤害更高。夜莺和花海治疗全队。未花 BP 的角色回合后 +1 BP，上限 5。<br><br>破盾会打断敌人，直到下一回合结束前伤害翻倍。留意夜枭换盾后的弱点。落败可回镇免费休整，保留探索收获。')}
+function help(){say('旅行手记 · 3.2 速度轴版','午夜，钟楼吞掉了全镇的名字。到藏书馆找柯勒律治，穿过森林，夺回钟声。<br><br><b>⚡ 速度轴回合制（歧路旅人风格）</b><br>每位伙伴与敌人都拥有<b>速度值 SPD</b>（饰品可额外提速）。战斗上方会实时展示<b>「本回合行动条」</b>与<b>「下回合预告」</b>：点 ⇅ 换位、选技能或蓄力 BP 时，行动条会即时重排！<br><br><b>💥 抢先破盾打断 & 治疗/奥义先制</b><br>在敌人出手前击碎护盾（BREAK），会<b>当场打断敌人本回合剩余全部行动</b>，且下回合继续眩晕（整整两轮 2× 爆发窗口！）。敌人破盾醒来时下回合会「苏醒首动」。<br>释放<b>治疗技能</b>或<b>满 3 BP 奥义</b>会自动触发<b>⚡先制</b>，强制插队到本回合最前排出手！首领 Boss 拥有<b>每回合 2 动</b>，趁第二动重击前抢先破盾可化险为夷。<br><br>未花 BP 的角色回合后 +1 BP（上限 5），后排每回合回复 12 HP。点场景标记自动走近互动，鸣钟后可推进 30 章星轨地图与 100 层星穹塔。')}
 function objects(){let a=s.z===0?[[270,'藏书馆'],[570,'旅店'],[798,'铁匠铺'],[1005,'去森林']]:s.z===1?[[68,'回镇'],[1000,'进钟楼']]:[[72,'回森林'],[907,'鸣钟']]
 if(s.z===1&&!s.chest)a.push([490,'宝箱'])
 if(s.joined&&s.kills<3&&s.z===(s.kills<2?1:2))a.push([[310,753,663][s.kills],foes[s.kills]])
@@ -692,8 +716,54 @@ ui()
 say(pick<0?'⏳ 思考超时（无惩罚）':'💡 差点就想到了（无惩罚）','<p>正确答案：<b>'+['A','B','C','D'][q[3]]+'. '+q[2][q[3]]+'</b></p><p>'+q[4]+'</p><p class=muted>记住这个知识点，本场战斗不受任何惩罚，继续加油！</p>',btn('返回战斗','closeBox()','go'))
 }}
 
-function battle(trial=false){stopAuto();move=0;auto=target=null;let i=trial?2:s.kills,h=trial?1050+100*Math.min(s.trials,10):[205,340,980][i];let bp=names.map((_,a)=>H(a).path===3?3:2);if(hasBond('rom',null,false)){bp[0]=Math.min(5,bp[0]+1);bp[1]=Math.min(5,bp[1]+1)}fight={trial,i,h,max:h,shield:[4,5,7][i],weak:weak[i],round:1,broken:0,bp,plan:[0,0,0,0],boost:[0,0,0,0],pot:false,sparkUsed:false,interrupted:false};msg='选择四组行动，再按「开始回合」。';save();beep(150,.5);syncBgm();ui()}
-function intent(){let f=fight;return f.broken?'眩晕中':f.interrupted?'重击已被灵感打断 · 轻击 '+Math.max(1,Math.round(strikePower(f)*.45)):(f.round%(f.rule===4?2:3)===0?'蓄力重击':'墨雨')+' · 前排 '+strikePower(f)}
+function battle(trial=false){stopAuto();move=0;auto=target=null;let i=trial?2:s.kills,h=trial?1050+100*Math.min(s.trials,10):[205,340,980][i];let bp=names.map((_,a)=>H(a).path===3?3:2);if(hasBond('rom',null,false)){bp[0]=Math.min(5,bp[0]+1);bp[1]=Math.min(5,bp[1]+1)}fight={trial,i,h,max:h,shield:[4,5,7][i],weak:weak[i],round:1,broken:0,wakeFirst:false,queue:null,step:-1,bp,plan:[0,0,0,0],boost:[0,0,0,0],pot:false,sparkUsed:false,interrupted:false};msg='观察上方速度行动条，规划破盾与先制后再点「开始回合」。';save();beep(150,.5);syncBgm();ui()}
+const enemySpd=f=>f.d?Math.min(130,108+Math.floor(f.d*.6)+(f.boss?6:0)):[109,113,120][f.i]
+const isHeavyRound=f=>f.round%(f.rule===4?2:3)===0
+const isMultiAct=f=>!!(f.boss||(!f.d&&f.i===2)||f.trial)
+const isPriority=(j,f)=>{let i=s.front[j];return !!(f.plan[j]&&(f.boost[j]===3||[2,5,10,13].includes(i)))}
+function buildTurnOrder(f){
+let q=[]
+s.front.forEach((i,j)=>{if(s.hp[i]>0)q.push({kind:'hero',slot:j,id:i,spd:unitSpd(i),prio:isPriority(j,f)?1:0,done:false})})
+if(!f.broken){
+let es=enemySpd(f),heavy=isHeavyRound(f)
+if(isMultiAct(f)){
+q.push({kind:'enemy',act:0,heavy:false,spd:es,prio:f.wakeFirst?2:0,done:false,broken:false})
+q.push({kind:'enemy',act:1,heavy,spd:es-18,prio:0,done:false,broken:false})
+}else q.push({kind:'enemy',act:0,heavy,spd:es,prio:f.wakeFirst?2:0,done:false,broken:false})
+}
+q.sort((a,b)=>b.prio-a.prio||b.spd-a.spd||(a.kind==='hero'?-1:1))
+return q
+}
+function buildNextOrder(f){
+let q=[]
+s.front.forEach((i,j)=>{if(s.hp[i]>0)q.push({kind:'hero',id:i,spd:unitSpd(i),prio:0})})
+if(f.broken>=2)return {stun:true,q:q.sort((a,b)=>b.spd-a.spd)}
+let nextWake=f.broken===1
+let es=enemySpd(f),nextHeavy=(f.round+1)%(f.rule===4?2:3)===0
+if(isMultiAct(f)){
+q.push({kind:'enemy',act:0,heavy:false,wake:nextWake,spd:es,prio:nextWake?2:0})
+q.push({kind:'enemy',act:1,heavy:nextHeavy,wake:false,spd:es-18,prio:0})
+}else q.push({kind:'enemy',act:0,heavy:nextHeavy,wake:nextWake,spd:es,prio:nextWake?2:0})
+q.sort((a,b)=>b.prio-a.prio||b.spd-a.spd||(a.kind==='hero'?-1:1))
+return {stun:false,wake:nextWake,q}
+}
+function turnBarHtml(f){
+let q=f.queue||buildTurnOrder(f),foeShort=(f.title||foes[f.i]).replace(/^塔 \d+ · /,'').slice(0,5)
+let nowHtml=q.map((ev,idx)=>{
+let cls='turn-chip'+(ev.kind==='enemy'?' foe'+(ev.heavy?' heavy':''):'')+(ev.prio===1?' prio':'')+(f.queue&&idx===f.step?' now':'')+(ev.broken?' brk':ev.done?' done':'')
+let txt=ev.kind==='hero'?(ev.prio?'⚡':'')+names[ev.id]+'<small>'+ev.spd+'</small>':(ev.broken?'💥打断':(ev.prio===2?'⚠苏醒·':'')+(ev.heavy?'🔥重击':isMultiAct(f)?(ev.act?'⚔追击':'⚔轻击'):'⚔攻击')+'·'+foeShort+'<small>'+ev.spd+'</small>')
+return '<span class="'+cls+'">'+txt+'</span>'
+}).join('<span class=turn-arr>▸</span>')
+if(!q.length)nowHtml='<span class=turn-chip>结算中…</span>'
+let nxt=buildNextOrder(f)
+let nxtHtml=(nxt.stun?'<span class="turn-chip brk">💫 敌人下回合仍眩晕</span><span class=turn-arr>·</span>':'')+nxt.q.map(ev=>{
+let cls='turn-chip'+(ev.kind==='enemy'?' foe'+(ev.heavy?' heavy':''):'')
+let txt=ev.kind==='hero'?names[ev.id]:(ev.wake?'⚠苏醒首动':ev.heavy?'🔥重击':foeShort)
+return '<span class="'+cls+'">'+txt+'</span>'
+}).join('<span class=turn-arr>▸</span>')
+return '<div class=turn-box><div class=turn-row><span class=turn-lbl>本回合</span>'+nowHtml+'</div><div class=turn-row><span class=turn-lbl>下回合</span>'+nxtHtml+'</div></div>'
+}
+function intent(){let f=fight;return f.broken?'眩晕中（2×易伤）':f.interrupted?'重击已被灵感打断':(isMultiAct(f)?'2动 · ':'')+(isHeavyRound(f)?'🔥蓄力重击':'墨雨')+' · 速 '+enemySpd(f)}
 function swap(j){if(busy)return;let i=s.back[j];if(s.hp[i]){s.back[j]=s.front[j];s.front[j]=i;fight.plan[j]=fight.boost[j]=0;beep(420);ui()}}
 function plan(j,k){if(busy)return;let f=fight;if(k===2)f.boost[j]=(f.boost[j]+1)%(1+Math.min(3,f.bp[s.front[j]]));else f.plan[j]=k;beep(340+j*50);ui()}
 function heal(n){s.hp=s.hp.map((x,i)=>x?Math.min(max[i],x+n):0)}
@@ -731,11 +801,14 @@ function stopAuto(){autoFight=false;clearTimeout(autoTimer);autoTimer=null}
 function toggleAuto(){if(!fight)return;autoFight=!autoFight;clearTimeout(autoTimer);ui();if(autoFight&&!busy)scheduleAuto()}
 function scheduleAuto(){clearTimeout(autoTimer);if(!autoFight||!fight||busy)return;autoTimer=setTimeout(()=>{if(autoFight&&fight&&!busy)autoPlan()},s.fast?150:320)}
 function autoPlan(){
-if(!fight||busy)return;let f=fight
+if(!fight||busy)return;let f=fight,es=enemySpd(f)
 let needHeal=s.front.some(i=>s.hp[i]>0&&s.hp[i]<max[i]*.46)
 for(let j=0;j<4;j++){
 let i=s.front[j],r=s.back[j]
-if(!f.broken&&!f.weak.includes(els[i])&&s.hp[r]>0&&f.weak.includes(els[r])&&!(needHeal&&[2,5,10,13].includes(i))){s.back[j]=i;s.front[j]=r;i=r}
+if(!f.broken&&s.hp[r]>0&&!(needHeal&&[2,5,10,13].includes(i))){
+let iW=f.weak.includes(els[i]),rW=f.weak.includes(els[r])
+if((!iW&&rW)||(iW&&rW&&unitSpd(i)<es&&unitSpd(r)>=es)){s.back[j]=i;s.front[j]=r;i=r}
+}
 if(!s.hp[i]){f.plan[j]=f.boost[j]=0;continue}
 if(needHeal&&[2,5,10,13].includes(i)){f.plan[j]=1;f.boost[j]=Math.min(2,f.bp[i])}
 else if(f.broken){f.plan[j]=1;f.boost[j]=Math.min(3,f.bp[i])}
@@ -748,11 +821,16 @@ else{f.plan[j]=0;f.boost[j]=0}
 ui();turn()}
 async function turn(){
 if(busy)return;busy=true;let f=fight,used=[]
-for(let j=0;j<4&&f.h;j++){
-let i=s.front[j],k=f.plan[j],b=f.boost[j],w=f.weak.includes(els[i]);if(!s.hp[i])continue
+f.queue=buildTurnOrder(f);f.step=0;f.brokeThisTurn=false
+for(let qi=0;qi<f.queue.length&&f.h;qi++){
+let ev=f.queue[qi];f.step=qi
+if(ev.kind==='hero'){
+let j=ev.slot,i=s.front[j],k=f.plan[j],b=f.boost[j],w=f.weak.includes(els[i])
+if(!s.hp[i]){ev.done=true;continue}
 f.bp[i]-=b;if(b)used.push(i)
 f.actor=j
-if(k&&b===3){showCutin(i);jolt(9,.26);hit(525,130,skills[i]+' · 奥义','#ffda79');chime([440,659.25,880],.05,.055,.6);await tempo(440)}if(k&&(i===2||i===5)){heal(22+b*12+(b===3?22:0));msg=names[i]+' · '+skills[i]+'　全队治疗';hit(800,180,'+'+(22+b*12+(b===3?22:0)),'#84ffd3');beep(660);ui();await tempo(360);continue}
+if(k&&b===3){showCutin(i);jolt(9,.26);hit(525,130,skills[i]+' · 先制奥义','#ffda79');chime([440,659.25,880],.05,.055,.6);await tempo(440)}
+if(k&&(i===2||i===5)){heal(22+b*12+(b===3?22:0));msg=(ev.prio?'⚡先制 · ':'')+names[i]+' · '+skills[i]+'　全队治疗';hit(800,180,'+'+(22+b*12+(b===3?22:0)),'#84ffd3');beep(660);ev.done=true;ui();await tempo(340);continue}
 if(k&&(i===10||i===13))heal(17+b*7)
 if(k&&i===19){let low=s.front.filter(m=>s.hp[m]>0).sort((x,y)=>s.hp[x]/max[x]-s.hp[y]/max[y])[0];if(low!=null){s.hp[low]=Math.min(max[low],s.hp[low]+30);hit(760,150,'+30 X光守护','#84ffd3')}}
 if(k&&i===16){f.emBuff=true;hit(560,150,'电磁增幅 +20%','#ffd87a')}
@@ -766,18 +844,44 @@ let bondMul=(hasBond('calc',i)?1.2:1)*(hasBond('unify',i)?1.2:1)*(hasBond('rom',
 let brkMul=f.broken?(i===15&&k?3:i===17&&k?2.6:2):1
 let n=Math.round(((k?23+13*b+(b===3?22:0):12)+s.power*3+2*(s.level[i]-1)+attack(i,k,f))*bonus(i,k,f)*((f.rule===2&&!k||f.rule===5&&k)?.8:1)*(w?1.25:1)*brkMul*bondMul);f.h=Math.max(0,f.h-n)
 let shred=Number(w)+((i===8||i===19)&&k?2:(i===12||i===16)&&k?1:0)+(k&&a===0&&(hasBond('em',i)||hasBond('unify',i))?1:0)
-if(f.shield&&shred&&!(f.shield=Math.max(0,f.shield-shred))){f.broken=2;jolt(15,.45);breakShatter(325,190);hit(310,95,'BREAK','#ffdc77');chime([523.25,659.25,783.99,1046.5],.055,.055,.5)}
+if(f.shield&&shred&&!(f.shield=Math.max(0,f.shield-shred))){
+let preempt=f.queue.slice(qi+1).some(x=>x.kind==='enemy'&&!x.done)
+f.broken=2;f.brokeThisTurn=true;f.wakeFirst=false
+f.queue.slice(qi+1).forEach(x=>{if(x.kind==='enemy')x.broken=true})
+jolt(15,.45);breakShatter(325,190);hit(310,95,preempt?'BREAK · 抢先打断！':'BREAK','#ffdc77');chime([523.25,659.25,783.99,1046.5],.055,.055,.5)
+}
 castFx(els[i],325+(a%2)*24-12,195,k&&b===3)
-msg=names[i]+' · '+(k?skills[i]:'普攻')+'　'+n+' 伤害';hit(320+a*18,160,n,w?'#ffcf59':'white',els[i]);beep(220+a*80);ui();await tempo(235)
-}}
-f.emBuff=false
+msg=(ev.prio?'⚡先制 · ':'')+names[i]+' · '+(k?skills[i]:'普攻')+'　'+n+' 伤害';hit(320+a*18,160,n,w?'#ffcf59':'white',els[i]);beep(220+a*80);ui();await tempo(235)
+}
+ev.done=true
+}else{
 f.actor=-1
+if(f.broken){
+ev.broken=true;ev.done=true
+msg='💥 抢先破盾！敌人的'+(ev.heavy?'蓄力重击':'行动')+'被打断！';ui();await tempo(280);continue
+}
+let base=strikePower(f)
+let mul=isMultiAct(f)?(ev.act===0?(isHeavyRound(f)?.52:.6):(ev.heavy?.95:.55)):1
+let n=Math.max(1,Math.round(base*mul*(f.interrupted?.45:1)))
+msg=f.interrupted?'⚡ 灵感打断重击，敌人仓促轻击！':(ev.prio===2?'⚠ 敌人苏醒首动 · ':'')+'敌人发动'+(ev.heavy?'🔥蓄力重击':isMultiAct(f)?(ev.act?'追击':'轻击'):'墨雨')+'！'
+jolt(f.interrupted?3:ev.heavy?11:5,0);beep(95,.45)
+s.front.forEach((i,j)=>{if(!s.hp[i])return;let dealt=Math.max(1,n-gear(i,1)-(H(i).path===2?4:0));if(f.rule===3)f.bp[i]=Math.max(0,f.bp[i]-1);s.hp[i]=Math.max(0,s.hp[i]-dealt);hit(665+j*68,180,'−'+dealt,'#ff8980')})
+if(ev.act===0)f.wakeFirst=false
+ev.done=true;ui();await tempo(410)
+if(!s.front.some(i=>s.hp[i]))break
+}}
+f.emBuff=false;f.actor=-1;f.step=-1;f.queue=null;f.interrupted=false
 if(!f.h){win(f);return}
-if(f.broken){msg='BREAK · 敌人行动被打断！';if(!--f.broken){f.shield=f.cap||[4,5,7][f.i];if(f.d)f.weak=Array.from("剑光风火").filter(x=>!f.weak.includes(x));else if(f.i===2)f.weak=f.weak.includes('剑')?['火','风']:weak[2];msg+='　护盾已重生。'}}
-else{let n=f.interrupted?Math.max(1,Math.round(strikePower(f)*.45)):strikePower(f);msg=f.interrupted?'敌人重击被灵感打断，仓促轻击！':'敌人发动'+intent();jolt(f.interrupted?3:f.round%(f.rule===4?2:3)===0?10:5,0);beep(95,.45);s.front.forEach((i,j)=>{let dealt=Math.max(1,n-gear(i,1)-(H(i).path===2?4:0));if(f.rule===3)f.bp[i]=Math.max(0,f.bp[i]-1);s.hp[i]=Math.max(0,s.hp[i]-dealt);hit(665+j*68,180,'−'+dealt,'#ff8980')});f.interrupted=false;ui();await tempo(440)}
+if(f.broken){
+if(!--f.broken){
+f.shield=f.cap||[4,5,7][f.i];f.wakeFirst=true
+if(f.d)f.weak=Array.from("剑光风火").filter(x=>!f.weak.includes(x));else if(f.i===2)f.weak=f.weak.includes('剑')?['火','风']:weak[2]
+msg='护盾重生！下回合敌人将苏醒首动，注意防守或先制抬血。'
+}else msg='BREAK 持续中 · 下回合敌人眩晕，全队 2× 爆发窗口！'
+}
 if(f.rule===1&&!f.broken)f.h=Math.min(f.max,f.h+Math.floor(f.max*.03));if(hasBond('lake'))heal(8);s.hp.forEach((h,i)=>{if(h)h=s.hp[i]=Math.min(max[i],h+(H(i).job===2?8:0)+(f.mode===2?6:0));if(!used.includes(i))f.bp[i]=Math.min(5,f.bp[i]+1);if(h&&!s.front.includes(i))s.hp[i]=Math.min(max[i],h+12)})
 s.front.forEach((i,j)=>{if(!s.hp[i]&&s.hp[s.back[j]])[s.front[j],s.back[j]]=[s.back[j],i]});busy=false
-if(!lineup().some(i=>s.hp[i])){stopAuto();clearCutin();fight=null;fx=[];sparks=[];s.hp=max.slice();syncBgm();enter(0);say('炉火未熄','同伴带你回到灯桥镇，生命已恢复。下次试试在重击之前破盾。');return}
+if(!lineup().some(i=>s.hp[i])){stopAuto();clearCutin();fight=null;fx=[];sparks=[];s.hp=max.slice();syncBgm();enter(0);say('炉火未熄','同伴带你回到灯桥镇，生命已恢复。试着换上高速克制角色抢在 Boss 前破盾吧！');return}
 f.round++;f.pot=false;f.boost.fill(0);f.plan.fill(0);ui();if(autoFight)scheduleAuto()
 }
 function ui(){
@@ -790,12 +894,14 @@ $('panel').innerHTML='<div class=row><small class=en>CHAPTER I　 /　 无字钟
 let dReady=dailyStatus().ready,aEv=evalAchievements(),gi=s.level[s.guide]?s.guide:0
 $('panel').innerHTML+='<div class=guide-card onclick="pokeGuide()" title="点击与看板伙伴互动"><div class=guide-face>'+castPic(gi)+'</div><div class=guide-body><div class=row><b>✦ 旅途向导 · '+names[gi]+'</b><small>羁绊 '+H(gi).bond+' · 点击对话</small></div><div class=guide-say>'+guideLine(gi)+'</div></div></div>'
 $('panel').innerHTML+='<nav style="margin-top:10px">'+btn('✦ 星轨召唤 · '+s.tix+' 券','hall()','on')+btn('物理探索 · 领券','phy()')+btn('📜 灯桥委托'+(dReady?' · 可领 '+dReady:''),'dailyQuests()',dReady?'go':'on')+btn('🏆 纪念册 '+aEv.unlocked+'/'+aEv.list.length+(aEv.ready?' ✦':''),'memorial()',aEv.ready?'go':'')+btn('🖼️ 旅团画廊','gallery()')+btn('✧ 旅途剧场','catalogue()')+btn('八人编队','team()')+btn('✧ 星轨地图','atlas()','go')+btn('旅团工坊','roster()')+btn('星穹塔 '+W().tower+'/100','tower()')+(s.kills===3?btn('夜枭重练','battle(true)'):'')+'</nav>'
-if(s.joined)$('panel').innerHTML+=bondPills(false)+'<div class=team>'+s.front.map(i=>'<div class=pair>'+[i,partner(i)].map(a=>'<div class=row><span style="color:'+colors[a]+'">◆ <span style="color:white">'+names[a]+'</span></span><small>'+s.hp[a]+' / '+max[a]+'</small></div>').join('')+'</div>').join('')+'</div>'
+if(s.joined)$('panel').innerHTML+=bondPills(false)+'<div class=team>'+s.front.map(i=>'<div class=pair>'+[i,partner(i)].map(a=>'<div class=row><span style="color:'+colors[a]+'">◆ <span style="color:white">'+names[a]+'</span></span><small>'+s.hp[a]+' / '+max[a]+' ⚡'+unitSpd(a)+'</small></div>').join('')+'</div>').join('')+'</div>'
 return}
-$('panel').innerHTML='<div class=row><h2>'+(f.title||foes[f.i])+'　'+f.h+' / '+f.max+'</h2><span class=gold>护盾 '+f.shield+'　弱点 '+f.weak.join(' · ')+'　｜　'+intent()+'</span></div><div class=hp><i style="background:#e38771;width:'+100*f.h/f.max+'%"></i></div>'+bondPills(true)+'<div id=log>'+msg+'</div><div class=team>'+s.front.map((i,j)=>{
-let b=f.boost[j],k=f.plan[j],r=partner(i),isWeak=!f.broken&&f.weak.includes(els[i]),backWeak=!f.broken&&s.hp[r]>0&&f.weak.includes(els[r])
+let wkHtml=f.weak.map(w=>'<span class=wk-pill>'+(EL_ICO[w]||'')+w+'</span>').join('')
+$('panel').innerHTML='<div class=row><h2>'+(f.title||foes[f.i])+'　'+f.h+' / '+f.max+'</h2><span class=gold>🛡️ 护盾 '+f.shield+'　弱点'+wkHtml+'　｜　'+intent()+'</span></div><div class=hp><i style="background:#e38771;width:'+100*f.h/f.max+'%"></i></div>'+bondPills(true)+turnBarHtml(f)+'<div id=log>'+msg+'</div><div class=team>'+s.front.map((i,j)=>{
+let b=f.boost[j],k=f.plan[j],r=partner(i),isWeak=!f.broken&&f.weak.includes(els[i]),backWeak=!f.broken&&s.hp[r]>0&&f.weak.includes(els[r]),prio=isPriority(j,f)
 let pips='<span class=bp-pips>'+('✦'.repeat(f.bp[i]))+'<em>'+('○'.repeat(Math.max(0,5-f.bp[i])))+'</em></span>'
-return '<div class="pair'+(isWeak?' weak-hit':'')+'" style="border-top:2px solid '+colors[i]+'"><div class=row><span><b>'+names[i]+' · '+els[i]+'</b>'+(isWeak?'<span class=weak-tag>★弱点</span>':'')+'</span><small>HP '+s.hp[i]+pips+'</small></div><div class=hp><i style="width:'+100*s.hp[i]/max[i]+'%"></i></div><nav>'+btn('普攻','plan('+j+',0)',!k?'on':'',busy||autoFight)+btn((b===3?'奥义·':'')+skills[i]+([2,5].includes(i)?' ✚':''),'plan('+j+',1)',k?'on':'',busy||autoFight)+btn('BP '+b+'/'+f.bp[i],'plan('+j+',2)',b?'on':'',busy||autoFight||!f.bp[i])+'</nav><nav>'+btn('⇅ '+names[r]+' · '+els[r]+'　'+s.hp[r]+' HP'+(backWeak?' ★克制':''),'swap('+j+')',backWeak?'swap-weak':'',busy||autoFight||!s.hp[r])+'</nav></div>'}).join('')+'</div><div class=row><div class=battle-ctrl>'+btn('药草 × '+s.herb,'pot()','',busy||!s.herb||f.pot)+(canSparkCounter()?btn('⚡ 灵感破招','openSparkCounter()','spark-btn'):'')+btn(s.fast?'⚡ 速度 2×':'速度 1×','toggleFast()',s.fast?'on':'')+btn(autoFight?'▶ 自动战斗中':'自动 关','toggleAuto()',autoFight?'auto-on':'')+'</div><small>点 BP 加成 · ⇅ 换位 · 满 3 BP 触发奥义</small>'+btn('第 '+f.round+' 回合　开始 ▸','turn()','go',busy||autoFight)+'</div>'
+let bCls=b?' boost-'+b:''
+return '<div class="pair'+(isWeak?' weak-hit':'')+bCls+'" style="border-top:2px solid '+colors[i]+'"><div class=row><span><b>'+names[i]+' · '+(EL_ICO[els[i]]||'')+els[i]+'</b>'+(isWeak?'<span class=weak-tag>★弱点</span>':'')+(prio?'<span class=prio-tag>⚡先制</span>':'')+'</span><small>HP '+s.hp[i]+'<span class=spd-tag>⚡'+unitSpd(i)+'</span>'+pips+'</small></div><div class=hp><i style="width:'+100*s.hp[i]/max[i]+'%"></i></div><nav>'+btn('普攻','plan('+j+',0)',!k?'on':'',busy||autoFight)+btn((b===3?'奥义·':'')+skills[i]+([2,5].includes(i)?' ✚':''),'plan('+j+',1)',k?'on':'',busy||autoFight)+btn(b===3?'MAX 3/'+f.bp[i]:'BP '+b+'/'+f.bp[i],'plan('+j+',2)',b?'on':'',busy||autoFight||!f.bp[i])+'</nav><nav>'+btn('⇅ '+names[r]+' · '+els[r]+' ⚡'+unitSpd(r)+'　'+s.hp[r]+' HP'+(backWeak?' ★克制':''),'swap('+j+')',backWeak?'swap-weak':'',busy||autoFight||!s.hp[r])+'</nav></div>'}).join('')+'</div><div class=row><div class=battle-ctrl>'+btn('药草 × '+s.herb,'pot()','',busy||!s.herb||f.pot)+(canSparkCounter()?btn('⚡ 灵感破招','openSparkCounter()','spark-btn'):'')+btn(s.fast?'⚡ 速度 2×':'速度 1×','toggleFast()',s.fast?'on':'')+btn(autoFight?'▶ 自动战斗中':'自动 关','toggleAuto()',autoFight?'auto-on':'')+'</div><small>抢在敌前破盾可打断行动 · 治疗/满3BP奥义自动⚡先制</small>'+btn('第 '+f.round+' 回合　开始 ▸','turn()','go',busy||autoFight)+'</div>'
 }
 function rect(x,y,w,h,col){c.fillStyle=col;c.fillRect(x,y,w,h)}
 function person(i,x,y,d,size,walk){
