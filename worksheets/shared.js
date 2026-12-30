@@ -66,10 +66,14 @@
     const anchor = document.createComment('en-anchor-' + id);
     wrap.parentNode.insertBefore(anchor, wrap);
 
-    // Save original <select> option labels
+    // Save original <select> option labels & lock explicit value so bilingual/zh label updates never mutate option.value
     if (f.tagName === 'SELECT') {
       Array.from(f.options).forEach(opt => {
-        if (!opt.dataset.enOpt) opt.dataset.enOpt = opt.textContent.trim();
+        const origText = opt.textContent.trim();
+        if (!opt.dataset.enOpt) opt.dataset.enOpt = origText;
+        if (!opt.hasAttribute('value')) {
+          opt.value = (origText === '--') ? '' : origText;
+        }
       });
     }
 
@@ -365,11 +369,47 @@
     } catch (_) {}
   }
 
+  const SUP_MAP = {'⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','⁻':'-','⁺':'+'};
+  const SUB_MAP = {'₀':'0','₁':'1','₂':'2','₃':'3','₄':'4','₅':'5','₆':'6','₇':'7','₈':'8','₉':'9','ₐ':'a','ₑ':'e','ₕ':'h','ᵢ':'i','ⱼ':'j','ₖ':'k','ₗ':'l','ₘ':'m','ₙ':'n','ₒ':'o','ₚ':'p','ᵣ':'r','ₛ':'s','ₜ':'t','ᵤ':'u','ᵥ':'v','ₓ':'x'};
+
+  function norm(s) {
+    return String(s || '')
+      .trim()
+      .replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g, m => '^' + m.replace(/./g, ch => SUP_MAP[ch] || ch))
+      .replace(/[₀₁₂₃₄₅₆₇₈₉ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓ]/g, ch => SUB_MAP[ch] || ch)
+      .toLowerCase()
+      .replace(/[’‘`]/g, "'")
+      .replace(/（/g, '(')
+      .replace(/）/g, ')')
+      .replace(/½/g, '1/2')
+      .replace(/ϵ/g, 'ε')
+      .replace(/[×✕]/g, '*')
+      .replace(/[−–—]/g, '-')
+      .replace(/Ω/g, 'ohm')
+      .replace(/\.+$/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
   function loadSaved() {
     let data = {};
     try { data = JSON.parse(localStorage.getItem(STORE_KEY) || '{}'); } catch (_) {}
     fields.forEach(f => {
-      if (data[f.dataset.id] !== undefined) f.value = data[f.dataset.id];
+      if (data[f.dataset.id] === undefined) return;
+      const savedVal = data[f.dataset.id];
+      f.value = savedVal;
+      // Backward-compat: migrate legacy saved bilingual/Chinese dropdown labels (e.g. "Possible (可能)") back to locked option.value
+      if (f.tagName === 'SELECT' && savedVal && f.value !== savedVal) {
+        const target = norm(savedVal);
+        const matchOpt = Array.from(f.options).find(opt => {
+          const en = opt.dataset.enOpt || opt.value;
+          const info = getAnsInfo(en);
+          if (norm(opt.value) === target || norm(en) === target) return true;
+          if (info && (norm(info.zh) === target || norm(`${en} (${info.zh})`) === target)) return true;
+          return false;
+        });
+        if (matchOpt) f.value = matchOpt.value;
+      }
     });
     if (nameEl && data._name) nameEl.value = data._name;
     if (classEl && data._class) classEl.value = data._class;
@@ -405,19 +445,6 @@
     if (old) old.remove();
   }
 
-  function norm(s) {
-    return String(s || '')
-      .trim()
-      .toLowerCase()
-      .replace(/[×✕]/g, '*')
-      .replace(/[−–—]/g, '-')
-      .replace(/₂/g, '2')
-      .replace(/₃/g, '3')
-      .replace(/₁/g, '1')
-      .replace(/Ω/g, 'ohm')
-      .replace(/\s+/g, ' ');
-  }
-
   function gradeOneField(f) {
     const userVal = norm(f.value);
     clearFieldGrade(f);
@@ -435,8 +462,9 @@
       }
     });
 
+    const userCompact = userVal.replace(/[\s_]+/g, '');
     const ok = accepted.some(a =>
-      a === userVal || a.replace(/\s+/g, '') === userVal.replace(/\s+/g, '')
+      a === userVal || a.replace(/[\s_]+/g, '') === userCompact
     );
 
     if (ok) {
