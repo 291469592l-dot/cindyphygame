@@ -473,6 +473,22 @@
       mergedLogs.sort(function (a, b) { return (a.ts || 0) - (b.ts || 0); });
       base.teacherLogs = mergedLogs;
     }
+    if (Array.isArray(cur.gachaLog) || Array.isArray(inc.gachaLog)) {
+      var seenG = {}, mergedG = [];
+      (Array.isArray(cur.gachaLog) ? cur.gachaLog : [])
+        .concat(Array.isArray(inc.gachaLog) ? inc.gachaLog : [])
+        .forEach(function (item) {
+          if (!item || typeof item !== 'object') return;
+          var k = (item.ts || 0) + '|' + item.i + '|' + (item.k || '') + '|' + (item.p || 0);
+          if (!seenG[k]) { seenG[k] = true; mergedG.push(item); }
+        });
+      mergedG.sort(function (a, b) { return (a.ts || 0) - (b.ts || 0); });
+      if (mergedG.length > 200) mergedG = mergedG.slice(-200);
+      base.gachaLog = mergedG;
+    }
+    if (cur.overflowCount || inc.overflowCount) {
+      base.overflowCount = Math.max(Number(cur.overflowCount) || 0, Number(inc.overflowCount) || 0);
+    }
     return base;
   }
 
