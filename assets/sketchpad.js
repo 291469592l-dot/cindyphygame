@@ -114,10 +114,35 @@
       'body.dark .psp-note{background:#162032;color:#e2e8f0;border-top-color:#334155}' +
       '.psp-fs{position:fixed;inset:0;z-index:9990;background:rgba(15,23,42,.82);backdrop-filter:blur(4px);display:flex;flex-direction:column;padding:10px}' +
       '.psp-fs-card{flex:1;min-height:0;display:flex;flex-direction:column;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 24px 64px rgba(0,0,0,.45)}' +
-      '.psp-fs-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;background:#0f172a;color:#fff;font-size:13.5px}' +
+      '.psp-fs-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:8px 12px;background:#0f172a;color:#fff;font-size:13.5px}' +
+      '.psp-fs-acts{display:flex;align-items:center;gap:6px;flex-wrap:wrap}' +
+      '.psp-fs-seg{display:inline-flex;background:rgba(255,255,255,.12);border-radius:8px;padding:2px;gap:2px}' +
+      '.psp-fs-seg button{border:0;background:transparent;color:#cbd5e1;border-radius:6px;padding:3px 9px;font-size:12px;cursor:pointer;font-family:inherit;white-space:nowrap}' +
+      '.psp-fs-seg button:hover{color:#fff}' +
+      '.psp-fs-seg button.on{background:#2563eb;color:#fff;font-weight:600}' +
+      '.psp-fs-body{flex:1;min-height:0;display:flex;overflow:hidden;background:#f8fafc}' +
+      '.psp-fs-body.mode-side{flex-direction:row}' +
+      '.psp-fs-body.mode-stack{flex-direction:column}' +
+      '.psp-fs-body.mode-full .psp-fs-ref,.psp-fs-body.mode-full .psp-fs-resizer{display:none}' +
+      '.psp-fs-ref{flex:0 0 42%;min-width:0;min-height:0;overflow:auto;background:#fff;padding:14px 18px 24px;color:#0f172a;line-height:1.7}' +
+      '.psp-fs-body.mode-stack .psp-fs-ref{flex:0 0 38%;border-bottom:1px solid #cbd5e1}' +
+      '.psp-fs-ref-tag{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;color:#1d4ed8;background:#eff6ff;border:1px solid #bfdbfe;border-radius:999px;padding:2px 10px;margin-bottom:10px}' +
+      '.psp-fs-ref .qbody{padding:0!important}' +
+      '.psp-fs-ref .opt{pointer-events:none;cursor:default}' +
+      '.psp-fs-ref img.fig{max-width:100%!important;height:auto!important}' +
+      '.psp-fs-ref svg{max-width:100%;height:auto}' +
+      '.psp-fs-resizer{flex:0 0 8px;background:#e2e8f0;position:relative;touch-action:none;user-select:none;transition:background .12s}' +
+      '.psp-fs-resizer:hover,.psp-fs-resizer.drag{background:#93c5fd}' +
+      '.psp-fs-body.mode-side .psp-fs-resizer{cursor:col-resize}' +
+      '.psp-fs-body.mode-stack .psp-fs-resizer{cursor:row-resize}' +
+      '.psp-fs-resizer::after{content:"";position:absolute;inset:0;margin:auto;background:#64748b;border-radius:99px}' +
+      '.psp-fs-body.mode-side .psp-fs-resizer::after{width:3px;height:36px}' +
+      '.psp-fs-body.mode-stack .psp-fs-resizer::after{height:3px;width:42px}' +
+      '.psp-fs-draw{flex:1;min-width:0;min-height:0;display:flex;flex-direction:column;background:#fff}' +
       '.psp-fs-stage{flex:1;min-height:0;position:relative;background:#fff;touch-action:none}' +
       '.psp-fs-stage canvas{display:block;width:100%;height:100%;touch-action:none;cursor:crosshair}' +
       '.psp-fs-stage.era canvas{cursor:cell}' +
+      '@media(max-width:640px){.psp-fs{padding:4px}.psp-fs-ref{padding:10px 12px 16px}}' +
       '.psp-dot-badge{display:inline-block;width:7px;height:7px;border-radius:50%;background:#2563eb;margin-left:5px;vertical-align:1px}' +
       '@media print{.psp-bar,.psp-foot,.psp-note{display:none!important}.psp-wrap{border:1px solid #cbd5e1;box-shadow:none}}';
     document.head.appendChild(st);
@@ -273,6 +298,7 @@
     var padId = String(opts.id || 'pad_default');
     var label = String(opts.label || padId);
     var showNote = !!opts.showNote;
+    var getRefNode = typeof opts.getRefNode === 'function' ? opts.getRefNode : null;
     var onChange = typeof opts.onChange === 'function' ? opts.onChange : null;
 
     var store = loadStore();
@@ -330,7 +356,7 @@
     root.appendChild(foot);
 
     // 全屏浮层引用
-    var fsOverlay = null, fsCanvas = null, fsInk = null, fsStage = null, fsBar = null;
+    var fsOverlay = null, fsCanvas = null, fsInk = null, fsStage = null, fsBar = null, fsRo = null, fsNoteEl = null;
 
     function persist() {
       var db = loadStore();
@@ -422,7 +448,7 @@
       h += '<button type="button" class="psp-btn' + (globalPrefs.penOnly ? ' on' : '') + '" data-act="penonly" title="iPad Apple Pencil 防手掌误触：开启后忽略手指触控">✎ 仅笔迹</button>';
       if (!isFs) {
         h += '<button type="button" class="psp-btn" data-act="height" title="循环切换画布高度">↕ ' + nextH + '</button>';
-        h += '<button type="button" class="psp-btn" data-act="fs" title="全屏放大书写（Esc 退出）">⤢ 放大</button>';
+        h += '<button type="button" class="psp-btn" data-act="fs" title="分屏对照题干放大书写（Esc 退出）">⤢ 分屏放大</button>';
       }
       h += '<button type="button" class="psp-btn" data-act="png" title="导出高清 PNG 图片发给老师">⬇ PNG</button>';
       h += '</span>';
@@ -599,14 +625,50 @@
       },
       openFullscreen: function () {
         if (fsOverlay) return;
+        var refNode = getRefNode ? getRefNode() : null;
+        var hasRef = !!refNode;
+        var defaultMode = hasRef ? (window.innerWidth >= 820 ? 'side' : 'stack') : 'full';
+        var fsMode = hasRef ? (globalPrefs.fsLayout || defaultMode) : 'full';
+        if (fsMode === 'side' && window.innerWidth < 680) fsMode = 'stack';
+        var splitPct = fsMode === 'side' ? 42 : 38;
+
         fsOverlay = document.createElement('div');
         fsOverlay.className = 'psp-fs no-print';
         var card = document.createElement('div');
         card.className = 'psp-fs-card';
+
         var head = document.createElement('div');
         head.className = 'psp-fs-head';
-        head.innerHTML = '<span>✎ 全屏矢量草稿板 · ' + label.replace(/</g, '&lt;') + '</span>' +
-          '<button type="button" class="psp-btn on" id="psp-fs-done">✓ 完成并返回</button>';
+        var layoutBtns = hasRef
+          ? '<div class="psp-fs-seg" role="group" aria-label="分屏视图">' +
+              '<button type="button" data-fsmode="side">◫ 左右分屏</button>' +
+              '<button type="button" data-fsmode="stack">⬓ 上下分屏</button>' +
+              '<button type="button" data-fsmode="full">⬜ 纯画板</button>' +
+            '</div>'
+          : '';
+        head.innerHTML = '<span>✎ 分屏矢量草稿板 · ' + label.replace(/</g, '&lt;') + '</span>' +
+          '<div class="psp-fs-acts">' + layoutBtns +
+          '<button type="button" class="psp-btn on" id="psp-fs-done">✓ 完成并返回</button></div>';
+
+        var body = document.createElement('div');
+        body.className = 'psp-fs-body mode-' + fsMode;
+
+        var refPane = document.createElement('div');
+        refPane.className = 'psp-fs-ref';
+        if (refNode) {
+          var tag = document.createElement('div');
+          tag.className = 'psp-fs-ref-tag';
+          tag.textContent = '📋 题干与图示对照 · 可滚动查看（拖动中间分隔条可调宽度）';
+          refPane.appendChild(tag);
+          refPane.appendChild(refNode);
+        }
+
+        var resizer = document.createElement('div');
+        resizer.className = 'psp-fs-resizer';
+        resizer.title = '拖动调整题目区与草稿板比例';
+
+        var drawPane = document.createElement('div');
+        drawPane.className = 'psp-fs-draw';
         fsBar = document.createElement('div');
         fsBar.className = 'psp-bar';
         fsStage = document.createElement('div');
@@ -614,20 +676,93 @@
         fsCanvas = document.createElement('canvas');
         fsInk = document.createElement('canvas');
         fsStage.appendChild(fsCanvas);
+        drawPane.appendChild(fsBar);
+        drawPane.appendChild(fsStage);
+
+        if (showNote) {
+          fsNoteEl = document.createElement('textarea');
+          fsNoteEl.className = 'psp-note';
+          fsNoteEl.rows = 1;
+          fsNoteEl.placeholder = '✍️ 同步记录公式思路、易错提醒（自动保存）…';
+          fsNoteEl.value = state.note;
+          fsNoteEl.addEventListener('input', function () {
+            state.note = fsNoteEl.value;
+            if (noteEl) noteEl.value = state.note;
+            persist();
+          });
+          drawPane.appendChild(fsNoteEl);
+        }
+
+        body.appendChild(refPane);
+        body.appendChild(resizer);
+        body.appendChild(drawPane);
         card.appendChild(head);
-        card.appendChild(fsBar);
-        card.appendChild(fsStage);
+        card.appendChild(body);
         fsOverlay.appendChild(card);
         document.body.appendChild(fsOverlay);
+
+        function applyFsMode(m, saveChoice) {
+          fsMode = m;
+          body.className = 'psp-fs-body mode-' + m;
+          if (m === 'side') refPane.style.flexBasis = splitPct + '%';
+          else if (m === 'stack') refPane.style.flexBasis = Math.min(splitPct, 52) + '%';
+          head.querySelectorAll('[data-fsmode]').forEach(function (b) {
+            b.classList.toggle('on', b.getAttribute('data-fsmode') === m);
+          });
+          if (saveChoice) {
+            globalPrefs.fsLayout = m;
+            savePrefs(globalPrefs);
+          }
+          requestAnimationFrame(redraw);
+        }
+
+        head.querySelectorAll('[data-fsmode]').forEach(function (b) {
+          b.addEventListener('click', function () { applyFsMode(b.getAttribute('data-fsmode'), true); });
+        });
         head.querySelector('#psp-fs-done').addEventListener('click', api.closeFullscreen);
+
+        // 拖动分隔条实时调节分屏比例
+        var dragging = false;
+        resizer.addEventListener('pointerdown', function (e) {
+          e.preventDefault();
+          dragging = true;
+          resizer.classList.add('drag');
+          if (resizer.setPointerCapture) try { resizer.setPointerCapture(e.pointerId); } catch (_) {}
+        });
+        resizer.addEventListener('pointermove', function (e) {
+          if (!dragging) return;
+          var br = body.getBoundingClientRect();
+          if (fsMode === 'side' && br.width > 0) {
+            splitPct = Math.max(22, Math.min(65, ((e.clientX - br.left) / br.width) * 100));
+            refPane.style.flexBasis = splitPct.toFixed(1) + '%';
+          } else if (fsMode === 'stack' && br.height > 0) {
+            splitPct = Math.max(20, Math.min(65, ((e.clientY - br.top) / br.height) * 100));
+            refPane.style.flexBasis = splitPct.toFixed(1) + '%';
+          }
+          redraw();
+        });
+        function endDrag() {
+          if (!dragging) return;
+          dragging = false;
+          resizer.classList.remove('drag');
+          redraw();
+        }
+        resizer.addEventListener('pointerup', endDrag);
+        resizer.addEventListener('pointercancel', endDrag);
+
         attachPointer(fsCanvas, fsStage);
+        if (window.ResizeObserver) {
+          fsRo = new ResizeObserver(function () { redraw(); });
+          fsRo.observe(fsStage);
+        }
         activeInstance = api;
-        requestAnimationFrame(redraw);
+        applyFsMode(fsMode, false);
       },
       closeFullscreen: function () {
         if (!fsOverlay) return;
+        if (fsRo) { fsRo.disconnect(); fsRo = null; }
         fsOverlay.remove();
-        fsOverlay = fsCanvas = fsInk = fsStage = fsBar = null;
+        fsOverlay = fsCanvas = fsInk = fsStage = fsBar = fsNoteEl = null;
         redraw();
       },
       exportPNG: function () {
@@ -679,6 +814,22 @@
     return api;
   }
 
+  function cloneCleanRef(src) {
+    if (!src) return null;
+    var c = src.cloneNode(true);
+    c.removeAttribute('id');
+    c.querySelectorAll('[id]').forEach(function (el) { el.removeAttribute('id'); });
+    c.querySelectorAll('.canvas-shell,.psp-wrap,.mini-check-group,.qc-actions,.hidden,.answrap,.qfoot').forEach(function (el) { el.remove(); });
+    // 保留当前已填数值供对照，但禁用交互避免误改克隆节点
+    var origFields = src.querySelectorAll('input,select,textarea');
+    var cloneFields = c.querySelectorAll('input,select,textarea');
+    for (var i = 0; i < cloneFields.length; i++) {
+      if (origFields[i]) cloneFields[i].value = origFields[i].value;
+      cloneFields[i].disabled = true;
+    }
+    return c;
+  }
+
   // ---------- 一键升级工作纸里已有的全部 .canvas-shell ----------
   function upgradeWorksheetShells(chapterKey) {
     var shells = Array.from(document.querySelectorAll('.canvas-shell'));
@@ -693,7 +844,11 @@
         label: (chapterKey || 'Worksheet') + ' · 画板 #' + (idx + 1),
         initialHeight: initH,
         defaultPaper: 'grid',
-        showNote: false
+        showNote: false,
+        getRefNode: function () {
+          var scope = shell.closest('.quick-check') || shell.closest('.part-block') || shell.parentElement;
+          return cloneCleanRef(scope);
+        }
       });
       shell.innerHTML = '';
       shell.style.border = 'none';
@@ -708,6 +863,7 @@
     DATA_KEY: DATA_KEY,
     PREF_KEY: PREF_KEY,
     create: createPad,
+    cloneCleanRef: cloneCleanRef,
     hasSavedContent: hasSavedContent,
     upgradeWorksheetShells: upgradeWorksheetShells
   };

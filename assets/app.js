@@ -946,6 +946,10 @@
         initialHeight: 190,
         defaultPaper: 'grid',
         showNote: true,
+        getRefNode: function () {
+          var qb = document.querySelector('.qcard .qbody');
+          return qb ? window.PhySketchpad.cloneCleanRef(qb) : null;
+        },
         onChange: function () { updatePadBadge(q.code); }
       });
       slot.appendChild(activePad.el);
