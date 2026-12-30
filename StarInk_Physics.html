@@ -93,6 +93,15 @@ dialog{width:min(95%,660px);max-height:92dvh}.pic{width:100%;aspect-ratio:1;back
 .gift-in:focus{border-color:#ffdb84;box-shadow:0 0 0 2px rgba(255,219,132,.2)}
 .gift-msg{min-height:22px;font-size:13.5px;margin-top:6px;color:#ffb4a2}
 .gift-card{padding:14px 16px;border-radius:10px;border:1px solid #e5bd6c;background:linear-gradient(135deg,#2e2344,#162a42);margin:10px 0;line-height:1.7}
+.tchr-box{padding:14px 16px;border-radius:10px;border:1px solid #b58d52;background:linear-gradient(135deg,#25203a,#132236);margin:10px 0}
+.tchr-bal{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 12px;border-radius:8px;background:#0d1626;border:1px solid #3c4d66;margin-bottom:12px}
+.tchr-chips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 12px}
+.tchr-chips button{padding:5px 11px;font-size:13px}
+.tchr-lbl{display:block;font-size:13px;color:#cfb884;margin:8px 0 5px}
+.tchr-log{margin-top:12px;background:#0f1928;border:1px solid #30425a;border-radius:8px;padding:8px 12px}
+.tchr-log summary{color:#f8d491;cursor:pointer;font-size:13.5px}
+.tchr-log-item{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px dashed #26364b;font-size:13px}
+.tchr-log-item:last-child{border-bottom:none}
 .turn-box{margin:8px 0 6px;padding:8px 10px;border-radius:9px;background:#0d1626;border:1px solid #30425a}
 .turn-row{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
 .turn-row+.turn-row{margin-top:6px;padding-top:6px;border-top:1px dashed #243449;opacity:.82}
@@ -116,7 +125,7 @@ dialog{width:min(95%,660px);max-height:92dvh}.pic{width:100%;aspect-ratio:1;back
 @media(max-width:560px){.ach-grid,.hk-grid,.qopt-grid{grid-template-columns:1fr}.gal-grid{grid-template-columns:repeat(3,1fr)}.turn-chip{font-size:11px;padding:2px 6px}}
 @media(prefers-reduced-motion:reduce){.gacha-ring,.gacha-star,.spark-btn,.pair.boost-3{animation:none}}
 </style>
-<main><header><a href="index.html" class="gold">← 物理总控台</a><a class="gold" href="formula-hub.html">📐 常数与公式</a><a class="gold" href="final.html">期末复习</a><div><h1>✧ 星墨旅人</h1><small class=en>IX REALMS　 /　 3.2</small></div><div id=route></div><nav><button data-pwa-install>📲 装到主屏幕</button><button onclick="giftModal()">🎁 兑换码</button><button onclick="openSiteBackup()">存档备份</button><button onclick="help()">手记</button><button id=music onclick="bgmToggle()">音乐 开</button><button id=sound onclick="audioToggle()">音效 开</button></nav></header>
+<main><header><a href="index.html" class="gold">← 物理总控台</a><a class="gold" href="formula-hub.html">📐 常数与公式</a><a class="gold" href="final.html">期末复习</a><div><h1>✧ 星墨旅人</h1><small class=en>IX REALMS　 /　 3.2</small></div><div id=route></div><nav><button data-pwa-install>📲 装到主屏幕</button><button onclick="giftModal()">🎁 兑换码</button><button onclick="teacherModal()">🎓 老师奖励</button><button onclick="openSiteBackup()">存档备份</button><button onclick="help()">手记</button><button id=music onclick="bgmToggle()">音乐 开</button><button id=sound onclick="audioToggle()">音效 开</button></nav></header>
 <section><div id=scene><canvas id=cv width=1080 height=360></canvas><div id=cutin aria-hidden=true></div></div><div id=panel></div></section>
 <footer><span>← → / A D 移动　·　空格互动　·　也可点地面或目标</span><span id=saved></span><button onclick="restart()">重新启程</button></footer></main>
 <dialog id=box><div id=story></div><nav id=opts></nav></dialog>
@@ -128,7 +137,8 @@ try{Object.assign(s,JSON.parse(localStorage.getItem(key))||{})}catch{}
 names.push('牛顿','法拉第','居里夫人','爱因斯坦')
 els.push('剑','火','光','风');skills.push('万有引力','电磁感应','镭光','时空曲率')
 colors.push('#406aa7','#d29337','#42b89f','#9261c1');hair.push('#fff2ce','#dd8539','#255858','#dfd4ff');max.push(120,103,92,100)
-s.back??=s.front.map(i=>i^4);s.tix??=10;s.level??=Array(8).fill(1).concat([0,0,0,0]);s.pity??=0;s.four??=0;s.trials??=0;s.ink??=0;s.fast??=false;s.bgm??=true;s.guide??=0;if(!Array.isArray(s.redeemed))s.redeemed=[]
+s.back??=s.front.map(i=>i^4);s.tix??=10;s.level??=Array(8).fill(1).concat([0,0,0,0]);s.pity??=0;s.four??=0;s.trials??=0;s.ink??=0;s.fast??=false;s.bgm??=true;s.guide??=0;if(!Array.isArray(s.redeemed))s.redeemed=[];if(!Array.isArray(s.teacherLogs))s.teacherLogs=[]
+const escHtml=v=>String(v==null?'':v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')
 function giftHash(str){let h=2166136261;for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0).toString(16)}
 const GIFT_CODES={
 'a07ecc21':{id:'cindy_bug_hunter_10',tix:10,title:'✦ 致最细心的物理探索家 Cindy',note:'谢谢你敏锐地发现了课堂工作纸的隐藏 Bug，让全站 46 章互动讲义变得更加完美！老师特别为你准备了一份「星轨十连大礼」，祝你在星墨旅途与 HKDSE 物理的世界里一路金光闪闪！'}
@@ -151,6 +161,70 @@ s.tix+=g.tix
 save();ui()
 chime([523.25,659.25,783.99,987.77,1046.5,1318.5],.06,.055,.72)
 say('🎉 兑换成功 · 召唤券 +'+g.tix,'<div class=gift-card><h2 class=gold style="font-size:19px;margin-bottom:8px">'+g.title+'</h2><p style="margin:0">'+g.note+'</p></div><p><b style="font-size:17px">✦ 获得：星轨召唤券 × '+g.tix+'</b>（当前共 <b>'+s.tix+'</b> 券，已自动保存）</p>',btn('✦ 立刻去星轨十连！','hall()','go')+btn('返回冒险','closeBox()'))
+}
+let teacherUnlocked=false
+function teacherHash(str){
+const h=x=>{let v=2166136261;for(let i=0;i<x.length;i++){v^=x.charCodeAt(i);v=Math.imul(v,16777619)}return (v>>>0).toString(16).padStart(8,'0')}
+return h('starink#tchr:'+str)+':'+h(str+':cindy#2026')
+}
+const TEACHER_KEY='d903050d:58b885af'
+const TEACHER_TAGS=['课堂表现优秀','主动发现细节','难题独立突破','电磁公式秒懂','作业全对满分','小测进步飞快']
+function fmtRewardTime(ts){
+let d=new Date(ts||Date.now()),p=n=>n<10?'0'+n:''+n
+return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+' '+p(d.getHours())+':'+p(d.getMinutes())
+}
+function teacherLogHtml(){
+let logs=Array.isArray(s.teacherLogs)?s.teacherLogs:[]
+if(!logs.length)return ''
+let total=logs.reduce((a,r)=>a+(Number(r.n)||0),0)
+return '<details class=tchr-log><summary>🏆 老师课堂嘉奖记录（共 '+logs.length+' 次 · 累计 +'+total+' 券）</summary><div style="margin-top:6px">'+logs.slice().reverse().slice(0,30).map(r=>'<div class=tchr-log-item><div><b>+'+(Number(r.n)||0)+' 券</b>　'+escHtml(r.note||'课堂表现优秀')+'</div><small>'+fmtRewardTime(r.ts)+'</small></div>').join('')+'</div></details>'
+}
+function teacherModal(){
+if(fight)return
+teacherUnlocked=false
+say('🎓 老师课堂奖励台','<p>仅供老师当面根据课堂表现发放任意数量的星轨召唤券。输入密码时会自动隐藏字符，发放完成或关闭窗口后自动重新上锁。</p><div class=gift-row><input id=tchrPwd class=gift-in type=password placeholder="请输入老师专属密码…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" onkeydown="if(event.key===\'Enter\')unlockTeacher()">'+btn('🔓 验证进入','unlockTeacher()','go')+'</div><div id=tchrMsg class=gift-msg></div>'+teacherLogHtml(),btn('去星轨召唤','hall()')+btn('返回冒险','closeBox()'))
+setTimeout(()=>{let el=$('tchrPwd');if(el)el.focus()},60)
+}
+function unlockTeacher(){
+let el=$('tchrPwd'),msgEl=$('tchrMsg')
+let raw=(el?el.value:'').trim().toLowerCase()
+if(!raw){if(msgEl)msgEl.textContent='请先输入老师密码～';return}
+if(teacherHash(raw)!==TEACHER_KEY){beep(180,.18);if(el){el.value='';el.focus()}if(msgEl)msgEl.textContent='密码不正确，仅限老师本人操作哦～';return}
+teacherUnlocked=true
+beep(660,.08)
+renderTeacherConsole()
+}
+function setTeacherAmt(n){let el=$('tchrAmt');if(el){el.value=n;el.focus()}}
+function setTeacherNote(txt){let el=$('tchrNote');if(el){el.value=txt}}
+function renderTeacherConsole(){
+if(!teacherUnlocked){teacherModal();return}
+let presets=[1,3,5,10,20,50]
+say('🎓 老师课堂奖励台 · 已解锁',
+'<div class=tchr-box><div class=tchr-bal><span>学生当前召唤券余额</span><b style="font-size:18px">✦ '+s.tix+' 券</b></div>'+
+'<label class=tchr-lbl for=tchrAmt>发放抽卡数（支持任意正整数）</label>'+
+'<div class=gift-row style="margin:4px 0 8px"><input id=tchrAmt class=gift-in type=number inputmode=numeric min=1 max=99999 step=1 value="10" placeholder="输入任意抽卡数，如 3、10、25…" onkeydown="if(event.key===\'Enter\')grantTeacherReward()"></div>'+
+'<div class=tchr-chips>'+presets.map(n=>btn('+'+n+' 抽','setTeacherAmt('+n+')')).join('')+'</div>'+
+'<label class=tchr-lbl for=tchrNote>课堂评语 / 奖励理由（选填，将展示给 Cindy 并记入嘉奖记录）</label>'+
+'<input id=tchrNote class=gift-in style="width:100%" type=text maxlength=80 placeholder="例如：电磁学大题全对、课堂专注度满分…" onkeydown="if(event.key===\'Enter\')grantTeacherReward()">'+
+'<div class=tchr-chips>'+TEACHER_TAGS.map(t=>btn(t,'setTeacherNote(\''+t+'\')')).join('')+'</div>'+
+'<div id=tchrGrantMsg class=gift-msg></div></div>'+teacherLogHtml(),
+btn('✦ 确认发放奖励','grantTeacherReward()','go')+btn('🔒 锁定返回','closeBox()'))
+setTimeout(()=>{let el=$('tchrAmt');if(el){el.focus();el.select()}},60)
+}
+function grantTeacherReward(){
+if(!teacherUnlocked){teacherModal();return}
+let amtEl=$('tchrAmt'),noteEl=$('tchrNote'),msgEl=$('tchrGrantMsg')
+let raw=amtEl?String(amtEl.value).trim():''
+let n=Number(raw)
+if(!raw||!Number.isFinite(n)||!Number.isInteger(n)||n<1||n>99999){beep(180,.18);if(msgEl)msgEl.textContent='请输入 1 ~ 99999 之间的整数抽卡数哦～';if(amtEl)amtEl.focus();return}
+let note=(noteEl?noteEl.value:'').trim()||'课堂表现优秀'
+s.tix+=n
+if(!Array.isArray(s.teacherLogs))s.teacherLogs=[]
+s.teacherLogs.push({ts:Date.now(),n,note})
+teacherUnlocked=false
+save();ui()
+chime([523.25,659.25,783.99,987.77,1046.5,1318.5],.06,.055,.72)
+say('🎉 老师课堂嘉奖 · 召唤券 +'+n,'<div class=gift-card><h2 class=gold style="font-size:19px;margin-bottom:8px">✦ 致闪闪发光的 Cindy</h2><p style="margin:0">老师嘉奖理由：<b>'+escHtml(note)+'</b></p><p style="margin:6px 0 0;font-size:13.5px;color:#d7eaff">每一次认真思考与突破都值得被星光记住，继续保持这份超棒的状态吧！</p></div><p><b style="font-size:17px">✦ 获得：星轨召唤券 × '+n+'</b>（当前共 <b>'+s.tix+'</b> 券，已自动保存 · 奖励台已自动上锁）</p>',btn('✦ 立刻去星轨召唤！','hall()','go')+btn('返回冒险','closeBox()'))
 }
 const BONDS=[
 {id:'calc',name:'微积分双星',pair:[8,12],desc:'同在前排时，牛顿与莱布尼茨伤害 +20%'},
@@ -212,7 +286,7 @@ body='<div class="twins">'+pair.map(i=>'<button onclick="detail('+i+')">'+portra
 }
 say('星轨召唤　✦ '+s.tix+' 券',
 '<nav>'+btn('双星 UP','changeBanner(0)',bannerMode===0?'go':'')+btn('📖 学科限定 · HKDSE','changeBanner(1)',bannerMode===1?'go':'')+btn('常驻召唤','changeBanner(2)',bannerMode===2?'go':'')+'</nav>'+body+
-'<p>最多再 '+(80-s.pity)+' 抽出五星　'+(s.firstTen?'':'✦ 首次十连额外赠送牛顿')+'</p><nav>'+btn('单次 · 1 券','draw(1)','',!s.tix)+btn('十连 · 10 券','draw(10)','go',s.tix<10)+btn('🎁 输入兑换码','giftModal()')+'</nav><details><summary>概率、保底与轮换日历</summary>五星 2%，四星 18%，三星星墨 80%。同组均分。双星池与 HKDSE 学科限定池共享 80 抽五星、10 抽四星保底及限定大保底（歪牛顿或爱因斯坦后下次限定池必出当期 UP / 定轨巨匠）。常驻五星为牛顿和爱因斯坦。赠卡独立结算。重复升阶，每阶每击 +2，满 6 阶转为 5 星墨。<p>双星池按设备时间每 21 天轮换，四期循环。</p>'+pairs.map((_,i)=>stamp(opened+i)+'　'+duet(opened+i).map(j=>names[j]).join(' × ')).join('<br>')+'</details><p>四星伙伴 · 星墨 '+s.ink+'</p><div class=cards>'+pool.slice(2).map(i=>tile(i,'detail('+i+')',true)).join('')+'</div><p>五星图鉴（11 位 · 含 HKDSE 学科巨匠与特别结缘伙伴）</p><div class=cards>'+[8,11,12,13,14,15,16,17,18,19,20].map(i=>tile(i,'detail('+i+')',true)).join('')+'</div>',btn('返回冒险','closeBox()'));$('box').scrollTop=0
+'<p>最多再 '+(80-s.pity)+' 抽出五星　'+(s.firstTen?'':'✦ 首次十连额外赠送牛顿')+'</p><nav>'+btn('单次 · 1 券','draw(1)','',!s.tix)+btn('十连 · 10 券','draw(10)','go',s.tix<10)+btn('🎁 输入兑换码','giftModal()')+btn('🎓 老师奖励','teacherModal()')+'</nav><details><summary>概率、保底与轮换日历</summary>五星 2%，四星 18%，三星星墨 80%。同组均分。双星池与 HKDSE 学科限定池共享 80 抽五星、10 抽四星保底及限定大保底（歪牛顿或爱因斯坦后下次限定池必出当期 UP / 定轨巨匠）。常驻五星为牛顿和爱因斯坦。赠卡独立结算。重复升阶，每阶每击 +2，满 6 阶转为 5 星墨。<p>双星池按设备时间每 21 天轮换，四期循环。</p>'+pairs.map((_,i)=>stamp(opened+i)+'　'+duet(opened+i).map(j=>names[j]).join(' × ')).join('<br>')+'</details><p>四星伙伴 · 星墨 '+s.ink+'</p><div class=cards>'+pool.slice(2).map(i=>tile(i,'detail('+i+')',true)).join('')+'</div><p>五星图鉴（11 位 · 含 HKDSE 学科巨匠与特别结缘伙伴）</p><div class=cards>'+[8,11,12,13,14,15,16,17,18,19,20].map(i=>tile(i,'detail('+i+')',true)).join('')+'</div>',btn('返回冒险','closeBox()'));$('box').scrollTop=0
 }
 function detail(i){
 let owned=s.level[i],field=lineup().includes(i)
@@ -652,7 +726,8 @@ addEventListener('pointerdown',unlockBgm,{once:true});addEventListener('keydown'
 document.addEventListener('visibilitychange',()=>{if(document.hidden)stopBgm();else syncBgm()})
 const btn=(t,a,k='',off=false)=>'<button class="'+k+'" '+(off?'disabled':'')+' onclick="'+a+'">'+t+'</button>'
 function say(title,text,actions=btn('继续','closeBox()','go')){move=0;target=auto=null;$('story').innerHTML='<h2 class=gold>'+title+'</h2><p>'+text+'</p>';$('opts').innerHTML=actions;$('box').showModal();$('box').scrollTop=0;beep(490)}
-function closeBox(){clearInterval(quizTimer);activeQuiz=null;$('box').close()}
+function closeBox(){teacherUnlocked=false;clearInterval(quizTimer);activeQuiz=null;$('box').close()}
+$('box').addEventListener('close',()=>{teacherUnlocked=false})
 $('box').addEventListener('close',()=>{clearInterval(quizTimer);activeQuiz=null})
 function restart(){if(confirm('清除全部章节、卡片、装备及物理领券记录，重新开始？')){localStorage.removeItem(key);location.reload()}}
 function help(){say('旅行手记 · 3.2 速度轴版','午夜，钟楼吞掉了全镇的名字。到藏书馆找柯勒律治，穿过森林，夺回钟声。<br><br><b>⚡ 速度轴回合制（歧路旅人风格）</b><br>每位伙伴与敌人都拥有<b>速度值 SPD</b>（饰品可额外提速）。战斗上方会实时展示<b>「本回合行动条」</b>与<b>「下回合预告」</b>：点 ⇅ 换位、选技能或蓄力 BP 时，行动条会即时重排！<br><br><b>💥 抢先破盾打断 & 治疗/奥义先制</b><br>在敌人出手前击碎护盾（BREAK），会<b>当场打断敌人本回合剩余全部行动</b>，且下回合继续眩晕（整整两轮 2× 爆发窗口！）。敌人破盾醒来时下回合会「苏醒首动」。<br>释放<b>治疗技能</b>或<b>满 3 BP 奥义</b>会自动触发<b>⚡先制</b>，强制插队到本回合最前排出手！首领 Boss 拥有<b>每回合 2 动</b>，趁第二动重击前抢先破盾可化险为夷。<br><br>未花 BP 的角色回合后 +1 BP（上限 5），后排每回合回复 12 HP。点场景标记自动走近互动，鸣钟后可推进 30 章星轨地图与 100 层星穹塔。')}

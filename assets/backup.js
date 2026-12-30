@@ -461,6 +461,18 @@
     if (Array.isArray(cur.redeemed) || Array.isArray(inc.redeemed)) {
       base.redeemed = uniqArr(cur.redeemed, inc.redeemed);
     }
+    if (Array.isArray(cur.teacherLogs) || Array.isArray(inc.teacherLogs)) {
+      var seenLogs = {}, mergedLogs = [];
+      (Array.isArray(cur.teacherLogs) ? cur.teacherLogs : [])
+        .concat(Array.isArray(inc.teacherLogs) ? inc.teacherLogs : [])
+        .forEach(function (item) {
+          if (!item || typeof item !== 'object') return;
+          var k = (item.ts || 0) + '|' + (item.n || 0) + '|' + (item.note || '');
+          if (!seenLogs[k]) { seenLogs[k] = true; mergedLogs.push(item); }
+        });
+      mergedLogs.sort(function (a, b) { return (a.ts || 0) - (b.ts || 0); });
+      base.teacherLogs = mergedLogs;
+    }
     return base;
   }
 
